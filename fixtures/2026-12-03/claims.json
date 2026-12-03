@@ -1,0 +1,113 @@
+{
+ "note": "Market-cap claims read by hand from 25 X posts sampled 2026-12-03; expected classes computed outside the Rust code (Python, then three checked by hand). Post text is not stored.",
+ "claims": [
+  {
+   "fixture": "00-stonk.json",
+   "kind": "market_cap",
+   "claimed_usd": 10000,
+   "expect": "matches"
+  },
+  {
+   "fixture": "01-digs.json",
+   "kind": "market_cap",
+   "claimed_usd": 340000,
+   "expect": "matches"
+  },
+  {
+   "fixture": "04-stonk.json",
+   "kind": "market_cap",
+   "claimed_usd": 11000,
+   "expect": "matches"
+  },
+  {
+   "fixture": "05-gatto.json",
+   "kind": "market_cap",
+   "claimed_usd": 29000,
+   "expect": "matches"
+  },
+  {
+   "fixture": "06-bpad.json",
+   "kind": "market_cap",
+   "claimed_usd": 14000,
+   "expect": "far_off"
+  },
+  {
+   "fixture": "07-tardigrade.json",
+   "kind": "market_cap",
+   "claimed_usd": 5000,
+   "expect": "far_off"
+  },
+  {
+   "fixture": "08-goldcoin.json",
+   "kind": "market_cap",
+   "claimed_usd": 95000,
+   "expect": "off"
+  },
+  {
+   "fixture": "09-qi.json",
+   "kind": "market_cap",
+   "claimed_usd": 1400000,
+   "expect": "far_off"
+  },
+  {
+   "fixture": "10-vague.json",
+   "kind": "market_cap",
+   "claimed_usd": 136000,
+   "expect": "far_off"
+  },
+  {
+   "fixture": "13-cocacola.json",
+   "kind": "market_cap",
+   "claimed_usd": 31500,
+   "expect": "matches"
+  },
+  {
+   "fixture": "15-pear.json",
+   "kind": "market_cap",
+   "claimed_usd": 31800,
+   "expect": "matches"
+  },
+  {
+   "fixture": "17-agenc.json",
+   "kind": "market_cap",
+   "claimed_usd": 4900000,
+   "expect": "far_off"
+  },
+  {
+   "fixture": "18-qusd.json",
+   "kind": "market_cap",
+   "claimed_usd": 15568,
+   "expect": "matches"
+  },
+  {
+   "fixture": "20-phil.json",
+   "kind": "market_cap",
+   "claimed_usd": 28700,
+   "expect": "matches"
+  },
+  {
+   "fixture": "21-pqc.json",
+   "kind": "market_cap",
+   "claimed_usd": 31400,
+   "expect": "matches"
+  },
+  {
+   "fixture": "22-samsung.json",
+   "kind": "market_cap",
+   "claimed_usd": 30000,
+   "expect": "off"
+  },
+  {
+   "fixture": "23-ripbuffett.json",
+   "kind": "market_cap",
+   "claimed_usd": 276000,
+   "expect": "matches"
+  },
+  {
+   "fixture": "24-buffett.json",
+   "kind": "market_cap",
+   "claimed_usd": 519000,
+   "expect": "matches"
+  }
+ ]
+}
