@@ -18,8 +18,9 @@ h1 a{color:inherit;text-decoration:none}
 h2{font-size:1rem;font-weight:600;margin:2.5rem 0 .5rem}
 p{margin:.25rem 0;max-width:65ch}
 .lede{color:var(--muted)}
-.num,.id,td,th{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.875rem}
+.num,.id,td,th{font-family:var(--mono);font-variant-numeric:tabular-nums;font-variant-ligatures:none;font-size:.875rem}
 .muted{color:var(--muted)}
+.matches,.off,.far_off,.unverifiable{white-space:nowrap}
 .matches{color:var(--ok)}.off{color:var(--warn)}.far_off{color:var(--bad)}.unverifiable{color:var(--muted)}
 .up{color:var(--ok)}.down{color:var(--bad)}
 .rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
@@ -34,13 +35,13 @@ th{font-weight:400;color:var(--muted)}
 th:first-child,td:first-child{text-align:left;padding-left:0;overflow-wrap:anywhere}
 form{display:grid;gap:.75rem;max-width:40rem}
 label{display:grid;gap:.25rem;font-size:.875rem;min-width:0}
-input,textarea{font:16px/1.4 var(--mono);color:var(--ink);background:var(--paper);border:1px solid #7b8492;border-radius:4px;padding:.5rem .625rem;width:100%}
+input,textarea{font:16px/1.4 var(--mono);font-variant-ligatures:none;color:var(--ink);background:var(--paper);border:1px solid #7b8492;border-radius:4px;padding:.5rem .625rem;width:100%}
 textarea{min-height:9rem;resize:vertical}
 button{font:600 1rem/1 system-ui,sans-serif;color:#fff;background:var(--ink);border:0;border-radius:4px;padding:.875rem 1.125rem;justify-self:start;touch-action:manipulation;cursor:pointer}
 button:active{background:#3a414c}
 .alert{color:var(--bad)}
 footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
-.slip{max-width:30rem;margin:1.5rem auto 0;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums}
+.slip{max-width:30rem;margin:1.5rem 0 0;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums;font-variant-ligatures:none}
 .slip h2{font-size:.875rem;margin:1.25rem 0 .25rem;padding-top:1rem;border-top:1px dashed #7b8492}
 .slip dl{margin:0;display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.125rem .75rem}
 .slip dt{color:var(--muted)}
@@ -127,8 +128,8 @@ fn finding_text(f: &Value) -> String {
         (Some("at_post"), Some(l), _) if kind == "market_cap" && l > 359 => format!(", last trade {} before the post", span(l)),
         (Some("at_post"), _, _) if kind == "market_cap" => " in the 5 min before the post".to_string(),
         (Some("at_post"), _, _) => " over the 24 h before the post, top pool".to_string(),
-        (_, Some(l), _) if l <= FRESH_S => format!(" {} after the post", span(l.max(0))),
-        (_, Some(l), _) => format!(" {} after the post, too late to judge", span(l)),
+        (_, Some(l), _) if l <= FRESH_S => format!(", read {} after the post", span(l.max(0))),
+        (_, Some(l), _) => format!(", read {} after the post, too late to judge", span(l)),
         _ => String::new(),
     };
     format!("{said}{saw}{when}")
@@ -392,7 +393,7 @@ pub fn receipt_page(entry: &Value, cluster: &str) -> String {
             let anchored_on = entry["anchor"]["cluster"].as_str().unwrap_or(cluster);
             let query = if anchored_on == "mainnet-beta" { String::new() } else { format!("?cluster={anchored_on}") };
             body += &format!(
-                "<dt>Solana</dt><dd><a href=\"https://solscan.io/tx/{}{query}\">{}</a><br><span class=\"muted\">{}, slot {}</span></dd>",
+                "<dt>Solana</dt><dd><a href=\"https://explorer.solana.com/tx/{}{query}\">{}</a><br><span class=\"muted\">{}, slot {}</span></dd>",
                 esc(signature),
                 esc(signature),
                 esc(anchored_on),
