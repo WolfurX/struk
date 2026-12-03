@@ -2,7 +2,15 @@
 name = "struk"
 version = "0.1.0"
 edition = "2024"
+description = "Checks the numbers in a token pitch against Coingecko data at the minute it was posted"
+license = "MIT"
 
 [dependencies]
-serde_json = "1"
+base64 = "0.22"
+bs58 = "0.5"
+ed25519-dalek = "2"
+# float_roundtrip: a number read back from a receipt file must be the number that was hashed.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+tiny_http = "0.12"
 ureq = { version = "3", features = ["json"] }

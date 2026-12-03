@@ -1,0 +1,401 @@
+//! The ledger as HTML: one index page and one page per receipt. No script; the same pages are
+//! served live by `struk serve` and written to disk by `struk site`.
+
+use serde_json::Value;
+
+use crate::{check::FRESH_S, ledger, time};
+
+const CSS: &str = r#"
+:root{--paper:#fff;--ink:#14171c;--muted:#5a626e;--line:#d9dde3;--link:#1d3fbb;--ok:#1a7f37;--warn:#8a5a00;--bad:#b42318;--mono:ui-monospace,"SF Mono","Cascadia Mono","Roboto Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:60rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+a{color:var(--link);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1{font:600 1.25rem/1.2 var(--mono);margin:0}
+h1 a{color:inherit;text-decoration:none}
+h2{font-size:1rem;font-weight:600;margin:2.5rem 0 .5rem}
+p{margin:.25rem 0;max-width:65ch}
+.lede{color:var(--muted)}
+.num,.id,td,th{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.875rem}
+.muted{color:var(--muted)}
+.matches{color:var(--ok)}.off{color:var(--warn)}.far_off{color:var(--bad)}.unverifiable{color:var(--muted)}
+.up{color:var(--ok)}.down{color:var(--bad)}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rows>li{display:grid;gap:.25rem 1.5rem;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.rows>li>*{min-width:0}
+.wrap{overflow-wrap:anywhere}
+.claims{margin:0;padding:0;list-style:none}
+.after{display:flex;flex-wrap:wrap;gap:0 1rem}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:right;padding:.375rem 0 .375rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:400;color:var(--muted)}
+th:first-child,td:first-child{text-align:left;padding-left:0;overflow-wrap:anywhere}
+form{display:grid;gap:.75rem;max-width:40rem}
+label{display:grid;gap:.25rem;font-size:.875rem;min-width:0}
+input,textarea{font:16px/1.4 var(--mono);color:var(--ink);background:var(--paper);border:1px solid #7b8492;border-radius:4px;padding:.5rem .625rem;width:100%}
+textarea{min-height:9rem;resize:vertical}
+button{font:600 1rem/1 system-ui,sans-serif;color:#fff;background:var(--ink);border:0;border-radius:4px;padding:.875rem 1.125rem;justify-self:start;touch-action:manipulation;cursor:pointer}
+button:active{background:#3a414c}
+.alert{color:var(--bad)}
+footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
+.slip{max-width:30rem;margin:1.5rem auto 0;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums}
+.slip h2{font-size:.875rem;margin:1.25rem 0 .25rem;padding-top:1rem;border-top:1px dashed #7b8492}
+.slip dl{margin:0;display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.125rem .75rem}
+.slip dt{color:var(--muted)}
+.slip dd{margin:0;overflow-wrap:anywhere}
+.slip ol,.slip ul{margin:0;padding:0;list-style:none}
+.slip li{padding:.375rem 0;overflow-wrap:anywhere}
+.slip li+li{border-top:1px solid var(--line)}
+@media (min-width:48rem){
+ .rows>li{grid-template-columns:13rem 8rem minmax(0,1fr) 12rem}
+ .after{display:block}
+ .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+}
+"#;
+
+fn esc(s: &str) -> String {
+    s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
+}
+
+/// `$28.7K`, `$1.40M`, `$16.62`
+pub fn money(v: f64) -> String {
+    match v.abs() {
+        a if a >= 1e9 => format!("${:.2}B", v / 1e9),
+        a if a >= 1e6 => format!("${:.2}M", v / 1e6),
+        a if a >= 1e3 => format!("${:.1}K", v / 1e3),
+        a if a >= 1.0 || a == 0.0 => format!("${v:.0}"),
+        _ => format!("${v:.2}"),
+    }
+}
+
+fn span(s: i64) -> String {
+    match s {
+        s if s < 120 => format!("{s} s"),
+        s if s < 3_600 => format!("{} min", s / 60),
+        s if s < 172_800 => format!("{} h", s / 3_600),
+        s => format!("{} d", s / 86_400),
+    }
+}
+
+fn kind_label(kind: &str) -> &'static str {
+    match kind {
+        "market_cap" => "market cap",
+        "liquidity" => "liquidity",
+        "volume_24h" => "24 h volume",
+        "holders" => "holders",
+        "top10_pct" => "top 10 share",
+        "mint_revoked" => "mint authority revoked",
+        "freeze_revoked" => "freeze authority revoked",
+        _ => "claim",
+    }
+}
+
+fn figure(kind: &str, v: f64) -> String {
+    match kind {
+        "holders" => format!("{v:.0}"),
+        "top10_pct" => format!("{v:.1}%"),
+        "mint_revoked" | "freeze_revoked" => if v > 0.0 { "gone" } else { "still set" }.to_string(),
+        _ => money(v),
+    }
+}
+
+fn verdict_label(finding: &Value) -> &'static str {
+    let flag = finding["kind"].as_str().is_some_and(|k| k.ends_with("_revoked"));
+    match (finding["verdict"].as_str().unwrap_or(""), flag) {
+        ("matches", _) => "matches",
+        ("off", _) => "off",
+        ("far_off", true) => "does not match",
+        ("far_off", false) => "far off",
+        _ => "not checkable",
+    }
+}
+
+/// "said $28.7K, saw $28.0K to $28.7K at the post"
+fn finding_text(f: &Value) -> String {
+    let kind = f["kind"].as_str().unwrap_or("");
+    let said = if kind.ends_with("_revoked") { String::new() } else { format!("said {}, ", figure(kind, f["claimed"].as_f64().unwrap_or(0.0))) };
+    let lag = f["lag_s"].as_i64();
+    let saw = match (f["observed"]["low"].as_f64(), f["observed"]["high"].as_f64()) {
+        (Some(low), Some(high)) if figure(kind, low) == figure(kind, high) => format!("saw {}", figure(kind, low)),
+        (Some(low), Some(high)) => format!("saw {} to {}", figure(kind, low), figure(kind, high)),
+        _ => "no data".to_string(),
+    };
+    let when = match (f["basis"].as_str(), lag, f["observed"].is_null()) {
+        (_, _, true) => String::new(),
+        (Some("at_post"), Some(l), _) if kind == "market_cap" && l > 359 => format!(", last trade {} before the post", span(l)),
+        (Some("at_post"), _, _) if kind == "market_cap" => " in the 5 min before the post".to_string(),
+        (Some("at_post"), _, _) => " over the 24 h before the post, top pool".to_string(),
+        (_, Some(l), _) if l <= FRESH_S => format!(" {} after the post", span(l.max(0))),
+        (_, Some(l), _) => format!(" {} after the post, too late to judge", span(l)),
+        _ => String::new(),
+    };
+    format!("{said}{saw}{when}")
+}
+
+fn finding_line(f: &Value) -> String {
+    let verdict = f["verdict"].as_str().unwrap_or("unverifiable");
+    format!(
+        "<li><span class=\"muted\">{}</span> {} <span class=\"{}\">{}</span></li>",
+        kind_label(f["kind"].as_str().unwrap_or("")),
+        esc(&finding_text(f)),
+        esc(verdict),
+        verdict_label(f)
+    )
+}
+
+fn pct(v: f64) -> String {
+    let class = if v > 0.0 { "up" } else if v < 0.0 { "down" } else { "muted" };
+    format!("<span class=\"{class}\">{v:+.0}%</span>")
+}
+
+fn followups(entry: &Value, long: bool) -> Vec<String> {
+    let posted = entry["receipt"]["post"]["posted_ts"].as_i64().unwrap_or(0);
+    let has_base = entry["receipt"]["at_post"]["fdv_usd"].is_number();
+    ledger::FOLLOW_AFTER_S
+        .iter()
+        .map(|after| {
+            let label = format!("+{}", span(*after));
+            let record = entry["followups"].as_array().into_iter().flatten().find(|f| f["after_s"] == *after);
+            let body = match record {
+                Some(f) => match (f["fdv_usd"].as_f64(), f["change_pct"].as_f64()) {
+                    (Some(fdv), Some(change)) => {
+                        let quiet = f["last_trade_ts"].as_i64().is_some_and(|t| t <= posted);
+                        let note = if quiet { " no trade since the post" } else { "" };
+                        if long { format!("{} {}{note}", money(fdv), pct(change)) } else { pct(change) }
+                    }
+                    _ => "no price".to_string(),
+                },
+                None if !has_base => "no price at the post".to_string(),
+                None => format!("due {}", &time::fmt_utc(posted + after)[5..16]),
+            };
+            format!("<span class=\"num\"><span class=\"muted\">{label}</span> {body}</span>")
+        })
+        .collect()
+}
+
+fn page(title: &str, body: &str) -> String {
+    format!(
+        "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\
+         <meta name=\"theme-color\" content=\"#ffffff\"><title>{}</title><style>{CSS}</style></head><body><main>\
+         <header><h1><a href=\"/\">struk</a></h1></header>{body}\
+         <footer><p>Data by <a href=\"https://www.coingecko.com/en/api\">Coingecko API</a>. Receipt fingerprints are written to Solana.</p>\
+         <p>Each row is a public post, the figures it stated and what the data showed. Source and method: <a href=\"https://github.com/WolfurX/struk\">github.com/WolfurX/struk</a></p></footer></main></body></html>\n",
+        esc(title)
+    )
+}
+
+fn author_html(receipt: &Value) -> String {
+    let author = receipt["post"]["author"].as_str().unwrap_or("");
+    let shown = if author.is_empty() { "pasted".to_string() } else if author.contains('/') || author.starts_with('@') { author.to_string() } else { format!("@{author}") };
+    match receipt["post"]["url"].as_str().filter(|u| u.starts_with("https://")) {
+        Some(url) => format!("<a href=\"{}\">{}</a>", esc(url), esc(&shown)),
+        None => esc(&shown),
+    }
+}
+
+fn symbol(receipt: &Value) -> String {
+    format!("${}", receipt["token"]["symbol"].as_str().unwrap_or("?").trim_start_matches('$'))
+}
+
+fn median(mut values: Vec<f64>) -> Option<f64> {
+    values.sort_by(f64::total_cmp);
+    let n = values.len();
+    (n > 0).then(|| if n % 2 == 1 { values[n / 2] } else { (values[n / 2 - 1] + values[n / 2]) / 2.0 })
+}
+
+fn tally(entries: &[&Value]) -> [usize; 3] {
+    let mut counts = [0; 3];
+    for f in entries.iter().flat_map(|e| e["receipt"]["findings"].as_array().into_iter().flatten()) {
+        match f["verdict"].as_str() {
+            Some("matches") => counts[0] += 1,
+            Some("off") => counts[1] += 1,
+            Some("far_off") => counts[2] += 1,
+            _ => {}
+        }
+    }
+    counts
+}
+
+const FORM: &str = "<h2>Check a pitch</h2>\
+<form method=\"post\" action=\"/check\">\
+<label>Pitch text<textarea name=\"text\" required></textarea></label>\
+<div class=\"fields\">\
+<label>Link to the post<input name=\"url\" type=\"url\" autocomplete=\"off\"></label>\
+<label>Account<input name=\"author\" autocomplete=\"off\" autocapitalize=\"none\"></label>\
+<label>Posted at, UTC<input name=\"posted\" placeholder=\"2026-12-04 01:30\" autocomplete=\"off\"></label>\
+</div>\
+<p class=\"muted\">With no time given, the post counts as made now.</p>\
+<button type=\"submit\">Check this pitch</button></form>";
+
+/// The ledger page. `form` adds the paste form (live server only); `alert` is shown above it.
+pub fn index(entries: &[Value], form: bool, alert: Option<&str>) -> String {
+    let all: Vec<&Value> = entries.iter().collect();
+    let [matches, off, far] = tally(&all);
+    let mut body = String::from("<p class=\"lede\">Token pitches, checked against Coingecko data at the minute they were posted, then followed up.</p>");
+    if let Some(alert) = alert {
+        body += &format!("<p class=\"alert\" role=\"alert\">Could not check this pitch: {}</p>", esc(alert));
+    }
+    if form {
+        body += FORM;
+    }
+    body += &format!(
+        "<h2>Receipts</h2><p class=\"num muted\">{} posts, {} claims judged: {matches} match, {off} off, {far} far off</p>",
+        entries.len(),
+        matches + off + far
+    );
+    let after: Vec<String> = ledger::FOLLOW_AFTER_S
+        .iter()
+        .filter_map(|after| {
+            let changes: Vec<f64> = entries
+                .iter()
+                .flat_map(|e| e["followups"].as_array().into_iter().flatten())
+                .filter(|f| f["after_s"] == *after)
+                .filter_map(|f| f["change_pct"].as_f64())
+                .collect();
+            let (n, lost) = (changes.len(), changes.iter().filter(|c| **c <= -90.0).count());
+            median(changes).map(|m| format!("+{}: median {} over {n} posts, {lost} down 90% or more", span(*after), pct(m)))
+        })
+        .collect();
+    if !after.is_empty() {
+        body += &format!("<p class=\"num muted\">Value after the post. {}</p>", after.join("; "));
+    }
+    if entries.is_empty() {
+        body += "<p>No receipts yet. A checked pitch shows up here with what it said and what the data showed.</p>";
+    }
+    body += "<ol class=\"rows\">";
+    for entry in entries {
+        let receipt = &entry["receipt"];
+        let findings: String = receipt["findings"].as_array().into_iter().flatten().map(finding_line).collect();
+        let findings = if findings.is_empty() { "<li class=\"muted\">no checkable figure in the post</li>".to_string() } else { findings };
+        let namesake = match receipt["same_symbol"]["largest"][0]["fdv_usd"].as_f64() {
+            Some(fdv) if fdv > 2.0 * receipt["at_post"]["fdv_usd"].as_f64().unwrap_or(f64::MAX) => {
+                format!("<li class=\"muted\">another {} trades at {}</li>", esc(&symbol(receipt)), money(fdv))
+            }
+            _ => String::new(),
+        };
+        body += &format!(
+            "<li><div><span class=\"num\">{}</span><br>{}</div><div class=\"wrap\"><a href=\"/r/{id}.html\">{}</a><br><span class=\"id muted\">{id}</span></div>\
+             <ul class=\"claims num\">{findings}{namesake}</ul><div class=\"after\">{}</div></li>",
+            time::fmt_utc(receipt["post"]["posted_ts"].as_i64().unwrap_or(0)),
+            author_html(receipt),
+            esc(&symbol(receipt)),
+            followups(entry, false).join("<br>"),
+            id = esc(ledger::id(entry)),
+        );
+    }
+    body += "</ol>";
+
+    let mut authors: Vec<&str> = entries.iter().filter_map(|e| e["receipt"]["post"]["author"].as_str()).filter(|a| !a.is_empty()).collect();
+    authors.sort_unstable();
+    authors.dedup();
+    if !authors.is_empty() {
+        body += "<h2>Accounts</h2><table><thead><tr><th scope=\"col\">Account</th><th scope=\"col\">Posts</th><th scope=\"col\">Match</th>\
+                 <th scope=\"col\">Off</th><th scope=\"col\">Far off</th><th scope=\"col\">Median after 24 h</th></tr></thead><tbody>";
+        for author in authors {
+            let theirs: Vec<&Value> = entries.iter().filter(|e| e["receipt"]["post"]["author"] == author).collect();
+            let [m, o, f] = tally(&theirs);
+            let day: Vec<f64> = theirs
+                .iter()
+                .flat_map(|e| e["followups"].as_array().into_iter().flatten())
+                .filter(|f| f["after_s"] == 86_400)
+                .filter_map(|f| f["change_pct"].as_f64())
+                .collect();
+            let n = day.len();
+            let median = median(day).map(|v| format!("{} <span class=\"muted\">of {n}</span>", pct(v))).unwrap_or_else(|| "<span class=\"muted\">none due yet</span>".to_string());
+            body += &format!(
+                "<tr><td>{}</td><td>{}</td><td>{m}</td><td>{o}</td><td>{f}</td><td>{median}</td></tr>",
+                format!("<a href=\"{}\">{}</a>", esc(&account_url(author)), esc(author)),
+                theirs.len()
+            );
+        }
+        body += "</tbody></table>";
+    }
+    page("struk: token pitches against the data", &body)
+}
+
+fn account_url(author: &str) -> String {
+    if author.starts_with("t.me/") { format!("https://{author}") } else { format!("https://x.com/{}", author.trim_start_matches('@')) }
+}
+
+/// One receipt, laid out like a till slip.
+pub fn receipt_page(entry: &Value, cluster: &str) -> String {
+    let receipt = &entry["receipt"];
+    let id = ledger::id(entry);
+    let pool = receipt["token"]["top_pool"].as_str().unwrap_or("");
+    let mint = receipt["token"]["mint"].as_str().unwrap_or("");
+    let mut body = format!(
+        "<div class=\"slip\"><p>Receipt {}</p><dl>\
+         <dt>Posted</dt><dd>{}</dd><dt>By</dt><dd>{}</dd><dt>Token</dt><dd>{} {}</dd><dt>Address</dt><dd>{}</dd><dt>Checked</dt><dd>{}</dd><dt>Value at post</dt><dd>{}</dd></dl>",
+        esc(id),
+        time::fmt_utc(receipt["post"]["posted_ts"].as_i64().unwrap_or(0)),
+        author_html(receipt),
+        esc(receipt["token"]["name"].as_str().unwrap_or("")),
+        esc(&symbol(receipt)),
+        if pool.is_empty() { esc(mint) } else { format!("<a href=\"https://www.geckoterminal.com/solana/pools/{}\">{}</a>", esc(pool), esc(mint)) },
+        time::fmt_utc(receipt["checked_ts"].as_i64().unwrap_or(0)),
+        receipt["at_post"]["fdv_usd"].as_f64().map(|v| format!("{} fully diluted", money(v))).unwrap_or_else(|| "no trade on record".to_string()),
+    );
+
+    body += "<h2>What the post said</h2><ul>";
+    let findings = receipt["findings"].as_array().map(Vec::as_slice).unwrap_or(&[]);
+    for f in findings {
+        body += &format!(
+            "<li>{}<br><span class=\"muted\">\u{201c}{}\u{201d}</span><br>{}<br><span class=\"{}\">{}</span></li>",
+            kind_label(f["kind"].as_str().unwrap_or("")),
+            esc(f["quote"].as_str().unwrap_or("")),
+            esc(&finding_text(f)),
+            esc(f["verdict"].as_str().unwrap_or("unverifiable")),
+            verdict_label(f)
+        );
+    }
+    if findings.is_empty() {
+        body += "<li>No checkable figure in the post.</li>";
+    }
+    body += "</ul>";
+
+    let namesakes = receipt["same_symbol"]["largest"].as_array().map(Vec::as_slice).unwrap_or(&[]);
+    if !namesakes.is_empty() {
+        body += &format!("<h2>Same symbol</h2><p>{} other Solana tokens trade as {}. The largest:</p><ul>", receipt["same_symbol"]["count"], esc(&symbol(receipt)));
+        for n in namesakes {
+            body += &format!(
+                "<li>{} fully diluted, first pool {}<br><span class=\"muted\">{}</span></li>",
+                money(n["fdv_usd"].as_f64().unwrap_or(0.0)),
+                esc(n["first_pool_at"].as_str().and_then(|d| d.get(..10)).unwrap_or("unknown")),
+                esc(n["mint"].as_str().unwrap_or(""))
+            );
+        }
+        body += "</ul>";
+    }
+
+    body += &format!("<h2>After the post</h2><ul>{}</ul>", followups(entry, true).iter().map(|f| format!("<li>{f}</li>")).collect::<String>());
+
+    body += "<h2>Coingecko API calls behind this receipt</h2><ol>";
+    for source in receipt["sources"].as_array().into_iter().flatten() {
+        body += &format!(
+            "<li>{}<br><span class=\"muted\">answered {}</span></li>",
+            esc(source["path"].as_str().unwrap_or("")),
+            time::fmt_utc(source["fetched_ts"].as_i64().unwrap_or(0))
+        );
+    }
+    body += "</ol>";
+
+    body += &format!("<h2>Fingerprint</h2><dl><dt>SHA-256</dt><dd>{}</dd>", esc(entry["hash"].as_str().unwrap_or("")));
+    match entry["anchor"]["signature"].as_str() {
+        Some(signature) => {
+            let anchored_on = entry["anchor"]["cluster"].as_str().unwrap_or(cluster);
+            let query = if anchored_on == "mainnet-beta" { String::new() } else { format!("?cluster={anchored_on}") };
+            body += &format!(
+                "<dt>Solana</dt><dd><a href=\"https://solscan.io/tx/{}{query}\">{}</a><br><span class=\"muted\">{}, slot {}</span></dd>",
+                esc(signature),
+                esc(signature),
+                esc(anchored_on),
+                entry["anchor"]["slot"]
+            );
+        }
+        None => body += "<dt>Solana</dt><dd>not written yet</dd>",
+    }
+    body += &format!("<dt>Post text</dt><dd>{}<br><span class=\"muted\">SHA-256 of the text; the text itself is not stored</span></dd></dl></div>", esc(receipt["text_sha256"].as_str().unwrap_or("")));
+    page(&format!("struk receipt {id}"), &body)
+}

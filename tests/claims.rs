@@ -1,0 +1,187 @@
+//! The other claim kinds, the ledger arithmetic and the same-symbol search, against recorded
+//! Coingecko responses. Expected figures were read from the fixture files or worked by hand.
+
+use std::fs;
+
+use serde_json::{Value, json};
+use struk::{
+    cg,
+    check::{Basis, Claim, Kind, Verdict, check},
+    ledger::{self, Post},
+    read::Reading,
+    site,
+};
+
+const DIR: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/fixtures/2026-12-03");
+
+fn load(name: &str) -> Value {
+    serde_json::from_str(&fs::read_to_string(format!("{DIR}/{name}")).unwrap()).unwrap()
+}
+
+/// The fixture as if it had been fetched `lag_s` after its post.
+fn checked_after(name: &str, lag_s: i64) -> Value {
+    let mut doc = load(name);
+    doc["checked_ts"] = json!(doc["post"]["posted_ts"].as_i64().unwrap() + lag_s);
+    doc
+}
+
+fn claim(kind: Kind, value: f64) -> Claim {
+    Claim { kind, value, quote: String::new() }
+}
+
+#[test]
+fn a_fresh_check_judges_liquidity_and_holders() {
+    // Recorded for this token: reserve $4,519.77, 112 holders.
+    let doc = checked_after("20-phil.json", 120);
+    let liquidity = |v| check(&claim(Kind::Liquidity, v), &doc);
+    assert_eq!(liquidity(5_000.0).verdict, Verdict::Matches); // within 15%
+    assert_eq!(liquidity(9_000.0).verdict, Verdict::Off); // under 2 x 4,519.77 = 9,039.54
+    assert_eq!(liquidity(9_100.0).verdict, Verdict::FarOff);
+    let holders = check(&claim(Kind::Holders, 124.0), &doc);
+    assert_eq!((holders.verdict, holders.observed, holders.basis, holders.lag_s), (Verdict::Matches, Some((112.0, 112.0)), Basis::AtCheck, Some(120)));
+}
+
+#[test]
+fn a_late_check_shows_the_figure_and_judges_nothing() {
+    // The fixture itself was fetched about ten hours after its post.
+    let finding = check(&claim(Kind::Liquidity, 9_100.0), &load("20-phil.json"));
+    assert_eq!(finding.verdict, Verdict::Unverifiable);
+    assert!((finding.observed.unwrap().0 - 4_519.77).abs() < 0.01);
+    assert_eq!(finding.lag_s, Some(36_004)); // 14:58:04 minus 04:58:00
+}
+
+#[test]
+fn an_authority_that_still_exists_contradicts_at_any_lag() {
+    let fresh = checked_after("20-phil.json", 60);
+    assert_eq!(check(&claim(Kind::MintRevoked, 1.0), &fresh).verdict, Verdict::Matches);
+    // Gone now says nothing about ten hours ago.
+    let mut late = load("20-phil.json");
+    assert_eq!(check(&claim(Kind::FreezeRevoked, 1.0), &late).verdict, Verdict::Unverifiable);
+    late["cg"]["info"]["data"]["attributes"]["freeze_authority"] = json!("yes");
+    assert_eq!(check(&claim(Kind::FreezeRevoked, 1.0), &late).verdict, Verdict::FarOff);
+    // No holder data at all for this token.
+    assert_eq!(check(&claim(Kind::MintRevoked, 1.0), &checked_after("18-qusd.json", 60)).verdict, Verdict::Unverifiable);
+}
+
+#[test]
+fn top_ten_share_leaves_the_pool_out() {
+    let mut doc = checked_after("20-phil.json", 60);
+    let share = |label: Option<&str>, pct: &str| json!({"label": label, "percentage": pct});
+    let mut holders = vec![share(Some("LP"), "30.0")];
+    holders.extend(["3", "3", "3", "3", "2", "2", "2", "2", "1", "1", "1"].map(|p| share(None, p)));
+    doc["cg"]["top_holders"] = json!({"data": {"attributes": {"holders": holders}}});
+    // Ten largest without the pool: 4 x 3 + 4 x 2 + 2 x 1 = 22. With it the figure would be 51.
+    let finding = check(&claim(Kind::Top10Pct, 22.5), &doc);
+    assert_eq!((finding.verdict, finding.observed), (Verdict::Matches, Some((22.0, 22.0))));
+    // The fixtures were recorded without the holder list.
+    assert_eq!(check(&claim(Kind::Top10Pct, 22.5), &checked_after("09-qi.json", 60)).observed, None);
+}
+
+#[test]
+fn day_volume_is_the_top_pool_hourly_sum_before_the_post() {
+    // Summed outside this crate from the recorded hourly candles: 41,715.18 over 24 candles, the
+    // newest opened 3,480 s before the post.
+    let finding = check(&claim(Kind::Volume24h, 45_000.0), &load("20-phil.json"));
+    assert_eq!((finding.verdict, finding.basis, finding.lag_s), (Verdict::Matches, Basis::AtPost, Some(3_480)));
+    assert!((finding.observed.unwrap().0 - 41_715.18).abs() < 0.01);
+    assert_eq!(check(&claim(Kind::Volume24h, 45_000.0), &load("03-synergyuni.json")).verdict, Verdict::Unverifiable);
+}
+
+#[test]
+fn market_cap_goes_through_the_same_door() {
+    let finding = check(&claim(Kind::MarketCap, 1_400_000.0), &load("09-qi.json"));
+    assert_eq!((finding.verdict, finding.basis), (Verdict::FarOff, Basis::AtPost));
+}
+
+fn phil_entry() -> Value {
+    let doc = load("20-phil.json");
+    let post = Post { url: "https://example.com/post/1".into(), author: "example".into(), posted_ts: 1_796_273_880, text: "made-up text".into() };
+    let reading = Reading { mint: None, claims: vec![claim(Kind::MarketCap, 28_700.0), claim(Kind::Holders, 124.0)], dropped: 0 };
+    let receipt = ledger::receipt(&post, &reading, &doc, &Value::Null, json!([{"path": "/onchain/x", "fetched_ts": 1_796_309_884}]));
+    json!({"hash": ledger::hash(&receipt), "receipt": receipt, "followups": [], "anchor": null})
+}
+
+#[test]
+fn a_receipt_carries_the_value_at_the_post_and_a_stable_fingerprint() {
+    let entry = phil_entry();
+    let receipt = &entry["receipt"];
+    // Close of the newest candle at the post, 3.0229220e-5, times supply 949,053,902.84.
+    assert_eq!(receipt["at_post"], json!({"fdv_usd": 28_689.0, "last_trade_age_s": 120}));
+    assert_eq!(receipt["findings"][0]["verdict"], "matches");
+    assert_eq!(receipt["findings"][1]["verdict"], "unverifiable");
+    assert_eq!(receipt["text_sha256"].as_str().unwrap().len(), 64);
+    assert!(receipt.to_string().find("made-up text").is_none());
+    assert_eq!(entry["hash"], ledger::hash(&phil_entry()["receipt"]).as_str());
+    // Reading the receipt back from disk text gives the same fingerprint.
+    let reread: Value = serde_json::from_str(&serde_json::to_string_pretty(receipt).unwrap()).unwrap();
+    assert_eq!(entry["hash"], ledger::hash(&reread).as_str());
+}
+
+#[test]
+fn follow_ups_come_due_once_and_compare_with_the_value_at_the_post() {
+    let mut entry = phil_entry();
+    let posted = 1_796_273_880;
+    assert_eq!(ledger::due(&entry, posted + 3_599), Vec::<i64>::new());
+    assert_eq!(ledger::due(&entry, posted + 90_000), vec![3_600, 86_400]);
+    // Half the price an hour later: 1.5114610e-5 x 949,053,902.84 = 14,344.58.
+    let record = ledger::followup(&entry, 3_600, Some((posted + 3_540, 1.511_461e-5)), posted + 4_000);
+    assert_eq!((record["fdv_usd"].as_f64(), record["change_pct"].as_f64()), (Some(14_345.0), Some(-50.0)));
+    entry["followups"] = json!([record]);
+    assert_eq!(ledger::due(&entry, posted + 90_000), vec![86_400]);
+    // No candle at all: recorded, with no figure.
+    assert_eq!(ledger::followup(&entry, 86_400, None, 0)["change_pct"], Value::Null);
+}
+
+#[test]
+fn same_symbol_search_groups_pools_by_token() {
+    // A made-up search response: two pools of one large namesake, one small namesake, one pool
+    // of the token itself and one unrelated token.
+    let pool = |token: &str, fdv: &str, created: &str| {
+        json!({"attributes": {"fdv_usd": fdv, "pool_created_at": created}, "relationships": {"base_token": {"data": {"id": format!("solana_{token}")}}}})
+    };
+    let token = |address: &str, symbol: &str| json!({"id": format!("solana_{address}"), "attributes": {"symbol": symbol}});
+    let found = json!({
+        "data": [pool("BIG", "45000000", "2026-08-12T10:51:40Z"), pool("BIG", "46000000", "2026-07-23T19:07:17Z"), pool("SMALL", "9000", "2026-12-01T00:00:00Z"),
+                 pool("SELF", "10000", "2026-12-03T00:00:00Z"), pool("OTHER", "700", "2026-11-01T00:00:00Z")],
+        "included": [token("BIG", "STONK"), token("SMALL", "stonk"), token("SELF", "STONK"), token("OTHER", "STONKS")],
+    });
+    assert_eq!(
+        cg::namesakes_in(&found, "$STONK", "SELF"),
+        json!({"count": 2, "largest": [
+            {"mint": "BIG", "fdv_usd": 46_000_000.0, "first_pool_at": "2026-07-23T19:07:17Z"},
+            {"mint": "SMALL", "fdv_usd": 9_000.0, "first_pool_at": "2026-12-01T00:00:00Z"},
+        ]})
+    );
+}
+
+#[test]
+fn pages_render_the_entry_with_the_attribution() {
+    let mut entry = phil_entry();
+    entry["followups"] = json!([ledger::followup(&entry, 3_600, Some((1_796_277_420, 1.511_461e-5)), 0)]);
+    let index = site::index(&[entry.clone()], false, None);
+    assert!(index.contains("Data by <a href=\"https://www.coingecko.com/en/api\">Coingecko API</a>"));
+    assert!(index.contains("said $28.7K, saw $28.0K to $28.7K in the 5 min before the post"));
+    assert!(index.contains("-50%"));
+    assert!(!index.contains("<form"));
+    let page = site::receipt_page(&entry, "devnet");
+    assert!(page.contains("$14.3K") && page.contains("not written yet") && page.contains("/onchain/x"));
+    assert_eq!([site::money(0.0), site::money(16.62), site::money(0.4), site::money(28_689.0), site::money(1_400_000.0)], ["$0", "$17", "$0.40", "$28.7K", "$1.40M"]);
+}
+
+#[test]
+fn every_recorded_token_keeps_its_fingerprint_through_a_file() {
+    // Fully diluted values are products of long decimals; one that changed in its last digit on
+    // the way through a file would no longer match the hash on chain.
+    for entry in fs::read_dir(DIR).unwrap().flatten() {
+        let name = entry.file_name().into_string().unwrap();
+        if name == "claims.json" {
+            continue;
+        }
+        let doc = load(&name);
+        let post = Post { url: String::new(), author: String::new(), posted_ts: doc["post"]["posted_ts"].as_i64().unwrap(), text: String::new() };
+        let claims = [1_234.5, 98_765.4321, 3_333_333.3].map(|v| claim(Kind::MarketCap, v)).into_iter().chain([claim(Kind::Liquidity, 9_999.9), claim(Kind::Volume24h, 1.0)]).collect();
+        let receipt = ledger::receipt(&post, &Reading { mint: None, claims, dropped: 0 }, &doc, &Value::Null, json!([]));
+        let reread: Value = serde_json::from_str(&serde_json::to_string_pretty(&receipt).unwrap()).unwrap();
+        assert_eq!(ledger::hash(&receipt), ledger::hash(&reread), "{name}");
+    }
+}

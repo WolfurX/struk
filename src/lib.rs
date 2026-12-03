@@ -1,4 +1,11 @@
-//! struk checks the numbers in a token pitch against Coingecko data at the minute it was posted.
+//! struk checks the numbers in a token pitch against Coingecko data at the minute it was posted,
+//! keeps a receipt, writes its fingerprint to Solana and looks at the price again later.
 
+pub mod anchor;
 pub mod cg;
 pub mod check;
+pub mod feed;
+pub mod ledger;
+pub mod read;
+pub mod site;
+pub mod time;

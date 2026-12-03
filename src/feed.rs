@@ -1,0 +1,133 @@
+//! Where posts come from without anyone pasting them: the public web preview of a Telegram
+//! channel (`https://t.me/s/<channel>`), which needs no account.
+
+use crate::{cg, ledger::Post, time};
+
+fn unescape(s: &str) -> String {
+    let mut out = String::new();
+    let mut rest = s;
+    while let Some(amp) = rest.find('&') {
+        out.push_str(&rest[..amp]);
+        rest = &rest[amp..];
+        let Some(end) = rest.find(';').filter(|e| *e <= 9) else {
+            out.push('&');
+            rest = &rest[1..];
+            continue;
+        };
+        let entity = &rest[1..end];
+        let ch = match entity {
+            "amp" => Some('&'),
+            "lt" => Some('<'),
+            "gt" => Some('>'),
+            "quot" => Some('"'),
+            "apos" => Some('\''),
+            "nbsp" => Some(' '),
+            _ => entity
+                .strip_prefix("#x")
+                .and_then(|h| u32::from_str_radix(h, 16).ok())
+                .or_else(|| entity.strip_prefix('#').and_then(|d| d.parse().ok()))
+                .and_then(char::from_u32),
+        };
+        match ch {
+            Some(c) => {
+                out.push(c);
+                rest = &rest[end + 1..];
+            }
+            None => {
+                out.push('&');
+                rest = &rest[1..];
+            }
+        }
+    }
+    out + rest
+}
+
+/// HTML of a message body to plain text: `<br>` becomes a line break, other tags go.
+fn plain(html: &str) -> String {
+    let mut out = String::new();
+    let mut rest = html;
+    while let Some(open) = rest.find('<') {
+        out.push_str(&rest[..open]);
+        let Some(close) = rest[open..].find('>') else { break };
+        if rest[open + 1..].starts_with("br") {
+            out.push('\n');
+        }
+        rest = &rest[open + close + 1..];
+    }
+    if !rest.contains('<') {
+        out.push_str(rest);
+    }
+    unescape(&out).trim().to_string()
+}
+
+/// The inner HTML of the `<div>` that starts at `html[at..]`, nested divs included.
+fn div_body(html: &str, at: usize) -> Option<&str> {
+    let start = at + html[at..].find('>')? + 1;
+    let (mut depth, mut pos) = (1, start);
+    while depth > 0 {
+        let close = pos + html[pos..].find("</div")?;
+        match html[pos..close].find("<div") {
+            Some(open) => {
+                depth += 1;
+                pos += open + 4;
+            }
+            None => {
+                depth -= 1;
+                pos = close + 5;
+            }
+        }
+    }
+    Some(&html[start..pos - 5])
+}
+
+/// The posts on a channel's preview page, oldest first.
+pub fn parse_channel(html: &str) -> Vec<Post> {
+    let mut posts = Vec::new();
+    for block in html.split("data-post=\"").skip(1) {
+        let Some(id) = block.split('"').next() else { continue };
+        let text = block.find("<div class=\"tgme_widget_message_text").and_then(|at| div_body(block, at)).map(plain);
+        let posted = block.rfind("<time datetime=\"").and_then(|at| time::parse(block[at + 16..].split('"').next()?));
+        if let (Some(text), Some(posted_ts), Some((channel, _))) = (text, posted, id.split_once('/')) {
+            posts.push(Post { url: format!("https://t.me/{id}"), author: format!("t.me/{channel}"), posted_ts, text });
+        }
+    }
+    posts
+}
+
+pub fn channel(name: &str) -> Result<Vec<Post>, String> {
+    let url = format!("https://t.me/s/{name}");
+    let mut response = cg::agent().get(&url).header("user-agent", "Mozilla/5.0 (struk)").call().map_err(|e| format!("{url}: {e}"))?;
+    let html = response.body_mut().read_to_string().map_err(|e| format!("{url}: {e}"))?;
+    Ok(parse_channel(&html))
+}
+
+/// A post worth a read: it carries something shaped like a Solana address and a figure.
+pub fn looks_like_pitch(text: &str) -> bool {
+    let address = text
+        .split(|c: char| !c.is_ascii_alphanumeric())
+        .any(|w| (32..=44).contains(&w.len()) && w.bytes().any(|b| b.is_ascii_digit()) && w.bytes().any(|b| b.is_ascii_uppercase()));
+    address && text.contains('$')
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_channel_page_gives_its_posts() {
+        // Markup cut down from a t.me/s page; names and text are made up.
+        let html = r#"<div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="examplecalls/41" data-view="x">
+<div class="tgme_widget_message_text js-message_text" dir="auto"><b>Test Coin</b> &#036;TEST<br/><br/>CA: <code>So11111111111111111111111111111111111111112</code><br/>MC: $15.8k &amp; rising<div class="inner">x</div></div>
+<a class="tgme_widget_message_date" href="https://t.me/examplecalls/41"><time datetime="2026-12-03T04:58:00+00:00" class="time">04:58</time></a></div></div>
+<div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="examplecalls/42"><div class="media">photo only</div>
+<time datetime="2026-12-03T05:00:00+00:00"></time></div></div>"#;
+        let posts = parse_channel(html);
+        assert_eq!(posts.len(), 1);
+        assert_eq!(posts[0].url, "https://t.me/examplecalls/41");
+        assert_eq!(posts[0].author, "t.me/examplecalls");
+        assert_eq!(posts[0].posted_ts, 1_796_273_880);
+        assert_eq!(posts[0].text, "Test Coin $TEST\n\nCA: So11111111111111111111111111111111111111112\nMC: $15.8k & risingx");
+        assert!(looks_like_pitch(&posts[0].text));
+        assert!(!looks_like_pitch("gm, market is up $2 today"));
+    }
+}
