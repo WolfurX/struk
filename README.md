@@ -6,7 +6,7 @@ Receipts for token pitches. struk reads a public post that pitches a Solana toke
 
 ![The ledger](docs/ledger.png)
 
-Live ledger: **https://struk-3ui.pages.dev**
+Live ledger: **https://struk-3ui.pages.dev**. Demo video (2 min): **https://youtu.be/1hrCEMbhey0**
 
 Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. Data by [Coingecko API](https://www.coingecko.com/en/api).
 

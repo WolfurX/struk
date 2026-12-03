@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:cd0e22e1fdff7b2a91752f629c187d37130c113cddf4484b34a9966de8aa9cf8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4yerJ6j1sfJ9VXnLm7oMjW24V4hCP2E7WYDaJJhSvMxXpyaKFRTF81j9755J2hDsXWxHmeF9yGHSpcrUmyMjxysc",
+    "slot": 529195403
+  },
+  "followups": [],
+  "hash": "cd0e22e1fdff7b2a91752f629c187d37130c113cddf4484b34a9966de8aa9cf8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 24189.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796342042,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17400.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 24189.321450080664,
+          "low": 7322.1843860674135
+        },
+        "quote": "MC: $17.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796341817,
+      "url": "https://t.me/kolsignal/122621"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 3111.0,
+          "first_pool_at": "2026-11-24T01:55:03Z",
+          "mint": "3toTHK4ndbm7HnkQAUkjvYNswfvoQW6cnGtWUdzaiUc8"
+        },
+        {
+          "fdv_usd": 1991.0,
+          "first_pool_at": "2026-12-03T02:43:16Z",
+          "mint": "AB65d8NXovbGTqKqkbzM4yU4kpaAwnvkrPNshZrkpump"
+        },
+        {
+          "fdv_usd": 1939.0,
+          "first_pool_at": "2026-12-03T19:49:41Z",
+          "mint": "2m8UbvR7opDf6vSajCk2dSSjrmFRSPsPcgwW7JoXpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796342041,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796342041,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/info"
+      },
+      {
+        "fetched_ts": 1796342041,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796342042,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/ohlcv/minute?aggregate=1&before_timestamp=1796341817&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796342042,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/ohlcv/hour?aggregate=1&before_timestamp=1796341817&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796342043,
+        "path": "/onchain/search/pools?query=Poop&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "943dbc04bdc81ab18df00d28505e549dd875a26598d8cc1174159b46243e6b74",
+    "token": {
+      "mint": "9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw",
+      "name": "Poopcoin",
+      "supply": 1000000000.0,
+      "symbol": "Poop",
+      "top_pool": "6CpH4xN7USa8RfQYfPuaGxyDNNBUpefUTaGBRXauysio"
+    },
+    "v": 1
+  }
+}
