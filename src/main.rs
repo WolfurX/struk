@@ -217,11 +217,19 @@ fn write_site(ledger: &Ledger, dir: &Path) -> Result<usize, String> {
     let (cluster, _) = anchor::cluster();
     let write = |path: std::path::PathBuf, html: String| fs::write(&path, html).map_err(|e| format!("{}: {e}", path.display()));
     fs::create_dir_all(dir.join("r")).map_err(|e| format!("{}: {e}", dir.display()))?;
+    // Pages of receipts that left the ledger go too.
+    for page in fs::read_dir(dir.join("r")).into_iter().flatten().flatten() {
+        let stem = page.path().file_stem().and_then(|s| s.to_str()).unwrap_or("").to_string();
+        if !entries.iter().any(|e| ledger::id(e) == stem) {
+            let _ = fs::remove_file(page.path());
+        }
+    }
     write(dir.join("index.html"), site::index(&entries, false, None))?;
+    write(dir.join("404.html"), site::not_found())?;
     for entry in &entries {
         write(dir.join("r").join(format!("{}.html", ledger::id(entry))), site::receipt_page(entry, &cluster))?;
     }
-    Ok(entries.len() + 1)
+    Ok(entries.len() + 2)
 }
 
 /// The agent loop. Each round: new posts from the channels and from `inbox/`, follow-ups that are

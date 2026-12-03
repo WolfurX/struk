@@ -315,6 +315,11 @@ pub fn index(entries: &[Value], form: bool, alert: Option<&str>) -> String {
     page("struk: token pitches against the data", &body)
 }
 
+/// Served for any path the static site does not have.
+pub fn not_found() -> String {
+    page("struk: no such page", "<p>No such page. <a href=\"/\">Open the ledger</a></p>")
+}
+
 fn account_url(author: &str) -> String {
     if author.starts_with("t.me/") { format!("https://{author}") } else { format!("https://x.com/{}", author.trim_start_matches('@')) }
 }
