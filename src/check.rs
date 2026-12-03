@@ -59,6 +59,9 @@ fn num(v: &Value) -> Option<f64> {
 /// of `/onchain/networks/{network}/pools/{pool}/ohlcv/minute` for its top pool.
 pub fn check_market_cap(token: &Value, minute: &Value, posted_ts: i64, claimed_usd: f64) -> CapFinding {
     let unverifiable = CapFinding { verdict: Verdict::Unverifiable, claimed_usd, observed_usd: None, last_trade_age_s: None };
+    if !prices(minute, token.pointer("/data/attributes/address").and_then(Value::as_str).unwrap_or("")) {
+        return unverifiable;
+    }
 
     let Some(supply) = token.pointer("/data/attributes/normalized_total_supply").and_then(num).filter(|s| *s > 0.0) else {
         return unverifiable;
@@ -181,10 +184,18 @@ pub fn checked_ts(doc: &Value) -> Option<i64> {
     doc["checked_ts"].as_i64().or_else(|| doc["fetched_at"].as_str().and_then(time::parse))
 }
 
-/// The newest minute candle opened at or before `ts`: its open time and closing price.
-pub fn close_at(minute: &Value, ts: i64) -> Option<(i64, f64)> {
+/// Whether a candle response is priced for `mint`. The response names the token it priced as
+/// `meta.base`; candles of a pool where `mint` is the quote side are the other token's prices
+/// unless they were asked for with `token=`.
+pub fn prices(candles: &Value, mint: &str) -> bool {
+    candles.pointer("/meta/base/address").and_then(Value::as_str).is_none_or(|priced| priced == mint)
+}
+
+/// The newest minute candle of `mint` opened at or before `ts`: its open time and closing price.
+pub fn close_at(minute: &Value, mint: &str, ts: i64) -> Option<(i64, f64)> {
     minute
-        .pointer("/data/attributes/ohlcv_list")?
+        .pointer("/data/attributes/ohlcv_list")
+        .filter(|_| prices(minute, mint))?
         .as_array()?
         .iter()
         .filter_map(|row| Some((row.get(0)?.as_i64()?, num(row.get(4)?)?)))
@@ -230,8 +241,10 @@ pub fn check(claim: &Claim, doc: &Value) -> Finding {
         }
         Kind::Volume24h => {
             // Top pool only, summed from the hourly candles that opened in the 24 hours before the post.
+            let mint = cg["token"].pointer("/data/attributes/address").and_then(Value::as_str).unwrap_or("");
             let hours: Vec<(i64, f64)> = cg["ohlcv_hour"]
                 .pointer("/data/attributes/ohlcv_list")
+                .filter(|_| prices(&cg["ohlcv_hour"], mint))
                 .and_then(Value::as_array)
                 .into_iter()
                 .flatten()

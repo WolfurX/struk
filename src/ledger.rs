@@ -36,7 +36,7 @@ pub fn hash(receipt: &Value) -> String {
 pub fn receipt(post: &Post, reading: &Reading, doc: &Value, namesakes: &Value, sources: Value) -> Value {
     let token = &doc["cg"]["token"]["data"]["attributes"];
     let supply = token["normalized_total_supply"].as_str().and_then(|s| s.parse::<f64>().ok());
-    let at_post = check::close_at(&doc["cg"]["ohlcv_minute"], post.posted_ts)
+    let at_post = check::close_at(&doc["cg"]["ohlcv_minute"], token["address"].as_str().unwrap_or(""), post.posted_ts)
         .zip(supply)
         .map(|((open, close), supply)| json!({"fdv_usd": (close * supply).round(), "last_trade_age_s": post.posted_ts - open}));
     let findings: Vec<Value> = reading.claims.iter().map(|c| check::check(c, doc).to_json()).collect();
@@ -142,9 +142,10 @@ pub fn followup(entry: &Value, after_s: i64, price: Option<(i64, f64)>, checked_
 pub fn follow(client: &mut cg::Client, entry: &mut Value, now: i64) -> Result<usize, String> {
     let posted = entry["receipt"]["post"]["posted_ts"].as_i64().unwrap_or(0);
     let pool = entry["receipt"]["token"]["top_pool"].as_str().unwrap_or("").to_string();
+    let mint = entry["receipt"]["token"]["mint"].as_str().unwrap_or("").to_string();
     let due = due(entry, now);
     for after in &due {
-        let price = cg::close_at(client, &pool, posted + after)?;
+        let price = cg::close_at(client, &pool, &mint, posted + after)?;
         let record = followup(entry, *after, price, time::now());
         entry["followups"].as_array_mut().ok_or("entry has no followups list")?.push(record);
     }

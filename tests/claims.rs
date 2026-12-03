@@ -185,3 +185,31 @@ fn every_recorded_token_keeps_its_fingerprint_through_a_file() {
         assert_eq!(ledger::hash(&receipt), ledger::hash(&reread), "{name}");
     }
 }
+
+#[test]
+fn candles_priced_for_the_other_token_of_the_pool_judge_nothing() {
+    // Recorded 2026-12-03: a token whose top pool lists it as the quote side. Asked without
+    // `token=`, the candle endpoint returned the base token's price (about $150 a unit), which
+    // times this token's supply reads as $150 billion against a stated $19.2K.
+    let mint = "GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK";
+    let doc = |priced: &str, row: Value| {
+        json!({
+            "post": {"posted_ts": 1_796_340_240_i64},
+            "checked_ts": 1_796_340_300_i64,
+            "cg": {
+                "token": {"data": {"attributes": {"address": mint, "normalized_total_supply": "1000000000.0"}}},
+                "ohlcv_minute": {"data": {"attributes": {"ohlcv_list": [row]}}, "meta": {"base": {"address": priced}}},
+            },
+        })
+    };
+    let other = doc("NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv", json!([1_796_340_240_i64, 149.987, 150.883, 149.976, 149.983, 2165.4]));
+    let finding = check(&claim(Kind::MarketCap, 19_200.0), &other);
+    assert_eq!((finding.verdict, finding.observed), (Verdict::Unverifiable, None));
+    assert_eq!(struk::check::close_at(&other["cg"]["ohlcv_minute"], mint, 1_796_340_240), None);
+    // The same minute asked for with `token=<mint>`: low 2.4812e-5, high 2.8743e-5, so $24.8K to $28.7K.
+    let own = doc(mint, json!([1_796_340_240_i64, 2.855_780_7e-5, 2.874_272e-5, 2.481_223_6e-5, 2.572_666e-5, 2181.2]));
+    let finding = check(&claim(Kind::MarketCap, 19_200.0), &own);
+    assert_eq!(finding.verdict, Verdict::Off);
+    let (low, high) = finding.observed.unwrap();
+    assert!((low - 24_812.0).abs() < 1.0 && (high - 28_743.0).abs() < 1.0, "{low} {high}");
+}

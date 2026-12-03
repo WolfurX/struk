@@ -53,9 +53,11 @@ impl Client {
     }
 }
 
-fn minute_candles(pool: &str, at_ts: i64, limit: u32) -> String {
-    // `before_timestamp` keeps candles that opened at or before it, the one running at `at_ts` included.
-    format!("{SOLANA}/pools/{pool}/ohlcv/minute?aggregate=1&before_timestamp={at_ts}&limit={limit}&currency=usd")
+/// Candles of `pool` priced for `mint`. Without `token=` the endpoint prices the pool's base
+/// token, which is the other token when `mint` is the quote side. `before_timestamp` keeps candles
+/// that opened at or before it, the one running at `at_ts` included.
+fn candles(pool: &str, mint: &str, timeframe: &str, at_ts: i64, limit: u32) -> String {
+    format!("{SOLANA}/pools/{pool}/ohlcv/{timeframe}?aggregate=1&before_timestamp={at_ts}&limit={limit}&currency=usd&token={mint}")
 }
 
 /// Everything fetched for one post, in the shape the files under `fixtures/` have.
@@ -71,8 +73,8 @@ pub fn gather(client: &mut Client, mint: &str, posted_ts: i64) -> Result<Value, 
         .map(str::to_string);
     let (mut minute, mut hour) = (Value::Null, Value::Null);
     if let Some(pool) = &top_pool {
-        minute = client.get(&minute_candles(pool, posted_ts, 10))?;
-        hour = client.get(&format!("{SOLANA}/pools/{pool}/ohlcv/hour?aggregate=1&before_timestamp={posted_ts}&limit=24&currency=usd"))?;
+        minute = client.get(&candles(pool, mint, "minute", posted_ts, 10))?;
+        hour = client.get(&candles(pool, mint, "hour", posted_ts, 24))?;
     }
     Ok(json!({
         "post": {"mint": mint, "posted_ts": posted_ts},
@@ -82,10 +84,10 @@ pub fn gather(client: &mut Client, mint: &str, posted_ts: i64) -> Result<Value, 
     }))
 }
 
-/// The pool's newest minute candle opened at or before `ts`: `(open time, closing price)`.
-pub fn close_at(client: &mut Client, pool: &str, ts: i64) -> Result<Option<(i64, f64)>, String> {
-    let minute = client.get(&minute_candles(pool, ts, 1))?;
-    Ok(crate::check::close_at(&minute, ts))
+/// The newest minute candle of `mint` in `pool` opened at or before `ts`: `(open time, closing price)`.
+pub fn close_at(client: &mut Client, pool: &str, mint: &str, ts: i64) -> Result<Option<(i64, f64)>, String> {
+    let minute = client.get(&candles(pool, mint, "minute", ts, 1))?;
+    Ok(crate::check::close_at(&minute, mint, ts))
 }
 
 fn url_encode(s: &str) -> String {

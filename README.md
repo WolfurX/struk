@@ -6,6 +6,8 @@ Receipts for token pitches. struk reads a public post that pitches a Solana toke
 
 ![The ledger](docs/ledger.png)
 
+Live ledger: **https://struk-3ui.pages.dev**
+
 Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. Data by [Coingecko API](https://www.coingecko.com/en/api).
 
 ## What it does
@@ -47,7 +49,7 @@ git clone https://github.com/WolfurX/struk && cd struk
 cp .env.example .env        # fill in the two keys
 set -a; . ./.env; set +a
 cargo build --release
-cargo test                  # 21 tests, no network: they run on recorded Coingecko responses
+cargo test                  # 22 tests, no network: they run on recorded Coingecko responses
 ```
 
 Check one market cap claim without Claude (token address, post time as Unix seconds, claimed cap in dollars):
@@ -128,6 +130,7 @@ The 25 sampled posts were labelled by hand for four kinds of claim (48 figures).
 - A post without a contract address is skipped. struk does not guess a token from a ticker.
 - The Telegram feed reads only what a channel shows on its public preview page.
 - The post-minute candle can include trades from the seconds after the post.
+- A token is priced from its top pool on Coingecko. Candles are requested for the token itself (`token=<mint>`), and a response priced for the pool's other token is refused, since one early receipt read the other side's price before that guard existed.
 
 ## Layout
 
