@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:cc956a080e0e8ae717ead10ab055e285dd36ccd27aa99f491d640b3a721c6e89",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2TWJQxK6UArNWekj8DR8JLdD9jm5raaYhi28xuSi6Q83weaaw26rxQLEMt7TnWm42jt2rRtpA3jAHbNFFaajZ6kT",
+    "slot": 529186126
+  },
+  "followups": [],
+  "hash": "cc956a080e0e8ae717ead10ab055e285dd36ccd27aa99f491d640b3a721c6e89",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 34007.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1796339820,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17700.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 39355.36786326755,
+          "low": 14353.347447810567
+        },
+        "quote": "MC: $17.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796339448,
+      "url": "https://t.me/kolsignal/122601"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 158724.0,
+          "first_pool_at": "2026-12-03T23:09:03Z",
+          "mint": "F6WkV7ZD87a1iQ2bQ8XbmpdDeK6kreDRVgwaYfpGW8sk"
+        },
+        {
+          "fdv_usd": 82776.0,
+          "first_pool_at": "2026-12-03T23:04:44Z",
+          "mint": "HybC52t1vjRf9WQ9f8Az3gkt7Hgd7iDTJF7NCQDBzu93"
+        },
+        {
+          "fdv_usd": 65109.0,
+          "first_pool_at": "2026-12-03T23:04:14Z",
+          "mint": "ku2vDYGa6JnxzBDbcG72ckEKkGmib2kcXSopA9PhvqJ"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339817,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339818,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8/info"
+      },
+      {
+        "fetched_ts": 1796339819,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339820,
+        "path": "/onchain/networks/solana/pools/8rWEvnKp69E65LQcyxWk4BUZxxnnnMMyL1UHuDPq8z2A/ohlcv/minute?aggregate=1&before_timestamp=1796339448&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339820,
+        "path": "/onchain/networks/solana/pools/8rWEvnKp69E65LQcyxWk4BUZxxnnnMMyL1UHuDPq8z2A/ohlcv/hour?aggregate=1&before_timestamp=1796339448&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339821,
+        "path": "/onchain/search/pools?query=HOPE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1a2ff79ff750a20910acdbad73ab573f5fa86fb291657c70788e52f1b9a12fd4",
+    "token": {
+      "mint": "42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8",
+      "name": "Hopecoin",
+      "supply": 987111401.452025,
+      "symbol": "HOPE",
+      "top_pool": "8rWEvnKp69E65LQcyxWk4BUZxxnnnMMyL1UHuDPq8z2A"
+    },
+    "v": 1
+  }
+}

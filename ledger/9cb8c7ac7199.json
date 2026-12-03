@@ -1,0 +1,88 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:9cb8c7ac7199d2ef2a6be3101b4ab600886ff0b99b4d94398e629a96d4606740",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ANAWBMJG2YAMvc4vz3feTfywuC3PfBqSzEBmtET7xgs3gkf9Juq6ey7GmJrrYiyRvQw9aQ4wkSvaXd2sYXy5gXX",
+    "slot": 529192698
+  },
+  "followups": [],
+  "hash": "9cb8c7ac7199d2ef2a6be3101b4ab600886ff0b99b4d94398e629a96d4606740",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 32873.0,
+      "last_trade_age_s": 33
+    },
+    "checked_ts": 1796341384,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19600.0,
+        "kind": "market_cap",
+        "lag_s": 33,
+        "observed": {
+          "high": 33559.720975529155,
+          "low": 22975.83968466596
+        },
+        "quote": "MC: $19.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796341173,
+      "url": "https://t.me/kolsignal/122615"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 1973.0,
+          "first_pool_at": "2026-12-03T21:31:34Z",
+          "mint": "8fEiwksBiiW86eMe3BjhBY6Hn4wuJEkfXCoQjbgRQ2yU"
+        },
+        {
+          "fdv_usd": 1939.0,
+          "first_pool_at": "2026-12-03T23:39:43Z",
+          "mint": "3ngmHRWm35FBXNJxUqpJRXUsXSbzuhzDzz8gT2Mkpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796341382,
+        "path": "/onchain/networks/solana/tokens/AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796341383,
+        "path": "/onchain/networks/solana/tokens/AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump/info"
+      },
+      {
+        "fetched_ts": 1796341383,
+        "path": "/onchain/networks/solana/tokens/AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796341384,
+        "path": "/onchain/networks/solana/tokens/AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump/ohlcv/minute?aggregate=1&before_timestamp=1796341173&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341384,
+        "path": "/onchain/networks/solana/tokens/AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump/ohlcv/hour?aggregate=1&before_timestamp=1796341173&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341384,
+        "path": "/onchain/search/pools?query=WUDOLPH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "5ed70508b559a0abdf1571add2878d34bf53876654c599990917a515e39620be",
+    "token": {
+      "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+      "name": "Wudolph",
+      "supply": 999999999.999999,
+      "symbol": "WUDOLPH",
+      "top_pool": "77N6ddCVdKZQN1eTvER2hrHi5rd6eAxxGUgLPiNzGRf7"
+    },
+    "v": 1
+  }
+}

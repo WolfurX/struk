@@ -185,8 +185,7 @@ pub fn checked_ts(doc: &Value) -> Option<i64> {
 }
 
 /// Whether a candle response is priced for `mint`. The response names the token it priced as
-/// `meta.base`; candles of a pool where `mint` is the quote side are the other token's prices
-/// unless they were asked for with `token=`.
+/// `meta.base`; a pool's candles are the other token's prices when `mint` is its quote side.
 pub fn prices(candles: &Value, mint: &str) -> bool {
     candles.pointer("/meta/base/address").and_then(Value::as_str).is_none_or(|priced| priced == mint)
 }

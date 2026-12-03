@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:85f34f966aeb13ff3530694004b5dbf2c87d5d2e79fb68bc505b670a464b6ac2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3AMK4QoTtNRaH5Poud3EBhyh1RhUkV2PVCyC6ErPXso3mSEPVS5H77ce8FwyjeNJZKTpgd1nPwFsizCDMx1R8xTN",
+    "slot": 529187684
+  },
+  "followups": [],
+  "hash": "85f34f966aeb13ff3530694004b5dbf2c87d5d2e79fb68bc505b670a464b6ac2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16377.0,
+      "last_trade_age_s": 55
+    },
+    "checked_ts": 1796340197,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14700.0,
+        "kind": "market_cap",
+        "lag_s": 55,
+        "observed": {
+          "high": 23361.713142138033,
+          "low": 9241.802244494616
+        },
+        "quote": "MC: $14.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796339815,
+      "url": "https://t.me/kolsignal/122605"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 244710.0,
+          "first_pool_at": "2026-12-03T23:14:51Z",
+          "mint": "D1w72kExhJsx7YP1rjxEPMBiQfeyEJEpP6y7MgW6EpTb"
+        },
+        {
+          "fdv_usd": 20511.0,
+          "first_pool_at": "2026-12-03T23:15:30Z",
+          "mint": "DLXvbtWNi1srVz3tqpYqeko6nsaEpeXpjTmdECv395Jm"
+        },
+        {
+          "fdv_usd": 5589.0,
+          "first_pool_at": "2026-12-03T23:01:09Z",
+          "mint": "FECZEVf2fj5exrAvRb25gsKgDcVYKitJjd845fvLpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796340195,
+        "path": "/onchain/networks/solana/tokens/EeP2yYVveWRhrqoLAQF87sg1gRkK4ncH3SAZ5Cg6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796340195,
+        "path": "/onchain/networks/solana/tokens/EeP2yYVveWRhrqoLAQF87sg1gRkK4ncH3SAZ5Cg6pump/info"
+      },
+      {
+        "fetched_ts": 1796340196,
+        "path": "/onchain/networks/solana/tokens/EeP2yYVveWRhrqoLAQF87sg1gRkK4ncH3SAZ5Cg6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796340196,
+        "path": "/onchain/networks/solana/pools/4pBdYUysTTeeX1ZVY7NQvjyhMPyEtzDh758nhk88UQ7E/ohlcv/minute?aggregate=1&before_timestamp=1796339815&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796340197,
+        "path": "/onchain/networks/solana/pools/4pBdYUysTTeeX1ZVY7NQvjyhMPyEtzDh758nhk88UQ7E/ohlcv/hour?aggregate=1&before_timestamp=1796339815&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796340204,
+        "path": "/onchain/search/pools?query=s%2Facc&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e2ec8a9383ca4191a9e832c6a66d87a59f56fba90b317daecc386338e8c5e5f5",
+    "token": {
+      "mint": "EeP2yYVveWRhrqoLAQF87sg1gRkK4ncH3SAZ5Cg6pump",
+      "name": "Singularity Accelerationism",
+      "supply": 999999999.999999,
+      "symbol": "s/acc",
+      "top_pool": "4pBdYUysTTeeX1ZVY7NQvjyhMPyEtzDh758nhk88UQ7E"
+    },
+    "v": 1
+  }
+}

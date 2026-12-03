@@ -141,11 +141,10 @@ pub fn followup(entry: &Value, after_s: i64, price: Option<(i64, f64)>, checked_
 /// Records every due follow-up of `entry`. Returns how many were added.
 pub fn follow(client: &mut cg::Client, entry: &mut Value, now: i64) -> Result<usize, String> {
     let posted = entry["receipt"]["post"]["posted_ts"].as_i64().unwrap_or(0);
-    let pool = entry["receipt"]["token"]["top_pool"].as_str().unwrap_or("").to_string();
     let mint = entry["receipt"]["token"]["mint"].as_str().unwrap_or("").to_string();
     let due = due(entry, now);
     for after in &due {
-        let price = cg::close_at(client, &pool, &mint, posted + after)?;
+        let price = cg::close_at(client, &mint, posted + after)?;
         let record = followup(entry, *after, price, time::now());
         entry["followups"].as_array_mut().ok_or("entry has no followups list")?.push(record);
     }

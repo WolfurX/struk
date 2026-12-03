@@ -14,12 +14,12 @@ Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. 
 
 1. **Finds posts on its own.** The agent reads the public web preview of Telegram call channels every few minutes. Posts from X or anywhere else go in through a paste form or a JSON file in `inbox/`.
 2. **Reads the claims.** Claude lists the figures the post states: market cap, liquidity, 24 hour volume, holders, top 10 share, mint and freeze authority. Code then drops every claim whose quote is not in the post word for word, or whose figure is not in its quote.
-3. **Checks each claim against Coingecko.** Market cap and volume are checked at the post's own minute from the top pool's candles. Liquidity, holders, top 10 share and authorities are read at check time and judged only when the check comes within 15 minutes of the post.
+3. **Checks each claim against Coingecko.** Market cap and volume are checked at the post's own minute from the candles of the token's most liquid pool. Liquidity, holders, top 10 share and authorities are read at check time and judged only when the check comes within 15 minutes of the post.
 4. **Files a receipt.** What the post said, what the data showed, a verdict (`matches`, `off`, `far_off`, `unverifiable`), other Solana tokens trading under the same symbol, and the exact Coingecko API calls behind it. The post's text is not stored, only its SHA-256.
 5. **Writes the fingerprint to Solana.** The SHA-256 of the receipt goes on chain as a memo transaction. `struk verify <id>` recomputes the hash and finds it there.
 6. **Follows up.** At +1 h, +24 h and +7 d it records the token's fully diluted value against the value at the post.
 
-![A receipt](docs/receipt.png)
+<img src="docs/receipt.png" alt="A receipt" width="420"> <img src="docs/phone.png" alt="The ledger on a phone" width="260">
 
 ## First results
 
@@ -82,8 +82,8 @@ Every figure struk shows comes from the Coingecko pro API's onchain endpoints (S
 | Endpoint | What it feeds |
 |---|---|
 | `/onchain/networks/solana/tokens/{address}?include=top_pools` | Supply (for fully diluted value), pool reserve (the liquidity check), the token's top pool |
-| `/onchain/networks/solana/pools/{pool}/ohlcv/minute?before_timestamp=` | The price range in the 5 minutes before the post (market cap check), the value at the post, and every follow-up price |
-| `/onchain/networks/solana/pools/{pool}/ohlcv/hour?before_timestamp=` | Volume over the 24 hours before the post |
+| `/onchain/networks/solana/tokens/{address}/ohlcv/minute?before_timestamp=` | The price range in the 5 minutes before the post (market cap check), the value at the post, and every follow-up price |
+| `/onchain/networks/solana/tokens/{address}/ohlcv/hour?before_timestamp=` | Volume over the 24 hours before the post |
 | `/onchain/networks/solana/tokens/{address}/info` | Holder count, mint and freeze authority |
 | `/onchain/networks/solana/tokens/{address}/top_holders` | Top 10 share with the pool's own account left out |
 | `/onchain/search/pools?query={symbol}&network=solana` | Other tokens trading under the same symbol |
@@ -128,9 +128,9 @@ The 25 sampled posts were labelled by hand for four kinds of claim (48 figures).
 - Liquidity, holders and top 10 share cannot be read back in time; they are judged only on fresh posts.
 - Volume is the top pool's, not the token's across all pools.
 - A post without a contract address is skipped. struk does not guess a token from a ticker.
-- The Telegram feed reads only what a channel shows on its public preview page.
+- The Telegram feed reads only what a channel shows on its public preview page, and skips messages marked edited, since their text no longer belongs to their timestamp.
 - The post-minute candle can include trades from the seconds after the post.
-- A token is priced from its top pool on Coingecko. Candles are requested for the token itself (`token=<mint>`), and a response priced for the pool's other token is refused, since one early receipt read the other side's price before that guard existed.
+- A token is priced from its most liquid pool on Coingecko, through the token's own candle endpoint. A response priced for any other token is refused.
 
 ## Layout
 

@@ -1,0 +1,149 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:ef857b85f1cb77c53c5b4d1702f5a860366711ed79af28216e19b7ef9a1d8e7f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2pQXGBVMcDEczMpFWQ9LKASeCDQT6e8FDBdeLetX41h15enC7rTBbuGRZwg8Bn5NjywG28bEVEQo94eTDPDJQsQW",
+    "slot": 529185152
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -57.1,
+      "checked_ts": 1796339586,
+      "fdv_usd": 3.0,
+      "last_trade_ts": 1796311920
+    }
+  ],
+  "hash": "ef857b85f1cb77c53c5b4d1702f5a860366711ed79af28216e19b7ef9a1d8e7f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 7.0,
+      "last_trade_age_s": 110
+    },
+    "checked_ts": 1796339498,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_check",
+        "claimed": 16.62,
+        "kind": "liquidity",
+        "lag_s": 30408,
+        "observed": {
+          "high": 2.24696815215128,
+          "low": 2.24696815215128
+        },
+        "quote": "Liq: $16.62",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 21.0,
+        "kind": "holders",
+        "lag_s": 30408,
+        "observed": {
+          "high": 15.0,
+          "low": 15.0
+        },
+        "quote": "Holders: 21",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 30408,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "freeze_revoked",
+        "lag_s": 30408,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Freeze: ✅",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 39.7,
+        "kind": "top10_pct",
+        "lag_s": 30408,
+        "observed": {
+          "high": 15.429400000000003,
+          "low": 15.429400000000003
+        },
+        "quote": "Top10: 39.7%",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "AiSolanaKols",
+      "posted_ts": 1796309090,
+      "url": "https://x.com/AiSolanaKols/status/2128500714867732952"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 3198.0,
+          "first_pool_at": "2026-12-03T20:28:40Z",
+          "mint": "DsujjdKs2wGUCxrxYdGPYc6uGPdvDeZKZsPoFqw37K5y"
+        },
+        {
+          "fdv_usd": 2985.0,
+          "first_pool_at": "2026-09-09T19:02:16Z",
+          "mint": "G12htnajjDC4HBUX1aoiVa8MfByD6D5fmSE13JVLpump"
+        },
+        {
+          "fdv_usd": 2024.0,
+          "first_pool_at": "2026-12-03T02:46:45Z",
+          "mint": "BCRK9Yb4FfNePRMbfG6rJjttCSu1yxkWD3LwRVDMpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339496,
+        "path": "/onchain/networks/solana/tokens/2oQugJPUjpuFffT42wYhUHqNQLj9iv8GsobscbFcpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339497,
+        "path": "/onchain/networks/solana/tokens/2oQugJPUjpuFffT42wYhUHqNQLj9iv8GsobscbFcpump/info"
+      },
+      {
+        "fetched_ts": 1796339497,
+        "path": "/onchain/networks/solana/tokens/2oQugJPUjpuFffT42wYhUHqNQLj9iv8GsobscbFcpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339497,
+        "path": "/onchain/networks/solana/pools/6Q6EzUXFV7xDxubkFZE7v791RZd2YFH82mRUyiYZyXtn/ohlcv/minute?aggregate=1&before_timestamp=1796309150&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339498,
+        "path": "/onchain/networks/solana/pools/6Q6EzUXFV7xDxubkFZE7v791RZd2YFH82mRUyiYZyXtn/ohlcv/hour?aggregate=1&before_timestamp=1796309150&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339499,
+        "path": "/onchain/search/pools?query=bob&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2949bd51ac4469556dd1e6cda631c907a747b8a3ac28dee72c2d17a0fba61f4a",
+    "token": {
+      "mint": "2oQugJPUjpuFffT42wYhUHqNQLj9iv8GsobscbFcpump",
+      "name": "lemonbob",
+      "supply": 2000000000.0,
+      "symbol": "bob",
+      "top_pool": "6Q6EzUXFV7xDxubkFZE7v791RZd2YFH82mRUyiYZyXtn"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:afe9b13723d5fedcc904457298c0edb0d594afdd93100828ae9a58f5c0bf33e2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4zsneRu3d4dwGs5BDSePoNEM3LfTn5sodrcts9yrz4DnmBkmVgUC7Q2YHkDPVCXeR9KuZ2qaTT38nYXSCFsQ6pXj",
+    "slot": 529192710
+  },
+  "followups": [],
+  "hash": "afe9b13723d5fedcc904457298c0edb0d594afdd93100828ae9a58f5c0bf33e2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 25727.0,
+      "last_trade_age_s": 0
+    },
+    "checked_ts": 1796341396,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19200.0,
+        "kind": "market_cap",
+        "lag_s": 0,
+        "observed": {
+          "high": 28742.720404511412,
+          "low": 24812.236034091125
+        },
+        "quote": "MC: $19.2k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796340240,
+      "url": "https://t.me/kolsignal/122607"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 862214.0,
+          "first_pool_at": "2026-12-03T22:51:00Z",
+          "mint": "4EqUEcy4a2MYU8xmPjXDjTMmUNj8ioVFBB5TbT4hukVw"
+        },
+        {
+          "fdv_usd": 587182.0,
+          "first_pool_at": "2024-03-26T11:18:00Z",
+          "mint": "6D7NaB2xsLd7cauWu1wKk6KBsJohJmP2qZH9GEfVi5Ui"
+        },
+        {
+          "fdv_usd": 416911.0,
+          "first_pool_at": "2026-12-03T23:25:54Z",
+          "mint": "5ZvJw3KbH3iwxXabDQxGirF4AuNJSYbcbwXyYpTeFGiV"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796341395,
+        "path": "/onchain/networks/solana/tokens/GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796341395,
+        "path": "/onchain/networks/solana/tokens/GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK/info"
+      },
+      {
+        "fetched_ts": 1796341395,
+        "path": "/onchain/networks/solana/tokens/GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796341396,
+        "path": "/onchain/networks/solana/tokens/GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK/ohlcv/minute?aggregate=1&before_timestamp=1796340240&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341396,
+        "path": "/onchain/networks/solana/tokens/GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK/ohlcv/hour?aggregate=1&before_timestamp=1796340240&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341396,
+        "path": "/onchain/search/pools?query=SC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "985b3da70fa1c8966630c79070a43f0617365ad42d62db547a075444dbb906c5",
+    "token": {
+      "mint": "GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK",
+      "name": "SuperCoin",
+      "supply": 1000000000.0,
+      "symbol": "SC",
+      "top_pool": "HrguhsPmW7PiLQUF4rPRS4nwEQEjLTg8cS4j841tHXfL"
+    },
+    "v": 1
+  }
+}

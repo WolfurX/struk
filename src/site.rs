@@ -120,7 +120,7 @@ fn finding_text(f: &Value) -> String {
     let saw = match (f["observed"]["low"].as_f64(), f["observed"]["high"].as_f64()) {
         (Some(low), Some(high)) if figure(kind, low) == figure(kind, high) => format!("saw {}", figure(kind, low)),
         (Some(low), Some(high)) => format!("saw {} to {}", figure(kind, low), figure(kind, high)),
-        _ => "no data".to_string(),
+        _ => "Coingecko has no figure".to_string(),
     };
     let when = match (f["basis"].as_str(), lag, f["observed"].is_null()) {
         (_, _, true) => String::new(),

@@ -1,0 +1,98 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:281b1cf25ab950faf59fc455b4f11b91c04ac61822bf8a2d205b8016f8f617e3",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "W6YVbvukfcir2mydVp1NPjkmprGmWM8F9wRFWEHoScTa9w36hwLvwGKH7QbbCzJ4w3gb6ygsi8ReUqL72hpHAJy",
+    "slot": 529185200
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.6,
+      "checked_ts": 1796339592,
+      "fdv_usd": 1449.0,
+      "last_trade_ts": 1796190900
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.6,
+      "checked_ts": 1796339592,
+      "fdv_usd": 1365.0,
+      "last_trade_ts": 1796228580
+    }
+  ],
+  "hash": "281b1cf25ab950faf59fc455b4f11b91c04ac61822bf8a2d205b8016f8f617e3",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 330959.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1796339564,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 276000.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 330959.7847723798,
+          "low": 204609.79068721505
+        },
+        "quote": "$3K → $276K MCAP",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "VeltrixCapital_",
+      "posted_ts": 1796187498,
+      "url": "https://x.com/VeltrixCapital_/status/2127990719503913091"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1991.0,
+          "first_pool_at": "2026-12-02T06:22:01Z",
+          "mint": "BpYhniTTwd9jbp6jMgfSxWu8naXGuEoUmy2idpSGpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339563,
+        "path": "/onchain/networks/solana/tokens/ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339563,
+        "path": "/onchain/networks/solana/tokens/ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump/info"
+      },
+      {
+        "fetched_ts": 1796339564,
+        "path": "/onchain/networks/solana/tokens/ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339564,
+        "path": "/onchain/networks/solana/pools/DcarLxaJPXVaqqzvG2b44wbQL3u5TswDdknYytXMFUDN/ohlcv/minute?aggregate=1&before_timestamp=1796187558&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339564,
+        "path": "/onchain/networks/solana/pools/DcarLxaJPXVaqqzvG2b44wbQL3u5TswDdknYytXMFUDN/ohlcv/hour?aggregate=1&before_timestamp=1796187558&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339566,
+        "path": "/onchain/search/pools?query=RIP.BUFFETT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0b6f0ef584fab4fb214d13a1d6fafa7d68796f150cc465949ff4810c23d3be63",
+    "token": {
+      "mint": "ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump",
+      "name": "RIP Warren Buffett",
+      "supply": 964044035.705317,
+      "symbol": "RIP.BUFFETT",
+      "top_pool": "DcarLxaJPXVaqqzvG2b44wbQL3u5TswDdknYytXMFUDN"
+    },
+    "v": 1
+  }
+}

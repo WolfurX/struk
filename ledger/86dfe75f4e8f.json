@@ -1,0 +1,109 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:86dfe75f4e8f1ab7100b32e5915bf4a3bec413cbd00587618053557a6c38453c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "rUJPFoimcndvuGVaJ8uPY6AfqveQUAQ9QeWd3pcx8KY2E6TbCHcwiHYqFKkdvdVjjv2QGuWei3JUhzXa5pF2w7m",
+    "slot": 529185196
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -22.8,
+      "checked_ts": 1796339591,
+      "fdv_usd": 22151.0,
+      "last_trade_ts": 1796277420
+    }
+  ],
+  "hash": "86dfe75f4e8f1ab7100b32e5915bf4a3bec413cbd00587618053557a6c38453c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 28689.0,
+      "last_trade_age_s": 120
+    },
+    "checked_ts": 1796339548,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28700.0,
+        "kind": "market_cap",
+        "lag_s": 120,
+        "observed": {
+          "high": 28689.159440761385,
+          "low": 28048.706812244927
+        },
+        "quote": "$28.70K mcap",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 27.2,
+        "kind": "top10_pct",
+        "lag_s": 65668,
+        "observed": {
+          "high": 27.222800000000003,
+          "low": 27.222800000000003
+        },
+        "quote": "27.20% top 10",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 124.0,
+        "kind": "holders",
+        "lag_s": 65668,
+        "observed": {
+          "high": 111.0,
+          "low": 111.0
+        },
+        "quote": "124 holders",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "eyez_telegram",
+      "posted_ts": 1796273880,
+      "url": "https://x.com/eyez_telegram/status/2128353032521789825"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339547,
+        "path": "/onchain/networks/solana/tokens/Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339547,
+        "path": "/onchain/networks/solana/tokens/Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump/info"
+      },
+      {
+        "fetched_ts": 1796339547,
+        "path": "/onchain/networks/solana/tokens/Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339548,
+        "path": "/onchain/networks/solana/pools/DjrhRgEB99v5b7sgSiDupNPTXmKNq6kdnHbLX2qQJdJr/ohlcv/minute?aggregate=1&before_timestamp=1796273940&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339548,
+        "path": "/onchain/networks/solana/pools/DjrhRgEB99v5b7sgSiDupNPTXmKNq6kdnHbLX2qQJdJr/ohlcv/hour?aggregate=1&before_timestamp=1796273940&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339549,
+        "path": "/onchain/search/pools?query=Phil&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "500d0daf51fcc15558f15503687a20b39d35278ab455b4a2960c071aed9da0e2",
+    "token": {
+      "mint": "Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump",
+      "name": "Phil",
+      "supply": 949053902.839533,
+      "symbol": "Phil",
+      "top_pool": "DjrhRgEB99v5b7sgSiDupNPTXmKNq6kdnHbLX2qQJdJr"
+    },
+    "v": 1
+  }
+}

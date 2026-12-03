@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:bf39707595675f3a6fe2a5f38d031dba8c33349eecf435f345366d163d0b35c2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3YcdbDumUco5igF2V3RemoxRTyVERqouJPR7xoEe5fa7h8EKuTam3LzFwoBZVbUK6iVYz1iXFCoXxfHz3W8WWooq",
+    "slot": 529192696
+  },
+  "followups": [],
+  "hash": "bf39707595675f3a6fe2a5f38d031dba8c33349eecf435f345366d163d0b35c2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 19579.0,
+      "last_trade_age_s": 44
+    },
+    "checked_ts": 1796341379,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 16500.0,
+        "kind": "market_cap",
+        "lag_s": 44,
+        "observed": {
+          "high": 22081.413880565127,
+          "low": 13210.064880355849
+        },
+        "quote": "MC: $16.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796341244,
+      "url": "https://t.me/kolsignal/122616"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 4393.0,
+          "first_pool_at": "2026-12-01T20:29:46Z",
+          "mint": "2733VXbN1UC2keLMdcwUjioVxfqWuhnWbG3y5pj2XXir"
+        },
+        {
+          "fdv_usd": 3211.0,
+          "first_pool_at": "2026-12-01T20:38:26Z",
+          "mint": "8YXgShgvjYiXMj3FKX5d6qjTpiXVqnQ9cZStbaR9jK7H"
+        },
+        {
+          "fdv_usd": 3130.0,
+          "first_pool_at": "2026-12-01T20:29:15Z",
+          "mint": "CZz6c1Qs998DYtbcFqKeBZmns9NHNobnLbg8cSSdfG7r"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796341377,
+        "path": "/onchain/networks/solana/tokens/7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796341378,
+        "path": "/onchain/networks/solana/tokens/7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump/info"
+      },
+      {
+        "fetched_ts": 1796341378,
+        "path": "/onchain/networks/solana/tokens/7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796341379,
+        "path": "/onchain/networks/solana/tokens/7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump/ohlcv/minute?aggregate=1&before_timestamp=1796341244&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341379,
+        "path": "/onchain/networks/solana/tokens/7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump/ohlcv/hour?aggregate=1&before_timestamp=1796341244&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341380,
+        "path": "/onchain/search/pools?query=OPTIMISM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2fe4819d7e67da8a7493742ca765bd399402174870dd786fc535318ecd929ac8",
+    "token": {
+      "mint": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+      "name": "Reject Doomerism",
+      "supply": 999999999.999999,
+      "symbol": "OPTIMISM",
+      "top_pool": "HV88hjPFuZrMFWjuj5S6QAhaPwJbPNkY5sTBhXTF9ewN"
+    },
+    "v": 1
+  }
+}

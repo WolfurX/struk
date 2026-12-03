@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:86ebbab5c08a5579db93ef4652f1f82224f57a24815dbc5b40ae85c99006d455",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "oHR27U4ApbCnZxknPcnj8Wko5sHSd3M52Qz5gWML5waC68SpRneUUagYFoEaeLga8CHAYEuFLBvb3o487zSGV3U",
+    "slot": 529185145
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.2,
+      "checked_ts": 1796339585,
+      "fdv_usd": 1320.0,
+      "last_trade_ts": 1796311740
+    }
+  ],
+  "hash": "86ebbab5c08a5579db93ef4652f1f82224f57a24815dbc5b40ae85c99006d455",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1318.0,
+      "last_trade_age_s": 193
+    },
+    "checked_ts": 1796339471,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 5000.0,
+        "kind": "market_cap",
+        "lag_s": 193,
+        "observed": {
+          "high": 1332.7892421542674,
+          "low": 1317.9317261702106
+        },
+        "quote": "$5K MC",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "MemeRaider67a",
+      "posted_ts": 1796309353,
+      "url": "https://x.com/MemeRaider67a/status/2128501818317508752"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 817099.0,
+          "first_pool_at": "2026-12-03T09:33:52Z",
+          "mint": "D1fsfiN8nk8JqkE5eZMU5ecP5ZUw6MscRXTkAUTkLfz9"
+        },
+        {
+          "fdv_usd": 19640.0,
+          "first_pool_at": "2026-10-09T05:34:25Z",
+          "mint": "FQTs7tHw8vM9tUCU6PuRB3r6VK835cvMWZBJBHiBXKoq"
+        },
+        {
+          "fdv_usd": 5627.0,
+          "first_pool_at": "2026-12-03T09:20:20Z",
+          "mint": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339469,
+        "path": "/onchain/networks/solana/tokens/Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339469,
+        "path": "/onchain/networks/solana/tokens/Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump/info"
+      },
+      {
+        "fetched_ts": 1796339470,
+        "path": "/onchain/networks/solana/tokens/Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339470,
+        "path": "/onchain/networks/solana/pools/9nQmbfHTL4s11bMavfTiwiKmHiJwpeWw4TDE7DrqJhYD/ohlcv/minute?aggregate=1&before_timestamp=1796309413&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339471,
+        "path": "/onchain/networks/solana/pools/9nQmbfHTL4s11bMavfTiwiKmHiJwpeWw4TDE7DrqJhYD/ohlcv/hour?aggregate=1&before_timestamp=1796309413&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339471,
+        "path": "/onchain/search/pools?query=tardigrade&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "9077a767c874533e46c7bad8675e6b671ee9efa7b719ebf402b9f268fee2c441",
+    "token": {
+      "mint": "Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump",
+      "name": "The Quantum Survivor",
+      "supply": 970476648.953717,
+      "symbol": "tardigrade",
+      "top_pool": "9nQmbfHTL4s11bMavfTiwiKmHiJwpeWw4TDE7DrqJhYD"
+    },
+    "v": 1
+  }
+}

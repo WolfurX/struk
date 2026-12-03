@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:e7f7e64c4f956e81671fd9f6a502a88cbdfb1730b2b8b761623f6ec1a2e6cda9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2yyimnYJ4gazj3Kcm4QMmuS3uRBtZdBD1gL4pfFtLz6jFLGvtq9xp3BG11WsRHWCdGzRDnWmpET2XfSxF3gwNy88",
+    "slot": 529185199
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -94.2,
+      "checked_ts": 1796339592,
+      "fdv_usd": 1394.0,
+      "last_trade_ts": 1796277120
+    }
+  ],
+  "hash": "e7f7e64c4f956e81671fd9f6a502a88cbdfb1730b2b8b761623f6ec1a2e6cda9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 24170.0,
+      "last_trade_age_s": 39
+    },
+    "checked_ts": 1796339554,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31400.0,
+        "kind": "market_cap",
+        "lag_s": 39,
+        "observed": {
+          "high": 29517.931390577414,
+          "low": 17585.69578685731
+        },
+        "quote": "$31.4K market cap",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 9400.0,
+        "kind": "liquidity",
+        "lag_s": 65755,
+        "observed": {
+          "high": 333.39473028744584,
+          "low": 333.39473028744584
+        },
+        "quote": "$9.4K liquidity",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 145.0,
+        "kind": "holders",
+        "lag_s": 65755,
+        "observed": {
+          "high": 20.0,
+          "low": 20.0
+        },
+        "quote": "Total holders: 145",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "SolTokenScan",
+      "posted_ts": 1796273799,
+      "url": "https://x.com/SolTokenScan/status/2128352691197817042"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 655025.0,
+          "first_pool_at": "2026-10-08T02:44:04Z",
+          "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh"
+        },
+        {
+          "fdv_usd": 427736.0,
+          "first_pool_at": "2026-12-03T22:34:10Z",
+          "mint": "5qJWxWE56DcvnNEQm3Be6HrKNDcAy7hudeKQNxF1JAJU"
+        },
+        {
+          "fdv_usd": 65501.0,
+          "first_pool_at": "2026-12-03T18:34:52Z",
+          "mint": "Ph6UKsVxXuw9iFR4abGJHcyrQUDT5oNcV5566rUq3uX"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339552,
+        "path": "/onchain/networks/solana/tokens/CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339553,
+        "path": "/onchain/networks/solana/tokens/CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP/info"
+      },
+      {
+        "fetched_ts": 1796339553,
+        "path": "/onchain/networks/solana/tokens/CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339553,
+        "path": "/onchain/networks/solana/pools/HyMYRTYehU57XccBxwKoyc6TogBemU4cUpEPXLpFhgX7/ohlcv/minute?aggregate=1&before_timestamp=1796273859&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339554,
+        "path": "/onchain/networks/solana/pools/HyMYRTYehU57XccBxwKoyc6TogBemU4cUpEPXLpFhgX7/ohlcv/hour?aggregate=1&before_timestamp=1796273859&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339554,
+        "path": "/onchain/search/pools?query=PQC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b9f44e97865e40f10c621ba457dc3361671da055cc4e4295f9150cb61b7d7759",
+    "token": {
+      "mint": "CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP",
+      "name": "Post-Quantum Cat",
+      "supply": 950412192.911428,
+      "symbol": "PQC",
+      "top_pool": "HyMYRTYehU57XccBxwKoyc6TogBemU4cUpEPXLpFhgX7"
+    },
+    "v": 1
+  }
+}

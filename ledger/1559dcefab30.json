@@ -1,0 +1,115 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:1559dcefab30341e653b02fd638c9738f4c8060db17ef85af38cda4983c9846d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2KH57YuydbWwtsp6VNmesFKm7wtq5h7BjmP3omaefRt8USqjUwFojUX1MSm8m5sB2ZE6bGSKtv9v9BwC8edVX63j",
+    "slot": 529185174
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.8,
+      "checked_ts": 1796339588,
+      "fdv_usd": 1332.0,
+      "last_trade_ts": 1796311140
+    }
+  ],
+  "hash": "1559dcefab30341e653b02fd638c9738f4c8060db17ef85af38cda4983c9846d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 31351.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1796339518,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31800.0,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 32543.187194614657,
+          "low": 27849.20714652103
+        },
+        "quote": "MC $31.8K",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 9800.0,
+        "kind": "liquidity",
+        "lag_s": 30887,
+        "observed": {
+          "high": 265.7901848782231,
+          "low": 265.7901848782231
+        },
+        "quote": "Liq $9.80K",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 173.0,
+        "kind": "holders",
+        "lag_s": 30887,
+        "observed": {
+          "high": 41.0,
+          "low": 41.0
+        },
+        "quote": "Holders 173",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "AiSolanaKols",
+      "posted_ts": 1796308631,
+      "url": "https://x.com/AiSolanaKols/status/2128498788277100733"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 2660.0,
+          "first_pool_at": "2026-12-03T12:22:53Z",
+          "mint": "HeHrPXGGCPTNws3BvqqEsYZzm8JNLohozrDwcsTp4XGy"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339517,
+        "path": "/onchain/networks/solana/tokens/H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339517,
+        "path": "/onchain/networks/solana/tokens/H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump/info"
+      },
+      {
+        "fetched_ts": 1796339518,
+        "path": "/onchain/networks/solana/tokens/H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339518,
+        "path": "/onchain/networks/solana/pools/4VRF6fEKGhPRDF6tP34WhHBErbv4AT3UaQcyCZSurPnS/ohlcv/minute?aggregate=1&before_timestamp=1796308691&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339518,
+        "path": "/onchain/networks/solana/pools/4VRF6fEKGhPRDF6tP34WhHBErbv4AT3UaQcyCZSurPnS/ohlcv/hour?aggregate=1&before_timestamp=1796308691&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339519,
+        "path": "/onchain/search/pools?query=Pear&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "007e7377b5c97a72be71e22864548ef8969bd75805c17e86b896b7b7bf777fcd",
+    "token": {
+      "mint": "H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump",
+      "name": "Pearpad",
+      "supply": 1000000000.0,
+      "symbol": "Pear",
+      "top_pool": "4VRF6fEKGhPRDF6tP34WhHBErbv4AT3UaQcyCZSurPnS"
+    },
+    "v": 1
+  }
+}

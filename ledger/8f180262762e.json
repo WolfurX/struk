@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:8f180262762e2825e19973a3685a059c4dd6de9ded4b37acaf9ed0f448127200",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3yWDUPwohysALgA1gSHkENSWAvuj5j5YTKE6yxcRS18wWsbU3PqsMDQYU481TtB5asXohFRrGZZeM89JUQsLGefo",
+    "slot": 529185142
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -26.4,
+      "checked_ts": 1796339697,
+      "fdv_usd": 38255.0,
+      "last_trade_ts": 1796312880
+    }
+  ],
+  "hash": "8f180262762e2825e19973a3685a059c4dd6de9ded4b37acaf9ed0f448127200",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 51943.0,
+      "last_trade_age_s": 28
+    },
+    "checked_ts": 1796339466,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14000.0,
+        "kind": "market_cap",
+        "lag_s": 28,
+        "observed": {
+          "high": 76355.50285754321,
+          "low": 50188.62917783416
+        },
+        "quote": "Entry&gt;&gt; 14k Mcap",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "mr_lizzy6",
+      "posted_ts": 1796309368,
+      "url": "https://x.com/mr_lizzy6/status/2128501878241566896"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 795791.0,
+          "first_pool_at": "2026-12-03T13:05:45Z",
+          "mint": "HT6jb69apm4xTNEs4M3rinGd6r4JHyimjZFt96g6dEKV"
+        },
+        {
+          "fdv_usd": 98776.0,
+          "first_pool_at": "2026-12-03T13:03:47Z",
+          "mint": "FcJ9fk892RqwtNgaeb2LTSATETPjG5vhGDbEw3nSxtr"
+        },
+        {
+          "fdv_usd": 1839.0,
+          "first_pool_at": "2026-01-06T19:41:06Z",
+          "mint": "124D9SzekjgNPh3J8Nhs7J4LEJGnXddXGNVoWiqnburn"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339464,
+        "path": "/onchain/networks/solana/tokens/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339465,
+        "path": "/onchain/networks/solana/tokens/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK/info"
+      },
+      {
+        "fetched_ts": 1796339465,
+        "path": "/onchain/networks/solana/tokens/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339465,
+        "path": "/onchain/networks/solana/pools/6xPGh7KQxheCYmjXiRpNSMjvWTapmGhCT15qQycrkFPf/ohlcv/minute?aggregate=1&before_timestamp=1796309428&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339466,
+        "path": "/onchain/networks/solana/pools/6xPGh7KQxheCYmjXiRpNSMjvWTapmGhCT15qQycrkFPf/ohlcv/hour?aggregate=1&before_timestamp=1796309428&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339466,
+        "path": "/onchain/search/pools?query=BPAD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "691091793a5512526d38a37a7e0562cb72166e3e7d130aeff95c5e0af980bf5e",
+    "token": {
+      "mint": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
+      "name": "BunkerPad",
+      "supply": 1000000000.0,
+      "symbol": "BPAD",
+      "top_pool": "6xPGh7KQxheCYmjXiRpNSMjvWTapmGhCT15qQycrkFPf"
+    },
+    "v": 1
+  }
+}

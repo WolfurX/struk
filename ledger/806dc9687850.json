@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:806dc96878506c3bf65558db619347f30b18b6be061e1e4733a7b663f95d51e8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3m2EpuLgHgSnyNqaVMhuYo2Jy7vWJetUxAT4nPtxqTjzudtLxYqjYhiiV5mjVJoTViAwRjKo9J974v51St6iykiA",
+    "slot": 529185177
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -24.8,
+      "checked_ts": 1796339699,
+      "fdv_usd": 10759.0,
+      "last_trade_ts": 1796310900
+    }
+  ],
+  "hash": "806dc96878506c3bf65558db619347f30b18b6be061e1e4733a7b663f95d51e8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14301.0,
+      "last_trade_age_s": 25
+    },
+    "checked_ts": 1796339537,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_check",
+        "claimed": 0.0,
+        "kind": "liquidity",
+        "lag_s": 32212,
+        "observed": {
+          "high": 2879.1909932409685,
+          "low": 2879.1909932409685
+        },
+        "quote": "Liquid: $0",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_post",
+        "claimed": 15568.0,
+        "kind": "market_cap",
+        "lag_s": 25,
+        "observed": {
+          "high": 19574.533566114846,
+          "low": 11211.188956951411
+        },
+        "quote": "MC: $15,568",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "dex_kolwatcher",
+      "posted_ts": 1796307325,
+      "url": "https://x.com/dex_kolwatcher/status/2128493313087136239"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 104972.0,
+          "first_pool_at": "2026-12-03T14:03:47Z",
+          "mint": "BoNvkP5W9o4UzEx77QmJ41nTM2pgUTejgAhid1ievZAA"
+        },
+        {
+          "fdv_usd": 72039.0,
+          "first_pool_at": "2026-12-03T14:01:15Z",
+          "mint": "69119fmyerTMLQgYQc4F6WDW6EHTCJqgYFd4BmpjJjPV"
+        },
+        {
+          "fdv_usd": 40601.0,
+          "first_pool_at": "2026-12-03T14:01:30Z",
+          "mint": "AEgA8esbWRfG26RHVj6n43fWxiYsknxhs6MCM8YYi4af"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339535,
+        "path": "/onchain/networks/solana/tokens/22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339536,
+        "path": "/onchain/networks/solana/tokens/22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump/info"
+      },
+      {
+        "fetched_ts": 1796339536,
+        "path": "/onchain/networks/solana/tokens/22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339536,
+        "path": "/onchain/networks/solana/pools/A5yKas77t2iFvPrJTHfFReZpoGq1EAb7nWtUizVYWpvv/ohlcv/minute?aggregate=1&before_timestamp=1796307385&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339537,
+        "path": "/onchain/networks/solana/pools/A5yKas77t2iFvPrJTHfFReZpoGq1EAb7nWtUizVYWpvv/ohlcv/hour?aggregate=1&before_timestamp=1796307385&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339537,
+        "path": "/onchain/search/pools?query=qUSD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "68d5ecfb497759ffc79c8e5904e93c583cbbb58041c90c61e418bec1290ea8ad",
+    "token": {
+      "mint": "22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump",
+      "name": "Quantum Dollar",
+      "supply": 999977303.638308,
+      "symbol": "qUSD",
+      "top_pool": "A5yKas77t2iFvPrJTHfFReZpoGq1EAb7nWtUizVYWpvv"
+    },
+    "v": 1
+  }
+}

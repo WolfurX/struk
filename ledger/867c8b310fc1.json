@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:867c8b310fc1e55f9411fa886f4f381c83ef7f247c1ea608d11f6011c147369a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "nfeZoGnzXwCHG82rEBcioUJmp7xzHnLFEuPg7hNhesmEfRU69WMsTKFPkxy39c1nqES5vZGpsETZrvvSjmnmxPZ",
+    "slot": 529185204
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.7,
+      "checked_ts": 1796339593,
+      "fdv_usd": 1491.0,
+      "last_trade_ts": 1796190720
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.8,
+      "checked_ts": 1796339593,
+      "fdv_usd": 1418.0,
+      "last_trade_ts": 1796246220
+    }
+  ],
+  "hash": "867c8b310fc1e55f9411fa886f4f381c83ef7f247c1ea608d11f6011c147369a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 587245.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796339570,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 519000.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 607564.0091057738,
+          "low": 407557.0462715021
+        },
+        "quote": "to $519K MCAP",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "MrTitanBull",
+      "posted_ts": 1796187236,
+      "url": "https://x.com/MrTitanBull/status/2127989620549865710"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 557194204.0,
+          "first_pool_at": "2026-12-03T21:26:54Z",
+          "mint": "BiRb5K6JbZKHSEqtrp2VEhyRUez7DSwgkhZZrUQvwhz8"
+        },
+        {
+          "fdv_usd": 171737384.0,
+          "first_pool_at": "2026-12-02T16:26:16Z",
+          "mint": "9UFzmJB25Gp61iPNiuYBvrNVVJcGaKjuqaqtg1sUz4Mo"
+        },
+        {
+          "fdv_usd": 22037.0,
+          "first_pool_at": "2026-12-03T02:43:38Z",
+          "mint": "3pethksJ5oZwWFtXWrzqxjKzxv9c1YDRp3y69VVXzc4y"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339569,
+        "path": "/onchain/networks/solana/tokens/FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339569,
+        "path": "/onchain/networks/solana/tokens/FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump/info"
+      },
+      {
+        "fetched_ts": 1796339570,
+        "path": "/onchain/networks/solana/tokens/FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339570,
+        "path": "/onchain/networks/solana/pools/2i9t3JZZ6h2unnNu9d9nSmQJMeZahsT3XtNo578QsEN2/ohlcv/minute?aggregate=1&before_timestamp=1796187296&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339570,
+        "path": "/onchain/networks/solana/pools/2i9t3JZZ6h2unnNu9d9nSmQJMeZahsT3XtNo578QsEN2/ohlcv/hour?aggregate=1&before_timestamp=1796187296&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339571,
+        "path": "/onchain/search/pools?query=BUFFETT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "82fb1f2c76947fe454d797c6677c77ea6607e3cc4e527b07ee51bf4c1735230e",
+    "token": {
+      "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
+      "name": "BuffettCoin",
+      "supply": 995413922.465434,
+      "symbol": "BUFFETT",
+      "top_pool": "2i9t3JZZ6h2unnNu9d9nSmQJMeZahsT3XtNo578QsEN2"
+    },
+    "v": 1
+  }
+}

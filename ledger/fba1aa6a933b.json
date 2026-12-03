@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:fba1aa6a933bc6443243f164a90981d003209db5224a0909687fcbec6980ade6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3YFd8NJSYJq7C11b6fDnS6bjBFU82yC6KrBHevCUm2QHTSauZLEKksAyaPm24R23CMMnGW59DLgAijRJudAEGK8W",
+    "slot": 529185175
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 3.9,
+      "checked_ts": 1796339588,
+      "fdv_usd": 31893.0,
+      "last_trade_ts": 1796310000
+    }
+  ],
+  "hash": "fba1aa6a933bc6443243f164a90981d003209db5224a0909687fcbec6980ade6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 30706.0,
+      "last_trade_age_s": 9495
+    },
+    "checked_ts": 1796339459,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 29000.0,
+        "kind": "market_cap",
+        "lag_s": 9495,
+        "observed": {
+          "high": 30943.610120079044,
+          "low": 30705.650257170942
+        },
+        "quote": "MC: $29K",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 10000.0,
+        "kind": "liquidity",
+        "lag_s": 31664,
+        "observed": {
+          "high": 8610.381053160008,
+          "low": 8610.381053160008
+        },
+        "quote": "Liquidity: $10K",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "XRPPUM",
+      "posted_ts": 1796307795,
+      "url": "https://x.com/XRPPUM/status/2128495281691877618"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 4191.0,
+          "first_pool_at": "2026-11-28T23:44:54Z",
+          "mint": "GRBfPbsb4ALPdmUz6gtUbKKwWXEy58vehcuoYDdPLUvD"
+        },
+        {
+          "fdv_usd": 3513.0,
+          "first_pool_at": "2026-10-19T02:25:52Z",
+          "mint": "ErgWc11N5s7iZLZcxmQKyz9eRBwkt9dcGyMYpKwnpump"
+        },
+        {
+          "fdv_usd": 3486.0,
+          "first_pool_at": "2026-11-26T23:12:41Z",
+          "mint": "HwMW3ZLfDpgJwmXTktV52cmq8HvEQoAkioq4n6yUFaWw"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339457,
+        "path": "/onchain/networks/solana/tokens/25Lrwta8CGeMt3pmxy7DivhJzRzBp5Ne76bdaxbPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339457,
+        "path": "/onchain/networks/solana/tokens/25Lrwta8CGeMt3pmxy7DivhJzRzBp5Ne76bdaxbPpump/info"
+      },
+      {
+        "fetched_ts": 1796339458,
+        "path": "/onchain/networks/solana/tokens/25Lrwta8CGeMt3pmxy7DivhJzRzBp5Ne76bdaxbPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339458,
+        "path": "/onchain/networks/solana/pools/8WptpTnYqkjgZuxRhoPaR4Z323RaUaoagRrarUUMJYmn/ohlcv/minute?aggregate=1&before_timestamp=1796307855&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339459,
+        "path": "/onchain/networks/solana/pools/8WptpTnYqkjgZuxRhoPaR4Z323RaUaoagRrarUUMJYmn/ohlcv/hour?aggregate=1&before_timestamp=1796307855&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339460,
+        "path": "/onchain/search/pools?query=%24Gatto&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "787be0099c1dce35d925ad33628e4d9a12426899ec83173be249738ae3104179",
+    "token": {
+      "mint": "25Lrwta8CGeMt3pmxy7DivhJzRzBp5Ne76bdaxbPpump",
+      "name": "Gatto",
+      "supply": 1000000000.0,
+      "symbol": "$Gatto",
+      "top_pool": "8WptpTnYqkjgZuxRhoPaR4Z323RaUaoagRrarUUMJYmn"
+    },
+    "v": 1
+  }
+}

@@ -80,11 +80,16 @@ fn div_body(html: &str, at: usize) -> Option<&str> {
     Some(&html[start..pos - 5])
 }
 
-/// The posts on a channel's preview page, oldest first.
+/// The posts on a channel's preview page, oldest first. A message marked "edited" is left out:
+/// its text is no longer what stood there at its timestamp (some bots rewrite a message as the
+/// price moves).
 pub fn parse_channel(html: &str) -> Vec<Post> {
     let mut posts = Vec::new();
     for block in html.split("data-post=\"").skip(1) {
         let Some(id) = block.split('"').next() else { continue };
+        if block.contains("tgme_widget_message_meta\">edited") {
+            continue;
+        }
         let text = block.find("<div class=\"tgme_widget_message_text").and_then(|at| div_body(block, at)).map(plain);
         let posted = block.rfind("<time datetime=\"").and_then(|at| time::parse(block[at + 16..].split('"').next()?));
         if let (Some(text), Some(posted_ts), Some((channel, _))) = (text, posted, id.split_once('/')) {
@@ -120,8 +125,12 @@ mod tests {
 <div class="tgme_widget_message_text js-message_text" dir="auto"><b>Test Coin</b> &#036;TEST<br/><br/>CA: <code>So11111111111111111111111111111111111111112</code><br/>MC: $15.8k &amp; rising<div class="inner">x</div></div>
 <a class="tgme_widget_message_date" href="https://t.me/examplecalls/41"><time datetime="2026-12-03T04:58:00+00:00" class="time">04:58</time></a></div></div>
 <div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="examplecalls/42"><div class="media">photo only</div>
-<time datetime="2026-12-03T05:00:00+00:00"></time></div></div>"#;
+<time datetime="2026-12-03T05:00:00+00:00"></time></div></div>
+<div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="examplecalls/43">
+<div class="tgme_widget_message_text js-message_text" dir="auto">Test Coin $TEST MC: $82.5k CA: So11111111111111111111111111111111111111112</div>
+<span class="tgme_widget_message_meta">edited &nbsp;<a class="tgme_widget_message_date" href="https://t.me/examplecalls/43"><time datetime="2026-12-03T05:01:00+00:00" class="time">05:01</time></a></span></div></div>"#;
         let posts = parse_channel(html);
+        // 42 has no text, 43 was edited after it was posted.
         assert_eq!(posts.len(), 1);
         assert_eq!(posts[0].url, "https://t.me/examplecalls/41");
         assert_eq!(posts[0].author, "t.me/examplecalls");

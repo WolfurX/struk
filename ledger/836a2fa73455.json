@@ -1,0 +1,121 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:836a2fa73455b3f1ce4b5c41ac39267c3a84daf05ceb7fbedf8cc58adb6edd2c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5ZpZDwyvy3f8hFWUFUckQgT13WRg76uQ2HQnNRgDsc7tVG637rDCAEes18c5CqnAVNwsRh9KemRkMBY6EVWKvFcV",
+    "slot": 529185182
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -0.6,
+      "checked_ts": 1796339699,
+      "fdv_usd": 829544.0,
+      "last_trade_ts": 1796310180
+    }
+  ],
+  "hash": "836a2fa73455b3f1ce4b5c41ac39267c3a84daf05ceb7fbedf8cc58adb6edd2c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 834737.0,
+      "last_trade_age_s": 96
+    },
+    "checked_ts": 1796339530,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 4900000.0,
+        "kind": "market_cap",
+        "lag_s": 96,
+        "observed": {
+          "high": 834737.1561902745,
+          "low": 818611.2590617
+        },
+        "quote": "$4.9M MC",
+        "verdict": "far_off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 113900.0,
+        "kind": "liquidity",
+        "lag_s": 32434,
+        "observed": {
+          "high": 72420.9145993236,
+          "low": 72420.9145993236
+        },
+        "quote": "$113.9K pool depth",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 4834.0,
+        "kind": "holders",
+        "lag_s": 32434,
+        "observed": {
+          "high": 4834.0,
+          "low": 4834.0
+        },
+        "quote": "4834 holders",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 15.6,
+        "kind": "top10_pct",
+        "lag_s": 32434,
+        "observed": {
+          "high": 55.776300000000006,
+          "low": 55.776300000000006
+        },
+        "quote": "Top 10 supply control is at 15.6%",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "SolTokenScan",
+      "posted_ts": 1796307096,
+      "url": "https://x.com/SolTokenScan/status/2128492348455698604"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339528,
+        "path": "/onchain/networks/solana/tokens/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339529,
+        "path": "/onchain/networks/solana/tokens/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump/info"
+      },
+      {
+        "fetched_ts": 1796339529,
+        "path": "/onchain/networks/solana/tokens/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339530,
+        "path": "/onchain/networks/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1/ohlcv/minute?aggregate=1&before_timestamp=1796307156&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339530,
+        "path": "/onchain/networks/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1/ohlcv/hour?aggregate=1&before_timestamp=1796307156&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339531,
+        "path": "/onchain/search/pools?query=AgenC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "fcb8c6516840014727e8e9bb28232141cf20b947c7bedbb430dd5b4da439eb24",
+    "token": {
+      "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "name": "AgenC",
+      "supply": 999909582.273051,
+      "symbol": "AgenC",
+      "top_pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+    },
+    "v": 1
+  }
+}

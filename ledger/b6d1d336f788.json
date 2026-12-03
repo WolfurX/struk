@@ -1,0 +1,114 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:b6d1d336f7885b7d5041c4d3fc5160a58feaad645cf72aa5e318f56499440a93",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4hVxALEL5HAdE6mPtmsCBHaVvz7dHPXwKYYwYcd7gn8XR2EkYLo1D3T17rrFu5xY6PAsjAZCfEMWpLVp3SAh5UYq",
+    "slot": 529191256
+  },
+  "followups": [],
+  "hash": "b6d1d336f7885b7d5041c4d3fc5160a58feaad645cf72aa5e318f56499440a93",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 33568.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1796341058,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 32000.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 34987.13137039794,
+          "low": 28853.679296126196
+        },
+        "quote": "MC: $32.0k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 44.8,
+        "kind": "top10_pct",
+        "lag_s": 170,
+        "observed": null,
+        "quote": "Top 10: 44.8%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 170,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796340888,
+      "url": "https://t.me/SolanaPumpAlerts/89142"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 185220904.0,
+          "first_pool_at": "2026-01-21T14:23:07Z",
+          "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+        },
+        {
+          "fdv_usd": 11181684.0,
+          "first_pool_at": "2026-11-30T06:01:12Z",
+          "mint": "CoQsVXH5koYTM9jFP42iZhtUiYxFe7eK9uAgazPLc4Bo"
+        },
+        {
+          "fdv_usd": 154847.0,
+          "first_pool_at": "2024-07-13T22:59:16Z",
+          "mint": "KMnDBXcPXoz6oMJW5XG4tXdwSWpmWEP2RQM1Uujpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796341056,
+        "path": "/onchain/networks/solana/tokens/Fgt84pbtLod74CLunYkDuLcfnaw9czgf84mA3NrCpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796341056,
+        "path": "/onchain/networks/solana/tokens/Fgt84pbtLod74CLunYkDuLcfnaw9czgf84mA3NrCpump/info"
+      },
+      {
+        "fetched_ts": 1796341057,
+        "path": "/onchain/networks/solana/tokens/Fgt84pbtLod74CLunYkDuLcfnaw9czgf84mA3NrCpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796341057,
+        "path": "/onchain/networks/solana/pools/CXNPBiMejHBffqsHHSvvignmebhbv6Lscgw4asVonoEz/ohlcv/minute?aggregate=1&before_timestamp=1796340888&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341058,
+        "path": "/onchain/networks/solana/pools/CXNPBiMejHBffqsHHSvvignmebhbv6Lscgw4asVonoEz/ohlcv/hour?aggregate=1&before_timestamp=1796340888&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341058,
+        "path": "/onchain/search/pools?query=FIGHT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cfb0e298cdbc5f66642d8ea778eb75b44dd86f3a0ee295f289cca0d9f8382aca",
+    "token": {
+      "mint": "Fgt84pbtLod74CLunYkDuLcfnaw9czgf84mA3NrCpump",
+      "name": "FIGHT",
+      "supply": 977975688.106814,
+      "symbol": "FIGHT",
+      "top_pool": "CXNPBiMejHBffqsHHSvvignmebhbv6Lscgw4asVonoEz"
+    },
+    "v": 1
+  }
+}

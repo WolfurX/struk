@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:61363fe46d87b8e72f6b71382e290d4f5cd49dccf8f9856705ad07c4b59203ea",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "65pEXRs3Tp5yf3FfyrjMA3RH67ThWDHRcheGZ1FoecvnRrKVYosZaojLsRiMDYHCQPW9H2YoRcyYoEzaMzz1frnY",
+    "slot": 529188442
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -7.0,
+      "checked_ts": 1796340384,
+      "fdv_usd": 57831.0,
+      "last_trade_ts": 1796312580
+    }
+  ],
+  "hash": "61363fe46d87b8e72f6b71382e290d4f5cd49dccf8f9856705ad07c4b59203ea",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 62217.0,
+      "last_trade_age_s": 28
+    },
+    "checked_ts": 1796340312,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1400000.0,
+        "kind": "market_cap",
+        "lag_s": 28,
+        "observed": {
+          "high": 64269.76387053482,
+          "low": 61777.44670174665
+        },
+        "quote": "$1.4M MC",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "MemeSniper_0",
+      "posted_ts": 1796309008,
+      "url": "https://x.com/MemeSniper_0/status/2128500371957932521"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 2416860.0,
+          "first_pool_at": "2026-10-09T04:48:07Z",
+          "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ"
+        },
+        {
+          "fdv_usd": 842179.0,
+          "first_pool_at": "2026-12-03T05:54:08Z",
+          "mint": "CREXVBDGYPvcDovXDaqmkTbkeKEtKwJ2UETJPd9P66Tw"
+        },
+        {
+          "fdv_usd": 834261.0,
+          "first_pool_at": "2026-12-03T06:18:09Z",
+          "mint": "9fgowqmEMtja5pokfZs2XPSUPZTTkQ3hXueDSv1pF74Y"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796340311,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796340311,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m/info"
+      },
+      {
+        "fetched_ts": 1796340312,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796340312,
+        "path": "/onchain/networks/solana/pools/5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq/ohlcv/minute?aggregate=1&before_timestamp=1796309008&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796340312,
+        "path": "/onchain/networks/solana/pools/5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq/ohlcv/hour?aggregate=1&before_timestamp=1796309008&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796340313,
+        "path": "/onchain/search/pools?query=QI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "585928364689d0d6ebf0b3d18a188b98f2b7dafd8f563971981ba846080d8abe",
+    "token": {
+      "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
+      "name": "Quantum Intelligence",
+      "supply": 968048681.604882,
+      "symbol": "QI",
+      "top_pool": "5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:d37bf6dfb2089d698f3adee5151e28b003d0edc04046fa9380cb032f628d6b84",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "Rj1VW5nSzyAjS2Sgbc5oxcaSBZNgtsroGM1piikas5M1WBunmbJNrHVM6Sd16eMBpLiQdtYAqs9vdtgYrojT9D3",
+    "slot": 529185148
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.9,
+      "checked_ts": 1796339586,
+      "fdv_usd": 1389.0,
+      "last_trade_ts": 1796312340
+    }
+  ],
+  "hash": "d37bf6dfb2089d698f3adee5151e28b003d0edc04046fa9380cb032f628d6b84",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44994.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796339476,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 95000.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 49175.51447191211,
+          "low": 43358.87848414301
+        },
+        "quote": "$95K MC",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "MemeRaider67a",
+      "posted_ts": 1796309289,
+      "url": "https://x.com/MemeRaider67a/status/2128501548141383886"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 19131.0,
+          "first_pool_at": "2025-10-17T00:06:44Z",
+          "mint": "9QFfgxdSqH5zT7j6rZb1y6SZhw2aFtcQu2r6BuYpump"
+        },
+        {
+          "fdv_usd": 4855.0,
+          "first_pool_at": "2026-12-03T12:19:17Z",
+          "mint": "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump"
+        },
+        {
+          "fdv_usd": 3595.0,
+          "first_pool_at": "2026-11-24T21:43:04Z",
+          "mint": "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339474,
+        "path": "/onchain/networks/solana/tokens/CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339475,
+        "path": "/onchain/networks/solana/tokens/CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump/info"
+      },
+      {
+        "fetched_ts": 1796339475,
+        "path": "/onchain/networks/solana/tokens/CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339475,
+        "path": "/onchain/networks/solana/pools/wnJCuNH4G4BSSkW3gUg2fKVAqx3tDVja85k1Pevsu1L/ohlcv/minute?aggregate=1&before_timestamp=1796309349&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339476,
+        "path": "/onchain/networks/solana/pools/wnJCuNH4G4BSSkW3gUg2fKVAqx3tDVja85k1Pevsu1L/ohlcv/hour?aggregate=1&before_timestamp=1796309349&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339476,
+        "path": "/onchain/search/pools?query=goldcoin&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "883300f7ffa63f387f69627f9064b6f3559eec21a28325469882d9f3eef5f19c",
+    "token": {
+      "mint": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+      "name": "goldcoin",
+      "supply": 988493869.196695,
+      "symbol": "goldcoin",
+      "top_pool": "wnJCuNH4G4BSSkW3gUg2fKVAqx3tDVja85k1Pevsu1L"
+    },
+    "v": 1
+  }
+}

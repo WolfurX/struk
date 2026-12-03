@@ -1,0 +1,137 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:8dbc0196716ac5848436a1a429a37e6608856f583083f17b54cb1c3f5b748324",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "36V3Kbe339hkeNoJ8N8FfVWmLjT4d6pqiK75TvHuqWwFa7vWdUT5ctrFKprnRWw92wuuMDLSH5KoL5Ym2NKSZAKZ",
+    "slot": 529185158
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.5,
+      "checked_ts": 1796339587,
+      "fdv_usd": 1360.0,
+      "last_trade_ts": 1796311500
+    }
+  ],
+  "hash": "8dbc0196716ac5848436a1a429a37e6608856f583083f17b54cb1c3f5b748324",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 29958.0,
+      "last_trade_age_s": 55
+    },
+    "checked_ts": 1796339504,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31500.0,
+        "kind": "market_cap",
+        "lag_s": 55,
+        "observed": {
+          "high": 32220.228935461306,
+          "low": 28092.90273348763
+        },
+        "quote": "$31.5K MC",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 9650.0,
+        "kind": "liquidity",
+        "lag_s": 30649,
+        "observed": {
+          "high": 336.5967028488387,
+          "low": 336.5967028488387
+        },
+        "quote": "$9.65K liquidity",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 140.0,
+        "kind": "holders",
+        "lag_s": 30649,
+        "observed": {
+          "high": 69.0,
+          "low": 69.0
+        },
+        "quote": "140 holders",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 30649,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint is renounced",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "SolanaTren59241",
+      "posted_ts": 1796308855,
+      "url": "https://x.com/SolanaTren59241/status/2128499728585490890"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 1960.0,
+          "first_pool_at": "2026-12-03T08:32:06Z",
+          "mint": "siRXdov1bn51L95gKoJB1A87RxFXCQgGP7LgADfpump"
+        },
+        {
+          "fdv_usd": 1927.0,
+          "first_pool_at": "2026-12-03T08:31:35Z",
+          "mint": "nCdTDm17HEXc7bzBgQHDGkXY96iYhhZoPS4jdrRpump"
+        },
+        {
+          "fdv_usd": 1926.0,
+          "first_pool_at": "2026-12-03T08:27:30Z",
+          "mint": "6TMQUtSho4h8xE9Pxqgek8i6MnvNBUjKWJ9mqjWpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339502,
+        "path": "/onchain/networks/solana/tokens/eF1B85zKyGdb2sz2cCwMEexEdyGyYbY8AB3LSD1pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339502,
+        "path": "/onchain/networks/solana/tokens/eF1B85zKyGdb2sz2cCwMEexEdyGyYbY8AB3LSD1pump/info"
+      },
+      {
+        "fetched_ts": 1796339503,
+        "path": "/onchain/networks/solana/tokens/eF1B85zKyGdb2sz2cCwMEexEdyGyYbY8AB3LSD1pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339503,
+        "path": "/onchain/networks/solana/pools/D4o4KCJnGaXjqQbmiCzCAW2A6xixfWGo5zTPkvPZhaE4/ohlcv/minute?aggregate=1&before_timestamp=1796308915&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339504,
+        "path": "/onchain/networks/solana/pools/D4o4KCJnGaXjqQbmiCzCAW2A6xixfWGo5zTPkvPZhaE4/ohlcv/hour?aggregate=1&before_timestamp=1796308915&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339505,
+        "path": "/onchain/search/pools?query=Coca-Cola&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "edfdb77ca215bd353cd91b89b0cbfed5c434531d4be2c88e640dcae60e1dde12",
+    "token": {
+      "mint": "eF1B85zKyGdb2sz2cCwMEexEdyGyYbY8AB3LSD1pump",
+      "name": "CocaCola | Offical",
+      "supply": 1000000000.0,
+      "symbol": "Coca-Cola",
+      "top_pool": "D4o4KCJnGaXjqQbmiCzCAW2A6xixfWGo5zTPkvPZhaE4"
+    },
+    "v": 1
+  }
+}

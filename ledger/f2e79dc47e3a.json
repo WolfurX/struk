@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:f2e79dc47e3a6717096751fb4bfb824d5a54463faff55238291cc4e13ab0486c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4zpPLTSnfqLG9FsJqgmx65ZwKKhttyLroL9PbE1JboE4djuoYXJGHyBKqqDPKy1BXu8nENFeQngyHoVe8h3CADsj",
+    "slot": 529185169
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -56.4,
+      "checked_ts": 1796339698,
+      "fdv_usd": 7399.0,
+      "last_trade_ts": 1796311980
+    }
+  ],
+  "hash": "f2e79dc47e3a6717096751fb4bfb824d5a54463faff55238291cc4e13ab0486c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16977.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796339487,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 136000.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 20469.76643954311,
+          "low": 15596.77499049401
+        },
+        "quote": "$136K MC",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "MemeSniper_0",
+      "posted_ts": 1796308389,
+      "url": "https://x.com/MemeSniper_0/status/2128497772839965110"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 134157.0,
+          "first_pool_at": "2026-12-03T13:37:28Z",
+          "mint": "Gdoj264D4sUNG2wkjGxuGMybqPj1ZjViQ21FhvyQhk7x"
+        },
+        {
+          "fdv_usd": 31331.0,
+          "first_pool_at": "2026-12-03T22:25:01Z",
+          "mint": "4nrVSEnaVC6gsr9A5qaAsKR19ELESRSdRm8byDo7GZni"
+        },
+        {
+          "fdv_usd": 2023.0,
+          "first_pool_at": "2026-12-03T13:25:47Z",
+          "mint": "3qbWGMU5dG38hfPPjLyT8JvPAsro5CoLoSzyctQyb7uJ"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339485,
+        "path": "/onchain/networks/solana/tokens/HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339485,
+        "path": "/onchain/networks/solana/tokens/HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump/info"
+      },
+      {
+        "fetched_ts": 1796339486,
+        "path": "/onchain/networks/solana/tokens/HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339486,
+        "path": "/onchain/networks/solana/pools/AFBLPVgJG12Q6w5PAjMPJrp3kTRWHk1RojcoFKFC3dRV/ohlcv/minute?aggregate=1&before_timestamp=1796308449&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339487,
+        "path": "/onchain/networks/solana/pools/AFBLPVgJG12Q6w5PAjMPJrp3kTRWHk1RojcoFKFC3dRV/ohlcv/hour?aggregate=1&before_timestamp=1796308449&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339487,
+        "path": "/onchain/search/pools?query=Vague&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "5622f07b553edfb40bd707892632ea69fcb53c2f6bc2c1ffe665506a55c20dfb",
+    "token": {
+      "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+      "name": "Vaguepost King",
+      "supply": 999999999.999999,
+      "symbol": "Vague",
+      "top_pool": "AFBLPVgJG12Q6w5PAjMPJrp3kTRWHk1RojcoFKFC3dRV"
+    },
+    "v": 1
+  }
+}

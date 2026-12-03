@@ -1,0 +1,117 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:90e6a960af0213404b5362770c7043ef59cf6a61084159478563a1cb040c8cff",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4YDNbFgpaZLPedz7SUWSMLco7osUHVkKAbrSnRp19USqVe8RjDfutFz72Z5yBgFGUsB5yQNbSQpFh2v2rDmPny8o",
+    "slot": 529192700
+  },
+  "followups": [],
+  "hash": "90e6a960af0213404b5362770c7043ef59cf6a61084159478563a1cb040c8cff",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 73177.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796341404,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 75200.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 91535.24883696479,
+          "low": 60177.169734701936
+        },
+        "quote": "MC: $75.2k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 19.2,
+        "kind": "top10_pct",
+        "lag_s": 517,
+        "observed": {
+          "high": 21.8217,
+          "low": 21.8217
+        },
+        "quote": "Top 10: 19.2%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 517,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796340887,
+      "url": "https://t.me/SolanaPumpAlerts/89139"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 197355.0,
+          "first_pool_at": "2026-12-03T23:10:30Z",
+          "mint": "DhdraKT14HtK2SPdTB7UgPozFFvdxyXmxFfy42p3VN6Z"
+        },
+        {
+          "fdv_usd": 93075.0,
+          "first_pool_at": "2026-12-03T23:04:14Z",
+          "mint": "ku2vDYGa6JnxzBDbcG72ckEKkGmib2kcXSopA9PhvqJ"
+        },
+        {
+          "fdv_usd": 80592.0,
+          "first_pool_at": "2026-12-03T23:04:44Z",
+          "mint": "HybC52t1vjRf9WQ9f8Az3gkt7Hgd7iDTJF7NCQDBzu93"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796341403,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796341403,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8/info"
+      },
+      {
+        "fetched_ts": 1796341403,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796341404,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8/ohlcv/minute?aggregate=1&before_timestamp=1796340887&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341404,
+        "path": "/onchain/networks/solana/tokens/42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8/ohlcv/hour?aggregate=1&before_timestamp=1796340887&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796341404,
+        "path": "/onchain/search/pools?query=HOPE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ce49b831549f14a070dc6919ea32182daff91a7029bb8d483909c4bdbbe2d874",
+    "token": {
+      "mint": "42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8",
+      "name": "Hopecoin",
+      "supply": 987111401.452025,
+      "symbol": "HOPE",
+      "top_pool": "8rWEvnKp69E65LQcyxWk4BUZxxnnnMMyL1UHuDPq8z2A"
+    },
+    "v": 1
+  }
+}

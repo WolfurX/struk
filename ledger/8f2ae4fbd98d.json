@@ -1,0 +1,96 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:8f2ae4fbd98d2ed30ba4fb804b723be90d310e36b0a7e88b9236cfc461513c21",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5aFwLCqH2aJuBiKfn3qucFQtSGYSHoRLSqBvCLh8TUrJuzDigBXLKVMhaCfC3xpXP26gpqPaiDvpvhCXrck1NVp5",
+    "slot": 529185188
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -0.6,
+      "checked_ts": 1796339590,
+      "fdv_usd": 10705.0,
+      "last_trade_ts": 1796300880
+    }
+  ],
+  "hash": "8f2ae4fbd98d2ed30ba4fb804b723be90d310e36b0a7e88b9236cfc461513c21",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10768.0,
+      "last_trade_age_s": 116
+    },
+    "checked_ts": 1796339437,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 10000.0,
+        "kind": "market_cap",
+        "lag_s": 116,
+        "observed": {
+          "high": 10767.842390229494,
+          "low": 10650.220229331728
+        },
+        "quote": "10K MCAP",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "Theblackbullxxx",
+      "posted_ts": 1796297396,
+      "url": "https://x.com/Theblackbullxxx/status/2128451666261246327"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 162137231.0,
+          "first_pool_at": "2026-09-08T15:18:07Z",
+          "mint": "6mNyiGNer9sdgCcdpMQFb3DtFVqdu1KptufwSwetN4AL"
+        },
+        {
+          "fdv_usd": 47180832.0,
+          "first_pool_at": "2026-07-23T19:07:17Z",
+          "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339435,
+        "path": "/onchain/networks/solana/tokens/EdkoM2r4Kd3gqFhxKKoR7dfXqohLWNkW9S4bRPjHVY7M?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339436,
+        "path": "/onchain/networks/solana/tokens/EdkoM2r4Kd3gqFhxKKoR7dfXqohLWNkW9S4bRPjHVY7M/info"
+      },
+      {
+        "fetched_ts": 1796339436,
+        "path": "/onchain/networks/solana/tokens/EdkoM2r4Kd3gqFhxKKoR7dfXqohLWNkW9S4bRPjHVY7M/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339436,
+        "path": "/onchain/networks/solana/pools/9pMS1e6oChkMt7RpPt7WqBR5Q6781hovXqD2j36r42Tb/ohlcv/minute?aggregate=1&before_timestamp=1796297456&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339437,
+        "path": "/onchain/networks/solana/pools/9pMS1e6oChkMt7RpPt7WqBR5Q6781hovXqD2j36r42Tb/ohlcv/hour?aggregate=1&before_timestamp=1796297456&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339437,
+        "path": "/onchain/search/pools?query=STONK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1dcc51838b7f5451b9ffc6bbbbf8c738a8341d8686abe62d0825a5430daa1c95",
+    "token": {
+      "mint": "EdkoM2r4Kd3gqFhxKKoR7dfXqohLWNkW9S4bRPjHVY7M",
+      "name": "STONK Terminal",
+      "supply": 1000000000.0,
+      "symbol": "STONK",
+      "top_pool": "9pMS1e6oChkMt7RpPt7WqBR5Q6781hovXqD2j36r42Tb"
+    },
+    "v": 1
+  }
+}

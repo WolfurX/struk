@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:44c9439d61f7493308effe8e32b17316dd0247b5fea4e5a854990e7575e495cd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ZxDo1LWmrQfrpktRe2UumBJbFREw3h4SykNu67ZqYwntjRQUWjCNWJR3YEab7RfnTLzPGw4irRLah9cSFxbLurf",
+    "slot": 529185180
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.9,
+      "checked_ts": 1796339589,
+      "fdv_usd": 1274.0,
+      "last_trade_ts": 1796310180
+    }
+  ],
+  "hash": "44c9439d61f7493308effe8e32b17316dd0247b5fea4e5a854990e7575e495cd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 41722.0,
+      "last_trade_age_s": 16
+    },
+    "checked_ts": 1796339559,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 30000.0,
+        "kind": "market_cap",
+        "lag_s": 16,
+        "observed": {
+          "high": 41722.046756520824,
+          "low": 35056.6214272449
+        },
+        "quote": "MC $30K",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 480.0,
+        "kind": "holders",
+        "lag_s": 32243,
+        "observed": {
+          "high": 58.0,
+          "low": 58.0
+        },
+        "quote": "480 holders",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 64.0,
+        "kind": "top10_pct",
+        "lag_s": 32243,
+        "observed": {
+          "high": 0.46319999999999995,
+          "low": 0.46319999999999995
+        },
+        "quote": "top-10 hold 64%",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "dyoradar",
+      "posted_ts": 1796307316,
+      "url": "https://x.com/dyoradar/status/2128493271575830774"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 1926.0,
+          "first_pool_at": "2026-12-03T14:28:38Z",
+          "mint": "mwajPXXWMXnvhsKSaooqHsuuCXrxrUFgLZiGjXWpump"
+        },
+        {
+          "fdv_usd": 1918.0,
+          "first_pool_at": "2026-12-03T14:36:59Z",
+          "mint": "28WGQuD9yJYSwpewYfjQAyYfoAB6tTzBseC8gbHgpump"
+        },
+        {
+          "fdv_usd": 1906.0,
+          "first_pool_at": "2026-12-03T04:28:46Z",
+          "mint": "xy2E8HgsirPtdSdHn4KTJCZGaRepgfKr5yFhVsBpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339558,
+        "path": "/onchain/networks/solana/tokens/e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339558,
+        "path": "/onchain/networks/solana/tokens/e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump/info"
+      },
+      {
+        "fetched_ts": 1796339558,
+        "path": "/onchain/networks/solana/tokens/e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339559,
+        "path": "/onchain/networks/solana/pools/Fw5XhpzspL4VGFtZhLbHzsr4MxxMteNbHpGMTFtkhfEm/ohlcv/minute?aggregate=1&before_timestamp=1796307376&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339559,
+        "path": "/onchain/networks/solana/pools/Fw5XhpzspL4VGFtZhLbHzsr4MxxMteNbHpGMTFtkhfEm/ohlcv/hour?aggregate=1&before_timestamp=1796307376&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339560,
+        "path": "/onchain/search/pools?query=Samsung&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "428b74ab4a4e1aadee5e9baa8e7788ef1583d3997a42ad88ebe71fa7c9f80eec",
+    "token": {
+      "mint": "e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump",
+      "name": "SAMSUNG",
+      "supply": 1000000000.0,
+      "symbol": "Samsung",
+      "top_pool": "Fw5XhpzspL4VGFtZhLbHzsr4MxxMteNbHpGMTFtkhfEm"
+    },
+    "v": 1
+  }
+}

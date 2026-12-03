@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:dca6aa5a7ac6a833ce11db8b7d09ee528cf12b6c3c7443c276712d1d7e0568e5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5TPMAfUvooTZRAYvgNn3eAMWVarftMm8dWaP6RwaJztdmAy8gKZUtNoQhpygHXDXTo1jH2xJH9sTErXvuwkhzo8t",
+    "slot": 529189827
+  },
+  "followups": [],
+  "hash": "dca6aa5a7ac6a833ce11db8b7d09ee528cf12b6c3c7443c276712d1d7e0568e5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 76480.0,
+      "last_trade_age_s": 20
+    },
+    "checked_ts": 1796340710,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 81800.0,
+        "kind": "market_cap",
+        "lag_s": 20,
+        "observed": {
+          "high": 87076.69873783649,
+          "low": 49915.64237517445
+        },
+        "quote": "MC: 38.8k to 81.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796340620,
+      "url": "https://t.me/shitcoingemsalert/193165"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 1948.0,
+          "first_pool_at": "2026-12-03T23:19:14Z",
+          "mint": "4v7SPVGBtRAxzhHNaSQuawEzty1SgzZE384j3qGWCbox"
+        },
+        {
+          "fdv_usd": 1941.0,
+          "first_pool_at": "2026-12-03T23:18:07Z",
+          "mint": "H61JeL121uJdThkULU5mYUzNox7fCSyUUit3rBXqpump"
+        },
+        {
+          "fdv_usd": 1937.0,
+          "first_pool_at": "2026-12-03T23:19:10Z",
+          "mint": "5MVg54JZJw7GBqyuYFXDRGWqPzZmMrpa8H6ess9Gpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796340709,
+        "path": "/onchain/networks/solana/tokens/CR3YEEx2i1fWoccXBeVMEekZPr6MPMsd4bebFXUdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796340709,
+        "path": "/onchain/networks/solana/tokens/CR3YEEx2i1fWoccXBeVMEekZPr6MPMsd4bebFXUdpump/info"
+      },
+      {
+        "fetched_ts": 1796340710,
+        "path": "/onchain/networks/solana/tokens/CR3YEEx2i1fWoccXBeVMEekZPr6MPMsd4bebFXUdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796340710,
+        "path": "/onchain/networks/solana/pools/GNBEB21815Cqrsg5weejrkBof1hD8yX3cqaNRsRKdwos/ohlcv/minute?aggregate=1&before_timestamp=1796340620&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796340710,
+        "path": "/onchain/networks/solana/pools/GNBEB21815Cqrsg5weejrkBof1hD8yX3cqaNRsRKdwos/ohlcv/hour?aggregate=1&before_timestamp=1796340620&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796340711,
+        "path": "/onchain/search/pools?query=CATHOLDEM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a5d38f48d3a73b34017e783ce76d7f70241d5d29d633e0bdb8d8a1223c72f8b7",
+    "token": {
+      "mint": "CR3YEEx2i1fWoccXBeVMEekZPr6MPMsd4bebFXUdpump",
+      "name": "Cat Hold’em",
+      "supply": 1000000000.0,
+      "symbol": "CATHOLDEM",
+      "top_pool": "GNBEB21815Cqrsg5weejrkBof1hD8yX3cqaNRsRKdwos"
+    },
+    "v": 1
+  }
+}

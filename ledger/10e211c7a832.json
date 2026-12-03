@@ -1,0 +1,109 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:10e211c7a832470afe044b8a75ef227a7daf54ad831c3e7902a70d6c6243bdbf",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4vrf6PrtizaTh6mpj1oU1dJqUMcRE3BX3TnvhNc8tXkQj2m3X6arNST9M9hLo2WS3d1CyEusNdAtY9p3SAhtyEeY",
+    "slot": 529185161
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.3,
+      "checked_ts": 1796339587,
+      "fdv_usd": 1314.0,
+      "last_trade_ts": 1796311560
+    }
+  ],
+  "hash": "10e211c7a832470afe044b8a75ef227a7daf54ad831c3e7902a70d6c6243bdbf",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 35555.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796339510,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_check",
+        "claimed": 11600.0,
+        "kind": "liquidity",
+        "lag_s": 30873,
+        "observed": {
+          "high": 408.7178686808289,
+          "low": 408.7178686808289
+        },
+        "quote": "Liq: $11.6K",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 94.0,
+        "kind": "holders",
+        "lag_s": 30873,
+        "observed": {
+          "high": 14.0,
+          "low": 14.0
+        },
+        "quote": "Holders: 94",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 71.4,
+        "kind": "top10_pct",
+        "lag_s": 30873,
+        "observed": {
+          "high": 0.7894,
+          "low": 0.7894
+        },
+        "quote": "Top10: 71.4%",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "SolTokenScan",
+      "posted_ts": 1796308637,
+      "url": "https://x.com/SolTokenScan/status/2128498813648461829"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339508,
+        "path": "/onchain/networks/solana/tokens/AugyNydFTxNcHh2LHXxDahkvwLpas6UvXFoZqKtppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339509,
+        "path": "/onchain/networks/solana/tokens/AugyNydFTxNcHh2LHXxDahkvwLpas6UvXFoZqKtppump/info"
+      },
+      {
+        "fetched_ts": 1796339509,
+        "path": "/onchain/networks/solana/tokens/AugyNydFTxNcHh2LHXxDahkvwLpas6UvXFoZqKtppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339509,
+        "path": "/onchain/networks/solana/pools/8hdchj9GBpwJfuoze2BxF1WkKB2mJbsdG8dhu5HqzKFg/ohlcv/minute?aggregate=1&before_timestamp=1796308697&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339510,
+        "path": "/onchain/networks/solana/pools/8hdchj9GBpwJfuoze2BxF1WkKB2mJbsdG8dhu5HqzKFg/ohlcv/hour?aggregate=1&before_timestamp=1796308697&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339510,
+        "path": "/onchain/search/pools?query=AIFIRED&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "721fa2e295c8b0d9d42476b9702002f503438e135eef671f5d1f4e9867565922",
+    "token": {
+      "mint": "AugyNydFTxNcHh2LHXxDahkvwLpas6UvXFoZqKtppump",
+      "name": "AI Took My Job",
+      "supply": 1000000000.0,
+      "symbol": "AIFIRED",
+      "top_pool": "8hdchj9GBpwJfuoze2BxF1WkKB2mJbsdG8dhu5HqzKFg"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:26b7472208caeac09e22ab3aa55d95f225ef1c28a9b0c2d0cc21b6f4be3fa738",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "pp2o8ZvJsKBZLcMMNX7tkvAGcCKX4g4WVGJvvgJah6Gc1UX4ZsA1vyquMtftqjPfTRUcZzGnxsdUVznyd64u1aW",
+    "slot": 529185185
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -24.9,
+      "checked_ts": 1796339700,
+      "fdv_usd": 14840.0,
+      "last_trade_ts": 1796303100
+    }
+  ],
+  "hash": "26b7472208caeac09e22ab3aa55d95f225ef1c28a9b0c2d0cc21b6f4be3fa738",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 19767.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796339449,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 26000.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 26918.648861268954,
+          "low": 13798.415818033714
+        },
+        "quote": "Market cap moved from $16.3K to $26.0K",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 39902,
+        "observed": null,
+        "quote": "mint authority revoked",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "freeze_revoked",
+        "lag_s": 39902,
+        "observed": null,
+        "quote": "freeze authority revoked",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "HawkyTrade",
+      "posted_ts": 1796299547,
+      "url": "https://x.com/HawkyTrade/status/2128460689035468974"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 826527.0,
+          "first_pool_at": "2026-12-03T13:55:20Z",
+          "mint": "DvSDjKNNnKcPnHbyQaTsYVFNbP3JT5jPcCxG6mncjz6a"
+        },
+        {
+          "fdv_usd": 113021.0,
+          "first_pool_at": "2026-12-03T11:07:25Z",
+          "mint": "6higziuZiURH6wLRUyneM7uAhWi1NH391CvFz2DQoLHN"
+        },
+        {
+          "fdv_usd": 3775.0,
+          "first_pool_at": "2026-11-24T21:09:39Z",
+          "mint": "J6X9zfzAbKL7qCa3CtXzdTpacPRrPifZYukT5xvHpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796339448,
+        "path": "/onchain/networks/solana/tokens/32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796339448,
+        "path": "/onchain/networks/solana/tokens/32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz/info"
+      },
+      {
+        "fetched_ts": 1796339448,
+        "path": "/onchain/networks/solana/tokens/32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796339449,
+        "path": "/onchain/networks/solana/pools/FGSbf3GD3KWNpWJYgbMws4Pc6rWMfzaTcc5N48apXn9/ohlcv/minute?aggregate=1&before_timestamp=1796299607&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339449,
+        "path": "/onchain/networks/solana/pools/FGSbf3GD3KWNpWJYgbMws4Pc6rWMfzaTcc5N48apXn9/ohlcv/hour?aggregate=1&before_timestamp=1796299607&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796339450,
+        "path": "/onchain/search/pools?query=GI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bacdaf677b222467a50cb615f3975a734fb71554cf9cd7ab4c69e6553d0b5363",
+    "token": {
+      "mint": "32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz",
+      "name": "Gold Inu",
+      "supply": 999768505.281084,
+      "symbol": "GI",
+      "top_pool": "FGSbf3GD3KWNpWJYgbMws4Pc6rWMfzaTcc5N48apXn9"
+    },
+    "v": 1
+  }
+}
