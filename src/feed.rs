@@ -84,26 +84,51 @@ fn div_body(html: &str, at: usize) -> Option<&str> {
 /// its text is no longer what stood there at its timestamp (some bots rewrite a message as the
 /// price moves).
 pub fn parse_channel(html: &str) -> Vec<Post> {
+    parse_messages(html).into_iter().filter(|(_, edited)| !edited).map(|(post, _)| post).collect()
+}
+
+/// Every text message on the page, each with whether it is marked edited.
+fn parse_messages(html: &str) -> Vec<(Post, bool)> {
     let mut posts = Vec::new();
     for block in html.split("data-post=\"").skip(1) {
         let Some(id) = block.split('"').next() else { continue };
-        if block.contains("tgme_widget_message_meta\">edited") {
-            continue;
-        }
+        let edited = block.contains("tgme_widget_message_meta\">edited");
         let text = block.find("<div class=\"tgme_widget_message_text").and_then(|at| div_body(block, at)).map(plain);
         let posted = block.rfind("<time datetime=\"").and_then(|at| time::parse(block[at + 16..].split('"').next()?));
         if let (Some(text), Some(posted_ts), Some((channel, _))) = (text, posted, id.split_once('/')) {
-            posts.push(Post { url: format!("https://t.me/{id}"), author: format!("t.me/{channel}"), posted_ts, text });
+            let post = Post { url: format!("https://t.me/{id}"), author: format!("t.me/{channel}"), posted_ts, text, source: "telegram".to_string() };
+            posts.push((post, edited));
         }
     }
     posts
 }
 
+fn page(url: &str) -> Result<String, String> {
+    let mut response = cg::agent().get(url).header("user-agent", "Mozilla/5.0 (struk)").call().map_err(|e| format!("{url}: {e}"))?;
+    response.body_mut().read_to_string().map_err(|e| format!("{url}: {e}"))
+}
+
 pub fn channel(name: &str) -> Result<Vec<Post>, String> {
-    let url = format!("https://t.me/s/{name}");
-    let mut response = cg::agent().get(&url).header("user-agent", "Mozilla/5.0 (struk)").call().map_err(|e| format!("{url}: {e}"))?;
-    let html = response.body_mut().read_to_string().map_err(|e| format!("{url}: {e}"))?;
-    Ok(parse_channel(&html))
+    Ok(parse_channel(&page(&format!("https://t.me/s/{name}"))?))
+}
+
+/// The channel name and message number in a `t.me` link.
+pub fn message_link(url: &str) -> Option<(String, u64)> {
+    let path = url.trim().strip_prefix("https://t.me/")?.trim_start_matches("s/");
+    let (channel, id) = path.split('?').next()?.trim_end_matches('/').split_once('/')?;
+    let plain = !channel.is_empty() && channel.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_');
+    plain.then(|| id.parse().ok().map(|id| (channel.to_string(), id)))?
+}
+
+/// One message of a public channel, read from Telegram's own page rather than taken on trust.
+pub fn message(channel: &str, id: u64) -> Result<Post, String> {
+    let html = page(&format!("https://t.me/s/{channel}?before={}", id + 1))?;
+    let wanted = format!("https://t.me/{channel}/{id}");
+    match parse_messages(&html).into_iter().find(|(post, _)| post.url.eq_ignore_ascii_case(&wanted)) {
+        Some((_, true)) => Err("that message was edited after it was posted, so its text no longer belongs to its time".to_string()),
+        Some((post, false)) => Ok(post),
+        None => Err("Telegram shows no text message at that link (the channel must be public)".to_string()),
+    }
 }
 
 /// A post worth a read: it carries something shaped like a Solana address and a figure.
@@ -132,6 +157,11 @@ mod tests {
         let posts = parse_channel(html);
         // 42 has no text, 43 was edited after it was posted.
         assert_eq!(posts.len(), 1);
+        assert_eq!(parse_messages(html).iter().map(|(p, edited)| (p.url.as_str(), *edited)).collect::<Vec<_>>(), [("https://t.me/examplecalls/41", false), ("https://t.me/examplecalls/43", true)]);
+        assert_eq!(message_link("https://t.me/examplecalls/41"), Some(("examplecalls".to_string(), 41)));
+        assert_eq!(message_link("https://t.me/s/examplecalls/41?single"), Some(("examplecalls".to_string(), 41)));
+        assert_eq!(message_link("https://t.me/examplecalls"), None);
+        assert_eq!(message_link("https://example.com/t.me/x/1"), None);
         assert_eq!(posts[0].url, "https://t.me/examplecalls/41");
         assert_eq!(posts[0].author, "t.me/examplecalls");
         assert_eq!(posts[0].posted_ts, 1_796_273_880);

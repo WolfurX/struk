@@ -1,0 +1,92 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:13713771051b4725030044de4a924b202bbfa5f9c4542ea3395ef64c634c3ef3",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3hygPQeFRgmLKemvakeu3aAP7Eo3v9QSdArgyeQHMMGbsXT4YkJshFfNNkJ472DbYTyYrZbRhGdPcWTjqLkxDhRD",
+    "slot": 529293911
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.2,
+      "checked_ts": 1796365717,
+      "fdv_usd": 1525.0,
+      "last_trade_ts": 1796363820
+    }
+  ],
+  "hash": "13713771051b4725030044de4a924b202bbfa5f9c4542ea3395ef64c634c3ef3",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 186016.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1796360874,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 167700.0,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 207944.20988340976,
+          "low": 130494.33257380094
+        },
+        "quote": "MC: $167.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796360471,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122733"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 100014.0,
+          "first_pool_at": "2026-12-04T04:32:21Z",
+          "mint": "annjtwuqN8MkevKgmJ4u9pTDPBX5N6R5E6REbvhvH3c"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796360872,
+        "path": "/onchain/networks/solana/tokens/HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796360873,
+        "path": "/onchain/networks/solana/tokens/HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump/info"
+      },
+      {
+        "fetched_ts": 1796360873,
+        "path": "/onchain/networks/solana/tokens/HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796360873,
+        "path": "/onchain/networks/solana/tokens/HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump/ohlcv/minute?aggregate=1&before_timestamp=1796360471&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796360874,
+        "path": "/onchain/networks/solana/tokens/HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump/ohlcv/hour?aggregate=1&before_timestamp=1796360471&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796360874,
+        "path": "/onchain/search/pools?query=MALDJAK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d3e4a07a8a2029410ac81a07273740f52d383329b5c3a771d95b14e78d452788",
+    "token": {
+      "mint": "HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump",
+      "name": "MALDJAK",
+      "supply": 1000000000.0,
+      "symbol": "MALDJAK",
+      "top_pool": "5aCPZNJ2a9rL2zkrBVBaQpCRgsmbMMZYz25GuFsRgjK4"
+    },
+    "v": 1
+  }
+}

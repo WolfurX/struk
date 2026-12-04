@@ -39,6 +39,7 @@ input,textarea{font:16px/1.4 var(--mono);font-variant-ligatures:none;color:var(-
 textarea{min-height:9rem;resize:vertical}
 button{font:600 1rem/1 system-ui,sans-serif;color:#fff;background:var(--ink);border:0;border-radius:4px;padding:.875rem 1.125rem;justify-self:start;touch-action:manipulation;cursor:pointer}
 button:active{background:#3a414c}
+button:disabled{background:var(--muted);cursor:default}
 .alert{color:var(--bad)}
 footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
 .slip{max-width:30rem;margin:1.5rem 0 0;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums;font-variant-ligatures:none}
@@ -52,7 +53,7 @@ footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
 @media (min-width:48rem){
  .rows>li{grid-template-columns:13rem 8rem minmax(0,1fr) 12rem}
  .after{display:block}
- .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+ .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
 }
 "#;
 
@@ -80,7 +81,7 @@ fn span(s: i64) -> String {
     }
 }
 
-fn kind_label(kind: &str) -> &'static str {
+pub fn kind_label(kind: &str) -> &'static str {
     match kind {
         "market_cap" => "market cap",
         "liquidity" => "liquidity",
@@ -102,7 +103,7 @@ fn figure(kind: &str, v: f64) -> String {
     }
 }
 
-fn verdict_label(finding: &Value) -> &'static str {
+pub fn verdict_label(finding: &Value) -> &'static str {
     let flag = finding["kind"].as_str().is_some_and(|k| k.ends_with("_revoked"));
     match (finding["verdict"].as_str().unwrap_or(""), flag) {
         ("matches", _) => "matches",
@@ -114,7 +115,7 @@ fn verdict_label(finding: &Value) -> &'static str {
 }
 
 /// "said $28.7K, saw $28.0K to $28.7K at the post"
-fn finding_text(f: &Value) -> String {
+pub fn finding_text(f: &Value) -> String {
     let kind = f["kind"].as_str().unwrap_or("");
     let said = if kind.ends_with("_revoked") { String::new() } else { format!("said {}, ", figure(kind, f["claimed"].as_f64().unwrap_or(0.0))) };
     let lag = f["lag_s"].as_i64();
@@ -179,7 +180,8 @@ fn followups(entry: &Value, long: bool) -> Vec<String> {
 fn page(title: &str, body: &str) -> String {
     format!(
         "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\
-         <meta name=\"theme-color\" content=\"#ffffff\"><title>{}</title><style>{CSS}</style></head><body><main>\
+         <meta name=\"theme-color\" content=\"#ffffff\"><link rel=\"icon\" href=\"/icon.svg\"><link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">\
+         <link rel=\"manifest\" href=\"/manifest.webmanifest\"><title>{}</title><style>{CSS}</style></head><body><main>\
          <header><h1><a href=\"/\">struk</a></h1></header>{body}\
          <footer><p>Data by <a href=\"https://www.coingecko.com/en/api\">Coingecko API</a>. Receipt fingerprints are written to Solana.</p>\
          <p>Each row is a public post, the figures it stated and what the data showed. Source and method: <a href=\"https://github.com/WolfurX/struk\">github.com/WolfurX/struk</a></p></footer></main></body></html>\n",
@@ -188,6 +190,10 @@ fn page(title: &str, body: &str) -> String {
 }
 
 fn author_html(receipt: &Value) -> String {
+    if receipt["post"]["source"] == "pasted" {
+        // Neither an account nor a link typed by a visitor is shown as fact.
+        return "pasted by a visitor, source not verified".to_string();
+    }
     let author = receipt["post"]["author"].as_str().unwrap_or("");
     let shown = if author.is_empty() { "pasted".to_string() } else if author.contains('/') || author.starts_with('@') { author.to_string() } else { format!("@{author}") };
     match receipt["post"]["url"].as_str().filter(|u| u.starts_with("https://")) {
@@ -196,7 +202,7 @@ fn author_html(receipt: &Value) -> String {
     }
 }
 
-fn symbol(receipt: &Value) -> String {
+pub fn symbol(receipt: &Value) -> String {
     format!("${}", receipt["token"]["symbol"].as_str().unwrap_or("?").trim_start_matches('$'))
 }
 
@@ -219,19 +225,24 @@ fn tally(entries: &[&Value]) -> [usize; 3] {
     counts
 }
 
+/// Receipts listed on the ledger page; the counts above them cover all.
+const SHOWN: usize = 200;
+
 const FORM: &str = "<h2>Check a pitch</h2>\
 <form method=\"post\" action=\"/check\">\
-<label>Pitch text<textarea name=\"text\" required></textarea></label>\
+<label>Pitch text<textarea name=\"text\" maxlength=\"6000\"></textarea></label>\
 <div class=\"fields\">\
-<label>Link to the post<input name=\"url\" type=\"url\" autocomplete=\"off\"></label>\
-<label>Account<input name=\"author\" autocomplete=\"off\" autocapitalize=\"none\"></label>\
+<label>Link to the post<input name=\"url\" type=\"url\" autocomplete=\"off\" placeholder=\"https://t.me/channel/123\"></label>\
 <label>Posted at, UTC<input name=\"posted\" placeholder=\"2026-12-04 01:30\" autocomplete=\"off\"></label>\
 </div>\
-<p class=\"muted\">With no time given, the post counts as made now.</p>\
-<button type=\"submit\">Check this pitch</button></form>";
+<p class=\"muted\">A t.me link is read from Telegram itself and joins the ledger. Pasted text gets a receipt of its own; with no time given it counts as posted now.</p>\
+<button type=\"submit\">Check this pitch</button></form>\
+<script>document.querySelector('form').addEventListener('submit',function(){var b=this.querySelector('button');b.disabled=true;b.textContent='Checking, about 10 seconds'})</script>";
 
 /// The ledger page. `form` adds the paste form (live server only); `alert` is shown above it.
 pub fn index(entries: &[Value], form: bool, alert: Option<&str>) -> String {
+    let entries: Vec<Value> = entries.iter().filter(|e| ledger::listed(e)).cloned().collect();
+    let entries = entries.as_slice();
     let all: Vec<&Value> = entries.iter().collect();
     let [matches, off, far] = tally(&all);
     let mut body = String::from("<p class=\"lede\">Token pitches, checked against Coingecko data at the minute they were posted, then followed up.</p>");
@@ -265,8 +276,11 @@ pub fn index(entries: &[Value], form: bool, alert: Option<&str>) -> String {
     if entries.is_empty() {
         body += "<p>No receipts yet. A checked pitch shows up here with what it said and what the data showed.</p>";
     }
+    if entries.len() > SHOWN {
+        body += &format!("<p class=\"num muted\">The newest {SHOWN} are shown.</p>");
+    }
     body += "<ol class=\"rows\">";
-    for entry in entries {
+    for entry in entries.iter().take(SHOWN) {
         let receipt = &entry["receipt"];
         let findings: String = receipt["findings"].as_array().into_iter().flatten().map(finding_line).collect();
         let findings = if findings.is_empty() { "<li class=\"muted\">no checkable figure in the post</li>".to_string() } else { findings };
@@ -400,8 +414,20 @@ pub fn receipt_page(entry: &Value, cluster: &str) -> String {
                 entry["anchor"]["slot"]
             );
         }
-        None => body += "<dt>Solana</dt><dd>not written yet</dd>",
+        None => body += "<dt>Solana</dt><dd>queued, written within a few minutes</dd>",
     }
     body += &format!("<dt>Post text</dt><dd>{}<br><span class=\"muted\">SHA-256 of the text; the text itself is not stored</span></dd></dl></div>", esc(receipt["text_sha256"].as_str().unwrap_or("")));
     page(&format!("struk receipt {id}"), &body)
 }
+
+/// The web app manifest, so the site can be added to a phone's home screen.
+pub const MANIFEST: &str = r##"{"name":"struk","short_name":"struk","description":"Receipts for token pitches","start_url":"/","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}"##;
+
+/// Files served beside the pages: path, content type, bytes.
+pub const ASSETS: [(&str, &str, &[u8]); 5] = [
+    ("manifest.webmanifest", "application/manifest+json", MANIFEST.as_bytes()),
+    ("icon.svg", "image/svg+xml", include_bytes!("../assets/icon.svg")),
+    ("icon-192.png", "image/png", include_bytes!("../assets/icon-192.png")),
+    ("icon-512.png", "image/png", include_bytes!("../assets/icon-512.png")),
+    ("apple-touch-icon.png", "image/png", include_bytes!("../assets/icon-180.png")),
+];

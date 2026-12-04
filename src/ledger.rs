@@ -19,6 +19,15 @@ pub struct Post {
     pub author: String,
     pub posted_ts: i64,
     pub text: String,
+    /// Where the post came from: `telegram` (read from the channel's public page), `telegram_forward`
+    /// (forwarded to the bot, origin stated by Telegram), `operator` (a file the operator put in),
+    /// `pasted` (typed into the form or the bot by anyone; its account and link are not verified).
+    pub source: String,
+}
+
+/// Receipts of pasted text have their own page but are not listed: anyone can type any handle.
+pub fn listed(entry: &Value) -> bool {
+    entry["receipt"]["post"]["source"] != "pasted"
 }
 
 pub fn sha256_hex(bytes: &[u8]) -> String {
@@ -42,7 +51,7 @@ pub fn receipt(post: &Post, reading: &Reading, doc: &Value, namesakes: &Value, s
     let findings: Vec<Value> = reading.claims.iter().map(|c| check::check(c, doc).to_json()).collect();
     json!({
         "v": 1,
-        "post": {"url": post.url, "author": post.author, "posted_ts": post.posted_ts},
+        "post": {"url": post.url, "author": post.author, "posted_ts": post.posted_ts, "source": post.source},
         "text_sha256": sha256_hex(post.text.as_bytes()),
         "token": {
             "mint": doc["post"]["mint"],
@@ -65,7 +74,8 @@ pub fn process(client: &mut cg::Client, post: &Post) -> Result<Value, String> {
     let reading = crate::read::read(&post.text)?;
     let mint = reading.mint.clone().ok_or("the post names no Solana token address")?;
     client.calls.clear();
-    let mut doc = cg::gather(client, &mint, post.posted_ts)?;
+    let mut doc = cg::gather(client, &mint, post.posted_ts)
+        .map_err(|e| if e.contains("status: 404") { "Coingecko has no data for this token address".to_string() } else { e })?;
     doc["post"]["mint"] = json!(mint);
     let symbol = doc["cg"]["token"]["data"]["attributes"]["symbol"].as_str().unwrap_or("").to_string();
     let namesakes = if symbol.is_empty() { Value::Null } else { cg::namesakes(client, &symbol, &mint).unwrap_or(Value::Null) };
@@ -90,7 +100,9 @@ impl Ledger {
     pub fn save(&self, entry: &Value) -> Result<(), String> {
         let path = self.dir.join(format!("{}.json", id(entry)));
         let text = serde_json::to_string_pretty(entry).map_err(|e| e.to_string())?;
-        fs::write(&path, text + "\n").map_err(|e| format!("{}: {e}", path.display()))
+        // Written beside and renamed into place, so a reader in another process never sees half a file.
+        let part = self.dir.join(format!(".{}.part", id(entry)));
+        fs::write(&part, text + "\n").and_then(|()| fs::rename(&part, &path)).map_err(|e| format!("{}: {e}", path.display()))
     }
 
     /// Every entry, newest post first.
@@ -111,7 +123,21 @@ impl Ledger {
     }
 
     pub fn has_post(&self, url: &str) -> bool {
-        self.entries().iter().any(|e| e["receipt"]["post"]["url"] == url)
+        self.find_post(url).is_some()
+    }
+
+    /// How many receipts were checked at or after `since`, optionally only those of one source.
+    pub fn filed_since(&self, since: i64, source: Option<&str>) -> usize {
+        self.entries()
+            .iter()
+            .filter(|e| e["receipt"]["checked_ts"].as_i64().is_some_and(|t| t >= since))
+            .filter(|e| source.is_none_or(|s| e["receipt"]["post"]["source"] == s))
+            .count()
+    }
+
+    /// The receipt already filed for the post at `url`.
+    pub fn find_post(&self, url: &str) -> Option<Value> {
+        self.entries().into_iter().find(|e| !url.is_empty() && listed(e) && e["receipt"]["post"]["url"] == url)
     }
 }
 

@@ -1,12 +1,22 @@
-use std::{env, fs, io::Read, path::Path, process::ExitCode, thread, time::Duration};
+use std::{
+    env, fs,
+    io::Read,
+    path::Path,
+    process::ExitCode,
+    sync::{Arc, Mutex},
+    thread,
+    time::Duration,
+};
 
 use serde_json::{Value, json};
 use struk::{
     anchor::{self, Keypair},
+    bot,
     cg::{Client, gather},
     check::check_market_cap,
     feed,
     ledger::{self, Ledger, Post},
+    limits::Limits,
     read, site, time,
 };
 
@@ -16,6 +26,7 @@ const USAGE: &str = "usage:
                                         check them, follow up on old receipts, write fingerprints to Solana
   struk post <post.json>                check one post ({url, author, posted_at, text}) and add it to the ledger
   struk serve [addr]                    the ledger as a web page with a paste form (default 127.0.0.1:8795)
+  struk bot                             the Telegram bot: forward it a pitch, it answers with the receipt
   struk site <dir>                      write the ledger pages as static files
   struk follow                          record the follow-ups that are due
   struk anchor                          write the fingerprints not yet on Solana
@@ -26,7 +37,9 @@ const USAGE: &str = "usage:
   struk check-cap <recorded.json> <claimed_cap_usd>       the same against recorded responses (fixtures/)
 
 environment: COINGECKO_API_KEY, ANTHROPIC_API_KEY, STRUK_LEDGER (default ./ledger), STRUK_MODEL,
-             STRUK_CLUSTER (devnet), SOLANA_RPC_URL, STRUK_KEYPAIR (~/.config/struk/anchor.json)";
+             STRUK_CLUSTER (devnet), SOLANA_RPC_URL, STRUK_KEYPAIR (~/.config/struk/anchor.json),
+             STRUK_DAILY_CAP (300 form or bot checks a day), STRUK_ORIGIN_KEY (serve only behind a proxy that
+             sends it), STRUK_TELEGRAM_TOKEN and STRUK_PUBLIC_URL (bot)";
 
 fn main() -> ExitCode {
     let args: Vec<String> = env::args().skip(1).collect();
@@ -56,6 +69,7 @@ fn run(args: &[&str]) -> Result<Value, String> {
             open_ledger()?.save(&entry)?;
             Ok(entry)
         }
+        ["bot"] => bot::run(&open_ledger()?, &mut Client::from_env()?).map(|()| Value::Null),
         ["serve"] => serve("127.0.0.1:8795"),
         ["serve", addr] => serve(addr),
         ["site", dir] => {
@@ -120,6 +134,7 @@ fn post_from(v: &Value) -> Result<Post, String> {
         author: v["author"].as_str().unwrap_or("").to_string(),
         posted_ts,
         text: v["text"].as_str().filter(|t| !t.trim().is_empty()).ok_or("the post has no text")?.to_string(),
+        source: v["source"].as_str().unwrap_or("operator").to_string(),
     })
 }
 
@@ -226,6 +241,9 @@ fn write_site(ledger: &Ledger, dir: &Path) -> Result<usize, String> {
     }
     write(dir.join("index.html"), site::index(&entries, false, None))?;
     write(dir.join("404.html"), site::not_found())?;
+    for (name, _, bytes) in site::ASSETS {
+        fs::write(dir.join(name), bytes).map_err(|e| format!("{name}: {e}"))?;
+    }
     for entry in &entries {
         write(dir.join("r").join(format!("{}.html", ledger::id(entry))), site::receipt_page(entry, &cluster))?;
     }
@@ -254,7 +272,7 @@ fn agent(args: &[&str]) -> Result<Value, String> {
         }
         posts.retain(|p| feed::looks_like_pitch(&p.text) && !ledger.has_post(&p.url));
         posts.sort_by_key(|p| std::cmp::Reverse(p.posted_ts));
-        posts.truncate(max_new);
+        posts.truncate(max_new.min(struk::limits::agent_room(&ledger, time::now())));
         let inbox = inbox_posts();
         for (post, file) in posts.into_iter().map(|p| (p, None)).chain(inbox.into_iter().map(|(p, f)| (p, Some(f)))) {
             match ledger::process(&mut client, &post).and_then(|entry| ledger.save(&entry).map(|()| entry)) {
@@ -324,51 +342,123 @@ fn form_field(body: &str, name: &str) -> String {
     String::from_utf8_lossy(&out).trim().replace("\r\n", "\n")
 }
 
+type Reply = tiny_http::Response<std::io::Cursor<Vec<u8>>>;
+
+fn reply(body: impl Into<Vec<u8>>, status: u16, content_type: &str) -> Reply {
+    let header = tiny_http::Header::from_bytes("content-type", content_type).expect("ascii header");
+    tiny_http::Response::from_data(body).with_status_code(status).with_header(header)
+}
+
+fn html(body: String, status: u16) -> Reply {
+    reply(body, status, "text/html; charset=utf-8")
+}
+
+/// Serves the ledger and the paste form. With `STRUK_ORIGIN_KEY` set, only requests that carry it
+/// in `x-struk-origin` are answered (the proxy in front adds it), and the caller's address is taken
+/// from `x-struk-client`.
 fn serve(addr: &str) -> Result<Value, String> {
-    let server = tiny_http::Server::http(addr).map_err(|e| format!("{addr}: {e}"))?;
-    let ledger = open_ledger()?;
-    let (cluster, _) = anchor::cluster();
+    let server = Arc::new(tiny_http::Server::http(addr).map_err(|e| format!("{addr}: {e}"))?);
+    let limits = Arc::new(Mutex::new(Limits::from_env()));
+    let origin_key = env::var("STRUK_ORIGIN_KEY").ok().filter(|k| !k.is_empty());
+    open_ledger()?;
     log(&format!("serving http://{addr}"));
-    let html = |body: String, status: u16| {
-        let header = tiny_http::Header::from_bytes("content-type", "text/html; charset=utf-8").expect("static header");
-        tiny_http::Response::from_string(body).with_status_code(status).with_header(header)
-    };
-    for mut request in server.incoming_requests() {
-        let path = request.url().split('?').next().unwrap_or("/").to_string();
-        let response = match (request.method(), path.as_str()) {
-            (tiny_http::Method::Get, "/") => html(site::index(&ledger.entries(), true, None), 200),
-            (tiny_http::Method::Get, p) if p.starts_with("/r/") => {
-                match ledger.find(p.trim_start_matches("/r/").trim_end_matches(".html")) {
-                    Some(entry) => html(site::receipt_page(&entry, &cluster), 200),
-                    None => html(site::index(&ledger.entries(), true, Some("no such receipt")), 404),
+    // A check takes seconds; the other workers keep answering page views meanwhile.
+    let workers: Vec<_> = (0..6)
+        .map(|_| {
+            let (server, limits, origin_key) = (server.clone(), limits.clone(), origin_key.clone());
+            thread::spawn(move || {
+                while let Ok(mut request) = server.recv() {
+                    let response = respond(&mut request, &limits, origin_key.as_deref());
+                    let _ = request.respond(response);
                 }
-            }
-            (tiny_http::Method::Post, "/check") => {
-                let mut body = String::new();
-                let _ = request.as_reader().take(64 * 1024).read_to_string(&mut body);
-                let posted = form_field(&body, "posted");
-                let post = json!({
-                    "url": form_field(&body, "url"),
-                    "author": form_field(&body, "author").trim_start_matches('@'),
-                    "posted_ts": if posted.is_empty() { Some(time::now()) } else { time::parse(&posted) },
-                    "text": form_field(&body, "text"),
-                });
-                let checked = post_from(&post)
-                    .map_err(|e| if post["posted_ts"].is_null() { "the time is not in the form 2026-12-04 01:30".to_string() } else { e })
-                    .and_then(|post| ledger::process(&mut Client::from_env()?, &post))
-                    .and_then(|entry| ledger.save(&entry).map(|()| entry));
-                match checked {
-                    Ok(entry) => {
-                        log(&format!("receipt {} from the form", ledger::id(&entry)));
-                        let to = tiny_http::Header::from_bytes("location", format!("/r/{}.html", ledger::id(&entry))).expect("ascii header");
-                        html(String::new(), 303).with_header(to)
-                    }
-                    Err(e) => html(site::index(&ledger.entries(), true, Some(&e)), 422),
-                }
-            }
-            _ => html(site::index(&ledger.entries(), true, Some("no such page")), 404),
-        };
-        let _ = request.respond(response);
+            })
+        })
+        .collect();
+    for worker in workers {
+        let _ = worker.join();
     }
     Ok(Value::Null)
+}
+
+fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key: Option<&str>) -> Reply {
+    let header = |name: &'static str| request.headers().iter().find(|h| h.field.equiv(name)).map(|h| h.value.as_str().to_string());
+    if origin_key.is_some_and(|key| header("x-struk-origin").as_deref() != Some(key)) {
+        return reply("not here", 403, "text/plain");
+    }
+    let caller = header("x-struk-client")
+        .filter(|c| !c.is_empty())
+        .or_else(|| request.remote_addr().map(|a| a.ip().to_string()))
+        .unwrap_or_default();
+    let Ok(ledger) = open_ledger() else { return reply("ledger unavailable", 500, "text/plain") };
+    let (cluster, _) = anchor::cluster();
+    let path = request.url().split('?').next().unwrap_or("/").to_string();
+    let index = |alert: Option<&str>, status: u16| html(site::index(&ledger.entries(), true, alert), status);
+    match (request.method(), path.as_str()) {
+        (tiny_http::Method::Get | tiny_http::Method::Head, "/") => index(None, 200),
+        (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/r/") => {
+            match ledger.find(p.trim_start_matches("/r/").trim_end_matches(".html")) {
+                Some(entry) => html(site::receipt_page(&entry, &cluster), 200),
+                None => html(site::not_found(), 404),
+            }
+        }
+        (tiny_http::Method::Get | tiny_http::Method::Head, p) => match site::ASSETS.iter().find(|a| a.0 == p.trim_start_matches('/')) {
+            Some((_, content_type, bytes)) => reply(*bytes, 200, content_type),
+            None => html(site::not_found(), 404),
+        },
+        (tiny_http::Method::Post, "/check") => {
+            let mut body = String::new();
+            let _ = request.as_reader().take(64 * 1024).read_to_string(&mut body);
+            let posted = form_field(&body, "posted");
+            let url = form_field(&body, "url");
+            // Typed text is the visitor's word only: no account is taken from the form, and the
+            // receipt is marked as pasted. A t.me link is read from Telegram instead (below).
+            let post = json!({
+                "url": url,
+                "author": "",
+                "posted_ts": if posted.is_empty() { Some(time::now()) } else { time::parse(&posted) },
+                "text": form_field(&body, "text"),
+                "source": "pasted",
+            });
+            let to_receipt = |entry: &Value| {
+                let to = tiny_http::Header::from_bytes("location", format!("/r/{}.html", ledger::id(entry))).expect("ascii header");
+                html(String::new(), 303).with_header(to)
+            };
+            // A post already in the ledger is not checked twice.
+            if let Some(entry) = ledger.find_post(post["url"].as_str().unwrap_or("")) {
+                return to_receipt(&entry);
+            }
+            let post = match feed::message_link(&url) {
+                Some((channel, id)) => match feed::message(&channel, id) {
+                    Ok(post) => post,
+                    Err(e) => return index(Some(&e), 422),
+                },
+                None => match post_from(&post) {
+                    Ok(post) if post.text.chars().count() <= 6_000 => post,
+                    Ok(_) => return index(Some("the text is longer than 6,000 characters"), 422),
+                    Err(_) if post["posted_ts"].is_null() => return index(Some("the time is not in the form 2026-12-04 01:30"), 422),
+                    Err(_) => return index(Some("paste the pitch text, or give a t.me link to it"), 422),
+                },
+            };
+            if !feed::looks_like_pitch(&post.text) {
+                return index(Some("the text names no Solana token address with a figure"), 422);
+            }
+            let allowed = limits
+                .lock()
+                .map_err(|_| "limits unavailable".to_string())
+                .and_then(|mut l| l.take(&caller, time::now()))
+                .and_then(|()| struk::limits::day_has_room(&ledger, time::now()));
+            if let Err(why) = allowed {
+                return index(Some(&why), 429);
+            }
+            let checked = Client::from_env().and_then(|mut client| ledger::process(&mut client, &post)).and_then(|entry| ledger.save(&entry).map(|()| entry));
+            match checked {
+                Ok(entry) => {
+                    log(&format!("receipt {} from the form", ledger::id(&entry)));
+                    to_receipt(&entry)
+                }
+                Err(e) => index(Some(&e), 422),
+            }
+        }
+        _ => html(site::not_found(), 404),
+    }
 }

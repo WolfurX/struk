@@ -6,7 +6,7 @@ Receipts for token pitches. struk reads a public post that pitches a Solana toke
 
 ![The ledger](docs/ledger.png)
 
-Live ledger: **https://struk-3ui.pages.dev**. Demo video (2 min): **https://youtu.be/1hrCEMbhey0**
+Live app: **https://struk-3ui.pages.dev** (paste a pitch or a t.me link and get a receipt). Demo video (2 min): **https://youtu.be/1hrCEMbhey0**
 
 Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. Data by [Coingecko API](https://www.coingecko.com/en/api).
 
@@ -20,6 +20,14 @@ Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. 
 6. **Follows up.** At +1 h, +24 h and +7 d it records the token's fully diluted value against the value at the post.
 
 <img src="docs/receipt.png" alt="A receipt" width="420"> <img src="docs/phone.png" alt="The ledger on a phone" width="260">
+
+## The app
+
+- **Web:** the live site has the ledger and a form. Give it a `t.me` link and struk reads the post from Telegram itself, checks it and adds it to the ledger. Paste text instead and you get a receipt page of your own; pasted text stays off the public ledger, because anyone can type any handle.
+- **Agent:** runs around the clock on a small box, reading six public channels every five minutes, following up and writing fingerprints.
+- **Telegram bot** (`struk bot`): forward it a post from a public channel, or paste one, and it answers with the verdicts and a button that opens the receipt inside Telegram.
+- **Limits:** five checks per caller in ten minutes, 300 receipts a day in total, 100 of them for the agent. All three fail closed.
+- The site can be added to a phone's home screen. How it is hosted: [deploy/README.md](deploy/README.md).
 
 ## First results
 
@@ -49,7 +57,7 @@ git clone https://github.com/WolfurX/struk && cd struk
 cp .env.example .env        # fill in the two keys
 set -a; . ./.env; set +a
 cargo build --release
-cargo test                  # 22 tests, no network: they run on recorded Coingecko responses
+cargo test                  # 24 tests, no network: they run on recorded Coingecko responses
 ```
 
 Check one market cap claim without Claude (token address, post time as Unix seconds, claimed cap in dollars):
@@ -73,7 +81,7 @@ Run the agent (one round with `--once`, or leave it running):
 
 Each round it reads new posts from the channels and from `inbox/*.json`, checks them, records the follow-ups that are due, writes the fingerprints that are missing and regenerates the static pages in `site/`. A failure on one post is logged and the round goes on.
 
-Other commands: `struk post <post.json>`, `struk follow`, `struk anchor`, `struk verify <receipt id>`, `struk site <dir>`, `struk read <post.json>`. A post file is `{"url": "...", "author": "...", "posted_at": "2026-12-03T14:43:28Z", "text": "..."}`.
+Other commands: `struk bot`, `struk post <post.json>`, `struk follow`, `struk anchor`, `struk verify <receipt id>`, `struk site <dir>`, `struk read <post.json>`. A post file is `{"url": "...", "author": "...", "posted_at": "2026-12-03T14:43:28Z", "text": "..."}`.
 
 ## How Coingecko API is used
 
@@ -141,7 +149,10 @@ src/cg.rs       Coingecko client; keeps every call for the receipt
 src/ledger.rs   receipts, fingerprints, follow-ups
 src/anchor.rs   Solana memo transaction, built by hand
 src/feed.rs     Telegram public preview reader
-src/site.rs     ledger and receipt pages (no script)
+src/site.rs     ledger and receipt pages
+src/bot.rs      Telegram bot
+src/limits.rs   per-caller and daily limits
+deploy/         the Cloudflare front worker and how the live app is hosted
 src/main.rs     commands and the agent loop
 fixtures/       recorded Coingecko responses for 25 posts (no post text)
 ledger/         every receipt so far

@@ -95,7 +95,7 @@ fn market_cap_goes_through_the_same_door() {
 
 fn phil_entry() -> Value {
     let doc = load("20-phil.json");
-    let post = Post { url: "https://example.com/post/1".into(), author: "example".into(), posted_ts: 1_796_273_880, text: "made-up text".into() };
+    let post = Post { url: "https://example.com/post/1".into(), author: "example".into(), posted_ts: 1_796_273_880, text: "made-up text".into(), source: "operator".into() };
     let reading = Reading { mint: None, claims: vec![claim(Kind::MarketCap, 28_700.0), claim(Kind::Holders, 124.0)], dropped: 0 };
     let receipt = ledger::receipt(&post, &reading, &doc, &Value::Null, json!([{"path": "/onchain/x", "fetched_ts": 1_796_309_884}]));
     json!({"hash": ledger::hash(&receipt), "receipt": receipt, "followups": [], "anchor": null})
@@ -163,8 +163,14 @@ fn pages_render_the_entry_with_the_attribution() {
     assert!(index.contains("said $28.7K, saw $28.0K to $28.7K in the 5 min before the post"));
     assert!(index.contains("-50%"));
     assert!(!index.contains("<form"));
+    // A receipt of pasted text keeps its own page and stays off the ledger.
+    let mut pasted = entry.clone();
+    pasted["receipt"]["post"]["source"] = json!("pasted");
+    assert!(!site::index(&[pasted.clone()], false, None).contains("example.com/post/1"));
+    let own_page = site::receipt_page(&pasted, "devnet");
+    assert!(own_page.contains("pasted by a visitor") && !own_page.contains("href=\"https://example.com/post/1\""));
     let page = site::receipt_page(&entry, "devnet");
-    assert!(page.contains("$14.3K") && page.contains("not written yet") && page.contains("/onchain/x"));
+    assert!(page.contains("$14.3K") && page.contains("queued, written within a few minutes") && page.contains("/onchain/x"));
     assert_eq!([site::money(0.0), site::money(16.62), site::money(0.4), site::money(28_689.0), site::money(1_400_000.0)], ["$0", "$17", "$0.40", "$28.7K", "$1.40M"]);
 }
 
@@ -178,7 +184,7 @@ fn every_recorded_token_keeps_its_fingerprint_through_a_file() {
             continue;
         }
         let doc = load(&name);
-        let post = Post { url: String::new(), author: String::new(), posted_ts: doc["post"]["posted_ts"].as_i64().unwrap(), text: String::new() };
+        let post = Post { url: String::new(), author: String::new(), posted_ts: doc["post"]["posted_ts"].as_i64().unwrap(), text: String::new(), source: String::new() };
         let claims = [1_234.5, 98_765.4321, 3_333_333.3].map(|v| claim(Kind::MarketCap, v)).into_iter().chain([claim(Kind::Liquidity, 9_999.9), claim(Kind::Volume24h, 1.0)]).collect();
         let receipt = ledger::receipt(&post, &Reading { mint: None, claims, dropped: 0 }, &doc, &Value::Null, json!([]));
         let reread: Value = serde_json::from_str(&serde_json::to_string_pretty(&receipt).unwrap()).unwrap();
