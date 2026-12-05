@@ -400,6 +400,24 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
             t.off + t.far_off
         );
     }
+    if let Some(m) = receipt["solana"].as_object() {
+        let key = |k: &str| m.get(k).and_then(Value::as_str).map(|a| esc(a)).unwrap_or_else(|| "none".to_string());
+        let supply = m.get("supply").and_then(Value::as_f64);
+        let indexed = receipt["token"]["supply"].as_f64();
+        let note = match (supply, indexed) {
+            (Some(a), Some(b)) if b > 0.0 && (a / b - 1.0).abs() > 0.01 => format!(" (Coingecko: {b:.0})"),
+            _ => String::new(),
+        };
+        body += &format!(
+            "<h2>On Solana</h2><dl><dt>Read at</dt><dd>slot {}</dd><dt>Program</dt><dd>{}</dd><dt>Supply</dt><dd>{}{note}</dd>\
+             <dt>Mint authority</dt><dd>{}</dd><dt>Freeze authority</dt><dd>{}</dd></dl>",
+            m.get("slot").and_then(Value::as_u64).unwrap_or(0),
+            esc(m.get("program").and_then(Value::as_str).unwrap_or("")),
+            supply.map(|v| format!("{v:.0}")).unwrap_or_default(),
+            key("mint_authority"),
+            key("freeze_authority"),
+        );
+    }
     body += "<h2>What the post said</h2><ul>";
     let findings = receipt["findings"].as_array().map(Vec::as_slice).unwrap_or(&[]);
     for f in findings {

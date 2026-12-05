@@ -61,6 +61,7 @@ pub fn receipt(post: &Post, reading: &Reading, doc: &Value, namesakes: &Value, s
             "supply": supply,
         },
         "checked_ts": doc["checked_ts"],
+        "solana": doc["solana"],
         "at_post": at_post,
         "findings": findings,
         "claims_dropped": reading.dropped,
@@ -77,6 +78,8 @@ pub fn process(client: &mut cg::Client, post: &Post) -> Result<Value, String> {
     let mut doc = cg::gather(client, &mint, post.posted_ts)
         .map_err(|e| if e.contains("status: 404") { "Coingecko has no data for this token address".to_string() } else { e })?;
     doc["post"]["mint"] = json!(mint);
+    // The mint account straight from Solana; a node that does not answer leaves it out.
+    doc["solana"] = crate::chain::read_mint(&crate::chain::mainnet_rpc(), &mint).unwrap_or(Value::Null);
     let symbol = doc["cg"]["token"]["data"]["attributes"]["symbol"].as_str().unwrap_or("").to_string();
     let namesakes = if symbol.is_empty() { Value::Null } else { cg::namesakes(client, &symbol, &mint).unwrap_or(Value::Null) };
     let receipt = receipt(post, &reading, &doc, &namesakes, client.take_sources());

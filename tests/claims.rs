@@ -279,3 +279,14 @@ fn a_correction_withdraws_a_finding_without_touching_the_receipt() {
     assert!(page.contains("withdrawn") && page.contains("an entry price, not the cap at the post"));
     assert_eq!([site::pct_text(-99.7), site::pct_text(-100.0), site::pct_text(0.2), site::pct_text(-56.75)], ["-99.7%", "-100%", "+0.2%", "-57%"]);
 }
+
+#[test]
+fn the_mint_account_from_solana_decides_authority_claims() {
+    // Coingecko's recorded info says the authorities are gone; a mint account read from the chain
+    // two minutes after the post says the freeze authority is still set.
+    let mut doc = checked_after("20-phil.json", 120);
+    assert_eq!(check(&claim(Kind::FreezeRevoked, 1.0), &doc).verdict, Verdict::Matches);
+    doc["solana"] = json!({"slot": 1, "mint_authority": null, "freeze_authority": "So11111111111111111111111111111111111111112"});
+    assert_eq!(check(&claim(Kind::FreezeRevoked, 1.0), &doc).verdict, Verdict::FarOff);
+    assert_eq!(check(&claim(Kind::MintRevoked, 1.0), &doc).verdict, Verdict::Matches);
+}

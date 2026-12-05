@@ -3,6 +3,7 @@
 
 pub mod anchor;
 pub mod cg;
+pub mod chain;
 pub mod check;
 pub mod feed;
 pub mod ledger;

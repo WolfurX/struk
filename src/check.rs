@@ -227,7 +227,9 @@ pub fn check(claim: &Claim, doc: &Value) -> Finding {
     };
     // An authority that still exists now existed at the post too; one that is gone now may have
     // been dropped after it.
-    let authority = |field: &str| match (cg["info"].pointer(&format!("/data/attributes/{field}")).and_then(Value::as_str), lag) {
+    // The mint account read from Solana decides when there is one; Coingecko's token info otherwise.
+    let on_chain = |field: &str| doc["solana"].as_object().map(|m| if m.get(field).is_some_and(|v| !v.is_null()) { "yes" } else { "no" });
+    let authority = |field: &str| match (on_chain(field).or_else(|| cg["info"].pointer(&format!("/data/attributes/{field}")).and_then(Value::as_str)), lag) {
         (Some("yes"), _) => finding(Verdict::FarOff, Some((0.0, 0.0)), Basis::AtCheck, lag),
         (Some("no"), Some(l)) if l <= FRESH_S => finding(Verdict::Matches, Some((1.0, 1.0)), Basis::AtCheck, lag),
         (Some("no"), _) => finding(Verdict::Unverifiable, Some((1.0, 1.0)), Basis::AtCheck, lag),
