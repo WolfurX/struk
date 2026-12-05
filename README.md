@@ -43,7 +43,7 @@ Neither set of posts is a random sample: the channels are six that the agent fol
 ```sh
 git clone https://github.com/WolfurX/struk && cd struk
 cargo build --release
-cargo test        # 31 tests; no keys, no network: they run on recorded Coingecko responses
+cargo test        # 29 tests; no keys, no network: they run on recorded Coingecko responses
 
 # No key needed: check a $519K claim against recorded Coingecko responses
 ./target/release/struk check-cap fixtures/2026-12-03/24-buffett.json 519000
