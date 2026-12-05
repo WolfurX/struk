@@ -3,7 +3,7 @@
 
 use std::collections::HashMap;
 
-use crate::ledger::Ledger;
+use crate::ledger::{Ledger, filed_since};
 
 fn env_number(name: &str, default: usize) -> usize {
     std::env::var(name).ok().and_then(|v| v.parse().ok()).unwrap_or(default)
@@ -13,7 +13,7 @@ fn env_number(name: &str, default: usize) -> usize {
 /// holds across processes: `STRUK_DAILY_CAP` receipts per UTC day (300 when unset).
 pub fn day_has_room(ledger: &Ledger, now: i64) -> Result<(), String> {
     let cap = env_number("STRUK_DAILY_CAP", 300);
-    if ledger.filed_since(now - now.rem_euclid(86_400), None) >= cap {
+    if filed_since(&ledger.summaries(), now - now.rem_euclid(86_400), None) >= cap {
         return Err(format!("today's limit of {cap} checks is used up; it resets at 00:00 UTC"));
     }
     Ok(())
@@ -22,7 +22,7 @@ pub fn day_has_room(ledger: &Ledger, now: i64) -> Result<(), String> {
 /// How many more posts the agent may read today on its own: `STRUK_AGENT_DAILY` (100 when unset).
 pub fn agent_room(ledger: &Ledger, now: i64) -> usize {
     let midnight = now - now.rem_euclid(86_400);
-    let own = env_number("STRUK_AGENT_DAILY", 100).saturating_sub(ledger.filed_since(midnight, Some("telegram")));
+    let own = env_number("STRUK_AGENT_DAILY", 100).saturating_sub(filed_since(&ledger.summaries(), midnight, Some("telegram")));
     if day_has_room(ledger, now).is_ok() { own } else { 0 }
 }
 

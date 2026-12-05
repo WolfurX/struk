@@ -29,7 +29,7 @@ pub fn post_from_message(message: &Value) -> Option<Post> {
 }
 
 /// The receipt as chat text.
-pub fn reply_text(entry: &Value) -> String {
+pub fn reply_text(entry: &Value, track: Option<&ledger::Track>) -> String {
     let receipt = &entry["receipt"];
     let mut lines = vec![format!("{} {}", site::symbol(receipt), receipt["token"]["name"].as_str().unwrap_or(""))];
     for finding in receipt["findings"].as_array().into_iter().flatten() {
@@ -47,6 +47,16 @@ pub fn reply_text(entry: &Value) -> String {
         if fdv > 2.0 * receipt["at_post"]["fdv_usd"].as_f64().unwrap_or(f64::MAX) {
             lines.push(format!("Another {} trades at {}.", site::symbol(receipt), site::money(fdv)));
         }
+    }
+    if let (Some(t), Some(m)) = (track.filter(|t| t.calls > 1 && ledger::listed(entry)), track.and_then(|t| t.median)) {
+        let who = receipt["post"]["author"].as_str().unwrap_or("This account");
+        lines.push(format!(
+            "{who}: {} pitches on the ledger; after {} the median token is {m:+.0}% ({} of {} followed down 90% or more).",
+            t.calls,
+            if t.after_s == 86_400 { "24 h" } else { "1 h" },
+            t.down90,
+            t.followed
+        ));
     }
     lines.push(format!("Receipt {}", ledger::id(entry)));
     lines.join("\n")
@@ -68,8 +78,9 @@ fn answer(ledger: &Ledger, client: &mut cg::Client, limits: &Mutex<Limits>, mess
     if post.text.starts_with('/') || !feed::looks_like_pitch(&post.text) {
         return (HELP.to_string(), None);
     }
+    let track = |entry: &Value| ledger::track(&ledger.summaries(), entry["receipt"]["post"]["author"].as_str().unwrap_or(""));
     if let Some(entry) = ledger.find_post(&post.url) {
-        return (reply_text(&entry), Some(ledger::id(&entry).to_string()));
+        return (reply_text(&entry, Some(&track(&entry))), Some(ledger::id(&entry).to_string()));
     }
     if let Err(why) = limits.lock().map_err(|_| "limits unavailable".to_string()).and_then(|mut l| l.take(&format!("tg:{chat}"), time::now())) {
         return (format!("Not checked: {why}."), None);
@@ -78,7 +89,7 @@ fn answer(ledger: &Ledger, client: &mut cg::Client, limits: &Mutex<Limits>, mess
         return (format!("Not checked: {why}."), None);
     }
     match ledger::process(client, &post).and_then(|entry| ledger.save(&entry).map(|()| entry)) {
-        Ok(entry) => (reply_text(&entry), Some(ledger::id(&entry).to_string())),
+        Ok(entry) => (reply_text(&entry, Some(&track(&entry))), Some(ledger::id(&entry).to_string())),
         Err(why) => (format!("Could not check this pitch: {why}."), None),
     }
 }

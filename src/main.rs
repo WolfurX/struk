@@ -150,7 +150,9 @@ fn log(line: &str) {
 fn follow_due(ledger: &Ledger, client: &mut Client) -> usize {
     let now = time::now();
     let mut added = 0;
-    for mut entry in ledger.entries() {
+    // One receipt in memory at a time.
+    for id in ledger.ids() {
+        let Some(mut entry) = ledger.find(&id) else { continue };
         if ledger::due(&entry, now).is_empty() {
             continue;
         }
@@ -165,19 +167,33 @@ fn follow_due(ledger: &Ledger, client: &mut Client) -> usize {
     added
 }
 
-/// Writes the fingerprint of every entry that has none on Solana yet, then confirms each landed.
+/// At most this many fingerprints are written per call, so a backlog drains over a few rounds.
+const ANCHOR_BATCH: usize = 40;
+
+/// Writes the fingerprint of every entry that has none on the configured cluster yet (a devnet
+/// fingerprint is kept under `earlier_anchors` when the cluster changes), then confirms each landed.
 fn anchor_pending(ledger: &Ledger) -> Result<usize, String> {
-    let pending: Vec<Value> = ledger.entries().into_iter().filter(|e| e["anchor"].is_null()).collect();
+    let (cluster, url) = anchor::cluster();
+    let mut pending: Vec<ledger::Summary> = ledger.summaries().into_iter().filter(|s| s.anchor_cluster.as_deref() != Some(cluster.as_str())).collect();
     if pending.is_empty() {
         return Ok(0);
     }
+    // Newest first, so fresh receipts are never stuck behind a backlog.
+    pending.truncate(ANCHOR_BATCH);
     let keypair = Keypair::load()?;
-    let (cluster, url) = anchor::cluster();
     let mut sent = Vec::new();
-    for mut entry in pending {
+    for id in pending.iter().map(|s| s.id.clone()) {
+        let Some(mut entry) = ledger.find(&id) else { continue };
         let memo = anchor::memo_text(entry["hash"].as_str().unwrap_or(""));
         match anchor::send_memo(&url, &keypair, &memo) {
             Ok(signature) => {
+                if !entry["anchor"].is_null() {
+                    let earlier = entry["anchor"].take();
+                    match entry["earlier_anchors"].as_array_mut() {
+                        Some(list) => list.push(earlier),
+                        None => entry["earlier_anchors"] = json!([earlier]),
+                    }
+                }
                 entry["anchor"] = json!({"cluster": cluster, "signature": signature, "memo": memo, "payer": keypair.address()});
                 sent.push(entry);
             }
@@ -227,27 +243,36 @@ fn verify(id_prefix: &str) -> Result<Value, String> {
     Ok(out)
 }
 
+/// The newest receipts in full, for the rows of the ledger page.
+fn newest(ledger: &Ledger, all: &[ledger::Summary]) -> Vec<Value> {
+    all.iter().filter(|s| s.listed).take(site::SHOWN).filter_map(|s| ledger.find(&s.id)).collect()
+}
+
 fn write_site(ledger: &Ledger, dir: &Path) -> Result<usize, String> {
-    let entries = ledger.entries();
+    let all = ledger.summaries();
     let (cluster, _) = anchor::cluster();
     let write = |path: std::path::PathBuf, html: String| fs::write(&path, html).map_err(|e| format!("{}: {e}", path.display()));
     fs::create_dir_all(dir.join("r")).map_err(|e| format!("{}: {e}", dir.display()))?;
     // Pages of receipts that left the ledger go too.
     for page in fs::read_dir(dir.join("r")).into_iter().flatten().flatten() {
         let stem = page.path().file_stem().and_then(|s| s.to_str()).unwrap_or("").to_string();
-        if !entries.iter().any(|e| ledger::id(e) == stem) {
+        if !all.iter().any(|s| s.id == stem) {
             let _ = fs::remove_file(page.path());
         }
     }
-    write(dir.join("index.html"), site::index(&entries, false, None))?;
+    write(dir.join("index.html"), site::index(&all, &newest(ledger, &all), false, None, time::now()))?;
     write(dir.join("404.html"), site::not_found())?;
     for (name, _, bytes) in site::ASSETS {
         fs::write(dir.join(name), bytes).map_err(|e| format!("{name}: {e}"))?;
     }
-    for entry in &entries {
-        write(dir.join("r").join(format!("{}.html", ledger::id(entry))), site::receipt_page(entry, &cluster))?;
+    for summary in &all {
+        let Some(entry) = ledger.find(&summary.id) else { continue };
+        let track = ledger::track(&all, &summary.author);
+        write(dir.join("r").join(format!("{}.html", summary.id)), site::receipt_page(&entry, &cluster, Some(&track)))?;
+        let raw = serde_json::to_string_pretty(&entry).map_err(|e| e.to_string())?;
+        write(dir.join("r").join(format!("{}.json", summary.id)), raw + "\n")?;
     }
-    Ok(entries.len() + 2)
+    Ok(all.len() + 2)
 }
 
 /// The agent loop. Each round: new posts from the channels and from `inbox/`, follow-ups that are
@@ -270,7 +295,8 @@ fn agent(args: &[&str]) -> Result<Value, String> {
                 Err(e) => log(&format!("feed {name} failed: {e}")),
             }
         }
-        posts.retain(|p| feed::looks_like_pitch(&p.text) && !ledger.has_post(&p.url));
+        let seen: std::collections::HashSet<String> = ledger.summaries().into_iter().map(|s| s.url).collect();
+        posts.retain(|p| feed::looks_like_pitch(&p.text) && !seen.contains(&p.url));
         posts.sort_by_key(|p| std::cmp::Reverse(p.posted_ts));
         posts.truncate(max_new.min(struk::limits::agent_room(&ledger, time::now())));
         let inbox = inbox_posts();
@@ -356,19 +382,41 @@ fn html(body: String, status: u16) -> Reply {
 /// Serves the ledger and the paste form. With `STRUK_ORIGIN_KEY` set, only requests that carry it
 /// in `x-struk-origin` are answered (the proxy in front adds it), and the caller's address is taken
 /// from `x-struk-client`.
+/// The ledger as the server shows it, rebuilt at most every `FRESH_FOR` (a check that files a new
+/// receipt drops it at once). Page views then read one receipt file, not the whole ledger.
+struct View {
+    built: std::time::Instant,
+    summaries: Arc<Vec<ledger::Summary>>,
+    index: Arc<String>,
+}
+
+const FRESH_FOR: Duration = Duration::from_secs(30);
+
+fn view(cache: &Mutex<Option<View>>, ledger: &Ledger) -> (Arc<Vec<ledger::Summary>>, Arc<String>) {
+    let mut slot = cache.lock().unwrap_or_else(|poisoned| poisoned.into_inner());
+    if let Some(v) = slot.as_ref().filter(|v| v.built.elapsed() < FRESH_FOR) {
+        return (v.summaries.clone(), v.index.clone());
+    }
+    let summaries = Arc::new(ledger.summaries());
+    let index = Arc::new(site::index(&summaries, &newest(ledger, &summaries), true, None, time::now()));
+    *slot = Some(View { built: std::time::Instant::now(), summaries: summaries.clone(), index: index.clone() });
+    (summaries, index)
+}
+
 fn serve(addr: &str) -> Result<Value, String> {
     let server = Arc::new(tiny_http::Server::http(addr).map_err(|e| format!("{addr}: {e}"))?);
     let limits = Arc::new(Mutex::new(Limits::from_env()));
+    let cache: Arc<Mutex<Option<View>>> = Arc::new(Mutex::new(None));
     let origin_key = env::var("STRUK_ORIGIN_KEY").ok().filter(|k| !k.is_empty());
     open_ledger()?;
     log(&format!("serving http://{addr}"));
     // A check takes seconds; the other workers keep answering page views meanwhile.
     let workers: Vec<_> = (0..6)
         .map(|_| {
-            let (server, limits, origin_key) = (server.clone(), limits.clone(), origin_key.clone());
+            let (server, limits, origin_key, cache) = (server.clone(), limits.clone(), origin_key.clone(), cache.clone());
             thread::spawn(move || {
                 while let Ok(mut request) = server.recv() {
-                    let response = respond(&mut request, &limits, origin_key.as_deref());
+                    let response = respond(&mut request, &limits, origin_key.as_deref(), &cache);
                     let _ = request.respond(response);
                 }
             })
@@ -380,7 +428,7 @@ fn serve(addr: &str) -> Result<Value, String> {
     Ok(Value::Null)
 }
 
-fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key: Option<&str>) -> Reply {
+fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key: Option<&str>, cache: &Mutex<Option<View>>) -> Reply {
     let header = |name: &'static str| request.headers().iter().find(|h| h.field.equiv(name)).map(|h| h.value.as_str().to_string());
     if origin_key.is_some_and(|key| header("x-struk-origin").as_deref() != Some(key)) {
         return reply("not here", 403, "text/plain");
@@ -392,12 +440,26 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
     let Ok(ledger) = open_ledger() else { return reply("ledger unavailable", 500, "text/plain") };
     let (cluster, _) = anchor::cluster();
     let path = request.url().split('?').next().unwrap_or("/").to_string();
-    let index = |alert: Option<&str>, status: u16| html(site::index(&ledger.entries(), true, alert), status);
+    let index = |alert: Option<&str>, status: u16| {
+        let (summaries, _) = view(cache, &ledger);
+        html(site::index(&summaries, &newest(&ledger, &summaries), true, alert, time::now()), status)
+    };
     match (request.method(), path.as_str()) {
-        (tiny_http::Method::Get | tiny_http::Method::Head, "/") => index(None, 200),
+        (tiny_http::Method::Get | tiny_http::Method::Head, "/") => html(view(cache, &ledger).1.to_string(), 200),
+        (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/r/") && p.ends_with(".json") => {
+            match ledger.find(p.trim_start_matches("/r/").trim_end_matches(".json")) {
+                Some(entry) => reply(serde_json::to_string_pretty(&entry).unwrap_or_default() + "\n", 200, "application/json"),
+                None => html(site::not_found(), 404),
+            }
+        }
         (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/r/") => {
             match ledger.find(p.trim_start_matches("/r/").trim_end_matches(".html")) {
-                Some(entry) => html(site::receipt_page(&entry, &cluster), 200),
+                Some(entry) => {
+                    let (summaries, _) = view(cache, &ledger);
+                    let author = entry["receipt"]["post"]["author"].as_str().unwrap_or("");
+                    let track = ledger::track(&summaries, author);
+                    html(site::receipt_page(&entry, &cluster, Some(&track)), 200)
+                }
                 None => html(site::not_found(), 404),
             }
         }
@@ -454,6 +516,7 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
             match checked {
                 Ok(entry) => {
                     log(&format!("receipt {} from the form", ledger::id(&entry)));
+                    *cache.lock().unwrap_or_else(|poisoned| poisoned.into_inner()) = None;
                     to_receipt(&entry)
                 }
                 Err(e) => index(Some(&e), 422),

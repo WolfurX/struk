@@ -105,40 +105,161 @@ impl Ledger {
         fs::write(&part, text + "\n").and_then(|()| fs::rename(&part, &path)).map_err(|e| format!("{}: {e}", path.display()))
     }
 
-    /// Every entry, newest post first.
-    pub fn entries(&self) -> Vec<Value> {
-        let mut entries: Vec<Value> = fs::read_dir(&self.dir)
+    /// The ids of every receipt on disk (file names, nothing parsed).
+    pub fn ids(&self) -> Vec<String> {
+        fs::read_dir(&self.dir)
             .into_iter()
             .flatten()
             .flatten()
-            .filter(|f| f.path().extension().is_some_and(|x| x == "json"))
-            .filter_map(|f| serde_json::from_str(&fs::read_to_string(f.path()).ok()?).ok())
-            .collect();
+            .filter_map(|f| f.file_name().to_str()?.strip_suffix(".json").filter(|n| !n.starts_with('.')).map(str::to_string))
+            .collect()
+    }
+
+    /// One receipt by its id (the file name), or by an id prefix.
+    pub fn find(&self, id_prefix: &str) -> Option<Value> {
+        let ok = !id_prefix.is_empty() && id_prefix.len() <= 64 && id_prefix.bytes().all(|b| b.is_ascii_hexdigit());
+        if !ok {
+            return None;
+        }
+        let name = if id_prefix.len() >= 12 { id_prefix[..12].to_string() } else { self.ids().into_iter().find(|i| i.starts_with(id_prefix))? };
+        let entry: Value = serde_json::from_str(&fs::read_to_string(self.dir.join(format!("{name}.json"))).ok()?).ok()?;
+        entry["hash"].as_str().is_some_and(|h| h.starts_with(id_prefix)).then_some(entry)
+    }
+
+    /// Every entry, newest post first. Holds the whole ledger in memory: for tools and tests, not
+    /// for the server or the agent loop, which read summaries and one entry at a time.
+    pub fn entries(&self) -> Vec<Value> {
+        let mut entries: Vec<Value> = self.ids().iter().filter_map(|id| self.find(id)).collect();
         entries.sort_by_key(|e: &Value| std::cmp::Reverse(e["receipt"]["post"]["posted_ts"].as_i64()));
         entries
     }
 
-    pub fn find(&self, id_prefix: &str) -> Option<Value> {
-        self.entries().into_iter().find(|e| !id_prefix.is_empty() && e["hash"].as_str().is_some_and(|h| h.starts_with(id_prefix)))
+    /// A small summary of every receipt, newest post first. Files are read one at a time, so
+    /// memory grows with the summaries, not with the receipts.
+    pub fn summaries(&self) -> Vec<Summary> {
+        let mut all: Vec<Summary> = self.ids().iter().filter_map(|id| self.find(id)).map(|e| Summary::of(&e)).collect();
+        all.sort_by_key(|s| std::cmp::Reverse(s.posted_ts));
+        all
     }
 
-    pub fn has_post(&self, url: &str) -> bool {
-        self.find_post(url).is_some()
-    }
-
-    /// How many receipts were checked at or after `since`, optionally only those of one source.
-    pub fn filed_since(&self, since: i64, source: Option<&str>) -> usize {
-        self.entries()
-            .iter()
-            .filter(|e| e["receipt"]["checked_ts"].as_i64().is_some_and(|t| t >= since))
-            .filter(|e| source.is_none_or(|s| e["receipt"]["post"]["source"] == s))
-            .count()
-    }
-
-    /// The receipt already filed for the post at `url`.
+    /// The listed receipt already filed for the post at `url`.
     pub fn find_post(&self, url: &str) -> Option<Value> {
-        self.entries().into_iter().find(|e| !url.is_empty() && listed(e) && e["receipt"]["post"]["url"] == url)
+        if url.is_empty() {
+            return None;
+        }
+        let id = self.summaries().into_iter().find(|s| s.listed && s.url == url)?.id;
+        self.find(&id)
     }
+}
+
+/// What the ledger page, the limits and the track records need from one receipt.
+#[derive(Debug, Clone, PartialEq)]
+pub struct Summary {
+    pub id: String,
+    pub posted_ts: i64,
+    pub checked_ts: i64,
+    pub url: String,
+    pub author: String,
+    pub source: String,
+    pub mint: String,
+    pub listed: bool,
+    pub verdicts: Vec<String>,
+    /// `(after_s, change_pct)` of each follow-up that has a price.
+    pub followups: Vec<(i64, f64)>,
+    pub anchor_cluster: Option<String>,
+}
+
+impl Summary {
+    pub fn of(entry: &Value) -> Summary {
+        let r = &entry["receipt"];
+        let text = |v: &Value| v.as_str().unwrap_or("").to_string();
+        Summary {
+            id: id(entry).to_string(),
+            posted_ts: r["post"]["posted_ts"].as_i64().unwrap_or(0),
+            checked_ts: r["checked_ts"].as_i64().unwrap_or(0),
+            url: text(&r["post"]["url"]),
+            author: text(&r["post"]["author"]),
+            source: text(&r["post"]["source"]),
+            mint: text(&r["token"]["mint"]),
+            listed: listed(entry),
+            verdicts: r["findings"].as_array().into_iter().flatten().map(|f| text(&f["verdict"])).collect(),
+            followups: entry["followups"]
+                .as_array()
+                .into_iter()
+                .flatten()
+                .filter_map(|f| Some((f["after_s"].as_i64()?, f["change_pct"].as_f64()?)))
+                .collect(),
+            anchor_cluster: entry["anchor"]["cluster"].as_str().map(str::to_string),
+        }
+    }
+
+    pub fn change_after(&self, after_s: i64) -> Option<f64> {
+        self.followups.iter().find(|f| f.0 == after_s).map(|f| f.1)
+    }
+}
+
+/// How many receipts were checked at or after `since`, optionally only those of one source.
+pub fn filed_since(all: &[Summary], since: i64, source: Option<&str>) -> usize {
+    all.iter().filter(|s| s.checked_ts >= since).filter(|s| source.is_none_or(|w| s.source == w)).count()
+}
+
+/// What happened after one account's posts.
+#[derive(Debug, Clone, PartialEq)]
+pub struct Track {
+    pub calls: usize,
+    /// Follow-ups at `after_s` with a price, their median change and how many lost 90% or more.
+    pub after_s: i64,
+    pub followed: usize,
+    pub median: Option<f64>,
+    pub down90: usize,
+    pub off: usize,
+    pub far_off: usize,
+}
+
+fn median(mut values: Vec<f64>) -> Option<f64> {
+    values.sort_by(f64::total_cmp);
+    let n = values.len();
+    (n > 0).then(|| if n % 2 == 1 { values[n / 2] } else { (values[n / 2 - 1] + values[n / 2]) / 2.0 })
+}
+
+/// The record of the listed posts in `all` that satisfy `keep`, judged at 24 h when any post has
+/// got that far, else at 1 h.
+pub fn track_of(all: &[Summary], keep: impl Fn(&Summary) -> bool) -> Track {
+    let mine: Vec<&Summary> = all.iter().filter(|s| s.listed && keep(s)).collect();
+    let at = |after: i64| mine.iter().filter_map(|s| s.change_after(after)).collect::<Vec<f64>>();
+    let (after_s, changes) = match at(86_400) {
+        day if !day.is_empty() => (86_400, day),
+        _ => (3_600, at(3_600)),
+    };
+    let verdicts = || mine.iter().flat_map(|s| s.verdicts.iter());
+    Track {
+        calls: mine.len(),
+        after_s,
+        followed: changes.len(),
+        down90: changes.iter().filter(|c| **c <= -90.0).count(),
+        median: median(changes),
+        off: verdicts().filter(|v| *v == "off").count(),
+        far_off: verdicts().filter(|v| *v == "far_off").count(),
+    }
+}
+
+pub fn track(all: &[Summary], author: &str) -> Track {
+    track_of(all, |s| s.author == author)
+}
+
+/// Per token rather than per post: the change after `after_s` from the first listed post about
+/// each token. Several channels often pitch the same token; this counts it once.
+pub fn per_token(all: &[Summary], after_s: i64) -> Vec<f64> {
+    let mut first: std::collections::HashMap<&str, (i64, f64)> = std::collections::HashMap::new();
+    for s in all.iter().filter(|s| s.listed && !s.mint.is_empty()) {
+        if let Some(change) = s.change_after(after_s) {
+            let slot = first.entry(&s.mint).or_insert((s.posted_ts, change));
+            if s.posted_ts < slot.0 {
+                *slot = (s.posted_ts, change);
+            }
+        }
+    }
+    first.into_values().map(|v| v.1).collect()
 }
 
 /// The follow-ups of `entry` that are due at `now` and not yet recorded.

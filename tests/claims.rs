@@ -158,7 +158,8 @@ fn same_symbol_search_groups_pools_by_token() {
 fn pages_render_the_entry_with_the_attribution() {
     let mut entry = phil_entry();
     entry["followups"] = json!([ledger::followup(&entry, 3_600, Some((1_796_277_420, 1.511_461e-5)), 0)]);
-    let index = site::index(&[entry.clone()], false, None);
+    let summaries = [ledger::Summary::of(&entry)];
+    let index = site::index(&summaries, &[entry.clone()], false, None, 1_796_400_000);
     assert!(index.contains("Data by <a href=\"https://www.coingecko.com/en/api\">Coingecko API</a>"));
     assert!(index.contains("said $28.7K, saw $28.0K to $28.7K in the 5 min before the post"));
     assert!(index.contains("-50%"));
@@ -166,10 +167,10 @@ fn pages_render_the_entry_with_the_attribution() {
     // A receipt of pasted text keeps its own page and stays off the ledger.
     let mut pasted = entry.clone();
     pasted["receipt"]["post"]["source"] = json!("pasted");
-    assert!(!site::index(&[pasted.clone()], false, None).contains("example.com/post/1"));
-    let own_page = site::receipt_page(&pasted, "devnet");
+    assert!(!site::index(&[ledger::Summary::of(&pasted)], &[pasted.clone()], false, None, 1_796_400_000).contains("example.com/post/1"));
+    let own_page = site::receipt_page(&pasted, "devnet", None);
     assert!(own_page.contains("pasted by a visitor") && !own_page.contains("href=\"https://example.com/post/1\""));
-    let page = site::receipt_page(&entry, "devnet");
+    let page = site::receipt_page(&entry, "devnet", None);
     assert!(page.contains("$14.3K") && page.contains("queued, written within a few minutes") && page.contains("/onchain/x"));
     assert_eq!([site::money(0.0), site::money(16.62), site::money(0.4), site::money(28_689.0), site::money(1_400_000.0)], ["$0", "$17", "$0.40", "$28.7K", "$1.40M"]);
 }
@@ -218,4 +219,45 @@ fn candles_priced_for_the_other_token_of_the_pool_judge_nothing() {
     assert_eq!(finding.verdict, Verdict::Off);
     let (low, high) = finding.observed.unwrap();
     assert!((low - 24_812.0).abs() < 1.0 && (high - 28_743.0).abs() < 1.0, "{low} {high}");
+}
+
+#[test]
+fn track_records_and_per_token_results_count_what_they_say() {
+    // Made-up summaries: channel A pitched token X twice (first at t=100) and token Y once;
+    // channel B pitched X later. Changes after 24 h: A/X -95 then -99, A/Y +10, B/X -50.
+    let s = |author: &str, mint: &str, posted: i64, day: Option<f64>, hour: f64, verdict: &str| ledger::Summary {
+        id: format!("{author}{posted}"),
+        posted_ts: posted,
+        checked_ts: posted,
+        url: format!("https://t.me/{author}/{posted}"),
+        author: author.to_string(),
+        source: "telegram".to_string(),
+        mint: mint.to_string(),
+        listed: true,
+        verdicts: vec![verdict.to_string()],
+        followups: [Some((3_600, hour)), day.map(|d| (86_400, d))].into_iter().flatten().collect(),
+        anchor_cluster: None,
+    };
+    let all = vec![
+        s("a", "X", 100, Some(-95.0), -40.0, "matches"),
+        s("a", "X", 200, Some(-99.0), -60.0, "far_off"),
+        s("a", "Y", 300, Some(10.0), 5.0, "off"),
+        s("b", "X", 400, Some(-50.0), -10.0, "matches"),
+        s("c", "Z", 500, None, -20.0, "matches"),
+    ];
+    let a = ledger::track(&all, "a");
+    // Median of -99, -95, +10 is -95; two of three at -90 or below.
+    assert_eq!((a.calls, a.after_s, a.followed, a.median, a.down90, a.off, a.far_off), (3, 86_400, 3, Some(-95.0), 2, 1, 1));
+    // No 24 h follow-up yet: judged at 1 h.
+    let c = ledger::track(&all, "c");
+    assert_eq!((c.after_s, c.followed, c.median), (3_600, 1, Some(-20.0)));
+    // Per token, each counted once at its first pitch: X -95 (t=100), Y +10.
+    let mut day = ledger::per_token(&all, 86_400);
+    day.sort_by(f64::total_cmp);
+    assert_eq!(day, vec![-95.0, 10.0]);
+    // A pasted receipt is not listed and counts for nobody.
+    let mut pasted = s("a", "W", 600, Some(-100.0), -100.0, "far_off");
+    pasted.listed = false;
+    let with_pasted: Vec<_> = all.iter().cloned().chain([pasted]).collect();
+    assert_eq!(ledger::track(&with_pasted, "a"), a);
 }

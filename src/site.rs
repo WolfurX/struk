@@ -127,7 +127,13 @@ pub fn finding_text(f: &Value) -> String {
     let when = match (f["basis"].as_str(), lag, f["observed"].is_null()) {
         (_, _, true) => String::new(),
         (Some("at_post"), Some(l), _) if kind == "market_cap" && l > 359 => format!(", last trade {} before the post", span(l)),
-        (Some("at_post"), _, _) if kind == "market_cap" => " in the 5 min before the post".to_string(),
+        (Some("at_post"), _, _) if kind == "market_cap" => {
+            let swing = match (f["observed"]["low"].as_f64(), f["observed"]["high"].as_f64()) {
+                (Some(low), Some(high)) if low > 0.0 && high / low >= 2.0 => format!(", a {:.1}x swing", high / low),
+                _ => String::new(),
+            };
+            format!(" in the 5 min before the post{swing}")
+        }
         (Some("at_post"), _, _) => " over the 24 h before the post, top pool".to_string(),
         (_, Some(l), _) if l <= FRESH_S => format!(", read {} after the post", span(l.max(0))),
         (_, Some(l), _) => format!(", read {} after the post, too late to judge", span(l)),
@@ -206,27 +212,26 @@ pub fn symbol(receipt: &Value) -> String {
     format!("${}", receipt["token"]["symbol"].as_str().unwrap_or("?").trim_start_matches('$'))
 }
 
-fn median(mut values: Vec<f64>) -> Option<f64> {
-    values.sort_by(f64::total_cmp);
-    let n = values.len();
-    (n > 0).then(|| if n % 2 == 1 { values[n / 2] } else { (values[n / 2 - 1] + values[n / 2]) / 2.0 })
+/// Receipts listed in full on the ledger page; every figure above them covers all.
+pub const SHOWN: usize = 100;
+
+/// A same-symbol token is worth a line only when it looks like the original being copied: much
+/// larger, and trading well before the post. Fresh tokens share symbols all the time.
+fn copied_namesake(receipt: &Value) -> Option<String> {
+    let ours = receipt["at_post"]["fdv_usd"].as_f64()?;
+    let posted = receipt["post"]["posted_ts"].as_i64()?;
+    let n = &receipt["same_symbol"]["largest"][0];
+    let fdv = n["fdv_usd"].as_f64()?;
+    let first = n["first_pool_at"].as_str().and_then(time::parse)?;
+    (fdv > 10.0 * ours && posted - first > 30 * 86_400).then(|| format!("an older {} trades at {}", symbol(receipt), money(fdv)))
 }
 
-fn tally(entries: &[&Value]) -> [usize; 3] {
-    let mut counts = [0; 3];
-    for f in entries.iter().flat_map(|e| e["receipt"]["findings"].as_array().into_iter().flatten()) {
-        match f["verdict"].as_str() {
-            Some("matches") => counts[0] += 1,
-            Some("off") => counts[1] += 1,
-            Some("far_off") => counts[2] += 1,
-            _ => {}
-        }
+fn track_text(t: &ledger::Track) -> String {
+    match t.median {
+        Some(m) => format!("median {} after {} over {} followed, {} down 90% or more", pct(m), span(t.after_s), t.followed, t.down90),
+        None => "none followed yet".to_string(),
     }
-    counts
 }
-
-/// Receipts listed on the ledger page; the counts above them cover all.
-const SHOWN: usize = 200;
 
 const FORM: &str = "<h2>Check a pitch</h2>\
 <form method=\"post\" action=\"/check\">\
@@ -239,57 +244,88 @@ const FORM: &str = "<h2>Check a pitch</h2>\
 <button type=\"submit\">Check this pitch</button></form>\
 <script>document.querySelector('form').addEventListener('submit',function(){var b=this.querySelector('button');b.disabled=true;b.textContent='Checking, about 10 seconds'})</script>";
 
-/// The ledger page. `form` adds the paste form (live server only); `alert` is shown above it.
-pub fn index(entries: &[Value], form: bool, alert: Option<&str>) -> String {
-    let entries: Vec<Value> = entries.iter().filter(|e| ledger::listed(e)).cloned().collect();
-    let entries = entries.as_slice();
-    let all: Vec<&Value> = entries.iter().collect();
-    let [matches, off, far] = tally(&all);
-    let mut body = String::from("<p class=\"lede\">Token pitches, checked against Coingecko data at the minute they were posted, then followed up.</p>");
+/// The ledger page. `all` summarises every receipt; `rows` are the newest receipts in full.
+/// `form` adds the paste form (live server only); `alert` is shown above it.
+pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<&str>, now: i64) -> String {
+    let listed: Vec<&ledger::Summary> = all.iter().filter(|s| s.listed).collect();
+    let verdicts = || listed.iter().flat_map(|s| s.verdicts.iter());
+    let count = |v: &str| verdicts().filter(|x| *x == v).count();
+    let (matches, off, far) = (count("matches"), count("off"), count("far_off"));
+    let mut body = String::from(
+        "<p class=\"lede\">An agent reads token pitches from public Telegram channels and X, checks every figure against Coingecko data \
+         for the minute each was posted, writes a receipt to Solana, and comes back after 1 hour, 24 hours and 7 days.</p>",
+    );
+    let headline: Vec<String> = [86_400, 3_600]
+        .iter()
+        .filter_map(|after| {
+            let changes = ledger::per_token(all, *after);
+            let (n, lost, up) = (changes.len(), changes.iter().filter(|c| **c <= -90.0).count(), changes.iter().filter(|c| **c > 0.0).count());
+            let mut sorted = changes;
+            sorted.sort_by(f64::total_cmp);
+            let mid = (n > 0).then(|| if n % 2 == 1 { sorted[n / 2] } else { (sorted[n / 2 - 1] + sorted[n / 2]) / 2.0 })?;
+            Some(format!("<li><b>{}</b> {} after the first pitch: {n} tokens, {lost} down 90% or more, {up} higher</li>", pct(mid), span(*after)))
+        })
+        .collect();
+    if !headline.is_empty() {
+        body += &format!("<h2>What happened to the tokens pitched</h2><ul class=\"claims num\">{}</ul>", headline.join(""));
+    }
+    let day_ago = now - 86_400;
+    let agent_day = ledger::filed_since(all, day_ago, Some("telegram"));
+    let last = listed.iter().map(|s| s.checked_ts).max().unwrap_or(0);
+    let anchored = listed.iter().filter(|s| s.anchor_cluster.is_some()).count();
+    let cluster = listed.iter().find_map(|s| s.anchor_cluster.clone()).unwrap_or_else(|| "devnet".to_string());
+    if last > 0 {
+        body += &format!(
+            "<p class=\"num muted\">Agent: last receipt {} ago, {agent_day} filed on its own in the last 24 h. {anchored} of {} receipts fingerprinted on Solana {}.</p>",
+            span((now - last).max(0)),
+            listed.len(),
+            esc(&cluster)
+        );
+    }
     if let Some(alert) = alert {
         body += &format!("<p class=\"alert\" role=\"alert\">Could not check this pitch: {}</p>", esc(alert));
     }
     if form {
         body += FORM;
     }
-    body += &format!(
-        "<h2>Receipts</h2><p class=\"num muted\">{} posts, {} claims judged: {matches} match, {off} off, {far} far off</p>",
-        entries.len(),
-        matches + off + far
-    );
-    let after: Vec<String> = ledger::FOLLOW_AFTER_S
-        .iter()
-        .filter_map(|after| {
-            let changes: Vec<f64> = entries
-                .iter()
-                .flat_map(|e| e["followups"].as_array().into_iter().flatten())
-                .filter(|f| f["after_s"] == *after)
-                .filter_map(|f| f["change_pct"].as_f64())
-                .collect();
-            let (n, lost) = (changes.len(), changes.iter().filter(|c| **c <= -90.0).count());
-            median(changes).map(|m| format!("+{}: median {} over {n} posts, {lost} down 90% or more", span(*after), pct(m)))
-        })
-        .collect();
-    if !after.is_empty() {
-        body += &format!("<p class=\"num muted\">Value after the post. {}</p>", after.join("; "));
+
+    let mut authors: Vec<&str> = listed.iter().map(|s| s.author.as_str()).filter(|a| !a.is_empty()).collect();
+    authors.sort_unstable();
+    authors.dedup();
+    let mut tracks: Vec<(&str, ledger::Track)> = authors.into_iter().map(|a| (a, ledger::track(all, a))).collect();
+    tracks.sort_by(|a, b| b.1.followed.cmp(&a.1.followed).then(b.1.calls.cmp(&a.1.calls)));
+    if !tracks.is_empty() {
+        body += "<h2>Track records</h2><p class=\"muted\">Each account's pitches, followed up. Change is in the token's fully diluted value from the minute of the post.</p>\
+                 <table><thead><tr><th scope=\"col\">Account</th><th scope=\"col\">Pitches</th><th scope=\"col\">Followed</th><th scope=\"col\">Median change</th>\
+                 <th scope=\"col\">Down 90%+</th><th scope=\"col\">Claims off</th></tr></thead><tbody>";
+        for (author, t) in &tracks {
+            let change = t.median.map(|m| format!("{} <span class=\"muted\">at {}</span>", pct(m), span(t.after_s))).unwrap_or_else(|| "<span class=\"muted\">none yet</span>".to_string());
+            body += &format!(
+                "<tr><td><a href=\"{}\">{}</a></td><td>{}</td><td>{}</td><td>{change}</td><td>{}</td><td>{}</td></tr>",
+                esc(&account_url(author)),
+                esc(author),
+                t.calls,
+                t.followed,
+                t.down90,
+                t.off + t.far_off
+            );
+        }
+        body += "</tbody></table>";
     }
-    if entries.is_empty() {
+
+    body += &format!("<h2>Receipts</h2><p class=\"num muted\">{} posts, {} claims judged: {matches} match, {off} off, {far} far off</p>", listed.len(), matches + off + far);
+    if listed.is_empty() {
         body += "<p>No receipts yet. A checked pitch shows up here with what it said and what the data showed.</p>";
     }
-    if entries.len() > SHOWN {
-        body += &format!("<p class=\"num muted\">The newest {SHOWN} are shown.</p>");
+    if listed.len() > SHOWN {
+        body += &format!("<p class=\"num muted\">The newest {SHOWN} are shown. Every receipt has its own page and JSON file.</p>");
     }
     body += "<ol class=\"rows\">";
-    for entry in entries.iter().take(SHOWN) {
+    for entry in rows.iter().filter(|e| ledger::listed(e)).take(SHOWN) {
         let receipt = &entry["receipt"];
         let findings: String = receipt["findings"].as_array().into_iter().flatten().map(finding_line).collect();
         let findings = if findings.is_empty() { "<li class=\"muted\">no checkable figure in the post</li>".to_string() } else { findings };
-        let namesake = match receipt["same_symbol"]["largest"][0]["fdv_usd"].as_f64() {
-            Some(fdv) if fdv > 2.0 * receipt["at_post"]["fdv_usd"].as_f64().unwrap_or(f64::MAX) => {
-                format!("<li class=\"muted\">another {} trades at {}</li>", esc(&symbol(receipt)), money(fdv))
-            }
-            _ => String::new(),
-        };
+        let namesake = copied_namesake(receipt).map(|n| format!("<li class=\"muted\">{}</li>", esc(&n))).unwrap_or_default();
         body += &format!(
             "<li><div><span class=\"num\">{}</span><br>{}</div><div class=\"wrap\"><a href=\"/r/{id}.html\">{}</a><br><span class=\"id muted\">{id}</span></div>\
              <ul class=\"claims num\">{findings}{namesake}</ul><div class=\"after\">{}</div></li>",
@@ -301,32 +337,6 @@ pub fn index(entries: &[Value], form: bool, alert: Option<&str>) -> String {
         );
     }
     body += "</ol>";
-
-    let mut authors: Vec<&str> = entries.iter().filter_map(|e| e["receipt"]["post"]["author"].as_str()).filter(|a| !a.is_empty()).collect();
-    authors.sort_unstable();
-    authors.dedup();
-    if !authors.is_empty() {
-        body += "<h2>Accounts</h2><table><thead><tr><th scope=\"col\">Account</th><th scope=\"col\">Posts</th><th scope=\"col\">Match</th>\
-                 <th scope=\"col\">Off</th><th scope=\"col\">Far off</th><th scope=\"col\">Median after 24 h</th></tr></thead><tbody>";
-        for author in authors {
-            let theirs: Vec<&Value> = entries.iter().filter(|e| e["receipt"]["post"]["author"] == author).collect();
-            let [m, o, f] = tally(&theirs);
-            let day: Vec<f64> = theirs
-                .iter()
-                .flat_map(|e| e["followups"].as_array().into_iter().flatten())
-                .filter(|f| f["after_s"] == 86_400)
-                .filter_map(|f| f["change_pct"].as_f64())
-                .collect();
-            let n = day.len();
-            let median = median(day).map(|v| format!("{} <span class=\"muted\">of {n}</span>", pct(v))).unwrap_or_else(|| "<span class=\"muted\">none due yet</span>".to_string());
-            body += &format!(
-                "<tr><td>{}</td><td>{}</td><td>{m}</td><td>{o}</td><td>{f}</td><td>{median}</td></tr>",
-                format!("<a href=\"{}\">{}</a>", esc(&account_url(author)), esc(author)),
-                theirs.len()
-            );
-        }
-        body += "</tbody></table>";
-    }
     page("struk: token pitches against the data", &body)
 }
 
@@ -340,7 +350,7 @@ fn account_url(author: &str) -> String {
 }
 
 /// One receipt, laid out like a till slip.
-pub fn receipt_page(entry: &Value, cluster: &str) -> String {
+pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>) -> String {
     let receipt = &entry["receipt"];
     let id = ledger::id(entry);
     let pool = receipt["token"]["top_pool"].as_str().unwrap_or("");
@@ -358,6 +368,14 @@ pub fn receipt_page(entry: &Value, cluster: &str) -> String {
         receipt["at_post"]["fdv_usd"].as_f64().map(|v| format!("{} fully diluted", money(v))).unwrap_or_else(|| "no trade on record".to_string()),
     );
 
+    if let Some(t) = track.filter(|t| t.calls > 1 && ledger::listed(entry)) {
+        body += &format!(
+            "<h2>This account's record</h2><p>{} pitches on the ledger; {}. Claims off or far off: {}.</p>",
+            t.calls,
+            track_text(t),
+            t.off + t.far_off
+        );
+    }
     body += "<h2>What the post said</h2><ul>";
     let findings = receipt["findings"].as_array().map(Vec::as_slice).unwrap_or(&[]);
     for f in findings {
@@ -377,7 +395,11 @@ pub fn receipt_page(entry: &Value, cluster: &str) -> String {
 
     let namesakes = receipt["same_symbol"]["largest"].as_array().map(Vec::as_slice).unwrap_or(&[]);
     if !namesakes.is_empty() {
-        body += &format!("<h2>Same symbol</h2><p>{} other Solana tokens trade as {}. The largest:</p><ul>", receipt["same_symbol"]["count"], esc(&symbol(receipt)));
+        let lead = match copied_namesake(receipt) {
+            Some(n) => format!("Possible copy: {}.", esc(&n)),
+            None => "None of them looks like an original being copied.".to_string(),
+        };
+        body += &format!("<h2>Same symbol</h2><p>{lead} {} other Solana tokens trade as {}. The largest:</p><ul>", receipt["same_symbol"]["count"], esc(&symbol(receipt)));
         for n in namesakes {
             body += &format!(
                 "<li>{} fully diluted, first pool {}<br><span class=\"muted\">{}</span></li>",
@@ -416,7 +438,12 @@ pub fn receipt_page(entry: &Value, cluster: &str) -> String {
         }
         None => body += "<dt>Solana</dt><dd>queued, written within a few minutes</dd>",
     }
-    body += &format!("<dt>Post text</dt><dd>{}<br><span class=\"muted\">SHA-256 of the text; the text itself is not stored</span></dd></dl></div>", esc(receipt["text_sha256"].as_str().unwrap_or("")));
+    body += &format!("<dt>Post text</dt><dd>{}<br><span class=\"muted\">SHA-256 of the text; the text itself is not stored</span></dd></dl>", esc(receipt["text_sha256"].as_str().unwrap_or("")));
+    body += &format!(
+        "<p class=\"muted\">Check it yourself: <a href=\"/r/{id}.json\">download this receipt</a>, hash its <code>receipt</code> object, compare with the memo on Solana. \
+         <code>struk verify {id}</code> does all three.</p></div>",
+        id = esc(id)
+    );
     page(&format!("struk receipt {id}"), &body)
 }
 
