@@ -18,21 +18,21 @@ Someone in a Telegram call channel looking at "$PEPE2 at 30K MC, CA below, don't
 
 ## What the agent found so far
 
-Snapshot of the live ledger, 2026-12-05 09:30 UTC: 228 public posts, 6 Telegram channels and 24 posts from 17 accounts on X, 2026-12-02 to 12-05.
+Counted from the snapshot in `ledger/` at tag [`results-2026-12-05`](https://github.com/WolfurX/struk/tree/results-2026-12-05), taken 2026-12-05 03:48 UTC: 242 public posts, 218 from 6 Telegram channels and 24 from 17 accounts on X, posted 2026-12-02 to 12-05. The live ledger keeps growing; later snapshots in `ledger/` will not match these figures.
 
 | Each token counted once, from its first pitch | After 1 hour | After 24 hours |
 |---|---|---|
-| Tokens followed | 103 | 39 |
+| Tokens followed | 115 | 39 |
 | Median change in value | -57% | -89% |
-| Down 90% or more | 26 | 18 |
-| Higher than at the pitch | 21 | 4 |
+| Down 90% or more | 30 | 18 |
+| Higher than at the pitch | 25 | 4 |
 
-- The stated numbers were mostly true: of 253 judged claims, 210 match the data at the post's minute, 25 are off and 18 far off. The channels are largely bots that print live figures. The figures were right; what came after is the finding.
+- The stated numbers were mostly true: of 263 judged claims, 223 match the data at the post's minute, 21 are off and 19 far off (6 more were withdrawn, see below). The channels are largely bots that print live figures. The figures were right; what came after is the finding.
 - Of the five channels with pitches already 24 hours old, four lost a median of 94% to 99% in that time and the fifth 84% (track records on the live page; 3 to 18 pitches each so far).
 - The largest single gap: a post on X stating "$1.4M MC" for a token worth $61.8K to $64.3K in the 5 minutes before the post ([receipt](https://struk-3ui.pages.dev/r/61363fe46d87.html)).
 - Spot-checked against an outside source: for ten tokens, DexScreener's current values agree with struk's follow-ups within a few percent. The tokens that fell 90% or more are pools where everyone has sold; their liquidity equals their whole value.
 
-Neither set of posts is a random sample: the channels are six that the agent follows, and the X posts came from a search for pitches with numbers in them. `ledger/` holds a snapshot of every receipt; the live ledger keeps growing, and every receipt there can be downloaded as JSON from its page.
+Neither set of posts is a random sample: the channels are six that the agent follows, and the X posts came from a search for pitches with numbers in them. Every receipt on the live ledger can be downloaded as JSON from its page.
 
 ## Try it
 
@@ -111,7 +111,7 @@ Fingerprints are on devnet so far. `STRUK_CLUSTER=mainnet-beta` with a funded ke
 - **No figure without a source.** Receipts carry the API paths and answer times. Tests run on recorded responses in `fixtures/`.
 - **Late data is not passed off as data from the post's minute.** A figure that can only be read at check time gets no verdict when the check is more than 15 minutes after the post; the receipt shows the figure and how late it is.
 - **Sources are checked, not taken on trust.** The agent and the `t.me` links read posts from Telegram's own page; messages marked edited are skipped. Text pasted into the app gets a receipt of its own but is never listed under an account, since anyone can type any handle.
-- **Mistakes are corrected in the open.** `struk correct <id> <kind> <note>` withdraws a finding and says why, outside the receipt's hash. One so far: "Entry>> 14k Mcap" on X was read as the market cap at the post and is most likely the author's earlier entry price ([receipt](https://struk-3ui.pages.dev/r/8f180262762e.html)). The reading instruction was changed the same day.
+- **Mistakes are corrected in the open.** `struk correct <id> <kind> <note>` withdraws a finding and says why, outside the receipt's hash. Six so far. "Entry>> 14k Mcap" on X was read as the market cap at the post and is most likely the author's earlier entry price ([receipt](https://struk-3ui.pages.dev/r/8f180262762e.html)); the reading instruction was changed the same day, and a sweep of every market cap quote found no other entry or call price read as a current cap. Five holder counts were judged "off" by less than the sources themselves differ: measured in one minute on six fresh tokens, Coingecko's holder count was 0.87 to 1.45 times the on-chain owner count, so holder claims now match within 50%.
 
 ## The verdict rule
 
@@ -131,13 +131,13 @@ When the window itself swung 2x or more, the receipt says so and shows the value
 ## The live app
 
 - A small Linux box runs three processes from the same binary: `struk serve` (the app), `struk run` (the agent) and `struk bot` (Telegram). A Cloudflare Pages worker sits in front and serves a static copy of the ledger if the box is down. Details: [deploy/README.md](deploy/README.md).
-- Limits, all failing closed: five checks per caller in ten minutes, 400 receipts a day in total, of which the agent takes at most 10 an hour.
+- Limits, all failing closed: five checks per caller in ten minutes, 400 receipts a day in total; the agent takes at most 10 an hour and 200 a day, visitors share the other 200.
 - The server reads one receipt at a time and caches small summaries, so memory stays near 8 MB at 3,000 receipts.
 
 ## Limits
 
 - Fully diluted value stands in for market cap.
-- Liquidity, holders and top 10 share cannot be read back in time; they are judged only on fresh posts. Holder counts differ between data sources: struk uses Coingecko's.
+- Liquidity, holders and top 10 share cannot be read back in time; they are judged only on fresh posts. Holder counts differ between data sources by up to about 45%; struk uses Coingecko's and judges within 50%.
 - The post-minute candle can include trades from the seconds after the post, and the 24 hour volume includes the hour the post falls in.
 - A post without a contract address is skipped. struk does not guess a token from a ticker.
 - The Telegram feed reads only what a channel shows on its public preview page.
