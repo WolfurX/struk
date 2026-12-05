@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:2c352c8a8f5de8e6d020369507a7074b27b216938ba66e28fe27e3a2ede204c2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "263oXBwacwsftyEBJkVFxa8MZGuCqEXDBth4usYauz6JixWqSFQ7ASjMbhz4YSBAyuE7o9jQeqkzsRJJnYFqCtTz",
+    "slot": 529559468
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -62.2,
+      "checked_ts": 1796432967,
+      "fdv_usd": 85358.0,
+      "last_trade_ts": 1796432820
+    }
+  ],
+  "hash": "2c352c8a8f5de8e6d020369507a7074b27b216938ba66e28fe27e3a2ede204c2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 225564.0,
+      "last_trade_age_s": 12
+    },
+    "checked_ts": 1796429482,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 219000.0,
+        "kind": "market_cap",
+        "lag_s": 12,
+        "observed": {
+          "high": 273533.28392405424,
+          "low": 142079.50835008227
+        },
+        "quote": "MC Now: $219k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796429232,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89244"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 15472614.0,
+          "first_pool_at": "2026-12-04T13:02:21Z",
+          "mint": "HbPtyJiXmvnLjY5LWb5FEhrtxKbkKtX1vLNQLf58fxgN"
+        },
+        {
+          "fdv_usd": 4062229.0,
+          "first_pool_at": "2026-12-04T23:05:59Z",
+          "mint": "M2a5wFo8J6GTwdwc5Lk8kFVhZXA8tLapDYSFiQ4pump"
+        },
+        {
+          "fdv_usd": 1680856.0,
+          "first_pool_at": "2024-05-01T17:00:17Z",
+          "mint": "FQddEUoqKPnAsc4UTkAdAUV3LnCXoZEJMazguC1N11kC"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796429481,
+        "path": "/onchain/networks/solana/tokens/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796429481,
+        "path": "/onchain/networks/solana/tokens/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump/info"
+      },
+      {
+        "fetched_ts": 1796429482,
+        "path": "/onchain/networks/solana/tokens/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796429482,
+        "path": "/onchain/networks/solana/tokens/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump/ohlcv/minute?aggregate=1&before_timestamp=1796429232&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796429482,
+        "path": "/onchain/networks/solana/tokens/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump/ohlcv/hour?aggregate=1&before_timestamp=1796429232&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796429482,
+        "path": "/onchain/search/pools?query=Jesus&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6aee742b4d372da58160f1700c0de61e7e641ad0af1ade0f41a28a0a0c352b6b",
+    "token": {
+      "mint": "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump",
+      "name": "So Did Jesus",
+      "supply": 1000000000.0,
+      "symbol": "Jesus",
+      "top_pool": "4jLeMJztRFHUNqbz1ejVFT8dMtMm1QUMgRUqHwgevRZw"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:f1dc63d58b639cef5ca6edb5f91b36a42926f95478f1da67c6e53b93455f880e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "7AbGjGhLMotZRBwmNifKVpCzqwqoAf9H2TPYPnEzBi4wE6bXyY1Sy5bDcLND69xsRUv9iLimfKQgLLhDnSTgrVx",
+    "slot": 529304428
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -66.4,
+      "checked_ts": 1796371372,
+      "fdv_usd": 9118.0,
+      "last_trade_ts": 1796371140
+    }
+  ],
+  "hash": "f1dc63d58b639cef5ca6edb5f91b36a42926f95478f1da67c6e53b93455f880e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27108.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1796368246,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 21100.0,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 35670.87460383084,
+          "low": 18372.4532215777
+        },
+        "quote": "MC: $21.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796367591,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122758"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 67866.0,
+          "first_pool_at": "2026-12-04T06:55:09Z",
+          "mint": "EtLCBVVV4wDkzWFgz192GySUqR3mGUPBCb4832G8HAzu"
+        },
+        {
+          "fdv_usd": 34820.0,
+          "first_pool_at": "2026-12-04T06:58:29Z",
+          "mint": "SQ8jkhFht3NbmdSaoPL3wMb95bedTtNTqf42p4z1hEQ"
+        },
+        {
+          "fdv_usd": 5292.0,
+          "first_pool_at": "2025-10-10T00:08:59Z",
+          "mint": "GjyCDgAP93rY4B5cjoKBvezwxLDjkSE6evi97mJBn98U"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796368246,
+        "path": "/onchain/networks/solana/tokens/Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796368246,
+        "path": "/onchain/networks/solana/tokens/Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry/info"
+      },
+      {
+        "fetched_ts": 1796368246,
+        "path": "/onchain/networks/solana/tokens/Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796368246,
+        "path": "/onchain/networks/solana/tokens/Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry/ohlcv/minute?aggregate=1&before_timestamp=1796367591&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796368246,
+        "path": "/onchain/networks/solana/tokens/Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry/ohlcv/hour?aggregate=1&before_timestamp=1796367591&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796368247,
+        "path": "/onchain/search/pools?query=Hanukkah&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1b46c99a9fcbc04e4d049fe46aabdd8db0bc7004c369f81a0d7db03b298ae6b3",
+    "token": {
+      "mint": "Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry",
+      "name": "Hanukkah coin",
+      "supply": 1000000000.0,
+      "symbol": "Hanukkah",
+      "top_pool": "A2VqmvCKdJqzEuomYsSCdxAaXXxGKEAE72RgDejV84h8"
+    },
+    "v": 1
+  }
+}

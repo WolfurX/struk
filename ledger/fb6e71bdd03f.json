@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:fb6e71bdd03fd30dd5f630105a13fe4d008ca275693f5f34961339c66e8ea281",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5H3UuhAYDvoemBoVQXtmU2sGcCCLEyjsxjmZeJEYrbFdt6K1XCjUS6A8GR7gEuBfrnqirC2xey4KZs6g5v1b6Aew",
+    "slot": 529297902
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -63.1,
+      "checked_ts": 1796370445,
+      "fdv_usd": 34687.0,
+      "last_trade_ts": 1796370180
+    }
+  ],
+  "hash": "fb6e71bdd03fd30dd5f630105a13fe4d008ca275693f5f34961339c66e8ea281",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 94017.0,
+      "last_trade_age_s": 32
+    },
+    "checked_ts": 1796366675,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 86700.0,
+        "kind": "market_cap",
+        "lag_s": 32,
+        "observed": {
+          "high": 100030.02948542965,
+          "low": 48654.9281275011
+        },
+        "quote": "MC: 42.2k to 86.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796366612,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193238"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 48745.0,
+          "first_pool_at": "2026-12-03T19:06:32Z",
+          "mint": "FT7wJDH92J3mtwHmpX3RViUDRKdKvLAcmVXCz9Uupump"
+        },
+        {
+          "fdv_usd": 42601.0,
+          "first_pool_at": "2026-12-04T02:28:25Z",
+          "mint": "AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump"
+        },
+        {
+          "fdv_usd": 5951.0,
+          "first_pool_at": "2026-12-03T17:45:14Z",
+          "mint": "AUbAqPqjXaDaXzUHhP15n8UPDjm6SsbetSiFXq1ppump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796366674,
+        "path": "/onchain/networks/solana/tokens/F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796366675,
+        "path": "/onchain/networks/solana/tokens/F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP/info"
+      },
+      {
+        "fetched_ts": 1796366675,
+        "path": "/onchain/networks/solana/tokens/F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796366675,
+        "path": "/onchain/networks/solana/tokens/F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP/ohlcv/minute?aggregate=1&before_timestamp=1796366612&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366675,
+        "path": "/onchain/networks/solana/tokens/F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP/ohlcv/hour?aggregate=1&before_timestamp=1796366612&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366675,
+        "path": "/onchain/search/pools?query=Suzy&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ee1f447a105645d6299fbf69fd582394b669c7e993ef9e7dc61f1423dfc290c9",
+    "token": {
+      "mint": "F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP",
+      "name": "Moo Chasu",
+      "supply": 1000000000.0,
+      "symbol": "Suzy",
+      "top_pool": "2x6yFNUQdqseuCZA65vc99KugPLoc17PCknkUyrMMbNn"
+    },
+    "v": 1
+  }
+}

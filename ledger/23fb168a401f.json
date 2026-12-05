@@ -1,0 +1,92 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:23fb168a401f02ea21010705529257f837cd5bd4f86fbc9f1c71fbd3a79a4c3e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "1k1QyNYpVFzPXCZLZg1eZ3rgaNRosZZsd3EiDKZzxn6RCVeu6rGjC9FUbY9zfyzvn3MDE3pm4bMca1ThQfSgoBd",
+    "slot": 529559466
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -66.1,
+      "checked_ts": 1796432967,
+      "fdv_usd": 4533.0,
+      "last_trade_ts": 1796432880
+    }
+  ],
+  "hash": "23fb168a401f02ea21010705529257f837cd5bd4f86fbc9f1c71fbd3a79a4c3e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13391.0,
+      "last_trade_age_s": 26
+    },
+    "checked_ts": 1796429479,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14800.0,
+        "kind": "market_cap",
+        "lag_s": 26,
+        "observed": {
+          "high": 16903.599919251115,
+          "low": 7990.750219105452
+        },
+        "quote": "MC: $14.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796429306,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123021"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1416.0,
+          "first_pool_at": "2026-11-09T15:40:10Z",
+          "mint": "doqTAq8Kq3CpsQhXG3jnFP8dEzDvmdsfy3UFVwkpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796429478,
+        "path": "/onchain/networks/solana/tokens/F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796429478,
+        "path": "/onchain/networks/solana/tokens/F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump/info"
+      },
+      {
+        "fetched_ts": 1796429479,
+        "path": "/onchain/networks/solana/tokens/F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796429479,
+        "path": "/onchain/networks/solana/tokens/F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump/ohlcv/minute?aggregate=1&before_timestamp=1796429306&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796429479,
+        "path": "/onchain/networks/solana/tokens/F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump/ohlcv/hour?aggregate=1&before_timestamp=1796429306&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796429479,
+        "path": "/onchain/search/pools?query=POVERTY&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c4a8a4d04a0fa4587a803e0973dff15c53849fe9fcff77759e4f554caf6b7072",
+    "token": {
+      "mint": "F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump",
+      "name": "POVERTY",
+      "supply": 999999999.999998,
+      "symbol": "POVERTY",
+      "top_pool": "7GyXZABpG9d6bTyd17qHd53B11nMvLUsuZesVra6UEbM"
+    },
+    "v": 1
+  }
+}

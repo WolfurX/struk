@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:fea966aa86cf6a4c7f64fe169ec19d8d1f48f8be23632472c2678be505a0d0b7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5MGoRz8TWv2gmgvNnDKjJMhMdB7mkaEj8bcM6Wbhf2aWoESq5N7QKaQA24h4tLdNA5YNmjjAhwqKgm2nTf1faH8f",
+    "slot": 529580592
+  },
+  "followups": [],
+  "hash": "fea966aa86cf6a4c7f64fe169ec19d8d1f48f8be23632472c2678be505a0d0b7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37901.0,
+      "last_trade_age_s": 949
+    },
+    "checked_ts": 1796434553,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41208.0,
+        "kind": "market_cap",
+        "lag_s": 949,
+        "observed": {
+          "high": 37900.617702532414,
+          "low": 37177.08834399256
+        },
+        "quote": "MC $41,208",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 481.0,
+        "kind": "holders",
+        "lag_s": 64,
+        "observed": {
+          "high": 145.0,
+          "low": 145.0
+        },
+        "quote": "Holders: 481",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796434489,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106863"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 795163713.0,
+          "first_pool_at": "2026-10-23T19:22:27Z",
+          "mint": "4ighq4oUKZyfWwrdhW5MSWB35JPZTnwqwDGYexsTq688"
+        },
+        {
+          "fdv_usd": 775036961.0,
+          "first_pool_at": "2026-08-21T15:13:00Z",
+          "mint": "8oGJhQWm3FKQWmFJBtzjPhUS9jsM2gxmJ9jdnkrjsVuZ"
+        },
+        {
+          "fdv_usd": 628479529.0,
+          "first_pool_at": "2026-11-18T04:38:20Z",
+          "mint": "7w5Vtz9qavF1hDipAsEZq5GnYjQa3grtGbZaKqVZF16V"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796434553,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796434553,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/info"
+      },
+      {
+        "fetched_ts": 1796434553,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796434553,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/ohlcv/minute?aggregate=1&before_timestamp=1796434489&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796434553,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/ohlcv/hour?aggregate=1&before_timestamp=1796434489&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796434554,
+        "path": "/onchain/search/pools?query=BTC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "90e0d872de91b727f3f64922e099345b4257896dfc515fab7a6a7011ea67436f",
+    "token": {
+      "mint": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+      "name": "Big Trashy Coin",
+      "supply": 1000000000.0,
+      "symbol": "BTC",
+      "top_pool": "Fz8Y3XYxKqzcXPbDwtfgCcpPXVH5ubcpoXQL1i1ynR2C"
+    },
+    "v": 1
+  }
+}

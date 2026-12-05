@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:3fd0b222955e6d3f9fecf14aea8b2ae90e66f9360bf0a7e42d60aeb687ad4d97",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "qUiqhguGhquLNt3RitYGFFqYBH4P6N7DhpwdxjZU3TmguE5VozEit9WJTAgvF4ASFh5XnVq3BrnDjge1bu2PES8",
+    "slot": 529331819
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 6.6,
+      "checked_ts": 1796378290,
+      "fdv_usd": 469287.0,
+      "last_trade_ts": 1796378220
+    }
+  ],
+  "hash": "3fd0b222955e6d3f9fecf14aea8b2ae90e66f9360bf0a7e42d60aeb687ad4d97",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 440269.0,
+      "last_trade_age_s": 32
+    },
+    "checked_ts": 1796374817,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 423492.52,
+        "kind": "market_cap",
+        "lag_s": 32,
+        "observed": {
+          "high": 505379.3164681602,
+          "low": 374912.898383876
+        },
+        "quote": "Now Marketcap: $42,987.28 To $423,492.52",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796374652,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115832"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 1786459.0,
+          "first_pool_at": "2024-05-01T17:00:17Z",
+          "mint": "FQddEUoqKPnAsc4UTkAdAUV3LnCXoZEJMazguC1N11kC"
+        },
+        {
+          "fdv_usd": 658906.0,
+          "first_pool_at": "2026-12-04T08:55:59Z",
+          "mint": "91WirMeQusqUPimtSFBBAvsDRGghZa8jXmsQ6TMRTq79"
+        },
+        {
+          "fdv_usd": 171032.0,
+          "first_pool_at": "2026-12-04T07:05:46Z",
+          "mint": "BDBRzcB3kpY9CcKKJTkSLSt6NU9Mxenn15G8oczi58nL"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796374817,
+        "path": "/onchain/networks/solana/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796374817,
+        "path": "/onchain/networks/solana/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump/info"
+      },
+      {
+        "fetched_ts": 1796374817,
+        "path": "/onchain/networks/solana/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796374817,
+        "path": "/onchain/networks/solana/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump/ohlcv/minute?aggregate=1&before_timestamp=1796374652&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796374817,
+        "path": "/onchain/networks/solana/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump/ohlcv/hour?aggregate=1&before_timestamp=1796374652&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796374818,
+        "path": "/onchain/search/pools?query=Jesus&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c9f31fedaadbcf112dd6069a92265d47ca2c7a047cf096105938e4b91ba18f3c",
+    "token": {
+      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "name": "So Did Jesus",
+      "supply": 1000000000.0,
+      "symbol": "Jesus",
+      "top_pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:e0f2a057573d33117ca61bd87841968e674e5123c002fa17ff20b2aec40bcd18",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5rHkdvPUQZ6UQg5qJhyKqzuWUVpawzzEaJnZhUzGhkHiZbFoVix7uMCBRXRQR4nGXfGvUDJmTNtpgJNjw7G3hFu9",
+    "slot": 529304426
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 67.5,
+      "checked_ts": 1796371372,
+      "fdv_usd": 79791.0,
+      "last_trade_ts": 1796371320
+    }
+  ],
+  "hash": "e0f2a057573d33117ca61bd87841968e674e5123c002fa17ff20b2aec40bcd18",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 47642.0,
+      "last_trade_age_s": 50
+    },
+    "checked_ts": 1796368241,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 46570.0,
+        "kind": "market_cap",
+        "lag_s": 50,
+        "observed": {
+          "high": 48258.549398887844,
+          "low": 41453.41018026612
+        },
+        "quote": "MC $46,570",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1836.0,
+        "kind": "holders",
+        "lag_s": 471,
+        "observed": {
+          "high": 2242.0,
+          "low": 2242.0
+        },
+        "quote": "Holders: 1,836",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796367770,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106717"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 608462.0,
+          "first_pool_at": "2026-11-27T08:49:47Z",
+          "mint": "HSbk2kPyr4uAkEHpcYyD89MHpzNshLbijZJNdD2fpump"
+        },
+        {
+          "fdv_usd": 16222.0,
+          "first_pool_at": "2026-11-15T11:00:18Z",
+          "mint": "9HFUEab7sompLDPTAaTGkryMNGbtBaFMhHMVpJEBpump"
+        },
+        {
+          "fdv_usd": 1942.0,
+          "first_pool_at": "2026-12-03T13:02:44Z",
+          "mint": "Fft1KMgBw2ZepUogdtsTZVDmr7YMfnn6fc4tAdRFpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796368240,
+        "path": "/onchain/networks/solana/tokens/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796368240,
+        "path": "/onchain/networks/solana/tokens/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump/info"
+      },
+      {
+        "fetched_ts": 1796368240,
+        "path": "/onchain/networks/solana/tokens/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796368241,
+        "path": "/onchain/networks/solana/tokens/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump/ohlcv/minute?aggregate=1&before_timestamp=1796367770&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796368241,
+        "path": "/onchain/networks/solana/tokens/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump/ohlcv/hour?aggregate=1&before_timestamp=1796367770&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796368241,
+        "path": "/onchain/search/pools?query=Rockstar&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d78cb7db8b0b3cd0f714ebc597c8fe9c1bbf0d374a4f049a64e85a694bf9d98f",
+    "token": {
+      "mint": "DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump",
+      "name": "Rockstar Games",
+      "supply": 1000000000.0,
+      "symbol": "Rockstar",
+      "top_pool": "HSUqxRsB19sTcNjxJG8oVTqoEuaz66jtsCxhJoNQGLLK"
+    },
+    "v": 1
+  }
+}

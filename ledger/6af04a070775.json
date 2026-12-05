@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:6af04a0707759867a0207c8dae3a0aeb49d3c9c0347af8abd3a6deb0f6b970b7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4MYqRYy8oxyaSXBKjHZMaKNErAQJmMEjEV1xYugB2J83dZRQDbHLiJwK5dvTgymf8vjeYTqKJYuMY3gYUbkHyDpD",
+    "slot": 529323974
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -8.1,
+      "checked_ts": 1796376409,
+      "fdv_usd": 11707.0,
+      "last_trade_ts": 1796376180
+    }
+  ],
+  "hash": "6af04a0707759867a0207c8dae3a0aeb49d3c9c0347af8abd3a6deb0f6b970b7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 12736.0,
+      "last_trade_age_s": 49
+    },
+    "checked_ts": 1796372935,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12700.0,
+        "kind": "market_cap",
+        "lag_s": 49,
+        "observed": {
+          "high": 13980.113046360355,
+          "low": 8270.736602627621
+        },
+        "quote": "MC: $12.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796372629,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122771"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 3402.0,
+          "first_pool_at": "2026-12-03T17:06:55Z",
+          "mint": "2VkTm9bN8CgK9SxwKAerZ6KZsdYbgubJMF23mUEcSp8C"
+        },
+        {
+          "fdv_usd": 3156.0,
+          "first_pool_at": "2026-12-03T13:46:43Z",
+          "mint": "9p48zjFidhLe4dp5H3kYdoPfFkgRtNDEedBbxC72hcga"
+        },
+        {
+          "fdv_usd": 3127.0,
+          "first_pool_at": "2026-12-03T17:28:37Z",
+          "mint": "EixUkeNvg9Svw4CivaBKMKQAe7yX5UtwFaYe4L9BZv97"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796372934,
+        "path": "/onchain/networks/solana/tokens/HgXXYkJ9uxUWPqa32p2yrVQYJ7AzmYGg7ba2zL34pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796372934,
+        "path": "/onchain/networks/solana/tokens/HgXXYkJ9uxUWPqa32p2yrVQYJ7AzmYGg7ba2zL34pump/info"
+      },
+      {
+        "fetched_ts": 1796372934,
+        "path": "/onchain/networks/solana/tokens/HgXXYkJ9uxUWPqa32p2yrVQYJ7AzmYGg7ba2zL34pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796372934,
+        "path": "/onchain/networks/solana/tokens/HgXXYkJ9uxUWPqa32p2yrVQYJ7AzmYGg7ba2zL34pump/ohlcv/minute?aggregate=1&before_timestamp=1796372629&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796372935,
+        "path": "/onchain/networks/solana/tokens/HgXXYkJ9uxUWPqa32p2yrVQYJ7AzmYGg7ba2zL34pump/ohlcv/hour?aggregate=1&before_timestamp=1796372629&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796372935,
+        "path": "/onchain/search/pools?query=PQSD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b35a7f71d82bdbabe54b29ee1b570a787d5cb5c4501b034324d83af936ff27d1",
+    "token": {
+      "mint": "HgXXYkJ9uxUWPqa32p2yrVQYJ7AzmYGg7ba2zL34pump",
+      "name": "Post Quantum Stress Disorder",
+      "supply": 1000000000.0,
+      "symbol": "PQSD",
+      "top_pool": "FAPfPYDu14pxGoffKcgibPThQR7RwJXuWkc2jxQLF849"
+    },
+    "v": 1
+  }
+}

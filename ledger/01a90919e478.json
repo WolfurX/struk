@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:01a90919e47828f0c9e15deb7c0d778ad9f3ee07e60dc4e707c481746488afa1",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3RLxzUjJiHfnzminh4N42KZBWc23stPfTuiizy6V3gN48KfkvzH6qwazAFzUN2nXRct5WgTjNSZHeRYNrtpZh7dZ",
+    "slot": 529563405
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 87.3,
+      "checked_ts": 1796433918,
+      "fdv_usd": 37901.0,
+      "last_trade_ts": 1796433540
+    }
+  ],
+  "hash": "01a90919e47828f0c9e15deb7c0d778ad9f3ee07e60dc4e707c481746488afa1",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 20233.0,
+      "last_trade_age_s": 59
+    },
+    "checked_ts": 1796430430,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14400.0,
+        "kind": "market_cap",
+        "lag_s": 59,
+        "observed": {
+          "high": 22917.79850224646,
+          "low": 16088.182319903457
+        },
+        "quote": "MC: $14.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796430299,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123027"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 795163713.0,
+          "first_pool_at": "2026-10-23T19:22:27Z",
+          "mint": "4ighq4oUKZyfWwrdhW5MSWB35JPZTnwqwDGYexsTq688"
+        },
+        {
+          "fdv_usd": 775036961.0,
+          "first_pool_at": "2026-08-21T15:13:00Z",
+          "mint": "8oGJhQWm3FKQWmFJBtzjPhUS9jsM2gxmJ9jdnkrjsVuZ"
+        },
+        {
+          "fdv_usd": 628479529.0,
+          "first_pool_at": "2026-11-18T04:38:20Z",
+          "mint": "7w5Vtz9qavF1hDipAsEZq5GnYjQa3grtGbZaKqVZF16V"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796430429,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796430429,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/info"
+      },
+      {
+        "fetched_ts": 1796430430,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796430430,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/ohlcv/minute?aggregate=1&before_timestamp=1796430299&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796430430,
+        "path": "/onchain/networks/solana/tokens/6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump/ohlcv/hour?aggregate=1&before_timestamp=1796430299&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796430430,
+        "path": "/onchain/search/pools?query=BTC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "5e59a16f484e72ac9d95b66828a54a98dba642703536154e82c5590d150f89b1",
+    "token": {
+      "mint": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+      "name": "Big Trashy Coin",
+      "supply": 1000000000.0,
+      "symbol": "BTC",
+      "top_pool": "Fz8Y3XYxKqzcXPbDwtfgCcpPXVH5ubcpoXQL1i1ynR2C"
+    },
+    "v": 1
+  }
+}

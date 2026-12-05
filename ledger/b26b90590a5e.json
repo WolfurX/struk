@@ -1,0 +1,78 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:b26b90590a5ef4d7ad01dcc1bafda1b273d5df3196fda75f0b561697f9cf504f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5JJpKLGexNJ51g7EUCDf5wZn7gFrck2YfzLKbLWhCJ1hddQe8JoJZJWD91YbicKxG2WEzPc81q4o4hyW6YVuXyGC",
+    "slot": 529577932
+  },
+  "followups": [],
+  "hash": "b26b90590a5ef4d7ad01dcc1bafda1b273d5df3196fda75f0b561697f9cf504f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 19382.0,
+      "last_trade_age_s": 40
+    },
+    "checked_ts": 1796433914,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13000.0,
+        "kind": "market_cap",
+        "lag_s": 40,
+        "observed": {
+          "high": 20682.292543312473,
+          "low": 7389.344903294569
+        },
+        "quote": "MC: $13k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796433760,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123045"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796433914,
+        "path": "/onchain/networks/solana/tokens/4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796433914,
+        "path": "/onchain/networks/solana/tokens/4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump/info"
+      },
+      {
+        "fetched_ts": 1796433914,
+        "path": "/onchain/networks/solana/tokens/4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796433914,
+        "path": "/onchain/networks/solana/tokens/4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump/ohlcv/minute?aggregate=1&before_timestamp=1796433760&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796433914,
+        "path": "/onchain/networks/solana/tokens/4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump/ohlcv/hour?aggregate=1&before_timestamp=1796433760&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796433915,
+        "path": "/onchain/search/pools?query=B%3DLLS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "969f75e2720fe2b0d9187e705e04be634855671c66b601ea9897d9b6bd89d403",
+    "token": {
+      "mint": "4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump",
+      "name": "B=LLS",
+      "supply": 1000000000.0,
+      "symbol": "B=LLS",
+      "top_pool": "28ngNAM9TEDJiiK4guyMSsss36cG9RPEhN9ACZHmRRQj"
+    },
+    "v": 1
+  }
+}

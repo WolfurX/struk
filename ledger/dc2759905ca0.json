@@ -1,0 +1,114 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:dc2759905ca04822e8b47ed285ce75ad6336854668f7ae1f87d8c20561a45145",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3dhFjEvBXVYPg3eKhQpdevqofDncf2vHmprBZ6kA8UAybbCuKhtkeKPRTE7rPxn4jnApXD3JWWEjUv6gyJo5Gsnz",
+    "slot": 529321318
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 41.8,
+      "checked_ts": 1796375772,
+      "fdv_usd": 52729.0,
+      "last_trade_ts": 1796375580
+    }
+  ],
+  "hash": "dc2759905ca04822e8b47ed285ce75ad6336854668f7ae1f87d8c20561a45145",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37190.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796372294,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 36855.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 38632.44562198474,
+          "low": 32969.524931915
+        },
+        "quote": "MC $36,855",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1855.0,
+        "kind": "holders",
+        "lag_s": 258,
+        "observed": {
+          "high": 2263.0,
+          "low": 2263.0
+        },
+        "quote": "Holders: 1,855",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796372036,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106726"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 87215.0,
+          "first_pool_at": "2026-12-03T19:06:32Z",
+          "mint": "FT7wJDH92J3mtwHmpX3RViUDRKdKvLAcmVXCz9Uupump"
+        },
+        {
+          "fdv_usd": 44485.0,
+          "first_pool_at": "2026-12-04T08:09:01Z",
+          "mint": "J46igtQqeEBDUacM3t5BvSBiPWqbKNugRcihGYbpP5ch"
+        },
+        {
+          "fdv_usd": 35971.0,
+          "first_pool_at": "2026-12-04T02:28:25Z",
+          "mint": "AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796372294,
+        "path": "/onchain/networks/solana/tokens/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796372294,
+        "path": "/onchain/networks/solana/tokens/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump/info"
+      },
+      {
+        "fetched_ts": 1796372294,
+        "path": "/onchain/networks/solana/tokens/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796372294,
+        "path": "/onchain/networks/solana/tokens/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump/ohlcv/minute?aggregate=1&before_timestamp=1796372036&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796372294,
+        "path": "/onchain/networks/solana/tokens/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump/ohlcv/hour?aggregate=1&before_timestamp=1796372036&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796372294,
+        "path": "/onchain/search/pools?query=Suzy&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ed240dd633bf2b3454630f0f64fb0efec82cfbea92825098599a995f30b93508",
+    "token": {
+      "mint": "35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump",
+      "name": "MOOSUZY",
+      "supply": 970002251.786202,
+      "symbol": "Suzy",
+      "top_pool": "DpnbLEJqxD38dLnzHpGJMjjtww54p4s6qL928aNbjYoj"
+    },
+    "v": 1
+  }
+}

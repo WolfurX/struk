@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:695f4550084a2f982ce4750d2aca1ba239746cccd42767b716045169ef3accec",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5HG4dUjwSwL2Lk74PNzS1PMPy2U7NJ2EZF8sWxZ4JfRYmHE7xpHVwZZZGzSZw3s3m374t1nHUAaAKxuGgV4aXG8s",
+    "slot": 529309619
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1796372935,
+      "fdv_usd": 39592.0,
+      "last_trade_ts": 1796368920
+    }
+  ],
+  "hash": "695f4550084a2f982ce4750d2aca1ba239746cccd42767b716045169ef3accec",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 39592.0,
+      "last_trade_age_s": 320
+    },
+    "checked_ts": 1796369486,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 43833.71,
+        "kind": "market_cap",
+        "lag_s": 320,
+        "observed": {
+          "high": 42621.145636180336,
+          "low": 25879.20298477095
+        },
+        "quote": "Market Cap: $43,833.71",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796369240,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115044"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 71284.0,
+          "first_pool_at": "2026-12-04T07:24:55Z",
+          "mint": "GVvALHMaDjsE6JeAfyZZjbEeuFtamn6NVzR3ydUo6jj"
+        },
+        {
+          "fdv_usd": 54941.0,
+          "first_pool_at": "2026-12-04T07:25:41Z",
+          "mint": "Bawkmj5hrYc2BkiyKVEDXgfkm9EyTtfj911FRF4FAxut"
+        },
+        {
+          "fdv_usd": 36973.0,
+          "first_pool_at": "2026-12-04T07:25:48Z",
+          "mint": "DTsgZnNt84e4FhKruxek9Jf31Kzpf3ubQVmErxXsSkuG"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796369485,
+        "path": "/onchain/networks/solana/tokens/FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796369485,
+        "path": "/onchain/networks/solana/tokens/FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump/info"
+      },
+      {
+        "fetched_ts": 1796369486,
+        "path": "/onchain/networks/solana/tokens/FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796369486,
+        "path": "/onchain/networks/solana/tokens/FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump/ohlcv/minute?aggregate=1&before_timestamp=1796369240&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796369486,
+        "path": "/onchain/networks/solana/tokens/FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump/ohlcv/hour?aggregate=1&before_timestamp=1796369240&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796369486,
+        "path": "/onchain/search/pools?query=Banger&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3e25ac622d4003f84e6fd0fe29ee09637da59ffb7e86c30295e5e7004d362b34",
+    "token": {
+      "mint": "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump",
+      "name": "Bangercoin",
+      "supply": 981480867.261799,
+      "symbol": "Banger",
+      "top_pool": "88QB3yAu1eZfBiFYSazJYZ29sM57g7cZz69KureguEP8"
+    },
+    "v": 1
+  }
+}

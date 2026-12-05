@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:6ec2f6c6ce7adc08d93e43a96acf3fa0b0969d267ca110471281369fa3e027d6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3v8ENZHZSTysEPnuHwob3RR2vRoaxGwddw1tBQLbwgrrELDD9mF4XV2X2LThy19rWiRXWaZygYpr8r6Bz9eAb2D",
+    "slot": 529558136
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -89.8,
+      "checked_ts": 1796432968,
+      "fdv_usd": 2817.0,
+      "last_trade_ts": 1796432580
+    }
+  ],
+  "hash": "6ec2f6c6ce7adc08d93e43a96acf3fa0b0969d267ca110471281369fa3e027d6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27494.0,
+      "last_trade_age_s": 20
+    },
+    "checked_ts": 1796429159,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37600.0,
+        "kind": "market_cap",
+        "lag_s": 20,
+        "observed": {
+          "high": 42686.2746545101,
+          "low": 22442.6166088038
+        },
+        "quote": "MC: $37.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796429060,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123020"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 113183411.0,
+          "first_pool_at": "2026-07-06T04:25:32Z",
+          "mint": "32214Xq4VQFD45U27P8ajnVvCAWbMuhf6ZEps4XEf5WJ"
+        },
+        {
+          "fdv_usd": 96076335.0,
+          "first_pool_at": "2026-09-05T15:59:07Z",
+          "mint": "A189CFJ84nPD9wictx3GRLMLHFbnJuc5mhwGG3ozdeVY"
+        },
+        {
+          "fdv_usd": 94394724.0,
+          "first_pool_at": "2026-09-07T05:42:33Z",
+          "mint": "4iTjvLSaKvsBguK9d4Nyntri8xuKmqaMN2iQ7FaaC8sF"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796429158,
+        "path": "/onchain/networks/solana/tokens/2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796429158,
+        "path": "/onchain/networks/solana/tokens/2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS/info"
+      },
+      {
+        "fetched_ts": 1796429158,
+        "path": "/onchain/networks/solana/tokens/2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796429158,
+        "path": "/onchain/networks/solana/tokens/2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS/ohlcv/minute?aggregate=1&before_timestamp=1796429060&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796429159,
+        "path": "/onchain/networks/solana/tokens/2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS/ohlcv/hour?aggregate=1&before_timestamp=1796429060&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796429159,
+        "path": "/onchain/search/pools?query=PI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ea425702c60f432c91411ecac94cdb6f17e08e8c247f3566403c185d63fcee45",
+    "token": {
+      "mint": "2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS",
+      "name": "Psyop Inu",
+      "supply": 988841105.810121,
+      "symbol": "PI",
+      "top_pool": "GUu1m4vRwvbp3PkAY2fUuYaoZ62YKrnUsYnun64ZReda"
+    },
+    "v": 1
+  }
+}

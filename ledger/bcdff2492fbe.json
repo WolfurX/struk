@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:bcdff2492fbeb4f6c0af90279e10200852c3eaf66af8517cd4892aeb712e0764",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2dFrUJnRQWTSNjH7zHAgEJcCuHJ4qwfSfZVhxDs1L3AscWDcdbK8ePdY2RChA52C6ASt52JrEiXFt1VtsGeGqySt",
+    "slot": 529556800
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -35.4,
+      "checked_ts": 1796432648,
+      "fdv_usd": 13860.0,
+      "last_trade_ts": 1796432340
+    }
+  ],
+  "hash": "bcdff2492fbeb4f6c0af90279e10200852c3eaf66af8517cd4892aeb712e0764",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 21451.0,
+      "last_trade_age_s": 16
+    },
+    "checked_ts": 1796428843,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19800.0,
+        "kind": "market_cap",
+        "lag_s": 16,
+        "observed": {
+          "high": 21777.228534899627,
+          "low": 14422.224888621207
+        },
+        "quote": "MC: $19.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796428756,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123018"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 2976.0,
+          "first_pool_at": "2026-12-04T23:30:57Z",
+          "mint": "2cRrAACYQ5WDqbXme1nL2R1kEF2WeqjVtRJ21vDX2diG"
+        },
+        {
+          "fdv_usd": 2851.0,
+          "first_pool_at": "2026-12-04T23:25:11Z",
+          "mint": "5k3zJgecDf6Hr3eex63u4tqHatz95X41hLCdiXs5pump"
+        },
+        {
+          "fdv_usd": 2005.0,
+          "first_pool_at": "2026-12-02T22:17:24Z",
+          "mint": "5TpZFBBDCfGqhy4Y8X2PRzBvvStSGHUNsEGfKKSApump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796428842,
+        "path": "/onchain/networks/solana/tokens/34UV7Kskug8ryHw6PUcyMEbYr9dedEQzPodZqWVepump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796428843,
+        "path": "/onchain/networks/solana/tokens/34UV7Kskug8ryHw6PUcyMEbYr9dedEQzPodZqWVepump/info"
+      },
+      {
+        "fetched_ts": 1796428843,
+        "path": "/onchain/networks/solana/tokens/34UV7Kskug8ryHw6PUcyMEbYr9dedEQzPodZqWVepump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796428843,
+        "path": "/onchain/networks/solana/tokens/34UV7Kskug8ryHw6PUcyMEbYr9dedEQzPodZqWVepump/ohlcv/minute?aggregate=1&before_timestamp=1796428756&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796428843,
+        "path": "/onchain/networks/solana/tokens/34UV7Kskug8ryHw6PUcyMEbYr9dedEQzPodZqWVepump/ohlcv/hour?aggregate=1&before_timestamp=1796428756&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796428843,
+        "path": "/onchain/search/pools?query=OJ&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b18a0805925af3c1c5933a2db0e46b736fa5b08daa994a885ab13709c29b57b7",
+    "token": {
+      "mint": "34UV7Kskug8ryHw6PUcyMEbYr9dedEQzPodZqWVepump",
+      "name": "Orange Juice",
+      "supply": 1000000000.0,
+      "symbol": "OJ",
+      "top_pool": "6huBnMJpr9wCjYXhQi2ZyJL9mZ6MxNpMuyRgkSNCjX3c"
+    },
+    "v": 1
+  }
+}

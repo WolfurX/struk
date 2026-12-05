@@ -1,0 +1,92 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:8b0fb87e14cf4d37efc053ef17fabccc63baba836e69ce044891dafff8901097",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5KAhY1RNMf21hBy25ASbAoUPHG5zGyAyhH64hD2sBe7L97B1U7dTZxVho9DnGafin7FDJSB4n3J1B4JnUcbXt2CG",
+    "slot": 529299228
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.7,
+      "checked_ts": 1796370756,
+      "fdv_usd": 1419.0,
+      "last_trade_ts": 1796370420
+    }
+  ],
+  "hash": "8b0fb87e14cf4d37efc053ef17fabccc63baba836e69ce044891dafff8901097",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 110472.0,
+      "last_trade_age_s": 22
+    },
+    "checked_ts": 1796366994,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 105700.0,
+        "kind": "market_cap",
+        "lag_s": 22,
+        "observed": {
+          "high": 121217.57911886161,
+          "low": 8020.259335687468
+        },
+        "quote": "MC: 30.2k to 105.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796366902,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193239"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 3450.0,
+          "first_pool_at": "2026-11-27T16:51:03Z",
+          "mint": "BPLMGdRfQenc6RTnUGjpsYqFsr925ZTenoqbYgKtpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796366993,
+        "path": "/onchain/networks/solana/tokens/J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796366993,
+        "path": "/onchain/networks/solana/tokens/J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump/info"
+      },
+      {
+        "fetched_ts": 1796366993,
+        "path": "/onchain/networks/solana/tokens/J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796366994,
+        "path": "/onchain/networks/solana/tokens/J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump/ohlcv/minute?aggregate=1&before_timestamp=1796366902&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366994,
+        "path": "/onchain/networks/solana/tokens/J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump/ohlcv/hour?aggregate=1&before_timestamp=1796366902&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366994,
+        "path": "/onchain/search/pools?query=McRekt&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1b561c762317c63ecab64a29571350a3f6b12e1256ebb21c511e50632150d4a1",
+    "token": {
+      "mint": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
+      "name": "McRekt",
+      "supply": 1000000000.0,
+      "symbol": "McRekt",
+      "top_pool": "EP9EMU7ssVsuLprZk6emh6kxLEVLivVZTXR8r4Cncg6z"
+    },
+    "v": 1
+  }
+}

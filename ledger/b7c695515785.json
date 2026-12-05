@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:b7c6955157850ecf34d2d150d1eb807e52c188981b031a9e5ad7bec88b7a4a18",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "31FFSDaTbvZdF1autAiYWXbEwPBVAnc5e5XFwNgLw8FrP9iEjJGDKWSYd2wyCE9WEjQYwXRwRsPCQeeLk1MA282Q",
+    "slot": 529297904
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -13.7,
+      "checked_ts": 1796370445,
+      "fdv_usd": 21856.0,
+      "last_trade_ts": 1796370180
+    }
+  ],
+  "hash": "b7c6955157850ecf34d2d150d1eb807e52c188981b031a9e5ad7bec88b7a4a18",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 25321.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796366678,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 24200.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 34158.430062796775,
+          "low": 15638.950019221238
+        },
+        "quote": "MC: $24.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796366588,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122756"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 19909.0,
+          "first_pool_at": "2026-12-04T06:40:14Z",
+          "mint": "AZP1fzyhXBTZeKeGhQoHZU4j8QYmteh8kdHccYioZhFL"
+        },
+        {
+          "fdv_usd": 3031.0,
+          "first_pool_at": "2026-12-03T11:51:32Z",
+          "mint": "De7YTEVmNabMjrnebnUJs8gbKUzqX9c8mNYgVBmjT7xa"
+        },
+        {
+          "fdv_usd": 3004.0,
+          "first_pool_at": "2026-12-03T17:56:17Z",
+          "mint": "DGvp3gJgY3SYt6osfyYBqV5XbTNkC3q2SCKesfezpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796366677,
+        "path": "/onchain/networks/solana/tokens/4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796366677,
+        "path": "/onchain/networks/solana/tokens/4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump/info"
+      },
+      {
+        "fetched_ts": 1796366677,
+        "path": "/onchain/networks/solana/tokens/4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796366678,
+        "path": "/onchain/networks/solana/tokens/4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump/ohlcv/minute?aggregate=1&before_timestamp=1796366588&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366678,
+        "path": "/onchain/networks/solana/tokens/4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump/ohlcv/hour?aggregate=1&before_timestamp=1796366588&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366678,
+        "path": "/onchain/search/pools?query=PQBTC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c61e7517d815f91c88b6c7727c6ee4e8a5a4eb6561ad5322780806888aae1b70",
+    "token": {
+      "mint": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+      "name": "Post Quantum Bitcoin",
+      "supply": 961011004.209958,
+      "symbol": "PQBTC",
+      "top_pool": "2hyY5gcBMJjuppe9xGjcsk583qHxEPFs6r2zkwoHWQYe"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:edfa92ff9ce2d41fb74173e901a3389d108c0394e2335431e8cc1ee2629eb44d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "33LChHrD8wCFWnPQXkf5NuANMuYfdCrgLgup45pyxiukJh6u9tEkEHCnyqT8KnDab3QrGnttndJcdYuruvhTDC8g",
+    "slot": 529327864
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.5,
+      "checked_ts": 1796377355,
+      "fdv_usd": 90090.0,
+      "last_trade_ts": 1796377200
+    }
+  ],
+  "hash": "edfa92ff9ce2d41fb74173e901a3389d108c0394e2335431e8cc1ee2629eb44d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 94334.0,
+      "last_trade_age_s": 75
+    },
+    "checked_ts": 1796373866,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 44600.0,
+        "kind": "market_cap",
+        "lag_s": 75,
+        "observed": {
+          "high": 96309.69642797852,
+          "low": 81519.95552785022
+        },
+        "quote": "MC: $44.6k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796373615,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122775"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796373865,
+        "path": "/onchain/networks/solana/tokens/F6zdY2XVfVtBvVaWh6CQ4q4DM6vMtkWsH1wW8qv9pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796373865,
+        "path": "/onchain/networks/solana/tokens/F6zdY2XVfVtBvVaWh6CQ4q4DM6vMtkWsH1wW8qv9pump/info"
+      },
+      {
+        "fetched_ts": 1796373865,
+        "path": "/onchain/networks/solana/tokens/F6zdY2XVfVtBvVaWh6CQ4q4DM6vMtkWsH1wW8qv9pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796373866,
+        "path": "/onchain/networks/solana/tokens/F6zdY2XVfVtBvVaWh6CQ4q4DM6vMtkWsH1wW8qv9pump/ohlcv/minute?aggregate=1&before_timestamp=1796373615&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796373866,
+        "path": "/onchain/networks/solana/tokens/F6zdY2XVfVtBvVaWh6CQ4q4DM6vMtkWsH1wW8qv9pump/ohlcv/hour?aggregate=1&before_timestamp=1796373615&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796373866,
+        "path": "/onchain/search/pools?query=CursedBob&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d82521247a675a69fdfa0083f346352707667e48df8578b39379073ae2d0a81f",
+    "token": {
+      "mint": "F6zdY2XVfVtBvVaWh6CQ4q4DM6vMtkWsH1wW8qv9pump",
+      "name": "Cursed SpongeBob",
+      "supply": 999999999.999999,
+      "symbol": "CursedBob",
+      "top_pool": "D22u4jdnLXTX3sMCjh3hiZXCwfXdFoR5exqRjniTKsFH"
+    },
+    "v": 1
+  }
+}

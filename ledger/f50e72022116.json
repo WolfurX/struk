@@ -1,0 +1,97 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:f50e7202211627b836a049e3f74020edc5c321701845791e50476d19e011c2af",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4hSUQh49qukbmHargW48w8UD31UKCRvC1RRuuctUqYZS3C4ZxMDY9MFu5osrbqktX6ubcFH8FzbZ1XW1V7jbaT2Q",
+    "slot": 529567322
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -77.8,
+      "checked_ts": 1796434877,
+      "fdv_usd": 2445.0,
+      "last_trade_ts": 1796434500
+    }
+  ],
+  "hash": "f50e7202211627b836a049e3f74020edc5c321701845791e50476d19e011c2af",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 11019.0,
+      "last_trade_age_s": 43
+    },
+    "checked_ts": 1796431370,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14200.0,
+        "kind": "market_cap",
+        "lag_s": 43,
+        "observed": {
+          "high": 22555.114605666447,
+          "low": 7584.207326451748
+        },
+        "quote": "MC: $14.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796431063,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123030"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 118563.0,
+          "first_pool_at": "2026-12-05T00:33:00Z",
+          "mint": "8PDcfBkUEAwXc747siGS2bW7AY7monq33HaA8R3j1GCw"
+        },
+        {
+          "fdv_usd": 2352.0,
+          "first_pool_at": "2026-12-05T00:11:30Z",
+          "mint": "53oTupznX2k45DDeBLAvwxuSXRPSvFZNqsVmW9SKpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796431369,
+        "path": "/onchain/networks/solana/tokens/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796431369,
+        "path": "/onchain/networks/solana/tokens/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump/info"
+      },
+      {
+        "fetched_ts": 1796431369,
+        "path": "/onchain/networks/solana/tokens/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796431369,
+        "path": "/onchain/networks/solana/tokens/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump/ohlcv/minute?aggregate=1&before_timestamp=1796431063&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796431370,
+        "path": "/onchain/networks/solana/tokens/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump/ohlcv/hour?aggregate=1&before_timestamp=1796431063&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796431370,
+        "path": "/onchain/search/pools?query=P%3DENIS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "15b40ba3544c51d0fccfff1c11bfa55552fe1bc9c98737b0193321597c25a88a",
+    "token": {
+      "mint": "UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump",
+      "name": "Quantum Penis",
+      "supply": 1000000000.0,
+      "symbol": "P=ENIS",
+      "top_pool": "3abceEckWA7SxCBEQ91pG72YfPuLgD3FBBw1DyktCRnD"
+    },
+    "v": 1
+  }
+}

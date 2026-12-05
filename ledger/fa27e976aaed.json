@@ -1,0 +1,86 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:fa27e976aaed0b243e0a6af6d60b87f7b30d43eb33355f03f6f6422e997d01fc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5vnXfFDCqvqJSqY7GNcQi9jsgYL4hunbAgJSnstTdBYKfkxGyPCMrrqN2eK4KDNWR4kPJiNQXyuthk6J8Mot3GAe",
+    "slot": 529313603
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.9,
+      "checked_ts": 1796374182,
+      "fdv_usd": 1503.0,
+      "last_trade_ts": 1796373900
+    }
+  ],
+  "hash": "fa27e976aaed0b243e0a6af6d60b87f7b30d43eb33355f03f6f6422e997d01fc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 71814.0,
+      "last_trade_age_s": 1
+    },
+    "checked_ts": 1796370442,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 66100.0,
+        "kind": "market_cap",
+        "lag_s": 1,
+        "observed": {
+          "high": 72982.97957130666,
+          "low": 56137.59652471237
+        },
+        "quote": "MC: 30.6k to 66.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796370301,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193242"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796370441,
+        "path": "/onchain/networks/solana/tokens/5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796370441,
+        "path": "/onchain/networks/solana/tokens/5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump/info"
+      },
+      {
+        "fetched_ts": 1796370441,
+        "path": "/onchain/networks/solana/tokens/5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796370442,
+        "path": "/onchain/networks/solana/tokens/5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump/ohlcv/minute?aggregate=1&before_timestamp=1796370301&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796370442,
+        "path": "/onchain/networks/solana/tokens/5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump/ohlcv/hour?aggregate=1&before_timestamp=1796370301&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796370442,
+        "path": "/onchain/search/pools?query=KROOBERT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3b5378adcf7fc234a9438e1b0a6259aaaab4509fc3f22600fd0ca5a2bb363774",
+    "token": {
+      "mint": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+      "name": "KROOBERT",
+      "supply": 1000000000.0,
+      "symbol": "KROOBERT",
+      "top_pool": "BPM8cmX8S2GeAtEgpbUfevps9X51pWyG9VAKFap4pB4D"
+    },
+    "v": 1
+  }
+}

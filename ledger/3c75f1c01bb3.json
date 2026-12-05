@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:3c75f1c01bb3bf6a354e64f59307cae8740fd1b78fcf096abcb84ae74a41d7e5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "n6Lhs2zXew3zLbsw45sNHqrTVeh366sZdPhBy5z8aAaeVCfWkh6nmtQLDFDrf6CseEQ212MtiWRKhmxZr4KpHF6",
+    "slot": 529316164
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -82.6,
+      "checked_ts": 1796374818,
+      "fdv_usd": 3290.0,
+      "last_trade_ts": 1796374560
+    }
+  ],
+  "hash": "3c75f1c01bb3bf6a354e64f59307cae8740fd1b78fcf096abcb84ae74a41d7e5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 18905.0,
+      "last_trade_age_s": 70
+    },
+    "checked_ts": 1796371062,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18100.0,
+        "kind": "market_cap",
+        "lag_s": 70,
+        "observed": {
+          "high": 33866.4118547297,
+          "low": 11158.359322230554
+        },
+        "quote": "MC: $18.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796370970,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122764"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 106822.0,
+          "first_pool_at": "2026-12-04T07:52:05Z",
+          "mint": "8RNu3Tvabi5wwYL1gYaDmHULvoGs6FV5V36pBt7b8fYN"
+        },
+        {
+          "fdv_usd": 102698.0,
+          "first_pool_at": "2026-12-04T07:51:31Z",
+          "mint": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump"
+        },
+        {
+          "fdv_usd": 3065.0,
+          "first_pool_at": "2026-12-03T22:54:44Z",
+          "mint": "HV7wJKcrkAWRR3bZEUqZsBX3iYyCNY8vuYRCng7Dpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796371061,
+        "path": "/onchain/networks/solana/tokens/4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796371061,
+        "path": "/onchain/networks/solana/tokens/4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump/info"
+      },
+      {
+        "fetched_ts": 1796371061,
+        "path": "/onchain/networks/solana/tokens/4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796371062,
+        "path": "/onchain/networks/solana/tokens/4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump/ohlcv/minute?aggregate=1&before_timestamp=1796370970&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796371062,
+        "path": "/onchain/networks/solana/tokens/4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump/ohlcv/hour?aggregate=1&before_timestamp=1796370970&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796371062,
+        "path": "/onchain/search/pools?query=Schr%C3%B6dinger&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "33b344e86b721ac201da41a893bbd8602d75754629ef4ec11b640dd39a20bb71",
+    "token": {
+      "mint": "4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump",
+      "name": "Schrödinger's Dog",
+      "supply": 1000000000.0,
+      "symbol": "Schrödinger",
+      "top_pool": "5DtF9THGe5Js8tuLBh9rtRe9vwQBqmrhdArw8zthecd2"
+    },
+    "v": 1
+  }
+}

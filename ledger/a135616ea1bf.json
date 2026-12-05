@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:a135616ea1bfacb8c91036ba1fb6208949f4b6505dc3ef646389b0e73b338477",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "49bg5vRD6wvd6K9tBpD7mQFN93eAxfD564xMQ5QGmZLz8yWyXYtMXCsw9SSzXPLBzK5DFrTmrGUQKVXg8o7y5dPQ",
+    "slot": 529425577
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -16.5,
+      "checked_ts": 1796397335,
+      "fdv_usd": 40794.0,
+      "last_trade_ts": 1796396400
+    }
+  ],
+  "hash": "a135616ea1bfacb8c91036ba1fb6208949f4b6505dc3ef646389b0e73b338477",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 48846.0,
+      "last_trade_age_s": 180
+    },
+    "checked_ts": 1796397071,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 80000.0,
+        "kind": "market_cap",
+        "lag_s": 180,
+        "observed": {
+          "high": 49096.20340178927,
+          "low": 48846.43691928637
+        },
+        "quote": "Market cap only $80k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "",
+      "posted_ts": 1796392800,
+      "source": "pasted",
+      "url": ""
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 2416859.0,
+          "first_pool_at": "2026-10-09T04:48:07Z",
+          "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ"
+        },
+        {
+          "fdv_usd": 1975760.0,
+          "first_pool_at": "2026-12-04T02:33:37Z",
+          "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump"
+        },
+        {
+          "fdv_usd": 861296.0,
+          "first_pool_at": "2026-12-04T00:51:02Z",
+          "mint": "BggVWSSnQYHV4UVSBawgjSe7FNpeLDZDZEMzkaPSfTPb"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796397070,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796397070,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m/info"
+      },
+      {
+        "fetched_ts": 1796397070,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796397070,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m/ohlcv/minute?aggregate=1&before_timestamp=1796392800&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796397071,
+        "path": "/onchain/networks/solana/tokens/FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m/ohlcv/hour?aggregate=1&before_timestamp=1796392800&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796397071,
+        "path": "/onchain/search/pools?query=QI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "284d1513a4539166587a9f76192ea0d13b9ecb2a44bc2dd399c95f44b1191197",
+    "token": {
+      "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
+      "name": "Quantum Intelligence",
+      "supply": 968048681.604882,
+      "symbol": "QI",
+      "top_pool": "5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq"
+    },
+    "v": 1
+  }
+}

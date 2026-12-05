@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:064f5788ec83a6a86d223a318a1d52b425e66af7ff18ae958aee33e7917f67a6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4bmuR7FDjdc6HqYwmFZ2vtRJ4FhAZi6JAmow4zFMCJCYL7hxEnnwPt2DvfsJRgb44prcLZrn9hgRhJZyj55289QF",
+    "slot": 529296570
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -68.8,
+      "checked_ts": 1796369811,
+      "fdv_usd": 3377.0,
+      "last_trade_ts": 1796369700
+    }
+  ],
+  "hash": "064f5788ec83a6a86d223a318a1d52b425e66af7ff18ae958aee33e7917f67a6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10829.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796366358,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12900.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 14119.993343835487,
+          "low": 7550.563014223436
+        },
+        "quote": "MC: $12.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796366168,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122755"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 1776400.0,
+          "first_pool_at": "2024-05-01T17:00:17Z",
+          "mint": "FQddEUoqKPnAsc4UTkAdAUV3LnCXoZEJMazguC1N11kC"
+        },
+        {
+          "fdv_usd": 425272.0,
+          "first_pool_at": "2026-12-04T05:32:38Z",
+          "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump"
+        },
+        {
+          "fdv_usd": 77021.0,
+          "first_pool_at": "2026-12-04T06:15:47Z",
+          "mint": "28SeTQE9w8Yq5HjQjbnBS96q7xjwHj1uzkL3nGTKpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796366357,
+        "path": "/onchain/networks/solana/tokens/DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796366357,
+        "path": "/onchain/networks/solana/tokens/DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump/info"
+      },
+      {
+        "fetched_ts": 1796366357,
+        "path": "/onchain/networks/solana/tokens/DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796366358,
+        "path": "/onchain/networks/solana/tokens/DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump/ohlcv/minute?aggregate=1&before_timestamp=1796366168&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366358,
+        "path": "/onchain/networks/solana/tokens/DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump/ohlcv/hour?aggregate=1&before_timestamp=1796366168&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796366358,
+        "path": "/onchain/search/pools?query=Jesus&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4b5196aac5f642205a137a085eac489fc741f31d2bde384f048989493f70bad6",
+    "token": {
+      "mint": "DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump",
+      "name": "So Did Jesus",
+      "supply": 1000000000.0,
+      "symbol": "Jesus",
+      "top_pool": "6P9urTTVHXGQ7w7s33wmV6FR67wxfYndwnMHtFw5P4fk"
+    },
+    "v": 1
+  }
+}

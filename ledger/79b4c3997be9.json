@@ -1,0 +1,92 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:79b4c3997be9db353c52f9bd8f7e3c8e21064cd0a5bd73de3f2aa2b43e3a354f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3XB3JUg3t1ApAtZkVJZsD29fbxRBEpJBQtREPaLjxAjRhZJPAhHv31D62Txnn8mp41bxEmxdhQ2q344yA5VUqzHn",
+    "slot": 529569986
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -84.8,
+      "checked_ts": 1796435515,
+      "fdv_usd": 2106.0,
+      "last_trade_ts": 1796435460
+    }
+  ],
+  "hash": "79b4c3997be9db353c52f9bd8f7e3c8e21064cd0a5bd73de3f2aa2b43e3a354f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13836.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796432011,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14100.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 17934.361178386043,
+          "low": 11742.476076783043
+        },
+        "quote": "MC: $14.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796431907,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123037"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1602.0,
+          "first_pool_at": "2026-12-05T00:13:32Z",
+          "mint": "GF4UGDxBiruHWWJuaRTvF9p2i4eQ3eqpSqGtTgi2pump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796432010,
+        "path": "/onchain/networks/solana/tokens/HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796432010,
+        "path": "/onchain/networks/solana/tokens/HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump/info"
+      },
+      {
+        "fetched_ts": 1796432010,
+        "path": "/onchain/networks/solana/tokens/HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796432010,
+        "path": "/onchain/networks/solana/tokens/HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump/ohlcv/minute?aggregate=1&before_timestamp=1796431907&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796432011,
+        "path": "/onchain/networks/solana/tokens/HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump/ohlcv/hour?aggregate=1&before_timestamp=1796431907&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796432011,
+        "path": "/onchain/search/pools?query=KSB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "23e3ad18aedb05aacc2af119cbfd5b08969ecf77621848dff6132065eda53e5b",
+    "token": {
+      "mint": "HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump",
+      "name": "Kenny Slow Bird",
+      "supply": 1000000000.0,
+      "symbol": "KSB",
+      "top_pool": "2VSsVBDLBPCcRQGK2n4CVUXvxX9KeAm3RKQuxT4yFup2"
+    },
+    "v": 1
+  }
+}

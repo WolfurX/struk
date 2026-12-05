@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:343b7017e189a4db7fd943242a4f7f6bee3304f75310199f359870d40b862e0a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4f8FrWKazhC7wQVR5WyKuov52rKDEEBYUKyQ9rQ6u6ACRq1rp1f9gCBHnzS5R2jdoZ2mwTdbxjEo9rpjhyq3eiZZ",
+    "slot": 529303096
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.4,
+      "checked_ts": 1796371681,
+      "fdv_usd": 1372.0,
+      "last_trade_ts": 1796370660
+    }
+  ],
+  "hash": "343b7017e189a4db7fd943242a4f7f6bee3304f75310199f359870d40b862e0a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 217234.0,
+      "last_trade_age_s": 10
+    },
+    "checked_ts": 1796367922,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 199200.0,
+        "kind": "market_cap",
+        "lag_s": 10,
+        "observed": {
+          "high": 224399.28210458107,
+          "low": 99326.53663099668
+        },
+        "quote": "MC: 86.8k to 199.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796367790,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193241"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 177827.0,
+          "first_pool_at": "2026-11-23T02:41:57Z",
+          "mint": "7ZCm8WBN9aLa3o47SoYctU6iLdj7wkGG5SV2hE5CgtD5"
+        },
+        {
+          "fdv_usd": 115038.0,
+          "first_pool_at": "2026-12-04T04:26:42Z",
+          "mint": "9LRn3wW65K7LdjqFstpZSA5AkUE3ExFavfE8JvsN88ru"
+        },
+        {
+          "fdv_usd": 53829.0,
+          "first_pool_at": "2026-12-04T06:54:23Z",
+          "mint": "3Mxw8u4Wbwa5sToFFgYa1zJ9ooWaJDrjdyLWquArJChq"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796367922,
+        "path": "/onchain/networks/solana/tokens/CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796367922,
+        "path": "/onchain/networks/solana/tokens/CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump/info"
+      },
+      {
+        "fetched_ts": 1796367922,
+        "path": "/onchain/networks/solana/tokens/CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796367922,
+        "path": "/onchain/networks/solana/tokens/CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump/ohlcv/minute?aggregate=1&before_timestamp=1796367790&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796367922,
+        "path": "/onchain/networks/solana/tokens/CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump/ohlcv/hour?aggregate=1&before_timestamp=1796367790&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796367923,
+        "path": "/onchain/search/pools?query=ELON&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a6af4011d4940571035204003dd557cf1c51807a88eb69d362d2ffa64b0329b4",
+    "token": {
+      "mint": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+      "name": "The Orange Bull",
+      "supply": 981436943.756276,
+      "symbol": "ELON",
+      "top_pool": "BxtMVnpGxqTbF1GVMsC3B1aUq8YZzo4BC5pqipumgSH9"
+    },
+    "v": 1
+  }
+}

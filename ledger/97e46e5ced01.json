@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:97e46e5ced01159b811fb0879e80c161f6fa38988c4125f50554b5d9fbe6d132",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4nCGsBKyjv7YU7XBkzM8iizrqJZ7Bh8NZRtpy5k1B4BQH3TFE7zawmry5Xt87wQnMrDn1tJRVhQxP3uefX222w1J",
+    "slot": 529565993
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -35.8,
+      "checked_ts": 1796434557,
+      "fdv_usd": 7471.0,
+      "last_trade_ts": 1796434500
+    }
+  ],
+  "hash": "97e46e5ced01159b811fb0879e80c161f6fa38988c4125f50554b5d9fbe6d132",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 11637.0,
+      "last_trade_age_s": 42
+    },
+    "checked_ts": 1796431052,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12300.0,
+        "kind": "market_cap",
+        "lag_s": 42,
+        "observed": {
+          "high": 13196.637467459932,
+          "low": 10556.18203200882
+        },
+        "quote": "MC: $12.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796430942,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123029"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 167143375.0,
+          "first_pool_at": "2026-10-03T05:40:12Z",
+          "mint": "HRDRympJmUpAHC2vKH3Smi59Zih1zNqt3DrJM41FQ4TF"
+        },
+        {
+          "fdv_usd": 126494.0,
+          "first_pool_at": "2025-09-09T14:49:39Z",
+          "mint": "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f"
+        },
+        {
+          "fdv_usd": 1777.0,
+          "first_pool_at": "2026-12-04T19:43:06Z",
+          "mint": "Geecu6p1GNxkMa26pLsstEEfY9BVCJqv1dnRieiBpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796431051,
+        "path": "/onchain/networks/solana/tokens/ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796431051,
+        "path": "/onchain/networks/solana/tokens/ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ/info"
+      },
+      {
+        "fetched_ts": 1796431051,
+        "path": "/onchain/networks/solana/tokens/ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796431051,
+        "path": "/onchain/networks/solana/tokens/ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ/ohlcv/minute?aggregate=1&before_timestamp=1796430942&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796431052,
+        "path": "/onchain/networks/solana/tokens/ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ/ohlcv/hour?aggregate=1&before_timestamp=1796430942&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796431052,
+        "path": "/onchain/search/pools?query=APE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cc6bc57efd5de36692436ffc9c78d5a210bee26d14e158bd35868f3230d88c48",
+    "token": {
+      "mint": "ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ",
+      "name": "Absolute Pain Everyday",
+      "supply": 999999999.999998,
+      "symbol": "APE",
+      "top_pool": "5JAWnt2CVL5Q2i38rd5eJPqwyCx5cv23s8f8UpVpR81i"
+    },
+    "v": 1
+  }
+}

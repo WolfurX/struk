@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:718118369bd7c16469ae11295c232e634e694b2cf48aeb0de86ac7f4c788151c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4iUc4mqx9sCAo2nzuFftjRZwzo2uycVqvzDNfCD9EqGGZZ9qfQZajjU2Q9DkZBZRHSM6uyTyHZB3YEY2CAHJ15Ch",
+    "slot": 529312276
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 17.1,
+      "checked_ts": 1796373870,
+      "fdv_usd": 32752.0,
+      "last_trade_ts": 1796373600
+    }
+  ],
+  "hash": "718118369bd7c16469ae11295c232e634e694b2cf48aeb0de86ac7f4c788151c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27972.0,
+      "last_trade_age_s": 7
+    },
+    "checked_ts": 1796370124,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18900.0,
+        "kind": "market_cap",
+        "lag_s": 7,
+        "observed": {
+          "high": 27972.498280552423,
+          "low": 26703.323641367188
+        },
+        "quote": "MC: $18.9k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796370007,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/122762"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 54596.0,
+          "first_pool_at": "2026-11-20T06:56:20Z",
+          "mint": "8mnJZnxaNLqVwkaWWGH7dKmoEzyYzGJx5pHaCp7spump"
+        },
+        {
+          "fdv_usd": 10053.0,
+          "first_pool_at": "2026-11-17T04:43:44Z",
+          "mint": "BR8DzJh5wyGJot9uZkZDfvLBCPG31Ua6mTgBuLeHpump"
+        },
+        {
+          "fdv_usd": 5153.0,
+          "first_pool_at": "2026-12-03T14:07:17Z",
+          "mint": "9suaMryhKXX3BSCrPhERzqZcUiBGK96BFEBVU7Mrpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796370124,
+        "path": "/onchain/networks/solana/tokens/4A7migcJVEJRmKbgVmnbzEnbeLL6wmzUrEu6cucSpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796370124,
+        "path": "/onchain/networks/solana/tokens/4A7migcJVEJRmKbgVmnbzEnbeLL6wmzUrEu6cucSpump/info"
+      },
+      {
+        "fetched_ts": 1796370124,
+        "path": "/onchain/networks/solana/tokens/4A7migcJVEJRmKbgVmnbzEnbeLL6wmzUrEu6cucSpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796370124,
+        "path": "/onchain/networks/solana/tokens/4A7migcJVEJRmKbgVmnbzEnbeLL6wmzUrEu6cucSpump/ohlcv/minute?aggregate=1&before_timestamp=1796370007&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796370124,
+        "path": "/onchain/networks/solana/tokens/4A7migcJVEJRmKbgVmnbzEnbeLL6wmzUrEu6cucSpump/ohlcv/hour?aggregate=1&before_timestamp=1796370007&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796370125,
+        "path": "/onchain/search/pools?query=PATRICK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3a267319422285c9dbc6e36f189606254b6a603810f99752c2519db954e59994",
+    "token": {
+      "mint": "4A7migcJVEJRmKbgVmnbzEnbeLL6wmzUrEu6cucSpump",
+      "name": "Retard Patrick",
+      "supply": 1000000000.0,
+      "symbol": "PATRICK",
+      "top_pool": "FPLehcMrBJmkqjugK19eScapxand7ymVTMqEG1pVpHH5"
+    },
+    "v": 1
+  }
+}

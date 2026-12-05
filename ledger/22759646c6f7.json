@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:22759646c6f79e4150a38b1371a2f282c40b7685c1644f62658b40538d0203da",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "TRDfnGsCKHkqXQbYLULdEFGyAG1BRginnCqsgZaXybq2L5B9EqNRM443fq1mt72xz93tp7sXSEpB1Enan7prkuM",
+    "slot": 529564702
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -74.4,
+      "checked_ts": 1796434237,
+      "fdv_usd": 4564.0,
+      "last_trade_ts": 1796434140
+    }
+  ],
+  "hash": "22759646c6f79e4150a38b1371a2f282c40b7685c1644f62658b40538d0203da",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 17825.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1796430743,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19400.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 19992.653459234898,
+          "low": 15060.345606152114
+        },
+        "quote": "MC: $19.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796430563,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123028"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 36773.0,
+          "first_pool_at": "2025-07-16T11:19:26Z",
+          "mint": "iUdvUaxyRHh8PYVcmkgBpSJu5evpW6jsSLv8RCpmoon"
+        },
+        {
+          "fdv_usd": 20610.0,
+          "first_pool_at": "2026-10-19T14:16:59Z",
+          "mint": "87sEXKPMBeoryaqFQQnq1Yq6mUvjeNzhiFGxJbRjpump"
+        },
+        {
+          "fdv_usd": 4384.0,
+          "first_pool_at": "2026-12-05T00:14:19Z",
+          "mint": "Ci7n877ijHcSHS5seXshg9x9VwRMphhpaa61XBSpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796430743,
+        "path": "/onchain/networks/solana/tokens/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796430743,
+        "path": "/onchain/networks/solana/tokens/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397/info"
+      },
+      {
+        "fetched_ts": 1796430743,
+        "path": "/onchain/networks/solana/tokens/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796430743,
+        "path": "/onchain/networks/solana/tokens/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397/ohlcv/minute?aggregate=1&before_timestamp=1796430563&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796430743,
+        "path": "/onchain/networks/solana/tokens/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397/ohlcv/hour?aggregate=1&before_timestamp=1796430563&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796430744,
+        "path": "/onchain/search/pools?query=WORTHLESS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3041d70423e2ca6238feb3b35162873447d8eae0bb294941aadc1b4ffe03278c",
+    "token": {
+      "mint": "8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397",
+      "name": "Worthless Coin",
+      "supply": 1000000000.0,
+      "symbol": "WORTHLESS",
+      "top_pool": "FCCoJExXH22VuDcKTKsg1PLZMAF3C73XUKPQoL9H7FdH"
+    },
+    "v": 1
+  }
+}

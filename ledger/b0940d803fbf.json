@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:b0940d803fbf724d2f4a8a6a826e52304ab57dc923857406df8572a19d5714df",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "56LmQgLMHQ7n2VoJEjhxgaEEB2SrCdfQUW8AWfDiNa8FzfUcsX2UYKo9eUkpTww9br6etpHuLqNVbUoCHFaLHTt2",
+    "slot": 529347596
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -68.5,
+      "checked_ts": 1796382306,
+      "fdv_usd": 1437523.0,
+      "last_trade_ts": 1796382000
+    }
+  ],
+  "hash": "b0940d803fbf724d2f4a8a6a826e52304ab57dc923857406df8572a19d5714df",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 4566693.0,
+      "last_trade_age_s": 53
+    },
+    "checked_ts": 1796378610,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 4500000.0,
+        "kind": "market_cap",
+        "lag_s": 53,
+        "observed": {
+          "high": 4644572.852764736,
+          "low": 3525853.908628362
+        },
+        "quote": "MC: 250.2k to 4.5m",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796378453,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193250"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 836949.0,
+          "first_pool_at": "2026-12-04T05:17:08Z",
+          "mint": "CJaQCvuA3eGUQkxsLq7inf7ASP834khtvM4okZkLiWm4"
+        },
+        {
+          "fdv_usd": 533675.0,
+          "first_pool_at": "2026-12-04T05:16:04Z",
+          "mint": "747gCfpoBV8MiV3f7da6jYsTQknKauuUGYiR9HBW9xV8"
+        },
+        {
+          "fdv_usd": 3078.0,
+          "first_pool_at": "2026-12-03T20:15:13Z",
+          "mint": "3qGCwL6qszUZ4YdoaZjdhhUA4aH3mFPFb9fKvk2jpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796378609,
+        "path": "/onchain/networks/solana/tokens/9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796378609,
+        "path": "/onchain/networks/solana/tokens/9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump/info"
+      },
+      {
+        "fetched_ts": 1796378610,
+        "path": "/onchain/networks/solana/tokens/9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796378610,
+        "path": "/onchain/networks/solana/tokens/9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump/ohlcv/minute?aggregate=1&before_timestamp=1796378453&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796378610,
+        "path": "/onchain/networks/solana/tokens/9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump/ohlcv/hour?aggregate=1&before_timestamp=1796378453&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796378610,
+        "path": "/onchain/search/pools?query=QEPE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4e3e06bed361c188b352e7fe3f633fb9439375f69ac1149bf82e8e9dfcfc5deb",
+    "token": {
+      "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+      "name": "Quantum Pepe",
+      "supply": 995207315.438111,
+      "symbol": "QEPE",
+      "top_pool": "HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:24c92e2d213b591e223da551ead251af59d958e565b06b4e1605fe21a02c5d76",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5bKWt4sEheviVx1n1rTJeR7fQLNhc2AVhsLTD5gBitkZ9tHbzJz8QSQ2Z4nKbrbeq9L7cvan4sQNgPsvv7ephGjW",
+    "slot": 529303097
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 27.3,
+      "checked_ts": 1796371681,
+      "fdv_usd": 2383853.0,
+      "last_trade_ts": 1796371320
+    }
+  ],
+  "hash": "24c92e2d213b591e223da551ead251af59d958e565b06b4e1605fe21a02c5d76",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1872622.0,
+      "last_trade_age_s": 55
+    },
+    "checked_ts": 1796367926,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1890000.0,
+        "kind": "market_cap",
+        "lag_s": 55,
+        "observed": {
+          "high": 1898493.304845855,
+          "low": 1606731.0473649148
+        },
+        "quote": "MC Now: $1.89M",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796367775,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89168"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1989.0,
+          "first_pool_at": "2026-12-03T20:47:45Z",
+          "mint": "C9YZbdZmDi34FLZuNMDH1JV8GJrZCj18L7S1Cxh769fB"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796367925,
+        "path": "/onchain/networks/solana/tokens/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796367925,
+        "path": "/onchain/networks/solana/tokens/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump/info"
+      },
+      {
+        "fetched_ts": 1796367925,
+        "path": "/onchain/networks/solana/tokens/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796367925,
+        "path": "/onchain/networks/solana/tokens/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump/ohlcv/minute?aggregate=1&before_timestamp=1796367775&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796367926,
+        "path": "/onchain/networks/solana/tokens/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump/ohlcv/hour?aggregate=1&before_timestamp=1796367775&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796367926,
+        "path": "/onchain/search/pools?query=Pois&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6c83b2d42fde36c5f643c9562ffe71ff5c54be46b3769a217da18033627755b7",
+    "token": {
+      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "name": "Pois",
+      "supply": 998388843.82995,
+      "symbol": "Pois",
+      "top_pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL"
+    },
+    "v": 1
+  }
+}

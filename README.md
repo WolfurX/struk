@@ -29,24 +29,28 @@ Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. 
 - **Limits:** five checks per caller in ten minutes, 300 receipts a day in total, 100 of them for the agent. All three fail closed.
 - The site can be added to a phone's home screen. How it is hosted: [deploy/README.md](deploy/README.md).
 
-## First results
+## Results
 
-24 posts from X dated 2026-12-02 and 12-03, from 17 accounts. Each was fetched from X again to confirm the account and the time before it went into the ledger.
+221 receipts as of 2026-12-05 02:00 UTC, for posts dated 2026-12-02 to 12-05: 24 posts from 17 accounts on X, each fetched from X again to confirm the account and the time, and 197 posts from 6 public Telegram channels, read by the agent from the channels themselves.
 
 | | |
 |---|---|
-| Market cap claims | 19 |
-| Match the data (within 15% of the range in the 5 minutes before the post) | 12 |
-| Off (up to 2x) | 1 |
-| Far off (beyond 2x) | 5 |
+| Market cap claims | 216 |
+| Match the data (within 15% of the range in the 5 minutes before the post) | 180 |
+| Off (up to 2x) | 18 |
+| Far off (beyond 2x) | 17 |
 | Not checkable (no trade on record) | 1 |
-| Tokens with a price at the post, followed up after 1 hour | 22 |
-| Down 90% or more after 1 hour | 10 |
-| Median change after 1 hour | -57% |
+| Tokens with a price at the post | 219 |
+| Followed up after 1 hour | 186 |
+| Down 90% or more after 1 hour | 38 |
+| Median change after 1 hour | -32% |
+| Followed up after 24 hours | 57 |
+| Down 90% or more after 24 hours | 33 |
+| Median change after 24 hours | -92% |
 
-The largest gap: a post stating "$1.4M MC" for a token whose fully diluted value in the 5 minutes before the post was $61.8K to $64.3K.
+The largest gap: a post on X stating "$1.4M MC" for a token whose fully diluted value in the 5 minutes before the post was $61.8K to $64.3K.
 
-The sample is small and was picked by a search for posts with numbers in them, not drawn at random. The ledger in `ledger/` holds every receipt, so each figure above can be recounted.
+The X posts were picked by a search for posts with numbers in them, and the Telegram channels are the six the agent follows, so neither set is a random sample. Most 24-hour follow-ups so far are for the X posts and the first Telegram day; the rest fall due over the next day. The ledger in `ledger/` holds every receipt, so each figure above can be recounted.
 
 ## Quick start
 

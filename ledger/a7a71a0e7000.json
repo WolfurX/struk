@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:a7a71a0e7000c45f7610a59c7a1b2333f508aef87cc9afa1fbcbdd2bb726f1b1",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4SMZqQPFcUqtcoU4QBCAYwPFMns4dKoFapeAc2ZUwMARbGTUF2vizoG7JRkWaxpy5LRM65RaRGKxABvemTG2ZCGf",
+    "slot": 529562112
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.6,
+      "checked_ts": 1796433599,
+      "fdv_usd": 1388.0,
+      "last_trade_ts": 1796433060
+    }
+  ],
+  "hash": "a7a71a0e7000c45f7610a59c7a1b2333f508aef87cc9afa1fbcbdd2bb726f1b1",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 41159.0,
+      "last_trade_age_s": 4
+    },
+    "checked_ts": 1796430120,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 49211.0,
+        "kind": "market_cap",
+        "lag_s": 4,
+        "observed": {
+          "high": 49627.89019015268,
+          "low": 19585.1394593909
+        },
+        "quote": "MC $49,211",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1060.0,
+        "kind": "holders",
+        "lag_s": 236,
+        "observed": null,
+        "quote": "Holders: 1,060",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796429884,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106857"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 60174.0,
+          "first_pool_at": "2026-12-05T00:16:35Z",
+          "mint": "95L4gxFVKSuHyMiXfEyQXdj6HJMhQLTj7hEMwqCYvioz"
+        },
+        {
+          "fdv_usd": 31044.0,
+          "first_pool_at": "2026-12-05T00:12:09Z",
+          "mint": "DEUmUK5qfAZC8MLbjEhumeJpHbYvLddMEFZkm9Xpa9mM"
+        },
+        {
+          "fdv_usd": 25681.0,
+          "first_pool_at": "2026-12-05T00:12:06Z",
+          "mint": "CLVKobXWvpUk5rFycPhdrXLz55XXJuQVQ9dbPEcmnU2b"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796430119,
+        "path": "/onchain/networks/solana/tokens/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796430119,
+        "path": "/onchain/networks/solana/tokens/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump/info"
+      },
+      {
+        "fetched_ts": 1796430119,
+        "path": "/onchain/networks/solana/tokens/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796430119,
+        "path": "/onchain/networks/solana/tokens/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump/ohlcv/minute?aggregate=1&before_timestamp=1796429884&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796430120,
+        "path": "/onchain/networks/solana/tokens/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump/ohlcv/hour?aggregate=1&before_timestamp=1796429884&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796430120,
+        "path": "/onchain/search/pools?query=Homeless&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "44b518ee3317b70d47768030dc4e0d2349f5bdee2fe0fa6337beb94bee1da350",
+    "token": {
+      "mint": "DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump",
+      "name": "Homeless",
+      "supply": 980173697.381112,
+      "symbol": "Homeless",
+      "top_pool": "FSrMMkToLC5wAShUacHuSC1b3qfLqQCsgfjGgCGyu3pr"
+    },
+    "v": 1
+  }
+}

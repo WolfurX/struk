@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:945867788dfbac4e13e3f49df020cffca4ffdb1c3b299c600ff406695d875a86",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5DEaXJbEYJxpCHxRVXZKwjy9LRYwtpDRLkJP2W4h5dVgy2Y1WNnvrV55x6aiTKCJA4YiHYcxywTCP7WwAj8gF7F2",
+    "slot": 529344943
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -22.0,
+      "checked_ts": 1796381700,
+      "fdv_usd": 13451.0,
+      "last_trade_ts": 1796381340
+    }
+  ],
+  "hash": "945867788dfbac4e13e3f49df020cffca4ffdb1c3b299c600ff406695d875a86",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 17255.0,
+      "last_trade_age_s": 44
+    },
+    "checked_ts": 1796377971,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 11332.0,
+        "kind": "market_cap",
+        "lag_s": 44,
+        "observed": {
+          "high": 20779.658537870015,
+          "low": 11314.821886634341
+        },
+        "quote": "MC $11,332",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796377904,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106737"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 3549692.0,
+          "first_pool_at": "2026-05-04T19:16:20Z",
+          "mint": "4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump"
+        },
+        {
+          "fdv_usd": 8494.0,
+          "first_pool_at": "2026-09-23T23:59:29Z",
+          "mint": "2xNq21nQkMYJVEX3kFPG9gN4pDJuZ1bAJqD4PafPpump"
+        },
+        {
+          "fdv_usd": 6185.0,
+          "first_pool_at": "2026-12-03T18:46:50Z",
+          "mint": "66S47Ds5B1Y217Yyy6NiLAZd7dSpStCm1fzvv6mVpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796377970,
+        "path": "/onchain/networks/solana/tokens/4ucrqpAKLTXC9k6MHJqagUFH8wcYYkZjDj24TWXipump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796377970,
+        "path": "/onchain/networks/solana/tokens/4ucrqpAKLTXC9k6MHJqagUFH8wcYYkZjDj24TWXipump/info"
+      },
+      {
+        "fetched_ts": 1796377971,
+        "path": "/onchain/networks/solana/tokens/4ucrqpAKLTXC9k6MHJqagUFH8wcYYkZjDj24TWXipump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796377971,
+        "path": "/onchain/networks/solana/tokens/4ucrqpAKLTXC9k6MHJqagUFH8wcYYkZjDj24TWXipump/ohlcv/minute?aggregate=1&before_timestamp=1796377904&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796377971,
+        "path": "/onchain/networks/solana/tokens/4ucrqpAKLTXC9k6MHJqagUFH8wcYYkZjDj24TWXipump/ohlcv/hour?aggregate=1&before_timestamp=1796377904&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796377971,
+        "path": "/onchain/search/pools?query=BOBO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "afa47faaa120b07162cbca3d3eb4e78adf3738e83e9f52bc73fa59982bfed972",
+    "token": {
+      "mint": "4ucrqpAKLTXC9k6MHJqagUFH8wcYYkZjDj24TWXipump",
+      "name": "Bobo The Bear",
+      "supply": 1000000000.0,
+      "symbol": "BOBO",
+      "top_pool": "5cNZ8fPvr15dyU6mGRQiJD2Yty5Vem1TUm1P6QhtwbFf"
+    },
+    "v": 1
+  }
+}

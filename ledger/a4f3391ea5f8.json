@@ -1,0 +1,84 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:a4f3391ea5f8e99c1814217cb66a0c54f109285a61d013b0682ad7b39c70b685",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4j5F8B3AR6PMiSAtpbYci1rpZyQBnCMrjE8B2mpcBY31WykvMmyPEb1nuicfQgLL5dCeDQARsbNSVw8xg2XcBUcJ",
+    "slot": 529579260
+  },
+  "followups": [],
+  "hash": "a4f3391ea5f8e99c1814217cb66a0c54f109285a61d013b0682ad7b39c70b685",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 22548.0,
+      "last_trade_age_s": 2
+    },
+    "checked_ts": 1796434235,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 26500.0,
+        "kind": "market_cap",
+        "lag_s": 2,
+        "observed": {
+          "high": 29843.992503881764,
+          "low": 18389.307377787383
+        },
+        "quote": "MC: $26.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796433962,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123046"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 112959.0,
+          "first_pool_at": "2026-12-05T00:42:55Z",
+          "mint": "Eb1CkRw3G26LE5NxuS7bLBTdvnw6JKpSfxArHk6befb7"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796434234,
+        "path": "/onchain/networks/solana/tokens/BGjDWDWFdgyUpKh7oTuJDL3DVHTYbLWcpcoDHdUP4ZJB?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796434234,
+        "path": "/onchain/networks/solana/tokens/BGjDWDWFdgyUpKh7oTuJDL3DVHTYbLWcpcoDHdUP4ZJB/info"
+      },
+      {
+        "fetched_ts": 1796434235,
+        "path": "/onchain/networks/solana/tokens/BGjDWDWFdgyUpKh7oTuJDL3DVHTYbLWcpcoDHdUP4ZJB/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796434235,
+        "path": "/onchain/networks/solana/tokens/BGjDWDWFdgyUpKh7oTuJDL3DVHTYbLWcpcoDHdUP4ZJB/ohlcv/minute?aggregate=1&before_timestamp=1796433962&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796434235,
+        "path": "/onchain/networks/solana/tokens/BGjDWDWFdgyUpKh7oTuJDL3DVHTYbLWcpcoDHdUP4ZJB/ohlcv/hour?aggregate=1&before_timestamp=1796433962&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796434235,
+        "path": "/onchain/search/pools?query=P&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "539acbbb421ecbda1a58e6bf2321be9f379f8c249135ea5cafdf18b285aaabe4",
+    "token": {
+      "mint": "BGjDWDWFdgyUpKh7oTuJDL3DVHTYbLWcpcoDHdUP4ZJB",
+      "name": "Polynomial Coin",
+      "supply": 1000000000.0,
+      "symbol": "P",
+      "top_pool": "Dhzt1rA7zaKtzNw7SDAF224FBvkuoWygo8kgjy1kXA6k"
+    },
+    "v": 1
+  }
+}

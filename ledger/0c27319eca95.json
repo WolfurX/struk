@@ -1,0 +1,94 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:0c27319eca95bf07c9cf304d2132d502355409a2d46b4b4cb8e4a470d04e8c9e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2iaDa6hnhf3o8w7P8LopS2UHYs65hxmjhUMjqc5mNfTwiWLZvpjNnnFez22AqLVRGuoktRHwNQeJ8y8qS5v5UEvL",
+    "slot": 529584578
+  },
+  "followups": [],
+  "hash": "0c27319eca95bf07c9cf304d2132d502355409a2d46b4b4cb8e4a470d04e8c9e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 211234.0,
+      "last_trade_age_s": 50
+    },
+    "checked_ts": 1796435514,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 214000.0,
+        "kind": "market_cap",
+        "lag_s": 50,
+        "observed": {
+          "high": 215772.89032262293,
+          "low": 26875.995346049403
+        },
+        "quote": "MC: 94.3k to 214k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796435330,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193374"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 18033.0,
+          "first_pool_at": "2026-12-05T01:35:01Z",
+          "mint": "A7UJ9boiZvJ3vFzHw6qExwY2Bd1zVkM2K4HVs2i8rx3k"
+        },
+        {
+          "fdv_usd": 6050.0,
+          "first_pool_at": "2026-12-05T00:42:21Z",
+          "mint": "9SLH3TAMzgEKFc93ujF4Xpk14n6YDhtWaCkcYxvvpump"
+        },
+        {
+          "fdv_usd": 6018.0,
+          "first_pool_at": "2026-12-05T01:15:00Z",
+          "mint": "CoEa839dp77wmG3vdn5gzjAhNHEQNNzvrR2EvgLDpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796435513,
+        "path": "/onchain/networks/solana/tokens/bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796435514,
+        "path": "/onchain/networks/solana/tokens/bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump/info"
+      },
+      {
+        "fetched_ts": 1796435514,
+        "path": "/onchain/networks/solana/tokens/bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796435514,
+        "path": "/onchain/networks/solana/tokens/bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump/ohlcv/minute?aggregate=1&before_timestamp=1796435330&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796435514,
+        "path": "/onchain/networks/solana/tokens/bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump/ohlcv/hour?aggregate=1&before_timestamp=1796435330&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796435514,
+        "path": "/onchain/search/pools?query=QESUS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "919111a8c0c6a9e75f5305aec8d807c7816ab1842e4f0a78cb417ee518143f94",
+    "token": {
+      "mint": "bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump",
+      "name": "Quantum Jesus",
+      "supply": 995515569.899477,
+      "symbol": "QESUS",
+      "top_pool": "9wSoJ5XvJRRCwErMpSw2DiUPi9s1ypmdXPuUEuqqrYAQ"
+    },
+    "v": 1
+  }
+}
