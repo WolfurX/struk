@@ -6,7 +6,7 @@ Receipts for token pitches. An agent reads posts that pitch Solana tokens in pub
 
 - **Live app:** https://struk-3ui.pages.dev (paste a pitch or a `t.me` link, read the ledger and every account's record)
 - **Telegram:** [@wolfur_neutron_bot](https://t.me/wolfur_neutron_bot) (shown as "struk"): forward it a pitch from a public channel and it answers with the receipt; its menu button opens the app inside Telegram
-- **Demo video (2 min):** https://youtu.be/1hrCEMbhey0
+- **Demo video (2:37):** https://youtu.be/9ND8SYvXyO8
 
 Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. Data by [Coingecko API](https://www.coingecko.com/en/api).
 
