@@ -1,0 +1,87 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:6d1468d74253c85de684a116ab37eefa6827678789cae1edef41bccaa24825e0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3gtxcLXB2uwbpGCFzeZLJ3k7fp8hX9v8fpipRBrgsGjEqS1VZsxNLxV1wuxskJUtnVNT1zt7vbYCya7ffSnaPszw",
+    "slot": 529605499
+  },
+  "followups": [],
+  "hash": "6d1468d74253c85de684a116ab37eefa6827678789cae1edef41bccaa24825e0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 11015.0,
+      "last_trade_age_s": 44
+    },
+    "checked_ts": 1796440445,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13000.0,
+        "kind": "market_cap",
+        "lag_s": 44,
+        "observed": {
+          "high": 13982.807590085435,
+          "low": 7695.040467380777
+        },
+        "quote": "MC: $13k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796440304,
+      "source": "telegram_link",
+      "url": "https://t.me/kolsignal/123078"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796440445,
+      "slot": 477621516,
+      "supply": 999999999.997765
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796440444,
+        "path": "/onchain/networks/solana/tokens/3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796440445,
+        "path": "/onchain/networks/solana/tokens/3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump/info"
+      },
+      {
+        "fetched_ts": 1796440445,
+        "path": "/onchain/networks/solana/tokens/3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796440445,
+        "path": "/onchain/networks/solana/tokens/3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump/ohlcv/minute?aggregate=1&before_timestamp=1796440304&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796440445,
+        "path": "/onchain/networks/solana/tokens/3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump/ohlcv/hour?aggregate=1&before_timestamp=1796440304&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796440446,
+        "path": "/onchain/search/pools?query=qSAFU&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "db3d3f23ec1337ba03855a238b6a417fbca51bbf03bd49f2cdd761db1378ec3b",
+    "token": {
+      "mint": "3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump",
+      "name": "qSAFU",
+      "supply": 1000000000.0,
+      "symbol": "qSAFU",
+      "top_pool": "7sjrdozzHKhbfzeL6pTGo4kYLropAHDEk59CjxXq3U3j"
+    },
+    "v": 1
+  }
+}

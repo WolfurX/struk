@@ -1,0 +1,93 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:54f9589145777a053c0c12231c5f6da9db1de0def105d1daaa7fed22356550fe",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3AJa5foy6nQ1Vt8CRWY5PhQkPhBSG85vxMw941kFw9KQ9N6AeDxthmuQhZMGxb8mhhUFHvMF3KBmZG658b7WExfS",
+    "slot": 529601640
+  },
+  "followups": [],
+  "hash": "54f9589145777a053c0c12231c5f6da9db1de0def105d1daaa7fed22356550fe",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 119700.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1796439614,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 103800.0,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 122731.81112705558,
+          "low": 77241.40425677926
+        },
+        "quote": "MC: 33.3k to 103.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796439567,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193381"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 22144.0,
+          "first_pool_at": "2026-12-05T02:58:18Z",
+          "mint": "4GaQejaJmacsa6QercbmGX8yxyigQHZ8A7auZjxULx2q"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796439614,
+      "slot": 477617635,
+      "supply": 963164096.215762
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796439613,
+        "path": "/onchain/networks/solana/tokens/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796439613,
+        "path": "/onchain/networks/solana/tokens/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump/info"
+      },
+      {
+        "fetched_ts": 1796439613,
+        "path": "/onchain/networks/solana/tokens/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796439614,
+        "path": "/onchain/networks/solana/tokens/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump/ohlcv/minute?aggregate=1&before_timestamp=1796439567&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796439614,
+        "path": "/onchain/networks/solana/tokens/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump/ohlcv/hour?aggregate=1&before_timestamp=1796439567&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796439615,
+        "path": "/onchain/search/pools?query=Potatude&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d45a5086984f4b042c4c1971cacdbd393369456fdaacd476cb8ac5ec6e46c0ea",
+    "token": {
+      "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+      "name": "Potatude",
+      "supply": 1000000000.0,
+      "symbol": "Potatude",
+      "top_pool": "2cGdmFsJgrXiuwAGjjNuJvDWeQUKRtWtLaLeYi9aD5Be"
+    },
+    "v": 1
+  }
+}

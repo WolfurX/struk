@@ -1,0 +1,96 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:fbe3a3b14af10c6b88c14745d917b9a1cbe54a98475643401970d3bf5c3c6e58",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3jMYNqM3V1fff4ghZpN4PmnKoFfu75Kc9yWfnbdVmSG6m1e541SPrMfmj67t8rkTaYMLNYJLvwFQSae9mQ7wFycd",
+    "slot": 529604212
+  },
+  "followups": [],
+  "hash": "fbe3a3b14af10c6b88c14745d917b9a1cbe54a98475643401970d3bf5c3c6e58",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 40687.0,
+      "last_trade_age_s": 42
+    },
+    "checked_ts": 1796440232,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41747.0,
+        "kind": "market_cap",
+        "lag_s": 42,
+        "observed": {
+          "high": 44761.4302124937,
+          "low": 22896.977405546
+        },
+        "quote": "MC $41,747",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 317.0,
+        "kind": "holders",
+        "lag_s": 50,
+        "observed": null,
+        "quote": "Holders: 317",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796440182,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106873"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796440232,
+      "slot": 477620522,
+      "supply": 970625332.451171
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796440231,
+        "path": "/onchain/networks/solana/tokens/eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796440231,
+        "path": "/onchain/networks/solana/tokens/eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump/info"
+      },
+      {
+        "fetched_ts": 1796440231,
+        "path": "/onchain/networks/solana/tokens/eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796440232,
+        "path": "/onchain/networks/solana/tokens/eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump/ohlcv/minute?aggregate=1&before_timestamp=1796440182&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796440232,
+        "path": "/onchain/networks/solana/tokens/eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump/ohlcv/hour?aggregate=1&before_timestamp=1796440182&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796440232,
+        "path": "/onchain/search/pools?query=SQ276&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "33e0c3e99211817949e90459b2c07a8cf0e1775e7d89e7abc920e246945115ec",
+    "token": {
+      "mint": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump",
+      "name": "Super Quantum 276",
+      "supply": 1000000000.0,
+      "symbol": "SQ276",
+      "top_pool": "Gw7G57kt96xZh8UCr55jmhYXj9bsgeDZcSv3wyGcjtxy"
+    },
+    "v": 1
+  }
+}

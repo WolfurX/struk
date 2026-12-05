@@ -1,0 +1,103 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:0b9cedb26191d54a89277891faad9989b76322c5195b4ba2f3d2d387c6d2bce1",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3c23JgPuQ5UfPnvaKiNFEwDx8gnvsRfTKiCkvXDodz4ng3gsZWwFDtVFzZ4q95fBf1KZRNSV2znZ6iMZQAfTzvjE",
+    "slot": 529602926
+  },
+  "followups": [],
+  "hash": "0b9cedb26191d54a89277891faad9989b76322c5195b4ba2f3d2d387c6d2bce1",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 727865.0,
+      "last_trade_age_s": 25
+    },
+    "checked_ts": 1796439924,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 576900.0,
+        "kind": "market_cap",
+        "lag_s": 25,
+        "observed": {
+          "high": 798608.2078198551,
+          "low": 268407.7327473462
+        },
+        "quote": "MC: 256.8k to 576.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796439805,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193383"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 7567.0,
+          "first_pool_at": "2026-12-05T02:43:14Z",
+          "mint": "AFKutrRLn5t92qhy2zVERfd1veZUFVwfFBvJeuMSiKg5"
+        },
+        {
+          "fdv_usd": 5978.0,
+          "first_pool_at": "2026-12-05T02:30:19Z",
+          "mint": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump"
+        },
+        {
+          "fdv_usd": 3889.0,
+          "first_pool_at": "2026-12-04T05:00:37Z",
+          "mint": "AYnRvAkShUeGYkvUC6mdQFw2B1DkKGFhoA7dRerapump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796439924,
+      "slot": 477619082,
+      "supply": 996254829.014135
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796439923,
+        "path": "/onchain/networks/solana/tokens/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796439923,
+        "path": "/onchain/networks/solana/tokens/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump/info"
+      },
+      {
+        "fetched_ts": 1796439923,
+        "path": "/onchain/networks/solana/tokens/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796439924,
+        "path": "/onchain/networks/solana/tokens/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump/ohlcv/minute?aggregate=1&before_timestamp=1796439805&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796439924,
+        "path": "/onchain/networks/solana/tokens/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump/ohlcv/hour?aggregate=1&before_timestamp=1796439805&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796439924,
+        "path": "/onchain/search/pools?query=QAURA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "62fe11180e1efd246e84c848045b3363d0d862a721c9d6c375eae681645c0755",
+    "token": {
+      "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "Quantum Aura",
+      "supply": 996254829.014135,
+      "symbol": "QAURA",
+      "top_pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m"
+    },
+    "v": 1
+  }
+}
