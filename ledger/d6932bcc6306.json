@@ -1,0 +1,94 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:d6932bcc6306a96478a5c16170e065a9af1c6f0cadeb190612e9cb9c04feab53",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2jWBLqDcPK3bC51FSjD2beB6twPTwZSJC6T3AZ4XPqRjnhGvD4GueXQ6fPLk7SEXLnrzE8xXCc3FBBM757aZLEEm",
+    "slot": 529588547
+  },
+  "followups": [],
+  "hash": "d6932bcc6306a96478a5c16170e065a9af1c6f0cadeb190612e9cb9c04feab53",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 4575.0,
+      "last_trade_age_s": 33
+    },
+    "checked_ts": 1796436470,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17500.0,
+        "kind": "market_cap",
+        "lag_s": 33,
+        "observed": {
+          "high": 26561.818098902626,
+          "low": 3516.65604549267
+        },
+        "quote": "MC: $17.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796436213,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123057"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 12103.0,
+          "first_pool_at": "2026-12-05T02:00:24Z",
+          "mint": "5RBXvQwa749GxnqTQ4L4nuW3zcHBy7FDZ3XV9g1dr33r"
+        },
+        {
+          "fdv_usd": 11136.0,
+          "first_pool_at": "2026-12-05T02:03:07Z",
+          "mint": "AxSp1Wbq11hGoqWRWsUFdMAmGvU2aixeLXGEiLKKERyY"
+        },
+        {
+          "fdv_usd": 6693.0,
+          "first_pool_at": "2026-12-05T01:00:16Z",
+          "mint": "9a2W4cxnSKGB5hN8SGeDWcAQHVX3kUaquChJ8BGFpump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796436470,
+        "path": "/onchain/networks/solana/tokens/4bGsn3vkzBqPgZmbNKby9srDe653FrP2Qdy6BuPCpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796436470,
+        "path": "/onchain/networks/solana/tokens/4bGsn3vkzBqPgZmbNKby9srDe653FrP2Qdy6BuPCpump/info"
+      },
+      {
+        "fetched_ts": 1796436470,
+        "path": "/onchain/networks/solana/tokens/4bGsn3vkzBqPgZmbNKby9srDe653FrP2Qdy6BuPCpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796436470,
+        "path": "/onchain/networks/solana/tokens/4bGsn3vkzBqPgZmbNKby9srDe653FrP2Qdy6BuPCpump/ohlcv/minute?aggregate=1&before_timestamp=1796436213&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796436470,
+        "path": "/onchain/networks/solana/tokens/4bGsn3vkzBqPgZmbNKby9srDe653FrP2Qdy6BuPCpump/ohlcv/hour?aggregate=1&before_timestamp=1796436213&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796436471,
+        "path": "/onchain/search/pools?query=QPROOF&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6bbc41c45a132f404bd3d55032e4f1c98d1640abf30da9015731863a2d67b8f6",
+    "token": {
+      "mint": "4bGsn3vkzBqPgZmbNKby9srDe653FrP2Qdy6BuPCpump",
+      "name": "Quantum Proof",
+      "supply": 999917470.259595,
+      "symbol": "QPROOF",
+      "top_pool": "J3jX8qaVxgvBC45gRe289dpgUhkJtVdcYsy5KeSiBTDp"
+    },
+    "v": 1
+  }
+}

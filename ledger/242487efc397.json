@@ -1,0 +1,115 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:242487efc397809cdefbb1c1f6c66de8d3cd1771442b0f2ab0ca83ad75691767",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "nWuv3kixNQRwJJazLrt2HVhTNuDfHadcwjVzFFySYWrx72XPzYD3FL3aqAyQfjfR8DtioNqmB69HfX5yFjEfBAS",
+    "slot": 529587246
+  },
+  "followups": [],
+  "hash": "242487efc397809cdefbb1c1f6c66de8d3cd1771442b0f2ab0ca83ad75691767",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37042.0,
+      "last_trade_age_s": 14
+    },
+    "checked_ts": 1796436151,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 35800.0,
+        "kind": "market_cap",
+        "lag_s": 14,
+        "observed": {
+          "high": 37861.73592848961,
+          "low": 32942.05987910419
+        },
+        "quote": "MC: $35.8k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 22.7,
+        "kind": "top10_pct",
+        "lag_s": 197,
+        "observed": null,
+        "quote": "Top 10: 22.7%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 197,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796435954,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89256"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 14713.0,
+          "first_pool_at": "2026-12-04T04:46:29Z",
+          "mint": "9xAGCBgpm5oq9m8EEEfbNh99Fhp65jMJ8pT3mvYZpump"
+        },
+        {
+          "fdv_usd": 4756.0,
+          "first_pool_at": "2026-12-05T01:25:42Z",
+          "mint": "ALSHSQJ3dhLrw3dLbWsgQKXDQeuVwoLu5rZqAjCFpump"
+        },
+        {
+          "fdv_usd": 1700.0,
+          "first_pool_at": "2026-12-05T00:50:52Z",
+          "mint": "7kTE79xSgBkWhW6sCKPdwCM9D6MHCLBuoynAiZ1Ypump"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796436150,
+        "path": "/onchain/networks/solana/tokens/8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796436150,
+        "path": "/onchain/networks/solana/tokens/8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump/info"
+      },
+      {
+        "fetched_ts": 1796436151,
+        "path": "/onchain/networks/solana/tokens/8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796436151,
+        "path": "/onchain/networks/solana/tokens/8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump/ohlcv/minute?aggregate=1&before_timestamp=1796435954&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796436151,
+        "path": "/onchain/networks/solana/tokens/8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump/ohlcv/hour?aggregate=1&before_timestamp=1796435954&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796436151,
+        "path": "/onchain/search/pools?query=PANIC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b5d974f7aab529eb0c1adfb51f14de1a394adc9136972418aa6197342d221754",
+    "token": {
+      "mint": "8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump",
+      "name": "Global Crypto Fear",
+      "supply": 990449881.086221,
+      "symbol": "PANIC",
+      "top_pool": "Hi53vMj3qjoZgivx6XPyoPHWo4TAZF4HSVTY8EPj89WW"
+    },
+    "v": 1
+  }
+}
