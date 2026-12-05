@@ -19,6 +19,19 @@ pub fn day_has_room(ledger: &Ledger, now: i64) -> Result<(), String> {
     Ok(())
 }
 
+/// Room for one more check sent in by a visitor (form or bot): visitors share what the daily cap
+/// leaves after the agent's own share, so they can never use up the agent's.
+pub fn visitor_room(ledger: &Ledger, now: i64) -> Result<(), String> {
+    day_has_room(ledger, now)?;
+    let share = env_number("STRUK_DAILY_CAP", 300).saturating_sub(env_number("STRUK_AGENT_DAILY", 200));
+    let midnight = now - now.rem_euclid(86_400);
+    let used = ledger.summaries().iter().filter(|s| s.checked_ts >= midnight && s.source != "telegram").count();
+    if used >= share {
+        return Err(format!("today's {share} checks for visitors are used up; they reset at 00:00 UTC"));
+    }
+    Ok(())
+}
+
 /// How many more posts the agent may read now on its own: at most `STRUK_AGENT_HOURLY` (10 when
 /// unset) in the current UTC hour, so the feed stays live all day, and `STRUK_AGENT_DAILY` (200)
 /// in the day. Links visitors send in are filed as `telegram_link` and do not use this budget.

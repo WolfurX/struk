@@ -86,7 +86,7 @@ fn answer(ledger: &Ledger, client: &mut cg::Client, limits: &Mutex<Limits>, mess
     if let Err(why) = limits.lock().map_err(|_| "limits unavailable".to_string()).and_then(|mut l| l.take(&format!("tg:{chat}"), time::now())) {
         return (format!("Not checked: {why}."), None);
     }
-    if let Err(why) = crate::limits::day_has_room(ledger, time::now()) {
+    if let Err(why) = crate::limits::visitor_room(ledger, time::now()) {
         return (format!("Not checked: {why}."), None);
     }
     match ledger::process(client, &post).and_then(|entry| ledger.save(&entry).map(|()| entry)) {

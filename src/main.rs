@@ -209,6 +209,23 @@ fn anchor_pending(ledger: &Ledger) -> Result<usize, String> {
     for id in pending.iter().map(|s| s.id.clone()) {
         let Some(mut entry) = ledger.find(&id) else { continue };
         let memo = anchor::memo_text(entry["hash"].as_str().unwrap_or(""));
+        // A memo sent earlier and not yet confirmed may have landed since: look before paying again.
+        if let Some(earlier) = entry["pending_anchor"]["signature"].as_str().filter(|_| entry["pending_anchor"]["cluster"] == cluster.as_str()).map(str::to_string) {
+            if let Ok(Some((slot, _))) = anchor::transaction_logs(&url, &earlier) {
+                if !entry["anchor"].is_null() {
+                    let old = entry["anchor"].take();
+                    match entry["earlier_anchors"].as_array_mut() {
+                        Some(list) => list.push(old),
+                        None => entry["earlier_anchors"] = json!([old]),
+                    }
+                }
+                entry["anchor"] = json!({"cluster": cluster, "signature": earlier, "memo": memo, "payer": keypair.address(), "slot": slot});
+                entry.as_object_mut().map(|o| o.remove("pending_anchor"));
+                ledger.save(&entry)?;
+                log(&format!("fingerprint {} confirmed late on {cluster} at slot {slot}", ledger::id(&entry)));
+                continue;
+            }
+        }
         match anchor::send_memo(&url, &keypair, &memo) {
             Ok(signature) => {
                 if !entry["anchor"].is_null() {
@@ -243,7 +260,15 @@ fn anchor_pending(ledger: &Ledger) -> Result<usize, String> {
                 anchored += 1;
                 log(&format!("fingerprint {} on {cluster} at slot {slot}", ledger::id(&entry)));
             }
-            None => log(&format!("fingerprint {} sent but not confirmed, will retry", ledger::id(&entry))),
+            None => {
+                // Remember the signature, so the next round checks it before sending again.
+                let pending = json!({"cluster": entry["anchor"]["cluster"], "signature": signature});
+                if let Some(mut stored) = ledger.find(ledger::id(&entry)) {
+                    stored["pending_anchor"] = pending;
+                    ledger.save(&stored)?;
+                }
+                log(&format!("fingerprint {} sent but not confirmed, will check it next round", ledger::id(&entry)));
+            }
         }
     }
     Ok(anchored)
@@ -602,7 +627,7 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
                 .lock()
                 .map_err(|_| "limits unavailable".to_string())
                 .and_then(|mut l| l.take(&caller, time::now()))
-                .and_then(|()| struk::limits::day_has_room(&ledger, time::now()));
+                .and_then(|()| struk::limits::visitor_room(&ledger, time::now()));
             if let Err(why) = allowed {
                 return index(Some(&why), 429);
             }

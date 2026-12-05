@@ -169,8 +169,17 @@ impl Finding {
     }
 }
 
+/// Holder counts differ between sources: measured on six fresh tokens in one minute (2026-12-05),
+/// Coingecko's count was 0.87 to 1.45 times the on-chain owner count. A stated count within this
+/// fraction matches.
+const HOLDERS_NEAR: f64 = 0.5;
+
 fn band(claimed: f64, low: f64, high: f64) -> Verdict {
-    if claimed >= low * (1.0 - NEAR) && claimed <= high * (1.0 + NEAR) {
+    band_near(claimed, low, high, NEAR)
+}
+
+fn band_near(claimed: f64, low: f64, high: f64, near: f64) -> Verdict {
+    if claimed >= low * (1.0 - near) && claimed <= high * (1.0 + near) {
         Verdict::Matches
     } else if claimed >= low / FAR && claimed <= high * FAR {
         Verdict::Off
@@ -221,8 +230,9 @@ pub fn check(claim: &Claim, doc: &Value) -> Finding {
     let cg = &doc["cg"];
     let lag = checked_ts(doc).map(|t| t - posted_ts);
     // A figure read at check time is judged only when the check was fresh.
+    let near = if claim.kind == Kind::Holders { HOLDERS_NEAR } else { NEAR };
     let at_check = |observed: Option<f64>| match (observed, lag) {
-        (Some(v), Some(l)) if l <= FRESH_S => finding(band(claim.value, v, v), Some((v, v)), Basis::AtCheck, lag),
+        (Some(v), Some(l)) if l <= FRESH_S => finding(band_near(claim.value, v, v, near), Some((v, v)), Basis::AtCheck, lag),
         (v, _) => finding(Verdict::Unverifiable, v.map(|v| (v, v)), Basis::AtCheck, lag),
     };
     // An authority that still exists now existed at the post too; one that is gone now may have

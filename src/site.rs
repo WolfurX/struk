@@ -198,8 +198,14 @@ fn followups(entry: &Value, long: bool) -> Vec<String> {
                     let quiet = f["last_trade_ts"].as_i64().is_some_and(|t| t <= posted);
                     let note = if quiet { " no trade since the post" } else { "" };
                     let day = time::day(f["checked_ts"].as_i64().unwrap_or(0));
+                    // A day's digest exists once the day has closed.
+                    let digest = if day < time::day(time::now()) {
+                        format!("in the <a href=\"/d/{day}.json\">{day} digest</a>")
+                    } else {
+                        "in the digest written after 00:00 UTC".to_string()
+                    };
                     format!(
-                        "{} {}{note} <span class=\"muted\">recorded {}, in the <a href=\"/d/{day}.json\">{day} digest</a></span>",
+                        "{} {}{note} <span class=\"muted\">recorded {}, {digest}</span>",
                         money(f["fdv_usd"].as_f64().unwrap_or(0.0)),
                         pct(f["change_pct"].as_f64().unwrap_or(0.0)),
                         time::fmt_utc(f["checked_ts"].as_i64().unwrap_or(0)),

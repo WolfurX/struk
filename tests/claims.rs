@@ -39,6 +39,9 @@ fn a_fresh_check_judges_liquidity_and_holders() {
     assert_eq!(liquidity(9_100.0).verdict, Verdict::FarOff);
     let holders = check(&claim(Kind::Holders, 124.0), &doc);
     assert_eq!((holders.verdict, holders.observed, holders.basis, holders.lag_s), (Verdict::Matches, Some((112.0, 112.0)), Basis::AtCheck, Some(120)));
+    // Holders get a 50% band (sources disagree by up to 45%): 168 is the edge, 2x is 224.
+    let holders = |v| check(&claim(Kind::Holders, v), &doc).verdict;
+    assert_eq!((holders(168.0), holders(169.0), holders(224.0), holders(225.0)), (Verdict::Matches, Verdict::Off, Verdict::Off, Verdict::FarOff));
 }
 
 #[test]
