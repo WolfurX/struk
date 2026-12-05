@@ -137,6 +137,78 @@ impl Ledger {
         entries
     }
 
+        fn digest_path(&self, day: &str) -> PathBuf {
+        self.dir.join("digests").join(format!("{day}.json"))
+    }
+
+    /// The digest of one UTC day (`2026-12-04`), as saved.
+    pub fn digest(&self, day: &str) -> Option<Value> {
+        let ok = day.len() == 10 && day.bytes().all(|b| b.is_ascii_digit() || b == b'-');
+        serde_json::from_str(&fs::read_to_string(self.digest_path(day)).ok().filter(|_| ok)?).ok()
+    }
+
+    pub fn save_digest(&self, file: &Value) -> Result<(), String> {
+        let day = file["digest"]["day"].as_str().ok_or("digest without a day")?;
+        let path = self.digest_path(day);
+        fs::create_dir_all(self.dir.join("digests")).map_err(|e| e.to_string())?;
+        let part = self.dir.join("digests").join(format!(".{day}.part"));
+        let text = serde_json::to_string_pretty(file).map_err(|e| e.to_string())? + "\n";
+        fs::write(&part, text).and_then(|()| fs::rename(&part, &path)).map_err(|e| format!("{}: {e}", path.display()))
+    }
+
+    /// Days that have a digest file, oldest first.
+    pub fn digest_days(&self) -> Vec<String> {
+        let mut days: Vec<String> = fs::read_dir(self.dir.join("digests"))
+            .into_iter()
+            .flatten()
+            .flatten()
+            .filter_map(|f| f.file_name().to_str()?.strip_suffix(".json").filter(|n| !n.starts_with('.')).map(str::to_string))
+            .collect();
+        days.sort();
+        days
+    }
+
+    /// Writes the digest of every closed UTC day before `now` that has follow-ups and no digest
+    /// yet. Returns the days written.
+    pub fn write_digests(&self, now: i64) -> Result<Vec<String>, String> {
+        let today = time::day(now);
+        let mut by_day: std::collections::BTreeMap<String, Vec<Value>> = std::collections::BTreeMap::new();
+        for id in self.ids() {
+            let Some(entry) = self.find(&id) else { continue };
+            for f in entry["followups"].as_array().into_iter().flatten() {
+                let day = time::day(f["checked_ts"].as_i64().unwrap_or(0));
+                if day < today && !self.digest_path(&day).exists() {
+                    by_day.entry(day).or_default().push(json!({"id": id, "after_s": f["after_s"], "sha256": hash(f)}));
+                }
+            }
+        }
+        let mut written = Vec::new();
+        for (day, mut items) in by_day {
+            items.sort_by(|a, b| (a["id"].as_str(), a["after_s"].as_i64()).cmp(&(b["id"].as_str(), b["after_s"].as_i64())));
+            let digest = json!({"v": 1, "day": day, "followups": items});
+            self.save_digest(&json!({"hash": hash(&digest), "digest": digest, "anchor": null}))?;
+            written.push(day);
+        }
+        Ok(written)
+    }
+}
+
+/// The memo that fingerprints one day's follow-ups.
+pub fn digest_memo(file: &Value) -> String {
+    format!("struk:v1:day:{}:{}", file["digest"]["day"].as_str().unwrap_or(""), file["hash"].as_str().unwrap_or(""))
+}
+
+/// Checks one follow-up against its day's digest: (the digest's day, whether the record's hash is
+/// listed there, whether the digest's own hash is intact).
+pub fn followup_in_digest(ledger: &Ledger, id: &str, f: &Value) -> Option<(String, bool, bool)> {
+    let day = time::day(f["checked_ts"].as_i64()?);
+    let file = ledger.digest(&day)?;
+    let listed = file["digest"]["followups"].as_array()?.iter().any(|x| x["id"] == id && x["after_s"] == f["after_s"] && x["sha256"] == hash(f).as_str());
+    let intact = file["hash"] == hash(&file["digest"]).as_str();
+    Some((day, listed, intact))
+}
+
+impl Ledger {
     /// A small summary of every receipt, newest post first. Files are read one at a time, so
     /// memory grows with the summaries, not with the receipts.
     pub fn summaries(&self) -> Vec<Summary> {

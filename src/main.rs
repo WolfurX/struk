@@ -98,7 +98,10 @@ fn run(args: &[&str]) -> Result<Value, String> {
             Ok(json!({"pages": n}))
         }
         ["follow"] => Ok(json!({"followups": follow_due(&open_ledger()?, &mut Client::from_env()?)})),
-        ["anchor"] => Ok(json!({"anchored": anchor_pending(&open_ledger()?)?})),
+        ["anchor"] => {
+            let ledger = open_ledger()?;
+            Ok(json!({"anchored": anchor_pending(&ledger)?, "digests_anchored": digest_and_anchor(&ledger)?}))
+        }
         ["verify", id] => verify(id),
         ["keygen"] => {
             let keypair = Keypair::create()?;
@@ -246,21 +249,88 @@ fn anchor_pending(ledger: &Ledger) -> Result<usize, String> {
     Ok(anchored)
 }
 
+/// Writes the digests of closed days and the fingerprints of digests not yet on the configured
+/// cluster. One memo a day covers every follow-up recorded that day.
+fn digest_and_anchor(ledger: &Ledger) -> Result<usize, String> {
+    for day in ledger.write_digests(time::now())? {
+        log(&format!("digest {day} written"));
+    }
+    let (cluster, url) = anchor::cluster();
+    let pending: Vec<Value> = ledger
+        .digest_days()
+        .iter()
+        .filter_map(|d| ledger.digest(d))
+        .filter(|f| f["anchor"]["cluster"].as_str() != Some(cluster.as_str()))
+        .collect();
+    if pending.is_empty() {
+        return Ok(0);
+    }
+    let keypair = Keypair::load()?;
+    let mut anchored = 0;
+    for mut file in pending {
+        let memo = ledger::digest_memo(&file);
+        let signature = anchor::send_memo(&url, &keypair, &memo)?;
+        let landed = (0..15).find_map(|_| {
+            thread::sleep(Duration::from_secs(2));
+            anchor::transaction_logs(&url, &signature).ok().flatten()
+        });
+        let Some((slot, _)) = landed else {
+            log(&format!("digest {} sent but not confirmed, will retry", file["digest"]["day"]));
+            continue;
+        };
+        if !file["anchor"].is_null() {
+            let earlier = file["anchor"].take();
+            file["earlier_anchors"] = json!([earlier]);
+        }
+        file["anchor"] = json!({"cluster": cluster, "signature": signature, "memo": memo, "payer": keypair.address(), "slot": slot});
+        ledger.save_digest(&file)?;
+        anchored += 1;
+        log(&format!("digest {} on {cluster} at slot {slot}", file["digest"]["day"].as_str().unwrap_or("")));
+    }
+    Ok(anchored)
+}
+
+fn memo_on_chain(cluster: &str, signature: &str, memo: &str) -> Result<Value, String> {
+    let url = env::var("SOLANA_RPC_URL").unwrap_or_else(|_| format!("https://api.{cluster}.solana.com"));
+    let logs = anchor::transaction_logs(&url, signature)?;
+    Ok(json!({
+        "cluster": cluster,
+        "signature": signature,
+        "slot": logs.as_ref().map(|l| l.0),
+        "memo_holds_hash": logs.is_some_and(|(_, lines)| lines.iter().any(|l| l.contains(memo))),
+    }))
+}
+
 fn verify(id_prefix: &str) -> Result<Value, String> {
     let entry = open_ledger()?.find(id_prefix).ok_or_else(|| format!("no receipt starts with {id_prefix}"))?;
     let recomputed = ledger::hash(&entry["receipt"]);
     let mut out = json!({"id": ledger::id(&entry), "hash_recomputed": recomputed, "hash_matches": entry["hash"] == recomputed.as_str()});
     if let Some(signature) = entry["anchor"]["signature"].as_str() {
-        let cluster = entry["anchor"]["cluster"].as_str().unwrap_or("devnet");
-        let url = env::var("SOLANA_RPC_URL").unwrap_or_else(|_| format!("https://api.{cluster}.solana.com"));
-        let logs = anchor::transaction_logs(&url, signature)?;
-        out["solana"] = json!({
-            "cluster": cluster,
-            "signature": signature,
-            "slot": logs.as_ref().map(|l| l.0),
-            "memo_holds_hash": logs.is_some_and(|(_, lines)| lines.iter().any(|l| l.contains(&anchor::memo_text(&recomputed)))),
-        });
+        out["solana"] = memo_on_chain(entry["anchor"]["cluster"].as_str().unwrap_or("devnet"), signature, &anchor::memo_text(&recomputed))?;
     }
+    // Each follow-up: listed in its day's digest, the digest intact, the digest's memo on chain.
+    let ledger = open_ledger()?;
+    let mut followups = Vec::new();
+    for f in entry["followups"].as_array().into_iter().flatten() {
+        let mut row = json!({"after_s": f["after_s"], "change_pct": f["change_pct"]});
+        match ledger::followup_in_digest(&ledger, ledger::id(&entry), f) {
+            Some((day, listed, intact)) => {
+                row["digest"] = json!(day);
+                row["listed_in_digest"] = json!(listed);
+                row["digest_intact"] = json!(intact);
+                if let Some(file) = ledger.digest(&day).filter(|f| f["anchor"]["signature"].is_string()) {
+                    row["digest_on_chain"] = memo_on_chain(
+                        file["anchor"]["cluster"].as_str().unwrap_or("devnet"),
+                        file["anchor"]["signature"].as_str().unwrap_or(""),
+                        &ledger::digest_memo(&file),
+                    )?;
+                }
+            }
+            None => row["digest"] = json!("not yet: written after the day closes"),
+        }
+        followups.push(row);
+    }
+    out["followups"] = json!(followups);
     Ok(out)
 }
 
@@ -283,6 +353,12 @@ fn write_site(ledger: &Ledger, dir: &Path) -> Result<usize, String> {
     }
     write(dir.join("index.html"), site::index(&all, &newest(ledger, &all), false, None, time::now()))?;
     write(dir.join("404.html"), site::not_found())?;
+    fs::create_dir_all(dir.join("d")).map_err(|e| format!("{}: {e}", dir.display()))?;
+    for day in ledger.digest_days() {
+        if let Some(file) = ledger.digest(&day) {
+            write(dir.join("d").join(format!("{day}.json")), serde_json::to_string_pretty(&file).map_err(|e| e.to_string())? + "\n")?;
+        }
+    }
     for (name, _, bytes) in site::ASSETS {
         fs::write(dir.join(name), bytes).map_err(|e| format!("{name}: {e}"))?;
     }
@@ -341,6 +417,9 @@ fn agent(args: &[&str]) -> Result<Value, String> {
         follow_due(&ledger, &mut client);
         if let Err(e) = anchor_pending(&ledger) {
             log(&format!("fingerprints not written: {e}"));
+        }
+        if let Err(e) = digest_and_anchor(&ledger) {
+            log(&format!("digests not written: {e}"));
         }
         if let Some(dir) = flag("--site") {
             if let Err(e) = write_site(&ledger, Path::new(dir)) {
@@ -467,6 +546,12 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
     };
     match (request.method(), path.as_str()) {
         (tiny_http::Method::Get | tiny_http::Method::Head, "/") => html(view(cache, &ledger).1.to_string(), 200),
+        (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/d/") && p.ends_with(".json") => {
+            match ledger.digest(p.trim_start_matches("/d/").trim_end_matches(".json")) {
+                Some(file) => reply(serde_json::to_string_pretty(&file).unwrap_or_default() + "\n", 200, "application/json"),
+                None => html(site::not_found(), 404),
+            }
+        }
         // Receipts are addressed by their full 12-character id only: no prefix lookups from outside.
         (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/r/") && p.ends_with(".json") => {
             match Some(p.trim_start_matches("/r/").trim_end_matches(".json")).filter(|id| id.len() == 12).and_then(|id| ledger.find(id)) {

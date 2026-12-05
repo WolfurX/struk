@@ -290,3 +290,32 @@ fn the_mint_account_from_solana_decides_authority_claims() {
     assert_eq!(check(&claim(Kind::FreezeRevoked, 1.0), &doc).verdict, Verdict::FarOff);
     assert_eq!(check(&claim(Kind::MintRevoked, 1.0), &doc).verdict, Verdict::Matches);
 }
+
+#[test]
+fn a_day_digest_covers_each_follow_up_recorded_that_day() {
+    let dir = std::env::temp_dir().join(format!("struk-digest-{}", std::process::id()));
+    let _ = fs::remove_dir_all(&dir);
+    let ledger = ledger::Ledger::open(&dir).unwrap();
+    let mut entry = phil_entry();
+    // Recorded 2026-12-03 05:58 and 2026-12-04 04:58 UTC.
+    entry["followups"] = json!([
+        ledger::followup(&entry, 3_600, Some((1_796_277_420, 1.511_461e-5)), 1_796_277_480),
+        ledger::followup(&entry, 86_400, Some((1_796_360_220, 1.0e-5)), 1_796_360_280),
+    ]);
+    ledger.save(&entry).unwrap();
+    let id = ledger::id(&entry).to_string();
+    // On 12-04 only 12-03 is closed; on 12-05 both are, and 12-03 is not written twice.
+    assert_eq!(ledger.write_digests(1_796_360_300).unwrap(), ["2026-12-03"]);
+    assert_eq!(ledger.write_digests(1_796_450_000).unwrap(), ["2026-12-04"]);
+    assert!(ledger.write_digests(1_796_450_000).unwrap().is_empty());
+    let first = &entry["followups"][0];
+    assert_eq!(ledger::followup_in_digest(&ledger, &id, first), Some(("2026-12-03".to_string(), true, true)));
+    // A follow-up changed after the fact no longer matches its digest.
+    let mut edited = first.clone();
+    edited["change_pct"] = json!(-10.0);
+    assert_eq!(ledger::followup_in_digest(&ledger, &id, &edited), Some(("2026-12-03".to_string(), false, true)));
+    let file = ledger.digest("2026-12-03").unwrap();
+    assert_eq!(ledger::digest_memo(&file), format!("struk:v1:day:2026-12-03:{}", file["hash"].as_str().unwrap()));
+    assert!(ledger.ids().iter().all(|i| i.len() == 12), "the digests folder is not a receipt");
+    let _ = fs::remove_dir_all(&dir);
+}

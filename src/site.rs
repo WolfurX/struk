@@ -182,6 +182,17 @@ fn followups(entry: &Value, long: bool) -> Vec<String> {
             let label = format!("+{}", span(*after));
             let record = entry["followups"].as_array().into_iter().flatten().find(|f| f["after_s"] == *after);
             let body = match record {
+                Some(f) if long && f["fdv_usd"].is_number() => {
+                    let quiet = f["last_trade_ts"].as_i64().is_some_and(|t| t <= posted);
+                    let note = if quiet { " no trade since the post" } else { "" };
+                    let day = time::day(f["checked_ts"].as_i64().unwrap_or(0));
+                    format!(
+                        "{} {}{note} <span class=\"muted\">recorded {}, in the <a href=\"/d/{day}.json\">{day} digest</a></span>",
+                        money(f["fdv_usd"].as_f64().unwrap_or(0.0)),
+                        pct(f["change_pct"].as_f64().unwrap_or(0.0)),
+                        time::fmt_utc(f["checked_ts"].as_i64().unwrap_or(0)),
+                    )
+                }
                 Some(f) => match (f["fdv_usd"].as_f64(), f["change_pct"].as_f64()) {
                     (Some(fdv), Some(change)) => {
                         let quiet = f["last_trade_ts"].as_i64().is_some_and(|t| t <= posted);

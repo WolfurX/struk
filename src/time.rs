@@ -61,6 +61,12 @@ pub fn parse(s: &str) -> Option<i64> {
     Some(days_from_civil(y, mo, d) * 86_400 + h * 3600 + mi * 60 + sec - offset)
 }
 
+/// The UTC day of `ts`: `2026-12-03`.
+pub fn day(ts: i64) -> String {
+    let (y, m, d) = civil_from_days(ts.div_euclid(86_400));
+    format!("{y:04}-{m:02}-{d:02}")
+}
+
 /// `2026-12-03 22:39 UTC`
 pub fn fmt_utc(ts: i64) -> String {
     let (y, m, d) = civil_from_days(ts.div_euclid(86_400));
@@ -81,6 +87,9 @@ mod tests {
         assert_eq!(parse("1796273880"), Some(1_796_273_880));
         assert_eq!(fmt_utc(1_796_273_880), "2026-12-03 04:58 UTC");
         assert_eq!(fmt_utc(951_782_400), "2000-02-29 00:00 UTC");
+        assert_eq!(day(1_796_273_880), "2026-12-03");
+        assert_eq!(day(1_796_342_399), "2026-12-03");
+        assert_eq!(day(1_796_342_400), "2026-12-04");
         assert_eq!(parse("yesterday"), None);
         assert_eq!(parse("2026-13-45 99:99"), None);
         assert_eq!(parse("2026-02-29 10:00"), None);
