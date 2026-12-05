@@ -276,7 +276,7 @@ fn a_correction_withdraws_a_finding_without_touching_the_receipt() {
     assert_eq!(entry["hash"], ledger::hash(&entry["receipt"]).as_str());
     assert_eq!(ledger::Summary::of(&entry).verdicts, ["withdrawn"]);
     let page = site::receipt_page(&entry, "devnet", None);
-    assert!(page.contains("withdrawn") && page.contains("an entry price, not the cap at the post"));
+    assert!(page.contains("withdrawn: an entry price, not the cap at the post"));
     assert_eq!([site::pct_text(-99.7), site::pct_text(-100.0), site::pct_text(0.2), site::pct_text(-56.75)], ["-99.7%", "-100%", "+0.2%", "-57%"]);
 }
 

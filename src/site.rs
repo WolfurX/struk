@@ -44,7 +44,7 @@ button:disabled{background:var(--muted);cursor:default}
 footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
 .slip{max-width:30rem;margin:1.5rem 0 0;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums;font-variant-ligatures:none}
 .slip h2{font-size:.875rem;margin:1.25rem 0 .25rem;padding-top:1rem;border-top:1px dashed #7b8492}
-.slip dl{margin:0;display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.125rem .75rem}
+.slip dl{margin:0;display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.125rem .75rem}
 .slip dt{color:var(--muted)}
 .slip dd{margin:0;overflow-wrap:anywhere}
 .slip ol,.slip ul{margin:0;padding:0;list-style:none}
@@ -53,7 +53,6 @@ footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
 @media (min-width:48rem){
  .rows>li{grid-template-columns:13rem 8rem minmax(0,1fr) 12rem}
  .after{display:block}
- .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
 }
 "#;
 
@@ -70,6 +69,19 @@ pub fn money(v: f64) -> String {
         a if a >= 1.0 || a == 0.0 => format!("${v:.0}"),
         _ => format!("${v:.2}"),
     }
+}
+
+/// A whole number with thousands separators: 961,133,191.
+fn grouped(v: f64) -> String {
+    let digits = format!("{:.0}", v.abs());
+    let mut out = String::new();
+    for (i, c) in digits.chars().enumerate() {
+        if i > 0 && (digits.len() - i) % 3 == 0 {
+            out.push(',');
+        }
+        out.push(c);
+    }
+    if v < 0.0 { format!("-{out}") } else { out }
 }
 
 fn span(s: i64) -> String {
@@ -149,7 +161,7 @@ pub fn finding_text(f: &Value, at_post: Option<f64>) -> String {
 /// The verdict as shown: a finding withdrawn by a correction says so instead of its verdict.
 fn verdict_html(entry: &Value, f: &Value) -> String {
     match ledger::correction(entry, f["kind"].as_str().unwrap_or("")) {
-        Some(note) => format!("<span class=\"unverifiable\">withdrawn</span> <span class=\"muted\">({})</span>", esc(note)),
+        Some(note) => format!("<span class=\"off\">withdrawn: {}</span>", esc(note)),
         None => format!("<span class=\"{}\">{}</span>", esc(f["verdict"].as_str().unwrap_or("unverifiable")), verdict_label(f)),
     }
 }
@@ -265,11 +277,9 @@ fn track_text(t: &ledger::Track) -> String {
 
 const FORM: &str = "<h2>Check a pitch</h2>\
 <form method=\"post\" action=\"/check\">\
-<label>Pitch text<textarea name=\"text\" maxlength=\"6000\"></textarea></label>\
-<div class=\"fields\">\
 <label>Link to the post<input name=\"url\" type=\"url\" autocomplete=\"off\" placeholder=\"https://t.me/channel/123\"></label>\
-<label>Posted at, UTC<input name=\"posted\" placeholder=\"2026-12-04 01:30\" autocomplete=\"off\"></label>\
-</div>\
+<label>Or the pitch text<textarea name=\"text\" maxlength=\"6000\"></textarea></label>\
+<label>Posted at, UTC, for pasted text<input name=\"posted\" placeholder=\"YYYY-MM-DD HH:MM\" autocomplete=\"off\"></label>\
 <p class=\"muted\">A t.me link is read from Telegram itself and joins the ledger. Pasted text gets a receipt of its own; with no time given it counts as posted now.</p>\
 <button type=\"submit\">Check this pitch</button> <a href=\"/r/61363fe46d87.html\">See an example receipt</a></form>\
 <script>document.querySelector('form').addEventListener('submit',function(){var b=this.querySelector('button');b.disabled=true;b.textContent='Checking, about 10 seconds'})</script>";
@@ -416,7 +426,7 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
         let supply = m.get("supply").and_then(Value::as_f64);
         let indexed = receipt["token"]["supply"].as_f64();
         let note = match (supply, indexed) {
-            (Some(a), Some(b)) if b > 0.0 && (a / b - 1.0).abs() > 0.01 => format!(" (Coingecko: {b:.0})"),
+            (Some(a), Some(b)) if b > 0.0 && (a / b - 1.0).abs() > 0.01 => format!(" (Coingecko: {})", grouped(b)),
             _ => String::new(),
         };
         body += &format!(
@@ -424,7 +434,7 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
              <dt>Mint authority</dt><dd>{}</dd><dt>Freeze authority</dt><dd>{}</dd></dl>",
             m.get("slot").and_then(Value::as_u64).unwrap_or(0),
             esc(m.get("program").and_then(Value::as_str).unwrap_or("")),
-            supply.map(|v| format!("{v:.0}")).unwrap_or_default(),
+            supply.map(grouped).unwrap_or_default(),
             key("mint_authority"),
             key("freeze_authority"),
         );
