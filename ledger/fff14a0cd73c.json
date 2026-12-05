@@ -1,0 +1,94 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:fff14a0cd73c362e52aae97b7957b0c7d5a4080cc48989d1442dcaecceeeb1ab",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2ykbtaRwARPd1h5bPCRk4QuxebRWsYK6siWeChNeBoSdirFYCPRimL8Etgp5s1ZEVStrR47ReVW82qRynR6woK2J",
+    "slot": 529591914
+  },
+  "followups": [],
+  "hash": "fff14a0cd73c362e52aae97b7957b0c7d5a4080cc48989d1442dcaecceeeb1ab",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 55763.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796437273,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 16600.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 55763.19946838369,
+          "low": 32401.894285625483
+        },
+        "quote": "MC: $16.6k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796437217,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123062"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 65976.0,
+          "first_pool_at": "2026-12-05T02:11:41Z",
+          "mint": "G5nRJY4vuEmTXB2c664feVE9o5Q1KsQNPU3cMaPVxRfE"
+        },
+        {
+          "fdv_usd": 15203.0,
+          "first_pool_at": "2026-12-05T02:09:31Z",
+          "mint": "7p6WPGHmT7LH1Hxh2fdLgcGMxAv3hsoGikeKNVhGZPUM"
+        },
+        {
+          "fdv_usd": 12478.0,
+          "first_pool_at": "2026-12-05T02:16:06Z",
+          "mint": "5P7JEtmTHjshEjZunbEpp4zVP57baMtRn9enkKs8rEMR"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796437272,
+        "path": "/onchain/networks/solana/tokens/6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796437272,
+        "path": "/onchain/networks/solana/tokens/6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump/info"
+      },
+      {
+        "fetched_ts": 1796437272,
+        "path": "/onchain/networks/solana/tokens/6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796437273,
+        "path": "/onchain/networks/solana/tokens/6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump/ohlcv/minute?aggregate=1&before_timestamp=1796437217&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796437273,
+        "path": "/onchain/networks/solana/tokens/6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump/ohlcv/hour?aggregate=1&before_timestamp=1796437217&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796437273,
+        "path": "/onchain/search/pools?query=PQG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2e8b7a3c02ab1c6d97f6edc2571cd1cc0342559c2b6cb290243cd9263a0eeb1b",
+    "token": {
+      "mint": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+      "name": "Post Quantum Grok",
+      "supply": 1000000000.0,
+      "symbol": "PQG",
+      "top_pool": "BisHNhR6dH1uWMwnyCmjBG7kj5ptAuokphC65CUXWwFn"
+    },
+    "v": 1
+  }
+}

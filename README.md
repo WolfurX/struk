@@ -43,7 +43,7 @@ Neither set of posts is a random sample: the channels are six that the agent fol
 ```sh
 git clone https://github.com/WolfurX/struk && cd struk
 cargo build --release
-cargo test        # 26 tests; no keys, no network: they run on recorded Coingecko responses
+cargo test        # 31 tests; no keys, no network: they run on recorded Coingecko responses
 
 # No key needed: check a $519K claim against recorded Coingecko responses
 ./target/release/struk check-cap fixtures/2026-12-03/24-buffett.json 519000
@@ -92,8 +92,10 @@ Most long-tail tokens have no `market_cap_usd` on Coingecko, so struk compares a
 ## How Solana is used
 
 - **The subject.** Every token struk checks is a Solana token, resolved by its mint address, with its pools, holders and authorities read from Solana onchain data through Coingecko.
-- **The proof.** Each receipt's SHA-256 is written to Solana as a memo transaction (`struk:v1:<sha256>`, SPL Memo program), built and signed in `src/anchor.rs` without an SDK. Every receipt on the ledger has one. Follow-ups and corrections sit outside the hashed part, so a receipt cannot be changed afterwards without the hash on chain giving it away.
-- **The check.** Anyone can recompute it. `struk verify <id>` downloads nothing it does not need: it hashes the stored receipt, fetches the transaction from a public RPC node and confirms the memo holds the hash. Without struk:
+- **The proof.** Each receipt's SHA-256 is written to Solana as a memo transaction (`struk:v1:<sha256>`, SPL Memo program), built and signed in `src/anchor.rs` without an SDK. Every receipt on the ledger has one, so a receipt cannot be changed afterwards without the hash on chain giving it away.
+- **The follow-ups.** The results above rest on follow-ups, which sit outside each receipt's hash. Once a UTC day closes, the agent writes a digest listing the SHA-256 of every follow-up recorded that day (`/d/2026-12-04.json` on the app, `ledger/digests/` here) and writes the digest's hash to Solana in one memo. A follow-up changed afterwards no longer matches its digest.
+- **The mint account.** Each new receipt reads the token's mint account from Solana at a named slot (supply, mint and freeze authority), and that reading decides "mint authority revoked" claims.
+- **The check.** Anyone can recompute it. `struk verify <id>` checks the receipt's memo and each follow-up against its day's digest and that digest's memo. `struk verify <id>` downloads nothing it does not need: it hashes the stored receipt, fetches the transaction from a public RPC node and confirms the memo holds the hash. Without struk:
 
 ```sh
 curl -s https://struk-3ui.pages.dev/r/61363fe46d87.json | python3 -c 'import sys,json,hashlib; e=json.load(sys.stdin); h=hashlib.sha256(json.dumps(e["receipt"],sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest(); print(h==e["hash"], e["anchor"]["cluster"], e["anchor"]["signature"])'
@@ -148,6 +150,7 @@ src/read.rs     Claude reading step and the grounding check
 src/cg.rs       Coingecko client; keeps every call for the receipt
 src/ledger.rs   receipts, summaries, track records, follow-ups, corrections
 src/anchor.rs   Solana memo transaction, built by hand
+src/chain.rs    reads a token's mint account from Solana
 src/feed.rs     Telegram public preview reader
 src/site.rs     ledger and receipt pages
 src/bot.rs      Telegram bot

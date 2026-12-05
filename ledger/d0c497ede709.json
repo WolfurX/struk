@@ -1,0 +1,94 @@
+{
+  "anchor": {
+    "cluster": "devnet",
+    "memo": "struk:v1:d0c497ede7090b5c45916c1fc1438df8ab5c308f7d64f89df03dc345780fd5b7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4UzGCmyxqwANYuRKba7ZgvdkDV9iyEuaoT5yEqZ58tK4QTCBKiGcdkhY9s8YNyLVv2aMnXV2c1LhzU7FNVQSTXi7",
+    "slot": 529591916
+  },
+  "followups": [],
+  "hash": "d0c497ede7090b5c45916c1fc1438df8ab5c308f7d64f89df03dc345780fd5b7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 21023.0,
+      "last_trade_age_s": 21
+    },
+    "checked_ts": 1796437276,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14500.0,
+        "kind": "market_cap",
+        "lag_s": 21,
+        "observed": {
+          "high": 22394.246036195153,
+          "low": 3012.5420018222353
+        },
+        "quote": "MC: $14.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796437161,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123061"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 25140.0,
+          "first_pool_at": "2026-11-11T13:10:34Z",
+          "mint": "8wbxHYCKbGimALpDvNkxcvzGm1tAG4GN69Jzfejtpump"
+        },
+        {
+          "fdv_usd": 14524.0,
+          "first_pool_at": "2024-10-06T18:07:13Z",
+          "mint": "33rVymHHPxfMvg4EHKBRF3h8a37cG7Et3eQWZzAkpump"
+        },
+        {
+          "fdv_usd": 8701.0,
+          "first_pool_at": "2026-12-05T02:20:14Z",
+          "mint": "Au9HKbuHjXANub1dS5fHQphyWQAYAZTcbRgSyi5Ss5Tb"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796437275,
+        "path": "/onchain/networks/solana/tokens/AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796437275,
+        "path": "/onchain/networks/solana/tokens/AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz/info"
+      },
+      {
+        "fetched_ts": 1796437275,
+        "path": "/onchain/networks/solana/tokens/AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796437276,
+        "path": "/onchain/networks/solana/tokens/AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz/ohlcv/minute?aggregate=1&before_timestamp=1796437161&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796437276,
+        "path": "/onchain/networks/solana/tokens/AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz/ohlcv/hour?aggregate=1&before_timestamp=1796437161&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796437276,
+        "path": "/onchain/search/pools?query=bro&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a8057d3bac58ebbd0f23e641ee73ad2d8746aa7fbe38419d76890c666791c101",
+    "token": {
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "name": "brohowtheFUCKDOBITCOINSWORK",
+      "supply": 1000000000.0,
+      "symbol": "bro",
+      "top_pool": "Da4zANxyonpjaUk4uR1GXdXAtVApCFBUFk1WJZ3SzWUs"
+    },
+    "v": 1
+  }
+}
