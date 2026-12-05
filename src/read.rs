@@ -23,9 +23,7 @@ claims: one entry per statement, only of these kinds:
 - mint_revoked: the post says the mint authority is revoked, renounced or disabled (a check mark beside Mint in a security list counts). value is 1.
 - freeze_revoked: the same for the freeze authority. value is 1.
 
-An entry the post tells readers to take now (\"Entry: 14k mcap\") is the market cap as of the post; an entry the author took earlier is not.
-
-Leave out targets and predictions, earlier values and past entries, all-time highs, figures about any other token or coin, figures in SOL, counts of players or followers, and anything the post does not state outright.
+Leave out targets and predictions, earlier values, entry or call prices (\"Entry: 14k mcap\", \"called at $24K\"), all-time highs, figures about any other token or coin, figures in SOL, counts of players or followers, and anything the post does not state outright.
 
 value: the number written out in full (10K is 10000, 1.4M is 1400000, 27.2% is 27.2).
 quote: the shortest exact run of characters from the post that holds the figure and the word saying what it is, copied character for character.";

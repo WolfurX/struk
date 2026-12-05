@@ -19,11 +19,15 @@ pub fn day_has_room(ledger: &Ledger, now: i64) -> Result<(), String> {
     Ok(())
 }
 
-/// How many more posts the agent may read today on its own: `STRUK_AGENT_DAILY` (100 when unset).
+/// How many more posts the agent may read now on its own: at most `STRUK_AGENT_HOURLY` (10 when
+/// unset) in the current UTC hour, so the feed stays live all day, and `STRUK_AGENT_DAILY` (200)
+/// in the day. Links visitors send in are filed as `telegram_link` and do not use this budget.
 pub fn agent_room(ledger: &Ledger, now: i64) -> usize {
-    let midnight = now - now.rem_euclid(86_400);
-    let own = env_number("STRUK_AGENT_DAILY", 100).saturating_sub(filed_since(&ledger.summaries(), midnight, Some("telegram")));
-    if day_has_room(ledger, now).is_ok() { own } else { 0 }
+    let all = ledger.summaries();
+    let (midnight, hour) = (now - now.rem_euclid(86_400), now - now.rem_euclid(3_600));
+    let day = env_number("STRUK_AGENT_DAILY", 200).saturating_sub(filed_since(&all, midnight, Some("telegram")));
+    let this_hour = env_number("STRUK_AGENT_HOURLY", 10).saturating_sub(filed_since(&all, hour, Some("telegram")));
+    if day_has_room(ledger, now).is_ok() { day.min(this_hour) } else { 0 }
 }
 
 pub const WINDOW_S: i64 = 600;

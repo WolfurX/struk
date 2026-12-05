@@ -114,8 +114,9 @@ pub fn verdict_label(finding: &Value) -> &'static str {
     }
 }
 
-/// "said $28.7K, saw $28.0K to $28.7K at the post"
-pub fn finding_text(f: &Value) -> String {
+/// "said $28.7K, saw $28.0K to $28.7K at the post". `at_post` is the value at the post's minute,
+/// shown when the window swung so widely that the range alone settles little.
+pub fn finding_text(f: &Value, at_post: Option<f64>) -> String {
     let kind = f["kind"].as_str().unwrap_or("");
     let said = if kind.ends_with("_revoked") { String::new() } else { format!("said {}, ", figure(kind, f["claimed"].as_f64().unwrap_or(0.0))) };
     let lag = f["lag_s"].as_i64();
@@ -129,7 +130,10 @@ pub fn finding_text(f: &Value) -> String {
         (Some("at_post"), Some(l), _) if kind == "market_cap" && l > 359 => format!(", last trade {} before the post", span(l)),
         (Some("at_post"), _, _) if kind == "market_cap" => {
             let swing = match (f["observed"]["low"].as_f64(), f["observed"]["high"].as_f64()) {
-                (Some(low), Some(high)) if low > 0.0 && high / low >= 2.0 => format!(", a {:.1}x swing", high / low),
+                (Some(low), Some(high)) if low > 0.0 && high / low >= 2.0 => match at_post {
+                    Some(v) => format!(", a {:.1}x swing; {} at the post's minute", high / low, money(v)),
+                    None => format!(", a {:.1}x swing", high / low),
+                },
                 _ => String::new(),
             };
             format!(" in the 5 min before the post{swing}")
@@ -142,20 +146,31 @@ pub fn finding_text(f: &Value) -> String {
     format!("{said}{saw}{when}")
 }
 
-fn finding_line(f: &Value) -> String {
-    let verdict = f["verdict"].as_str().unwrap_or("unverifiable");
+/// The verdict as shown: a finding withdrawn by a correction says so instead of its verdict.
+fn verdict_html(entry: &Value, f: &Value) -> String {
+    match ledger::correction(entry, f["kind"].as_str().unwrap_or("")) {
+        Some(note) => format!("<span class=\"unverifiable\">withdrawn</span> <span class=\"muted\">({})</span>", esc(note)),
+        None => format!("<span class=\"{}\">{}</span>", esc(f["verdict"].as_str().unwrap_or("unverifiable")), verdict_label(f)),
+    }
+}
+
+fn finding_line(entry: &Value, f: &Value) -> String {
     format!(
-        "<li><span class=\"muted\">{}</span> {} <span class=\"{}\">{}</span></li>",
+        "<li><span class=\"muted\">{}</span> {} {}</li>",
         kind_label(f["kind"].as_str().unwrap_or("")),
-        esc(&finding_text(f)),
-        esc(verdict),
-        verdict_label(f)
+        esc(&finding_text(f, entry["receipt"]["at_post"]["fdv_usd"].as_f64())),
+        verdict_html(entry, f)
     )
+}
+
+/// A change in percent. One decimal where rounding would mislead: -99.7 is not -100, +0.2 is not 0.
+pub fn pct_text(v: f64) -> String {
+    if v.abs() < 1.0 || (v.abs() >= 99.5 && v.abs() < 100.0) { format!("{v:+.1}%") } else { format!("{v:+.0}%") }
 }
 
 fn pct(v: f64) -> String {
     let class = if v > 0.0 { "up" } else if v < 0.0 { "down" } else { "muted" };
-    format!("<span class=\"{class}\">{v:+.0}%</span>")
+    format!("<span class=\"{class}\">{}</span>", pct_text(v))
 }
 
 fn followups(entry: &Value, long: bool) -> Vec<String> {
@@ -171,7 +186,11 @@ fn followups(entry: &Value, long: bool) -> Vec<String> {
                     (Some(fdv), Some(change)) => {
                         let quiet = f["last_trade_ts"].as_i64().is_some_and(|t| t <= posted);
                         let note = if quiet { " no trade since the post" } else { "" };
-                        if long { format!("{} {}{note}", money(fdv), pct(change)) } else { pct(change) }
+                        match (long, quiet) {
+                            (true, _) => format!("{} {}{note}", money(fdv), pct(change)),
+                            (false, true) => "<span class=\"muted\">no trade</span>".to_string(),
+                            (false, false) => pct(change),
+                        }
                     }
                     _ => "no price".to_string(),
                 },
@@ -241,7 +260,7 @@ const FORM: &str = "<h2>Check a pitch</h2>\
 <label>Posted at, UTC<input name=\"posted\" placeholder=\"2026-12-04 01:30\" autocomplete=\"off\"></label>\
 </div>\
 <p class=\"muted\">A t.me link is read from Telegram itself and joins the ledger. Pasted text gets a receipt of its own; with no time given it counts as posted now.</p>\
-<button type=\"submit\">Check this pitch</button></form>\
+<button type=\"submit\">Check this pitch</button> <a href=\"/r/61363fe46d87.html\">See an example receipt</a></form>\
 <script>document.querySelector('form').addEventListener('submit',function(){var b=this.querySelector('button');b.disabled=true;b.textContent='Checking, about 10 seconds'})</script>";
 
 /// The ledger page. `all` summarises every receipt; `rows` are the newest receipts in full.
@@ -323,7 +342,12 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
     body += "<ol class=\"rows\">";
     for entry in rows.iter().filter(|e| ledger::listed(e)).take(SHOWN) {
         let receipt = &entry["receipt"];
-        let findings: String = receipt["findings"].as_array().into_iter().flatten().map(finding_line).collect();
+        let findings: String = receipt["findings"].as_array().into_iter().flatten().map(|f| finding_line(entry, f)).collect();
+        let author = receipt["post"]["author"].as_str().unwrap_or("");
+        let text = receipt["text_sha256"].as_str().unwrap_or("");
+        let posted = receipt["post"]["posted_ts"].as_i64().unwrap_or(0);
+        let repeated = listed.iter().any(|s| s.author == author && !text.is_empty() && s.text_sha256 == text && s.posted_ts < posted);
+        let findings = if repeated { findings + "<li class=\"muted\">same text as an earlier post of this account</li>" } else { findings };
         let findings = if findings.is_empty() { "<li class=\"muted\">no checkable figure in the post</li>".to_string() } else { findings };
         let namesake = copied_namesake(receipt).map(|n| format!("<li class=\"muted\">{}</li>", esc(&n))).unwrap_or_default();
         body += &format!(
@@ -380,12 +404,12 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
     let findings = receipt["findings"].as_array().map(Vec::as_slice).unwrap_or(&[]);
     for f in findings {
         body += &format!(
-            "<li>{}<br><span class=\"muted\">\u{201c}{}\u{201d}</span><br>{}<br><span class=\"{}\">{}</span></li>",
+            "<li>{}<br><span class=\"muted\">\u{201c}{}\u{201d}</span><br>{}<br>{}</li>",
             kind_label(f["kind"].as_str().unwrap_or("")),
-            esc(f["quote"].as_str().unwrap_or("")),
-            esc(&finding_text(f)),
-            esc(f["verdict"].as_str().unwrap_or("unverifiable")),
-            verdict_label(f)
+            // Some sources hand over text with HTML entities already in it.
+            esc(&crate::feed::unescape(f["quote"].as_str().unwrap_or(""))),
+            esc(&finding_text(f, receipt["at_post"]["fdv_usd"].as_f64())),
+            verdict_html(entry, f)
         );
     }
     if findings.is_empty() {

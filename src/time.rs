@@ -41,6 +41,11 @@ pub fn parse(s: &str) -> Option<i64> {
     let n = |a: usize, z: usize| s.get(a..z)?.parse::<i64>().ok();
     let (y, mo, d, h, mi) = (n(0, 4)?, n(5, 7)?, n(8, 10)?, n(11, 13)?, n(14, 16)?);
     let (sec, mut rest) = if b.get(16) == Some(&b':') { (n(17, 19)?, &s[19..]) } else { (0, &s[16..]) };
+    let leap = (y % 4 == 0 && y % 100 != 0) || y % 400 == 0;
+    let days_in_month = [31, if leap { 29 } else { 28 }, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    if !(1..=12).contains(&mo) || !(1..=days_in_month[(mo - 1) as usize]).contains(&d) || h > 23 || mi > 59 || sec > 60 {
+        return None;
+    }
     if let Some(stripped) = rest.strip_prefix('.') {
         rest = stripped.trim_start_matches(|c: char| c.is_ascii_digit());
     }
@@ -77,5 +82,8 @@ mod tests {
         assert_eq!(fmt_utc(1_796_273_880), "2026-12-03 04:58 UTC");
         assert_eq!(fmt_utc(951_782_400), "2000-02-29 00:00 UTC");
         assert_eq!(parse("yesterday"), None);
+        assert_eq!(parse("2026-13-45 99:99"), None);
+        assert_eq!(parse("2026-02-29 10:00"), None);
+        assert_eq!(parse("2028-02-29 10:00").map(fmt_utc).as_deref(), Some("2028-02-29 10:00 UTC"));
     }
 }

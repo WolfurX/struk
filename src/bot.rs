@@ -36,8 +36,8 @@ pub fn reply_text(entry: &Value, track: Option<&ledger::Track>) -> String {
         lines.push(format!(
             "{}: {}. Verdict: {}",
             site::kind_label(finding["kind"].as_str().unwrap_or("")),
-            site::finding_text(finding),
-            site::verdict_label(finding)
+            site::finding_text(finding, receipt["at_post"]["fdv_usd"].as_f64()),
+            if ledger::correction(entry, finding["kind"].as_str().unwrap_or("")).is_some() { "withdrawn" } else { site::verdict_label(finding) }
         ));
     }
     if lines.len() == 1 {
@@ -51,9 +51,10 @@ pub fn reply_text(entry: &Value, track: Option<&ledger::Track>) -> String {
     if let (Some(t), Some(m)) = (track.filter(|t| t.calls > 1 && ledger::listed(entry)), track.and_then(|t| t.median)) {
         let who = receipt["post"]["author"].as_str().unwrap_or("This account");
         lines.push(format!(
-            "{who}: {} pitches on the ledger; after {} the median token is {m:+.0}% ({} of {} followed down 90% or more).",
+            "{who}: {} pitches on the ledger; after {} the median token is {} ({} of {} followed down 90% or more).",
             t.calls,
             if t.after_s == 86_400 { "24 h" } else { "1 h" },
+            site::pct_text(m),
             t.down90,
             t.followed
         ));

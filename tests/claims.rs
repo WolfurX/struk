@@ -237,6 +237,7 @@ fn track_records_and_per_token_results_count_what_they_say() {
         verdicts: vec![verdict.to_string()],
         followups: [Some((3_600, hour)), day.map(|d| (86_400, d))].into_iter().flatten().collect(),
         anchor_cluster: None,
+        text_sha256: String::new(),
     };
     let all = vec![
         s("a", "X", 100, Some(-95.0), -40.0, "matches"),
@@ -260,4 +261,21 @@ fn track_records_and_per_token_results_count_what_they_say() {
     pasted.listed = false;
     let with_pasted: Vec<_> = all.iter().cloned().chain([pasted]).collect();
     assert_eq!(ledger::track(&with_pasted, "a"), a);
+}
+
+#[test]
+fn a_correction_withdraws_a_finding_without_touching_the_receipt() {
+    let doc = load("09-qi.json");
+    let post = Post { url: "https://example.com/post/2".into(), author: "example".into(), posted_ts: doc["post"]["posted_ts"].as_i64().unwrap(), text: "made-up".into(), source: "operator".into() };
+    let reading = Reading { mint: None, claims: vec![claim(Kind::MarketCap, 1_400_000.0)], dropped: 0 };
+    let receipt = ledger::receipt(&post, &reading, &doc, &Value::Null, json!([]));
+    let mut entry = json!({"hash": ledger::hash(&receipt), "receipt": receipt, "followups": [], "anchor": null});
+    assert_eq!(ledger::Summary::of(&entry).verdicts, ["far_off"]);
+    entry["corrections"] = json!([{"kind": "market_cap", "note": "an entry price, not the cap at the post", "ts": 0}]);
+    // The fingerprint still matches; the summary no longer counts the verdict; the page says why.
+    assert_eq!(entry["hash"], ledger::hash(&entry["receipt"]).as_str());
+    assert_eq!(ledger::Summary::of(&entry).verdicts, ["withdrawn"]);
+    let page = site::receipt_page(&entry, "devnet", None);
+    assert!(page.contains("withdrawn") && page.contains("an entry price, not the cap at the post"));
+    assert_eq!([site::pct_text(-99.7), site::pct_text(-100.0), site::pct_text(0.2), site::pct_text(-56.75)], ["-99.7%", "-100%", "+0.2%", "-57%"]);
 }

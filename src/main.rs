@@ -29,6 +29,7 @@ const USAGE: &str = "usage:
   struk bot                             the Telegram bot: forward it a pitch, it answers with the receipt
   struk site <dir>                      write the ledger pages as static files
   struk follow                          record the follow-ups that are due
+  struk correct <id> <kind> <note>      withdraw one finding of a receipt, with the reason (kept outside its hash)
   struk anchor                          write the fingerprints not yet on Solana
   struk verify <receipt id>             recompute a receipt's fingerprint and find it on Solana
   struk keygen                          create the keypair that pays for fingerprints
@@ -38,7 +39,8 @@ const USAGE: &str = "usage:
 
 environment: COINGECKO_API_KEY, ANTHROPIC_API_KEY, STRUK_LEDGER (default ./ledger), STRUK_MODEL,
              STRUK_CLUSTER (devnet), SOLANA_RPC_URL, STRUK_KEYPAIR (~/.config/struk/anchor.json),
-             STRUK_DAILY_CAP (300 form or bot checks a day), STRUK_ORIGIN_KEY (serve only behind a proxy that
+             STRUK_DAILY_CAP (300 receipts a day in all), STRUK_AGENT_DAILY (200) and STRUK_AGENT_HOURLY (10)
+             for the agent's own share, STRUK_ORIGIN_KEY (serve only behind a proxy that
              sends it), STRUK_TELEGRAM_TOKEN and STRUK_PUBLIC_URL (bot)";
 
 fn main() -> ExitCode {
@@ -65,9 +67,28 @@ fn run(args: &[&str]) -> Result<Value, String> {
     match args {
         ["run", rest @ ..] => agent(rest),
         ["post", path] => {
-            let entry = ledger::process(&mut Client::from_env()?, &load_post(path)?)?;
-            open_ledger()?.save(&entry)?;
+            let post = load_post(path)?;
+            let ledger = open_ledger()?;
+            if let Some(entry) = ledger.find_post(&post.url) {
+                return Err(format!("already on the ledger as receipt {}", ledger::id(&entry)));
+            }
+            let entry = ledger::process(&mut Client::from_env()?, &post)?;
+            ledger.save(&entry)?;
             Ok(entry)
+        }
+        ["correct", id, kind, note] => {
+            let ledger = open_ledger()?;
+            let mut entry = ledger.find(id).ok_or_else(|| format!("no receipt starts with {id}"))?;
+            if !entry["receipt"]["findings"].as_array().is_some_and(|f| f.iter().any(|f| f["kind"] == *kind)) {
+                return Err(format!("receipt {id} has no {kind} finding"));
+            }
+            let record = json!({"kind": kind, "note": note, "ts": time::now()});
+            match entry["corrections"].as_array_mut() {
+                Some(list) => list.push(record),
+                None => entry["corrections"] = json!([record]),
+            }
+            ledger.save(&entry)?;
+            Ok(json!({"id": ledger::id(&entry), "corrections": entry["corrections"]}))
         }
         ["bot"] => bot::run(&open_ledger()?, &mut Client::from_env()?).map(|()| Value::Null),
         ["serve"] => serve("127.0.0.1:8795"),
@@ -446,14 +467,15 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
     };
     match (request.method(), path.as_str()) {
         (tiny_http::Method::Get | tiny_http::Method::Head, "/") => html(view(cache, &ledger).1.to_string(), 200),
+        // Receipts are addressed by their full 12-character id only: no prefix lookups from outside.
         (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/r/") && p.ends_with(".json") => {
-            match ledger.find(p.trim_start_matches("/r/").trim_end_matches(".json")) {
+            match Some(p.trim_start_matches("/r/").trim_end_matches(".json")).filter(|id| id.len() == 12).and_then(|id| ledger.find(id)) {
                 Some(entry) => reply(serde_json::to_string_pretty(&entry).unwrap_or_default() + "\n", 200, "application/json"),
                 None => html(site::not_found(), 404),
             }
         }
         (tiny_http::Method::Get | tiny_http::Method::Head, p) if p.starts_with("/r/") => {
-            match ledger.find(p.trim_start_matches("/r/").trim_end_matches(".html")) {
+            match Some(p.trim_start_matches("/r/").trim_end_matches(".html")).filter(|id| id.len() == 12).and_then(|id| ledger.find(id)) {
                 Some(entry) => {
                     let (summaries, _) = view(cache, &ledger);
                     let author = entry["receipt"]["post"]["author"].as_str().unwrap_or("");
@@ -485,13 +507,29 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
                 let to = tiny_http::Header::from_bytes("location", format!("/r/{}.html", ledger::id(entry))).expect("ascii header");
                 html(String::new(), 303).with_header(to)
             };
-            // A post already in the ledger is not checked twice.
-            if let Some(entry) = ledger.find_post(post["url"].as_str().unwrap_or("")) {
+            let link = feed::message_link(&url);
+            // A post already in the ledger is not checked twice, however its link was typed.
+            if let Some(entry) = link.as_ref().and_then(|(channel, id)| ledger.find_post(&feed::canonical(channel, *id))) {
                 return to_receipt(&entry);
             }
-            let post = match feed::message_link(&url) {
+            // Limits come before any outbound request.
+            let allowed = limits
+                .lock()
+                .map_err(|_| "limits unavailable".to_string())
+                .and_then(|mut l| l.take(&caller, time::now()))
+                .and_then(|()| struk::limits::day_has_room(&ledger, time::now()));
+            if let Err(why) = allowed {
+                return index(Some(&why), 429);
+            }
+            let post = match link {
                 Some((channel, id)) => match feed::message(&channel, id) {
-                    Ok(post) => post,
+                    Ok(post) => {
+                        if let Some(entry) = ledger.find_post(&post.url) {
+                            return to_receipt(&entry);
+                        }
+                        // Read from Telegram, but sent in by a visitor: listed, outside the agent's budget.
+                        Post { source: "telegram_link".to_string(), ..post }
+                    }
                     Err(e) => return index(Some(&e), 422),
                 },
                 None => match post_from(&post) {
@@ -503,14 +541,6 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
             };
             if !feed::looks_like_pitch(&post.text) {
                 return index(Some("the text names no Solana token address with a figure"), 422);
-            }
-            let allowed = limits
-                .lock()
-                .map_err(|_| "limits unavailable".to_string())
-                .and_then(|mut l| l.take(&caller, time::now()))
-                .and_then(|()| struk::limits::day_has_room(&ledger, time::now()));
-            if let Err(why) = allowed {
-                return index(Some(&why), 429);
             }
             let checked = Client::from_env().and_then(|mut client| ledger::process(&mut client, &post)).and_then(|entry| ledger.save(&entry).map(|()| entry));
             match checked {

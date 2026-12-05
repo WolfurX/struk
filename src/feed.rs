@@ -3,7 +3,7 @@
 
 use crate::{cg, ledger::Post, time};
 
-fn unescape(s: &str) -> String {
+pub fn unescape(s: &str) -> String {
     let mut out = String::new();
     let mut rest = s;
     while let Some(amp) = rest.find('&') {
@@ -118,6 +118,11 @@ pub fn message_link(url: &str) -> Option<(String, u64)> {
     let (channel, id) = path.split('?').next()?.trim_end_matches('/').split_once('/')?;
     let plain = !channel.is_empty() && channel.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_');
     plain.then(|| id.parse().ok().map(|id| (channel.to_string(), id)))?
+}
+
+/// The one spelling of a message link that the ledger keeps.
+pub fn canonical(channel: &str, id: u64) -> String {
+    format!("https://t.me/{channel}/{id}")
 }
 
 /// One message of a public channel, read from Telegram's own page rather than taken on trust.

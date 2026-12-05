@@ -147,7 +147,8 @@ impl Ledger {
         if url.is_empty() {
             return None;
         }
-        let id = self.summaries().into_iter().find(|s| s.listed && s.url == url)?.id;
+        // Channel names are not case-sensitive on Telegram.
+        let id = self.summaries().into_iter().find(|s| s.listed && s.url.eq_ignore_ascii_case(url))?.id;
         self.find(&id)
     }
 }
@@ -167,6 +168,7 @@ pub struct Summary {
     /// `(after_s, change_pct)` of each follow-up that has a price.
     pub followups: Vec<(i64, f64)>,
     pub anchor_cluster: Option<String>,
+    pub text_sha256: String,
 }
 
 impl Summary {
@@ -182,7 +184,14 @@ impl Summary {
             source: text(&r["post"]["source"]),
             mint: text(&r["token"]["mint"]),
             listed: listed(entry),
-            verdicts: r["findings"].as_array().into_iter().flatten().map(|f| text(&f["verdict"])).collect(),
+            // A finding withdrawn by a correction counts as no verdict.
+            verdicts: r["findings"]
+                .as_array()
+                .into_iter()
+                .flatten()
+                .map(|f| if correction(entry, f["kind"].as_str().unwrap_or("")).is_some() { "withdrawn".to_string() } else { text(&f["verdict"]) })
+                .collect(),
+            text_sha256: text(&r["text_sha256"]),
             followups: entry["followups"]
                 .as_array()
                 .into_iter()
@@ -196,6 +205,12 @@ impl Summary {
     pub fn change_after(&self, after_s: i64) -> Option<f64> {
         self.followups.iter().find(|f| f.0 == after_s).map(|f| f.1)
     }
+}
+
+/// A correction recorded against one finding of a receipt, outside its hash: the receipt stays as
+/// it was fingerprinted, and the page says the finding is withdrawn and why.
+pub fn correction<'a>(entry: &'a Value, kind: &str) -> Option<&'a str> {
+    entry["corrections"].as_array()?.iter().find(|c| c["kind"] == kind).and_then(|c| c["note"].as_str())
 }
 
 /// How many receipts were checked at or after `since`, optionally only those of one source.
