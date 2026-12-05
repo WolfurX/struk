@@ -236,6 +236,8 @@ fn anchor_pending(ledger: &Ledger) -> Result<usize, String> {
                     }
                 }
                 entry["anchor"] = json!({"cluster": cluster, "signature": signature, "memo": memo, "payer": keypair.address()});
+                // An earlier signature that never landed is replaced by this one.
+                entry.as_object_mut().map(|o| o.remove("pending_anchor"));
                 sent.push(entry);
             }
             Err(e) => {

@@ -101,9 +101,9 @@ Most long-tail tokens have no `market_cap_usd` on Coingecko, so struk compares a
 curl -s https://struk-3ui.pages.dev/r/61363fe46d87.json | python3 -c 'import sys,json,hashlib; e=json.load(sys.stdin); h=hashlib.sha256(json.dumps(e["receipt"],sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest(); print(h==e["hash"], e["anchor"]["cluster"], e["anchor"]["signature"])'
 ```
 
-then open the signature on [Solana Explorer](https://explorer.solana.com/?cluster=devnet) and read the memo.
+then open the signature on [Solana Explorer](https://explorer.solana.com/) and read the memo.
 
-Fingerprints are on devnet so far. `STRUK_CLUSTER=mainnet-beta` with a funded keypair writes them to mainnet (5,000 lamports a receipt); earlier fingerprints are kept beside the new one.
+Fingerprints are on mainnet since 2026-12-05 12:39 UTC, paid by the anchor address `6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe` (5,000 lamports a receipt). Receipts and digests filed before then were fingerprinted on devnet first and written again on mainnet; the devnet fingerprint stays in each file under `earlier_anchors` (open those with `?cluster=devnet`). `STRUK_CLUSTER` picks the cluster for a local run (devnet unless set).
 
 ## Why the answers can be trusted
 
