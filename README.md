@@ -18,17 +18,17 @@ Someone in a Telegram call channel looking at "$PEPE2 at 30K MC, CA below, don't
 
 ## What the agent found so far
 
-Counted from the snapshot in `ledger/` at tag [`results-2026-12-05`](https://github.com/WolfurX/struk/tree/results-2026-12-05), taken 2026-12-05 03:48 UTC: 242 public posts, 218 from 6 Telegram channels and 24 from 17 accounts on X, posted 2026-12-02 to 12-05. The live ledger keeps growing; later snapshots in `ledger/` will not match these figures.
+Counted from the snapshot in `ledger/` at tag [`results-2026-12-06`](https://github.com/WolfurX/struk/tree/results-2026-12-06), taken 2026-12-06 23:18 UTC: 560 public posts, 536 from 6 Telegram channels and 24 from 17 accounts on X, posted 2026-12-02 to 12-06. The live ledger keeps growing; later snapshots in `ledger/` will not match these figures.
 
 | Each token counted once, from its first pitch | After 1 hour | After 24 hours |
 |---|---|---|
-| Tokens followed | 115 | 39 |
-| Median change in value | -57% | -89% |
-| Down 90% or more | 30 | 18 |
-| Higher than at the pitch | 25 | 4 |
+| Tokens followed | 332 | 197 |
+| Median change in value | -56% | -86% |
+| Down 90% or more | 71 | 82 |
+| Higher than at the pitch | 82 | 20 |
 
-- The stated numbers were mostly true: of 263 judged claims, 223 match the data at the post's minute, 21 are off and 19 far off (6 more were withdrawn, see below). The channels are largely bots that print live figures. The figures were right; what came after is the finding.
-- Of the five channels with pitches already 24 hours old, four lost a median of 94% to 99% in that time and the fifth 84% (track records on the live page; 3 to 18 pitches each so far).
+- The stated numbers were mostly true: of 496 judged claims, 455 match the data at the post's minute, 17 are off and 24 far off (146 more were withdrawn, see below). The channels are largely bots that print live figures. The figures were right; what came after is the finding.
+- All six channels have pitches 24 hours old: four lost a median of 94% to 98% in that time, the other two 78% and 63% (track records on the live page; 18 to 158 pitches each so far).
 - The largest single gap: a post on X stating "$1.4M MC" for a token worth $61.8K to $64.3K in the 5 minutes before the post ([receipt](https://struk-3ui.pages.dev/r/61363fe46d87.html)).
 - Spot-checked against an outside source: for ten tokens, DexScreener's current values agree with struk's follow-ups within a few percent. The tokens that fell 90% or more are pools where everyone has sold; their liquidity equals their whole value.
 
@@ -111,7 +111,7 @@ Fingerprints are on mainnet since 2026-12-05 12:39 UTC, paid by the anchor addre
 - **No figure without a source.** Receipts carry the API paths and answer times. Tests run on recorded responses in `fixtures/`.
 - **Late data is not passed off as data from the post's minute.** A figure that can only be read at check time gets no verdict when the check is more than 15 minutes after the post; the receipt shows the figure and how late it is.
 - **Sources are checked, not taken on trust.** The agent and the `t.me` links read posts from Telegram's own page; messages marked edited are skipped. Text pasted into the app gets a receipt of its own but is never listed under an account, since anyone can type any handle.
-- **Mistakes are corrected in the open.** `struk correct <id> <kind> <note>` withdraws a finding and says why, outside the receipt's hash. Six so far. "Entry>> 14k Mcap" on X was read as the market cap at the post and is most likely the author's earlier entry price ([receipt](https://struk-3ui.pages.dev/r/8f180262762e.html)); the reading instruction was changed the same day, and a sweep of every market cap quote found no other entry or call price read as a current cap. Five holder counts were judged "off" by less than the sources themselves differ: measured in one minute on six fresh tokens, Coingecko's holder count was 0.87 to 1.45 times the on-chain owner count, so holder claims now match within 50%.
+- **Mistakes are corrected in the open.** `struk correct <id> <kind> <note>` withdraws a finding and says why, outside the receipt's hash. 146 so far. The largest group, 140 findings on 134 receipts (2026-12-06): a Telegram reply quotes the post it answers, and the reader took that quoted block for the reply's own text, so a reply such as "44.4x $13.1k to $583.2k" was filed as stating "MC: $13.1k", its parent's figure from an earlier time. The reader now takes the message's own text only, and every Telegram receipt was checked against its post; each withdrawal names the quoted post. "Entry>> 14k Mcap" on X was read as the market cap at the post and is most likely the author's earlier entry price ([receipt](https://struk-3ui.pages.dev/r/8f180262762e.html)); the reading instruction was changed the same day. Five holder counts were judged "off" by less than the sources themselves differ: measured in one minute on six fresh tokens, Coingecko's holder count was 0.87 to 1.45 times the on-chain owner count, so holder claims now match within 50%.
 
 ## The verdict rule
 
