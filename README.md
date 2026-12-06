@@ -10,7 +10,7 @@ A fact checker for crypto KOLs. An agent reads posts that pitch Solana tokens in
 
 Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. Data by [Coingecko API](https://www.coingecko.com/en/api).
 
-![The ledger](docs/ledger.png)
+![The front page](docs/ledger.png)
 
 ## Who it is for
 
@@ -70,7 +70,7 @@ With an Anthropic API key as well, the full pipeline runs: `struk post <post.jso
 5. **Writes the fingerprint to Solana.** The SHA-256 of the receipt goes on chain as a memo transaction.
 6. **Follows up.** At +1 h, +24 h and +7 d it records the token's value against the value at the post, and each account's track record updates.
 
-<img src="docs/receipt.png" alt="A receipt" width="420"> <img src="docs/phone.png" alt="The ledger on a phone" width="260">
+<img src="docs/receipt.png" alt="A result page with its proof section open" width="420"> <img src="docs/phone.png" alt="The front page on a phone" width="260">
 
 ## How Coingecko API is used
 
