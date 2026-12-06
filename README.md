@@ -1,10 +1,10 @@
 # struk
 
-Receipts for token pitches. An agent reads posts that pitch Solana tokens in public Telegram channels and on X, checks every figure each post states against Coingecko data for the minute it was posted, writes a receipt whose fingerprint goes to Solana, and comes back after 1 hour, 24 hours and 7 days to record what the token did. Each account builds up a track record.
+A fact checker for crypto KOLs. An agent reads posts that pitch Solana tokens in public Telegram channels and on X, checks every figure each post states against Coingecko data for the minute it was posted, writes a receipt whose fingerprint goes to Solana, and comes back after 1 hour, 24 hours and 7 days to record what the token did. Each account builds up a track record.
 
 "Struk" is Indonesian for a till receipt.
 
-- **Live app:** https://struk-3ui.pages.dev (paste a pitch or a `t.me` link, read the ledger and every account's record)
+- **Live app:** https://struk-3ui.pages.dev (paste a `t.me` link or a post's text, read the latest checks and every account's record)
 - **Telegram:** [@wolfur_neutron_bot](https://t.me/wolfur_neutron_bot) (shown as "struk"): forward it a pitch from a public channel and it answers with the receipt; its menu button opens the app inside Telegram
 - **Demo video (2:37):** https://youtu.be/9ND8SYvXyO8
 

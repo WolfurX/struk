@@ -164,7 +164,7 @@ fn pages_render_the_entry_with_the_attribution() {
     let summaries = [ledger::Summary::of(&entry)];
     let index = site::index(&summaries, &[entry.clone()], false, None, 1_796_400_000);
     assert!(index.contains("Data by <a href=\"https://www.coingecko.com/en/api\">Coingecko API</a>"));
-    assert!(index.contains("said $28.7K, saw $28.0K to $28.7K in the 5 min before the post"));
+    assert!(index.contains("said $28.7K, data shows $28.0K to $28.7K in the 5 min before the post"));
     assert!(index.contains("-50%"));
     assert!(!index.contains("<form"));
     // A receipt of pasted text keeps its own page and stays off the ledger.
@@ -175,6 +175,9 @@ fn pages_render_the_entry_with_the_attribution() {
     assert!(own_page.contains("pasted by a visitor") && !own_page.contains("href=\"https://example.com/post/1\""));
     let page = site::receipt_page(&entry, "devnet", None);
     assert!(page.contains("$14.3K") && page.contains("queued, written within a few minutes") && page.contains("/onchain/x"));
+    // The receipt opens with the verdict in a sentence; the proof sits in a closed section below it.
+    assert!(page.contains("<p class=\"verdict\">2 claims in this post: 1 matches the data, 1 could not be checked.</p>"));
+    assert!(page.find("<details>").unwrap() < page.find("/onchain/x").unwrap());
     assert_eq!([site::money(0.0), site::money(16.62), site::money(0.4), site::money(28_689.0), site::money(1_400_000.0)], ["$0", "$17", "$0.40", "$28.7K", "$1.40M"]);
 }
 
@@ -278,8 +281,9 @@ fn a_correction_withdraws_a_finding_without_touching_the_receipt() {
     // The fingerprint still matches; the summary no longer counts the verdict; the page says why.
     assert_eq!(entry["hash"], ledger::hash(&entry["receipt"]).as_str());
     assert_eq!(ledger::Summary::of(&entry).verdicts, ["withdrawn"]);
+    assert!(site::receipt_page(&json!({"receipt": entry["receipt"]}), "devnet", None).contains("The one claim in this post is far off."));
     let page = site::receipt_page(&entry, "devnet", None);
-    assert!(page.contains("withdrawn: an entry price, not the cap at the post"));
+    assert!(page.contains("withdrawn: an entry price, not the cap at the post") && page.contains("The finding on the one claim in this post was withdrawn."));
     assert_eq!([site::pct_text(-99.7), site::pct_text(-100.0), site::pct_text(0.2), site::pct_text(-56.75)], ["-99.7%", "-100%", "+0.2%", "-57%"]);
 }
 

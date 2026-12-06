@@ -12,7 +12,7 @@ use crate::{
     site, time,
 };
 
-const HELP: &str = "Forward me a post that pitches a Solana token, or paste its text. I check each figure it states against Coingecko data for the minute it was posted and send back a receipt.";
+const HELP: &str = "Forward me a post about a Solana token, or paste its text. I check its claims against on-chain data from the minute it was posted and reply with the result.";
 
 /// The post in a Telegram message. A message forwarded from a public channel keeps that channel's
 /// name, link and time; anything else counts as pasted at the time it was sent.
@@ -41,19 +41,19 @@ pub fn reply_text(entry: &Value, track: Option<&ledger::Track>) -> String {
         ));
     }
     if lines.len() == 1 {
-        lines.push("No checkable figure in the post.".to_string());
+        lines.push("No checkable claim in the post.".to_string());
     }
     if let Some(fdv) = receipt["same_symbol"]["largest"][0]["fdv_usd"].as_f64() {
         if fdv > 2.0 * receipt["at_post"]["fdv_usd"].as_f64().unwrap_or(f64::MAX) {
-            lines.push(format!("Another {} trades at {}.", site::symbol(receipt), site::money(fdv)));
+            lines.push(format!("Another {} has a {} market cap.", site::symbol(receipt), site::money(fdv)));
         }
     }
     if let (Some(t), Some(m)) = (track.filter(|t| t.calls > 1 && ledger::listed(entry)), track.and_then(|t| t.median)) {
         let who = receipt["post"]["author"].as_str().unwrap_or("This account");
         lines.push(format!(
-            "{who}: {} pitches on the ledger; after {} the median token is {} ({} of {} followed down 90% or more).",
+            "{who}: {} posts checked; after {} the typical token was {} ({} of {} lost 90% or more).",
             t.calls,
-            if t.after_s == 86_400 { "24 h" } else { "1 h" },
+            site::span_words(t.after_s),
             site::pct_text(m),
             t.down90,
             t.followed
@@ -91,7 +91,7 @@ fn answer(ledger: &Ledger, client: &mut cg::Client, limits: &Mutex<Limits>, mess
     }
     match ledger::process(client, &post).and_then(|entry| ledger.save(&entry).map(|()| entry)) {
         Ok(entry) => (reply_text(&entry, Some(&track(&entry))), Some(ledger::id(&entry).to_string())),
-        Err(why) => (format!("Could not check this pitch: {why}."), None),
+        Err(why) => (format!("Could not check this post: {why}."), None),
     }
 }
 

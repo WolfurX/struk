@@ -605,14 +605,19 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
             let mut body = String::new();
             let _ = request.as_reader().take(64 * 1024).read_to_string(&mut body);
             let posted = form_field(&body, "posted");
-            let url = form_field(&body, "url");
+            let text = form_field(&body, "text");
+            // The page has one box: a t.me link alone in it counts as the link.
+            let url = Some(form_field(&body, "url")).filter(|u| !u.is_empty()).unwrap_or_else(|| {
+                Some(text.trim()).filter(|t| feed::message_link(t).is_some()).unwrap_or_default().to_string()
+            });
+            let bare_link = !text.trim().contains(char::is_whitespace) && (text.trim().starts_with("https://") || text.trim().starts_with("http://"));
             // Typed text is the visitor's word only: no account is taken from the form, and the
             // receipt is marked as pasted. A t.me link is read from Telegram instead (below).
             let post = json!({
                 "url": url,
                 "author": "",
                 "posted_ts": if posted.is_empty() { Some(time::now()) } else { time::parse(&posted) },
-                "text": form_field(&body, "text"),
+                "text": text,
                 "source": "pasted",
             });
             let to_receipt = |entry: &Value| {
@@ -648,11 +653,14 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
                     Ok(post) if post.text.chars().count() <= 6_000 => post,
                     Ok(_) => return index(Some("the text is longer than 6,000 characters"), 422),
                     Err(_) if post["posted_ts"].is_null() => return index(Some("the time is not in the form 2026-12-04 01:30"), 422),
-                    Err(_) => return index(Some("paste the pitch text, or give a t.me link to it"), 422),
+                    Err(_) => return index(Some("paste a t.me link or the text of the post"), 422),
                 },
             };
+            if bare_link && post.source == "pasted" {
+                return index(Some("only Telegram post links (https://t.me/channel/123) can be opened; for anything else paste the text of the post"), 422);
+            }
             if !feed::looks_like_pitch(&post.text) {
-                return index(Some("the text names no Solana token address with a figure"), 422);
+                return index(Some("the text needs a Solana token address and a dollar figure"), 422);
             }
             let checked = Client::from_env().and_then(|mut client| ledger::process(&mut client, &post)).and_then(|entry| ledger.save(&entry).map(|()| entry));
             match checked {
