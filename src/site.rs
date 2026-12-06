@@ -6,7 +6,7 @@ use serde_json::Value;
 use crate::{check::FRESH_S, ledger, time};
 
 const CSS: &str = r#"
-:root{--paper:#fff;--ink:#14171c;--muted:#5a626e;--line:#d9dde3;--link:#1d3fbb;--ok:#1a7f37;--warn:#8a5a00;--bad:#b42318;--mono:ui-monospace,"SF Mono","Cascadia Mono","Roboto Mono",Menlo,Consolas,monospace}
+:root{--paper:#fff;--ink:#14171c;--muted:#565e6a;--line:#d5d9df;--link:#1d3fbb;--ok:#166c2f;--warn:#855600;--bad:#b42318;--soft:#e2a59f;--out:cubic-bezier(.23,1,.32,1);--mono:ui-monospace,"SF Mono","Cascadia Mono","Roboto Mono",Menlo,Consolas,monospace}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -47,7 +47,9 @@ button:active{background:#3a414c}
 button:disabled{background:var(--muted);cursor:default}
 .alert{color:var(--bad)}
 footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
-.slip{max-width:30rem;margin:1.5rem 0 0;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums;font-variant-ligatures:none}
+.top{display:grid;gap:2.5rem;align-items:start}
+.top>*{min-width:0}
+.slip{max-width:30rem;margin:1.5rem 0 0;scroll-margin-top:6rem;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums;font-variant-ligatures:none}
 .slip h2{font-size:.875rem;margin:1.25rem 0 .25rem;padding-top:1rem;border-top:1px dashed #7b8492}
 .slip dl{margin:0;display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.125rem .75rem}
 .slip dt{color:var(--muted)}
@@ -58,6 +60,42 @@ footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
 summary{cursor:pointer;padding:.75rem 0}
 form summary{font-size:.875rem}
 .slip details{margin-top:1.25rem;border-top:1px dashed #7b8492}
+.slip .gap{margin:.5rem 0 .125rem}
+.slip .ends{display:none}
+.caught{border-top:1px solid var(--ink);padding-top:1rem;max-width:30rem}
+.caught .q{font:600 1.5rem/1.2 var(--mono);font-variant-ligatures:none;margin:.75rem 0 1rem;overflow-wrap:anywhere}
+.caught .v{font-size:1.125rem;margin:.75rem 0 .25rem}
+.caught .v b{font-weight:700}
+.caught .gap{height:2.75rem;margin:1rem 0 .375rem}
+.caught .gap u{top:.875rem;bottom:.875rem}
+.caught .gap i::after{left:-2px;width:4px}
+.gap{position:relative;height:1.75rem;margin:.5rem 0 .25rem;overflow:hidden}
+.gap::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
+.gap u{position:absolute;top:.5rem;bottom:.5rem;left:var(--l);width:max(var(--w),.375rem);background:var(--ink)}
+.gap i{position:absolute;inset:0;transform:translateX(var(--x))}
+.gap i::after{content:"";position:absolute;left:-1.5px;top:0;bottom:0;width:3px;background:currentColor}
+.ends{display:flex;justify-content:space-between;gap:1rem;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums}
+.ends span:last-child{text-align:right}
+.bars{position:relative;display:flex}
+.bars i{flex:1 1 0;min-width:0;position:relative}
+.bars i::after{content:"";position:absolute;left:0;right:var(--g,1px);top:var(--top);height:var(--h);background:var(--soft)}
+.bars i.d::after{background:var(--bad)}
+.bars i.u::after{background:var(--ok)}
+.chart{height:10rem;margin:.75rem 0 .5rem;padding-left:3.25rem}
+.chart b{position:absolute;left:0;right:0;border-top:1px solid var(--line);font:400 .75rem/1 var(--mono);color:var(--muted)}
+.chart b span{position:absolute;left:0;top:-.4rem;background:var(--paper);padding-right:.375rem}
+.strip{display:inline-flex;width:9rem;height:1.5rem;vertical-align:middle}
+.strip i{max-width:.5rem}
+.key{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-size:.875rem;color:var(--muted);margin:0 0 .75rem}
+.key span::before{content:"";display:inline-block;width:.625rem;height:.625rem;margin-right:.375rem;background:var(--c)}
+@media (prefers-reduced-motion:no-preference){
+ .slip:target .gap i{animation:part .3s var(--out) .15s backwards}
+}
+@keyframes part{from{transform:translateX(var(--from))}}
+@media (min-width:60rem){
+ .top{grid-template-columns:minmax(0,1fr) 23rem;gap:3.5rem}
+ .caught{margin-top:1.75rem}
+}
 @media (min-width:48rem){
  .rows>li{grid-template-columns:13rem 8rem minmax(0,1fr) 12rem}
  .after{display:block}
@@ -256,15 +294,18 @@ fn followup_records(entry: &Value) -> String {
         .collect()
 }
 
-fn page(title: &str, body: &str) -> String {
+fn page(title: &str, description: &str, body: &str) -> String {
     format!(
         "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\
          <meta name=\"theme-color\" content=\"#ffffff\"><link rel=\"icon\" href=\"/icon.svg\"><link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">\
-         <link rel=\"manifest\" href=\"/manifest.webmanifest\"><title>{}</title><style>{CSS}</style></head><body><main>\
+         <link rel=\"manifest\" href=\"/manifest.webmanifest\"><title>{title}</title><meta name=\"description\" content=\"{description}\">\
+         <meta property=\"og:title\" content=\"{title}\"><meta property=\"og:description\" content=\"{description}\"><meta property=\"og:site_name\" content=\"struk\">\
+         <meta name=\"twitter:card\" content=\"summary\"><style>{CSS}</style></head><body><main>\
          <header><h1><a href=\"/\">struk</a></h1></header>{body}\
          <footer><p>Data by <a href=\"https://www.coingecko.com/en/api\">Coingecko API</a>. A fingerprint of every result is saved on Solana.</p>\
          <p>How it works, and the code: <a href=\"https://github.com/WolfurX/struk\">github.com/WolfurX/struk</a></p></footer></main></body></html>\n",
-        esc(title)
+        title = esc(title),
+        description = esc(description)
     )
 }
 
@@ -315,6 +356,91 @@ const FORM: &str = "<form method=\"post\" action=\"/check\">\
 <p class=\"muted\">A Telegram link joins the public list below. Pasted text gets its own result page and stays off the list.</p></form>\
 <script>document.querySelector('form').addEventListener('submit',function(){var b=this.querySelector('button');b.disabled=true;b.textContent='Checking, about 10 seconds'})</script>";
 
+const LEDE: &str = "Paste a post about a Solana token. struk checks its claims against on-chain data, then follows the price for a week.";
+
+/// A claim against the data on one log scale: the data's range as a band, the claim as a mark.
+/// Nothing for a flag, a claim of zero or a finding with no data.
+fn gap(f: &Value) -> Option<String> {
+    let kind = f["kind"].as_str()?;
+    let (said, low, high) = (f["claimed"].as_f64()?, f["observed"]["low"].as_f64()?, f["observed"]["high"].as_f64()?);
+    if kind.ends_with("_revoked") || said <= 0.0 || low <= 0.0 || high < low {
+        return None;
+    }
+    let (from, to) = ((said.min(low) / 1.6).ln(), (said.max(high) * 1.6).ln());
+    let at = |v: f64| (v.ln() - from) / (to - from) * 100.0;
+    let shows = if figure(kind, low) == figure(kind, high) { figure(kind, low) } else { format!("{} to {}", figure(kind, low), figure(kind, high)) };
+    let class = esc(f["verdict"].as_str().unwrap_or("unverifiable"));
+    let said_end = format!("<span class=\"{class}\">said {}</span>", figure(kind, said));
+    let data_end = format!("<span>data shows {shows}</span>");
+    let ends = if said < low { format!("{said_end}{data_end}") } else { format!("{data_end}{said_end}") };
+    Some(format!(
+        "<div class=\"gap\" role=\"img\" aria-label=\"Said {}, data shows {shows}\"><u style=\"--l:{:.1}%;--w:{:.1}%\"></u>\
+         <i class=\"{class}\" style=\"--x:{:.1}%;--from:{:.1}%\"></i></div><div class=\"ends\">{ends}</div>",
+        figure(kind, said),
+        at(low),
+        at(high) - at(low),
+        at(said),
+        (at(low) + at(high)) / 2.0,
+    ))
+}
+
+/// The newest market cap claim that was far off, drawn beside the form.
+fn caught(entry: &Value, now: i64) -> Option<String> {
+    let receipt = &entry["receipt"];
+    let f = receipt["findings"].as_array()?.iter().find(|f| f["kind"] == "market_cap" && f["verdict"] == "far_off")?;
+    if ledger::correction(entry, "market_cap").is_some() {
+        return None;
+    }
+    let (said, low, high) = (f["claimed"].as_f64()?, f["observed"]["low"].as_f64()?, f["observed"]["high"].as_f64()?);
+    let (times, way) = if said > high && high > 0.0 { (said / high, "higher") } else if said > 0.0 { (low / said, "lower") } else { return None };
+    let times = if times >= 10.0 { format!("{times:.0}") } else { format!("{times:.1}") };
+    let next = followups(entry, false).into_iter().next().filter(|_| entry["followups"].as_array().is_some_and(|a| !a.is_empty()));
+    Some(format!(
+        "<div class=\"caught\"><p class=\"muted\">{} ago, {} on {}</p><p class=\"q\">\u{201c}{}\u{201d}</p>{}\
+         <p class=\"v\"><b class=\"far_off\">Far off:</b> {times}x {way} than the data.</p>{}\
+         <p><a href=\"/r/{}.html\">See the full check</a></p></div>",
+        span((now - receipt["post"]["posted_ts"].as_i64().unwrap_or(now)).max(0)),
+        author_html(receipt),
+        esc(&symbol(receipt)),
+        esc(&crate::feed::unescape(f["quote"].as_str().unwrap_or(""))),
+        gap(f)?,
+        next.map(|n| format!("<p>{n}</p>")).unwrap_or_default(),
+        esc(ledger::id(entry)),
+    ))
+}
+
+/// One bar per change, worst first: down from the middle line for a loss, up for a gain, cut at 100%.
+fn bars(changes: &[f64]) -> String {
+    let mut sorted = changes.to_vec();
+    sorted.sort_by(f64::total_cmp);
+    sorted
+        .iter()
+        .map(|c| {
+            let h = c.abs().min(100.0) / 2.0;
+            let (class, top) = if *c > 0.0 { (" class=\"u\"", 50.0 - h) } else if *c <= -90.0 { (" class=\"d\"", 50.0) } else { ("", 50.0) };
+            format!("<i{class} style=\"--top:{top:.1}%;--h:{:.1}%\"></i>", h.max(1.0))
+        })
+        .collect()
+}
+
+/// Every token as one bar: its change 24 hours after its first post. Bars stop at +100%, which
+/// the axis says. Nothing is drawn for fewer than five tokens.
+fn outcome_chart(changes: &[f64]) -> String {
+    if changes.len() < 5 {
+        return String::new();
+    }
+    let (lost, up) = (changes.iter().filter(|c| **c <= -90.0).count(), changes.iter().filter(|c| **c > 0.0).count());
+    let gap = if changes.len() > 160 { "0px" } else { "1px" };
+    format!(
+        "<div class=\"bars chart\" role=\"img\" style=\"--g:{gap}\" aria-label=\"Change of {n} tokens 24 hours after their first post: {lost} lost 90% or more, {up} went up.\">\
+         <b style=\"top:0\"><span>+100%</span></b><b style=\"top:50%\"><span>0%</span></b><b style=\"top:100%\"><span>-100%</span></b>{}</div>\
+         <p class=\"key\"><span style=\"--c:var(--bad)\">lost 90% or more</span><span style=\"--c:var(--soft)\">lost less</span><span style=\"--c:var(--ok)\">went up</span>\
+         Each bar is one token, 24 hours after its first post.</p>",
+        bars(changes),
+        n = changes.len()
+    )
+}
+
 /// The ledger page. `all` summarises every receipt; `rows` are the newest receipts in full.
 /// `form` adds the paste form (live server only); `alert` is shown above it.
 pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<&str>, now: i64) -> String {
@@ -323,12 +449,8 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
     let count = |v: &str| verdicts().filter(|x| *x == v).count();
     let (matches, off, far) = (count("matches"), count("off"), count("far_off"));
     let mut body = format!(
-        "<h2 class=\"hero\">Fact checker for crypto KOLs.</h2><p class=\"lede\">{}</p>",
-        if form {
-            "Paste a post about a Solana token. struk checks its claims against on-chain data, then follows the price for a week."
-        } else {
-            "struk checks the claims in posts about Solana tokens against on-chain data, then follows each price for a week."
-        }
+        "<div class=\"top\"><div><h2 class=\"hero\">Fact checker for crypto KOLs.</h2><p class=\"lede\">{}</p>",
+        if form { LEDE } else { "struk checks the claims in posts about Solana tokens against on-chain data, then follows each price for a week." }
     );
     if let Some(alert) = alert {
         body += &format!("<p class=\"alert\" role=\"alert\">Could not check this pitch: {}</p>", esc(alert));
@@ -336,6 +458,9 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
     if form {
         body += FORM;
     }
+    body += "</div>";
+    body += &rows.iter().filter(|e| ledger::listed(e)).find_map(|e| caught(e, now)).unwrap_or_default();
+    body += "</div>";
     let headline: Vec<String> = [86_400, 3_600]
         .iter()
         .filter_map(|after| {
@@ -352,7 +477,7 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
         })
         .collect();
     if !headline.is_empty() {
-        body += &format!("<h2>What the tokens did next</h2><ul class=\"claims\">{}</ul>", headline.join(""));
+        body += &format!("<h2>What the tokens did next</h2>{}<ul class=\"claims\">{}</ul>", outcome_chart(&ledger::per_token(all, 86_400)), headline.join(""));
     }
     let day_ago = now - 86_400;
     let agent_day = ledger::filed_since(all, day_ago, Some("telegram"));
@@ -376,12 +501,14 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
     tracks.sort_by(|a, b| b.1.followed.cmp(&a.1.followed).then(b.1.calls.cmp(&a.1.calls)));
     if !tracks.is_empty() {
         body += "<h2>Track records</h2><p class=\"muted\">How the tokens each account posted about did afterwards, measured from the minute of the post.</p>\
-                 <table><thead><tr><th scope=\"col\">Account</th><th scope=\"col\">Posts</th><th scope=\"col\" class=\"wide\">Tracked</th><th scope=\"col\">Typical result</th>\
+                 <table><thead><tr><th scope=\"col\">Account</th><th scope=\"col\">Posts</th><th scope=\"col\" class=\"wide\">Tracked</th><th scope=\"col\" class=\"wide\">Each token</th><th scope=\"col\">Typical result</th>\
                  <th scope=\"col\" class=\"wide\">Lost 90%+</th><th scope=\"col\">Claims off</th></tr></thead><tbody>";
         for (author, t) in &tracks {
             let change = t.median.map(|m| format!("{} <span class=\"muted nw\">after {}</span>", pct(m), span(t.after_s))).unwrap_or_else(|| "<span class=\"muted\">none yet</span>".to_string());
+            let each: Vec<f64> = listed.iter().filter(|s| s.author == *author).filter_map(|s| s.change_after(t.after_s)).collect();
+            let strip = if each.is_empty() { String::new() } else { format!("<span class=\"bars strip\" aria-hidden=\"true\">{}</span>", bars(&each)) };
             body += &format!(
-                "<tr><td><a href=\"{}\">{}</a></td><td>{}</td><td class=\"wide\">{}</td><td>{change}</td><td class=\"wide\">{}</td><td>{}</td></tr>",
+                "<tr><td><a href=\"{}\">{}</a></td><td>{}</td><td class=\"wide\">{}</td><td class=\"wide\">{strip}</td><td>{change}</td><td class=\"wide\">{}</td><td>{}</td></tr>",
                 esc(&account_url(author)),
                 esc(author),
                 t.calls,
@@ -424,12 +551,12 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
         );
     }
     body += "</ol>";
-    page("struk: fact checker for crypto KOLs", &body)
+    page("struk: fact checker for crypto KOLs", LEDE, &body)
 }
 
 /// Served for any path the static site does not have.
 pub fn not_found() -> String {
-    page("struk: no such page", "<p>No such page. <a href=\"/\">Back to struk</a></p>")
+    page("struk: no such page", "", "<p>No such page. <a href=\"/\">Back to struk</a></p>")
 }
 
 fn account_url(author: &str) -> String {
@@ -484,7 +611,7 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
     let pool = receipt["token"]["top_pool"].as_str().unwrap_or("");
     let mint = receipt["token"]["mint"].as_str().unwrap_or("");
     let mut body = format!(
-        "<div class=\"slip\"><p class=\"verdict\">{}</p><dl>\
+        "<div class=\"slip\" id=\"fresh\"><p class=\"verdict\">{}</p><dl>\
          <dt>Posted</dt><dd>{}</dd><dt>By</dt><dd>{}</dd><dt>Token</dt><dd>{} {}</dd><dt>Market cap then</dt><dd>{}</dd></dl>",
         verdict_sentence(entry),
         time::fmt_utc(receipt["post"]["posted_ts"].as_i64().unwrap_or(0)),
@@ -497,11 +624,14 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
     body += "<h2>The claims</h2><ul>";
     let findings = receipt["findings"].as_array().map(Vec::as_slice).unwrap_or(&[]);
     for f in findings {
+        // The scale is drawn for a finding that was judged and still stands.
+        let judged = matches!(f["verdict"].as_str(), Some("matches" | "off" | "far_off")) && ledger::correction(entry, f["kind"].as_str().unwrap_or("")).is_none();
         body += &format!(
-            "<li>{}<br><span class=\"muted\">\u{201c}{}\u{201d}</span><br>{}<br>{}</li>",
+            "<li>{}<br><span class=\"muted\">\u{201c}{}\u{201d}</span>{}{}<br>{}</li>",
             kind_label(f["kind"].as_str().unwrap_or("")),
             // Some sources hand over text with HTML entities already in it.
             esc(&crate::feed::unescape(f["quote"].as_str().unwrap_or(""))),
+            gap(f).filter(|_| judged).unwrap_or_else(|| "<br>".to_string()),
             esc(&finding_text(f, receipt["at_post"]["fdv_usd"].as_f64())),
             verdict_html(entry, f)
         );
@@ -604,7 +734,11 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
          <code>struk verify {id}</code> does all three.</p></details></div>",
         id = esc(id)
     );
-    page(&format!("struk: {} fact check", symbol(receipt)), &body)
+    let preview = match findings.first() {
+        Some(f) => format!("{} {}: {}.", verdict_sentence(entry), kind_label(f["kind"].as_str().unwrap_or("")), finding_text(f, receipt["at_post"]["fdv_usd"].as_f64())),
+        None => verdict_sentence(entry),
+    };
+    page(&format!("struk: {} fact check", symbol(receipt)), &preview, &body)
 }
 
 /// The web app manifest, so the site can be added to a phone's home screen.

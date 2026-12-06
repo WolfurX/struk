@@ -620,8 +620,9 @@ fn respond(request: &mut tiny_http::Request, limits: &Mutex<Limits>, origin_key:
                 "text": text,
                 "source": "pasted",
             });
+            // The fragment marks an arrival from a check: the slip feeds out once (`:target` in the page's CSS).
             let to_receipt = |entry: &Value| {
-                let to = tiny_http::Header::from_bytes("location", format!("/r/{}.html", ledger::id(entry))).expect("ascii header");
+                let to = tiny_http::Header::from_bytes("location", format!("/r/{}.html#fresh", ledger::id(entry))).expect("ascii header");
                 html(String::new(), 303).with_header(to)
             };
             let link = feed::message_link(&url);
