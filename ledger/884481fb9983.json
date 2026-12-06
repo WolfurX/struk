@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:884481fb99835a2ec3074f2f5bd833b2aa56620ea5459c1d8946ff403f5a5c99",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3Sd8XQjg4an4XCfSQ72zq7shzSEc5z2Ym2DgUdTLBX6BxGTLkrjQq1fb84ZKoCVs4TiFZJuADzcSorK9UBfcMkuc",
+    "slot": 477780044
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:884481fb99835a2ec3074f2f5bd833b2aa56620ea5459c1d8946ff403f5a5c99",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "Ayc6WjKuxVhdSJBsGnahnteUsTB2T9Qx9ZJM2KR5f2dWjA9tncrAtJfD9drYjH5bZtVhnK4gF4dhAqDqQXB6RyB",
+      "slot": 529708235
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -46.2,
+      "checked_ts": 1796468933,
+      "fdv_usd": 11878.0,
+      "last_trade_ts": 1796468640
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -92.0,
+      "checked_ts": 1796551555,
+      "fdv_usd": 1754.0,
+      "last_trade_ts": 1796545680
+    }
+  ],
+  "hash": "884481fb99835a2ec3074f2f5bd833b2aa56620ea5459c1d8946ff403f5a5c99",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 22062.0,
+      "last_trade_age_s": 33
+    },
+    "checked_ts": 1796465242,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 20600.0,
+        "kind": "market_cap",
+        "lag_s": 33,
+        "observed": {
+          "high": 22488.042136491888,
+          "low": 11362.116654369802
+        },
+        "quote": "MC: $20.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796465073,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123154"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 83688.0,
+          "first_pool_at": "2026-12-05T10:03:33Z",
+          "mint": "Bsf3WEKTCq4wDU5xPkHkofGXZHrq3WatnCWxH5JUEPV2"
+        },
+        {
+          "fdv_usd": 42652.0,
+          "first_pool_at": "2026-12-05T09:54:39Z",
+          "mint": "7aBmHBWr1412kA8PKidDJoMp4mxye4MBCmSNN2tLDnLT"
+        },
+        {
+          "fdv_usd": 23566.0,
+          "first_pool_at": "2026-12-05T10:06:14Z",
+          "mint": "2AR4XGSivT1aoJAfiAHXsvgDQEQZ62YaKECvGGnxvAtJ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796465242,
+      "slot": 477737425,
+      "supply": 999989779.817028
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796465241,
+        "path": "/onchain/networks/solana/tokens/67MQjrPCGnya9hftw6sfEGQqpNX4JFCGSSE5LaqHpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796465241,
+        "path": "/onchain/networks/solana/tokens/67MQjrPCGnya9hftw6sfEGQqpNX4JFCGSSE5LaqHpump/info"
+      },
+      {
+        "fetched_ts": 1796465241,
+        "path": "/onchain/networks/solana/tokens/67MQjrPCGnya9hftw6sfEGQqpNX4JFCGSSE5LaqHpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796465241,
+        "path": "/onchain/networks/solana/tokens/67MQjrPCGnya9hftw6sfEGQqpNX4JFCGSSE5LaqHpump/ohlcv/minute?aggregate=1&before_timestamp=1796465073&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796465242,
+        "path": "/onchain/networks/solana/tokens/67MQjrPCGnya9hftw6sfEGQqpNX4JFCGSSE5LaqHpump/ohlcv/hour?aggregate=1&before_timestamp=1796465073&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796465242,
+        "path": "/onchain/search/pools?query=memeployed&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f3b2e90c30d6ba2e7aedfdc7c44cacecf806eeb8830893f6688a341e331d9aa9",
+    "token": {
+      "mint": "67MQjrPCGnya9hftw6sfEGQqpNX4JFCGSSE5LaqHpump",
+      "name": "memeployed",
+      "supply": 999996290.358633,
+      "symbol": "memeployed",
+      "top_pool": "D4DLTquoizTaRogJuSAXYcjBvGL29YArLGUEf27EQRXn"
+    },
+    "v": 1
+  }
+}

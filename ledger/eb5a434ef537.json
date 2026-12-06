@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:eb5a434ef5379a127ed2cc604260bc4400329fee2783fca988ff414c0c30e510",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4raNsjqLDaqHewjuriKc5KRybL4rjpCt2FBsruyeqyoM2ZVgTsZBUKXHbq4qAqu69aN3Z4ayQB6JYFHCiMBQryUq",
+    "slot": 477780029
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123157), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599074
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:eb5a434ef5379a127ed2cc604260bc4400329fee2783fca988ff414c0c30e510",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "5c3stBRGQqAHBa1pdgpdgi9E8erU6pkyUp31UfyC8PPc8aaR2TJTz3czR3QA7QCQ2v7iMXPAnMFfzqd7ERVcihWy",
+      "slot": 529719752
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -35.3,
+      "checked_ts": 1796471666,
+      "fdv_usd": 14311.0,
+      "last_trade_ts": 1796471340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -48.8,
+      "checked_ts": 1796554330,
+      "fdv_usd": 11322.0,
+      "last_trade_ts": 1796554020
+    }
+  ],
+  "hash": "eb5a434ef5379a127ed2cc604260bc4400329fee2783fca988ff414c0c30e510",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 22107.0,
+      "last_trade_age_s": 54
+    },
+    "checked_ts": 1796468012,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13500.0,
+        "kind": "market_cap",
+        "lag_s": 54,
+        "observed": {
+          "high": 27792.24572305457,
+          "low": 20254.351534438454
+        },
+        "quote": "MC: $13.5k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796467794,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123159"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 137854.0,
+          "first_pool_at": "2026-12-05T10:44:56Z",
+          "mint": "GnGaEP5QQWZyXCP8P1GP3frvaNNJtfmpeRudxoUyP7yC"
+        },
+        {
+          "fdv_usd": 71038.0,
+          "first_pool_at": "2026-12-05T09:20:26Z",
+          "mint": "2AbnWsYptxznhVrAhMxtdYgn69RFGFkAJdCreRkEysYy"
+        },
+        {
+          "fdv_usd": 70604.0,
+          "first_pool_at": "2026-12-05T10:49:19Z",
+          "mint": "2S9KcejWsNL41DS8rEzbmwZuA2aGQ94Yy1ouUFt2cihX"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796468012,
+      "slot": 477750431,
+      "supply": 970367287.551851
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796468011,
+        "path": "/onchain/networks/solana/tokens/2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796468012,
+        "path": "/onchain/networks/solana/tokens/2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump/info"
+      },
+      {
+        "fetched_ts": 1796468012,
+        "path": "/onchain/networks/solana/tokens/2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796468012,
+        "path": "/onchain/networks/solana/tokens/2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump/ohlcv/minute?aggregate=1&before_timestamp=1796467794&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796468012,
+        "path": "/onchain/networks/solana/tokens/2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump/ohlcv/hour?aggregate=1&before_timestamp=1796467794&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796468012,
+        "path": "/onchain/search/pools?query=Freeze&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3bdaf5cfee26dc5ad908b191cae5847b79a9c7bdd666574a46b56b5e19c5ae60",
+    "token": {
+      "mint": "2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump",
+      "name": "Freeze",
+      "supply": 999997738.984209,
+      "symbol": "Freeze",
+      "top_pool": "4rc1vjsJfXf9hfKf39TQSxqvU8AaGby5u3w41iaD7eS6"
+    },
+    "v": 1
+  }
+}

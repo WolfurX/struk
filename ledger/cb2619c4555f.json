@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:cb2619c4555f8b700c7178fca8cb5a620b6448261555aefdd5d73550ff373fa0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2rmfkDDpjA4zojTjpfWRqAHLVJWMaeGiL54kZDmqiPU1w47BgndEv7TN3ED3gVAmzJ1XM3ABAFdhETFaepgykZay",
+    "slot": 477781960
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123096), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:cb2619c4555f8b700c7178fca8cb5a620b6448261555aefdd5d73550ff373fa0",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3bWH2j74tGmdmVWLecX2wdNdG5bdKeooncBvcR8hATUby8FSkMRNGeoZbFBdjXYcUWUztJMTggz1jKoExGTwxc3x",
+      "slot": 529640416
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 1.9,
+      "checked_ts": 1796452633,
+      "fdv_usd": 69743.0,
+      "last_trade_ts": 1796452320
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -56.9,
+      "checked_ts": 1796535246,
+      "fdv_usd": 29472.0,
+      "last_trade_ts": 1796535000
+    }
+  ],
+  "hash": "cb2619c4555f8b700c7178fca8cb5a620b6448261555aefdd5d73550ff373fa0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 68450.0,
+      "last_trade_age_s": 36
+    },
+    "checked_ts": 1796448935,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 48000.0,
+        "kind": "market_cap",
+        "lag_s": 36,
+        "observed": {
+          "high": 77280.5846632794,
+          "low": 59345.0609257648
+        },
+        "quote": "MC: $48k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796448756,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123099"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 18952.0,
+          "first_pool_at": "2025-01-24T03:16:35Z",
+          "mint": "2kGfWRgNp1QaxUMFCX9CMN78E1iCbgjBAZuQNUjWpump"
+        },
+        {
+          "fdv_usd": 6021.0,
+          "first_pool_at": "2026-12-05T05:10:40Z",
+          "mint": "CkcH3FoVy9uvSvKoike6LwvvW4FoSj2u1QEHtPkxpump"
+        },
+        {
+          "fdv_usd": 4251.0,
+          "first_pool_at": "2026-12-05T05:11:11Z",
+          "mint": "Fa7a6EqdFYie8rfDTSwJBXpuzQySKSC3UUZbZ1tfpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796448935,
+      "slot": 477661229,
+      "supply": 964439564.540816
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796448934,
+        "path": "/onchain/networks/solana/tokens/E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796448935,
+        "path": "/onchain/networks/solana/tokens/E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump/info"
+      },
+      {
+        "fetched_ts": 1796448935,
+        "path": "/onchain/networks/solana/tokens/E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796448935,
+        "path": "/onchain/networks/solana/tokens/E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump/ohlcv/minute?aggregate=1&before_timestamp=1796448756&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796448935,
+        "path": "/onchain/networks/solana/tokens/E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump/ohlcv/hour?aggregate=1&before_timestamp=1796448756&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796448935,
+        "path": "/onchain/search/pools?query=SAFEMOON&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "008918d07278773d39e9e9765a5d4ac277ceb144945305f236e40a40755e1c5e",
+    "token": {
+      "mint": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
+      "name": "Safemoon",
+      "supply": 1000000000.0,
+      "symbol": "SAFEMOON",
+      "top_pool": "2w2D9bVTkLTqZf3NxjPCXSbheqooB4ALyF3RYbUcijZm"
+    },
+    "v": 1
+  }
+}

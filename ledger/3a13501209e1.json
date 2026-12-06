@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3a13501209e1d7f2512b7127f343326df7f51b52e74b473ba6fd7982409cf56a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3BnMoPwv6xkQ7Ye1TrtNEch3qYj4WoPQ4aWSSAxJ4qhjU3f7eGHkUbfrntp3cwGkJnvUiV8jNk8sZefrnKa8uDYd",
+    "slot": 478159037
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 5.8,
+      "checked_ts": 1796558947,
+      "fdv_usd": 86547.0,
+      "last_trade_ts": 1796558760
+    }
+  ],
+  "hash": "3a13501209e1d7f2512b7127f343326df7f51b52e74b473ba6fd7982409cf56a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 81838.0,
+      "last_trade_age_s": 22
+    },
+    "checked_ts": 1796555249,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 80200.0,
+        "kind": "market_cap",
+        "lag_s": 22,
+        "observed": {
+          "high": 85934.34797728872,
+          "low": 77098.91579355826
+        },
+        "quote": "MC: $80.2k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 24.1,
+        "kind": "top10_pct",
+        "lag_s": 67,
+        "observed": {
+          "high": 24.680799999999998,
+          "low": 24.680799999999998
+        },
+        "quote": "Top 10: 24.1%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 67,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796555182,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89349"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 735798.0,
+          "first_pool_at": "2026-12-06T01:32:44Z",
+          "mint": "A5GW9qG9sMfLRDkws9YjEbFQ34cRRJmMsB34PJKUrokM"
+        },
+        {
+          "fdv_usd": 109195.0,
+          "first_pool_at": "2026-05-01T05:04:44Z",
+          "mint": "4Hcm1TfA1MvVhCQHvJCcKL7ymUhJZAV7P439H5ZHnKRh"
+        },
+        {
+          "fdv_usd": 1936.0,
+          "first_pool_at": "2026-12-06T02:38:36Z",
+          "mint": "7dTgdHikkaShcF4PTy94UhZX3qefpKoHatoVwdGfpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796555249,
+      "slot": 478159023,
+      "supply": 961312771.052524
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796555248,
+        "path": "/onchain/networks/solana/tokens/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796555248,
+        "path": "/onchain/networks/solana/tokens/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump/info"
+      },
+      {
+        "fetched_ts": 1796555248,
+        "path": "/onchain/networks/solana/tokens/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796555248,
+        "path": "/onchain/networks/solana/tokens/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump/ohlcv/minute?aggregate=1&before_timestamp=1796555182&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796555249,
+        "path": "/onchain/networks/solana/tokens/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump/ohlcv/hour?aggregate=1&before_timestamp=1796555182&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796555251,
+        "path": "/onchain/search/pools?query=TEST&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "5f2d84bbd601af6d1fdb7c079a61fa44a8404b9dddafb0d0e2ead3259970447f",
+    "token": {
+      "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+      "name": "Testicular",
+      "supply": 972977318.719887,
+      "symbol": "TEST",
+      "top_pool": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz"
+    },
+    "v": 1
+  }
+}

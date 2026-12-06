@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ef3767ad353e269d720cb253222941ed08c1c381b663ff299044ae2e8b7b3296",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4aeaKwRn5v9uSBCqsGuH1FxPeMiNYfv6sSVmHsHVRzXCoUqvKCVFa6jJWGA3amtthFcmCnxnNUfqSYSAbkdJDpw4",
+    "slot": 477997472
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -85.7,
+      "checked_ts": 1796524182,
+      "fdv_usd": 1606.0,
+      "last_trade_ts": 1796523900
+    }
+  ],
+  "hash": "ef3767ad353e269d720cb253222941ed08c1c381b663ff299044ae2e8b7b3296",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 11237.0,
+      "last_trade_age_s": 28
+    },
+    "checked_ts": 1796520800,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13400.0,
+        "kind": "market_cap",
+        "lag_s": 28,
+        "observed": {
+          "high": 17227.96246603751,
+          "low": 1861.2819992347006
+        },
+        "quote": "MC: $13.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796520568,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123338"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 61854.0,
+          "first_pool_at": "2026-12-06T01:24:23Z",
+          "mint": "D9gD8xEh1JB9KEDCQpYU1RyiCEiy3Pq9z2JMPRALn5xq"
+        },
+        {
+          "fdv_usd": 58881.0,
+          "first_pool_at": "2026-12-06T01:23:44Z",
+          "mint": "EkrNRyRYoamD3f6QWFaiWWgywG63NUrqpTaWCiEfTxnM"
+        },
+        {
+          "fdv_usd": 53310.0,
+          "first_pool_at": "2026-12-06T01:31:45Z",
+          "mint": "4EfDwADi2XbTcszpJ5MRDumbffV8Fw8cVdN47x5mXg6W"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796520800,
+      "slot": 477997462,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796520800,
+        "path": "/onchain/networks/solana/tokens/CaGwomYYcwwZnwe924AoiTe6FTNGACWtoF4wsweuSTNK?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796520800,
+        "path": "/onchain/networks/solana/tokens/CaGwomYYcwwZnwe924AoiTe6FTNGACWtoF4wsweuSTNK/info"
+      },
+      {
+        "fetched_ts": 1796520800,
+        "path": "/onchain/networks/solana/tokens/CaGwomYYcwwZnwe924AoiTe6FTNGACWtoF4wsweuSTNK/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796520800,
+        "path": "/onchain/networks/solana/tokens/CaGwomYYcwwZnwe924AoiTe6FTNGACWtoF4wsweuSTNK/ohlcv/minute?aggregate=1&before_timestamp=1796520568&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796520800,
+        "path": "/onchain/networks/solana/tokens/CaGwomYYcwwZnwe924AoiTe6FTNGACWtoF4wsweuSTNK/ohlcv/hour?aggregate=1&before_timestamp=1796520568&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796520800,
+        "path": "/onchain/search/pools?query=SANITARY&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3e81c1a450952a079278a8c50581dda70d1102f9e31a08188a51566f3c705fac",
+    "token": {
+      "mint": "CaGwomYYcwwZnwe924AoiTe6FTNGACWtoF4wsweuSTNK",
+      "name": "Sanitary Coin",
+      "supply": 1000000000.0,
+      "symbol": "SANITARY",
+      "top_pool": "Bhh2ZB1HBHqUzjuzK3ZgWH2hu4rW2gsa69BCVBun3dbP"
+    },
+    "v": 1
+  }
+}

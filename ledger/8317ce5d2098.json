@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8317ce5d2098b77cfc60837e74c7cacfaf217e3611b6962db49581378200405d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2dfSC7khAkPSJrNqdzVsnVqenN5xtxT3xq3NWCZL7E8FcmwPwFxDnZpW22M288WMMMy7TSVAaN7uX9mLzDAWd3AX",
+    "slot": 478220943
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -71.1,
+      "checked_ts": 1796571893,
+      "fdv_usd": 5416.0,
+      "last_trade_ts": 1796571780
+    }
+  ],
+  "hash": "8317ce5d2098b77cfc60837e74c7cacfaf217e3611b6962db49581378200405d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 18733.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796568502,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19200.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 22630.759401790685,
+          "low": 1937.1060307431987
+        },
+        "quote": "MC: $19.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796568257,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123464"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 136799.0,
+          "first_pool_at": "2026-12-06T14:40:03Z",
+          "mint": "3u4QBYKzufkgTSrFnES4N7i7Sy9m8gzec8vpeFrBTLwL"
+        },
+        {
+          "fdv_usd": 70809.0,
+          "first_pool_at": "2026-12-06T14:40:22Z",
+          "mint": "4GZ3XJbjz6AYyS6ibapkBNdJrJDWNBh8gBd2LwmLcWWN"
+        },
+        {
+          "fdv_usd": 7563.0,
+          "first_pool_at": "2026-12-06T14:40:40Z",
+          "mint": "EKPuRXkPjYqce1oyHbZ8Wn8NuZJVNWHdAAxR7gyJj6PP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796568502,
+      "slot": 478220938,
+      "supply": 999999911.419459
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796568501,
+        "path": "/onchain/networks/solana/tokens/APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796568501,
+        "path": "/onchain/networks/solana/tokens/APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump/info"
+      },
+      {
+        "fetched_ts": 1796568502,
+        "path": "/onchain/networks/solana/tokens/APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796568502,
+        "path": "/onchain/networks/solana/tokens/APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump/ohlcv/minute?aggregate=1&before_timestamp=1796568257&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796568502,
+        "path": "/onchain/networks/solana/tokens/APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump/ohlcv/hour?aggregate=1&before_timestamp=1796568257&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796568502,
+        "path": "/onchain/search/pools?query=Mjolnir&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "213aaa815c33fb4f1d39236d0416b8c6b8568c690a82323482c0353f69ee8312",
+    "token": {
+      "mint": "APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump",
+      "name": "Mjolnir",
+      "supply": 999999911.419459,
+      "symbol": "Mjolnir",
+      "top_pool": "39U1k2WUB1Tkz786vUYRfrrieds3vDC56wQD53GQPEtM"
+    },
+    "v": 1
+  }
+}

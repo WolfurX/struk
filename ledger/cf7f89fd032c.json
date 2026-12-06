@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:cf7f89fd032ca58ca3f14149fabbd56e967e4699d61d021cf4827cc509878665",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "kAKKM8w2mum7YQv15t7GwWwM92nuzVkoSHx1fQCLJivRkc7YBGMTpYBs9emCo365UQdr9D91vXQqvWFR5JYE786",
+    "slot": 478033548
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.9,
+      "checked_ts": 1796531560,
+      "fdv_usd": 1194.0,
+      "last_trade_ts": 1796529060
+    }
+  ],
+  "hash": "cf7f89fd032ca58ca3f14149fabbd56e967e4699d61d021cf4827cc509878665",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38069.0,
+      "last_trade_age_s": 0
+    },
+    "checked_ts": 1796528487,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 87200.0,
+        "kind": "market_cap",
+        "lag_s": 0,
+        "observed": {
+          "high": 97674.02250216584,
+          "low": 36249.350852495576
+        },
+        "quote": "MC: 40.3k to 87.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796527740,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193484"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 2435.0,
+          "first_pool_at": "2026-12-05T20:41:04Z",
+          "mint": "7Pd68FYRTemuaY2EDBP92wZk9GYAwCrrBBSaV8TVpump"
+        },
+        {
+          "fdv_usd": 1707.0,
+          "first_pool_at": "2026-12-06T02:48:26Z",
+          "mint": "FF5VyrZDC6xsFthgtGuHbA1woaJgA72dqxWXQeRtpump"
+        },
+        {
+          "fdv_usd": 1687.0,
+          "first_pool_at": "2026-12-05T19:58:14Z",
+          "mint": "HanRWnmVP97RBc2nmnyUETizRt16CBszhu5YoL9wpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796528487,
+      "slot": 478033542,
+      "supply": 962617590.688576
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796528486,
+        "path": "/onchain/networks/solana/tokens/CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796528486,
+        "path": "/onchain/networks/solana/tokens/CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump/info"
+      },
+      {
+        "fetched_ts": 1796528486,
+        "path": "/onchain/networks/solana/tokens/CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796528487,
+        "path": "/onchain/networks/solana/tokens/CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump/ohlcv/minute?aggregate=1&before_timestamp=1796527740&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796528487,
+        "path": "/onchain/networks/solana/tokens/CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump/ohlcv/hour?aggregate=1&before_timestamp=1796527740&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796528487,
+        "path": "/onchain/search/pools?query=MRV&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4fcff3ebc118b197a7689c63ef4c10b514f76579753c4c6dd53b31b185834c5c",
+    "token": {
+      "mint": "CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump",
+      "name": "Minerva",
+      "supply": 992106389.710737,
+      "symbol": "MRV",
+      "top_pool": "DyoMFvtb3z9wCCBrGKNz8PS4wexZX6fWdBRWepgBMZRB"
+    },
+    "v": 1
+  }
+}

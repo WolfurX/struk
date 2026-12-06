@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0046ac5a8113578dbd39fd67c09e7918bbb2619f209a9974eba86a70b4ad7a48",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5FjCLo5Mb3rDFuYsyMwz9uRNc3DXpjUUqzd59QKa3N5hPjWsSkdFbCkGX8oh4DLgviJy2yRnKxEjkDkjNhtEo5Jy",
+    "slot": 478177758
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1796562650,
+      "fdv_usd": 40507.0,
+      "last_trade_ts": 1796557200
+    }
+  ],
+  "hash": "0046ac5a8113578dbd39fd67c09e7918bbb2619f209a9974eba86a70b4ad7a48",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 40507.0,
+      "last_trade_age_s": 1826
+    },
+    "checked_ts": 1796559255,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 29600.0,
+        "kind": "market_cap",
+        "lag_s": 1826,
+        "observed": {
+          "high": 40506.50913453801,
+          "low": 35018.49592535223
+        },
+        "quote": "MC: $29.6k",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 28.9,
+        "kind": "top10_pct",
+        "lag_s": 229,
+        "observed": {
+          "high": 27.229100000000003,
+          "low": 27.229100000000003
+        },
+        "quote": "Top 10: 28.9%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 229,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796559026,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89351"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 23683.0,
+          "first_pool_at": "2026-12-06T12:06:36Z",
+          "mint": "FuRY16mU96hF7AEH5hKX1R91jewAHiryndHV8oS9V2bn"
+        },
+        {
+          "fdv_usd": 5809.0,
+          "first_pool_at": "2024-05-05T05:14:24Z",
+          "mint": "9Nn6G3UrKf46GjYJERZdBNRa6oiZBvcQzWfkV2aHTwUe"
+        },
+        {
+          "fdv_usd": 4367.0,
+          "first_pool_at": "2025-05-24T23:36:17Z",
+          "mint": "d2v5QPZzreHR8V7i4fiyA2QfXfbhEdjFmUoexJkpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796559255,
+      "slot": 478177751,
+      "supply": 957870205.230908
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796559255,
+        "path": "/onchain/networks/solana/tokens/4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796559255,
+        "path": "/onchain/networks/solana/tokens/4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump/info"
+      },
+      {
+        "fetched_ts": 1796559255,
+        "path": "/onchain/networks/solana/tokens/4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796559255,
+        "path": "/onchain/networks/solana/tokens/4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump/ohlcv/minute?aggregate=1&before_timestamp=1796559026&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796559255,
+        "path": "/onchain/networks/solana/tokens/4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump/ohlcv/hour?aggregate=1&before_timestamp=1796559026&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796559256,
+        "path": "/onchain/search/pools?query=GYATT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bb63786ee0e9bbccf163af2fd48b0156b033c924d1389dafc85e2633d2795955",
+    "token": {
+      "mint": "4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump",
+      "name": "The Twerking Pill",
+      "supply": 1000000000.0,
+      "symbol": "GYATT",
+      "top_pool": "DAmC4e3kWavbfYsNhezYPivcSGUCvzVLygRMJhEuW1ZH"
+    },
+    "v": 1
+  }
+}

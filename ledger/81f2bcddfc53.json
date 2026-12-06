@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:81f2bcddfc533f244e6b09524b8ff81224422c345502e533a750c4a0ad96b57c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5nxkHJsjzGK3hS7xwVcniRod1U42yRaARjXhWuWWztVFh8iWqPShQz3XfohCjPYbz3S6XH4KjbUgjXej6vK44Mev",
+    "slot": 477796105
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123170), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -74.8,
+      "checked_ts": 1796480555,
+      "fdv_usd": 10813.0,
+      "last_trade_ts": 1796480460
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1796563575,
+      "fdv_usd": 1318.0,
+      "last_trade_ts": 1796562420
+    }
+  ],
+  "hash": "81f2bcddfc533f244e6b09524b8ff81224422c345502e533a750c4a0ad96b57c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42853.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1796477775,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 23400.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 52807.641148523704,
+          "low": 20894.095459000706
+        },
+        "quote": "MC: $23.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796476908,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123172"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 42161932.0,
+          "first_pool_at": "2026-09-10T15:45:27Z",
+          "mint": "CuzswvFqgDiW4DnPnjzSQkGSRnfqMS5W3Ln16P98TMez"
+        },
+        {
+          "fdv_usd": 114442.0,
+          "first_pool_at": "2026-12-05T13:14:40Z",
+          "mint": "8TD7yk2JWgYMPKmyuJvWFGfQ32JmfpiVrBUpouA8uU3v"
+        },
+        {
+          "fdv_usd": 44662.0,
+          "first_pool_at": "2026-12-05T13:31:26Z",
+          "mint": "3d5Pj3QFYzU2wBHBRYUmXxTi54w9bjNG8FMw67C5svtm"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796477775,
+      "slot": 477796101,
+      "supply": 966032327.785109
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796477775,
+        "path": "/onchain/networks/solana/tokens/7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796477775,
+        "path": "/onchain/networks/solana/tokens/7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ/info"
+      },
+      {
+        "fetched_ts": 1796477775,
+        "path": "/onchain/networks/solana/tokens/7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796477775,
+        "path": "/onchain/networks/solana/tokens/7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ/ohlcv/minute?aggregate=1&before_timestamp=1796476908&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796477775,
+        "path": "/onchain/networks/solana/tokens/7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ/ohlcv/hour?aggregate=1&before_timestamp=1796476908&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796477776,
+        "path": "/onchain/search/pools?query=BFC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f4a36bb03f7dc73f6d82bd74457eb69e663c92fac37f11320715cd3301abb25f",
+    "token": {
+      "mint": "7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ",
+      "name": "Bullshit Fantasy Coin",
+      "supply": 973204086.426939,
+      "symbol": "BFC",
+      "top_pool": "9BpdGmWtdvqGY3AXUppchYH8p1Pp7tgrx6x2CtVobuJJ"
+    },
+    "v": 1
+  }
+}

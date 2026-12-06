@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ce606f557c408b60c554da89e156ecea48079780985205f221565f2eea5f6a9f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "58jLv7cYJnvXVFRy7UH225y8y9Lgn51Z6ciyFkpob9GkqDoJWgi9moLLqvsraTN3L9W4Bv3iG5T4Z8jbwp9U4EnN",
+    "slot": 478207975
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -39.6,
+      "checked_ts": 1796569419,
+      "fdv_usd": 97197.0,
+      "last_trade_ts": 1796569140
+    }
+  ],
+  "hash": "ce606f557c408b60c554da89e156ecea48079780985205f221565f2eea5f6a9f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 161027.0,
+      "last_trade_age_s": 12
+    },
+    "checked_ts": 1796565724,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 172000.0,
+        "kind": "market_cap",
+        "lag_s": 12,
+        "observed": {
+          "high": 184384.20693791306,
+          "low": 118785.83426984328
+        },
+        "quote": "MC Now: $172k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796565552,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89356"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 46949.0,
+          "first_pool_at": "2026-12-06T13:07:06Z",
+          "mint": "6UCoEwmoVQgJHifEJidJe6bz9H1GdujCgyNNvYaC3cwY"
+        },
+        {
+          "fdv_usd": 10223.0,
+          "first_pool_at": "2026-12-05T17:57:18Z",
+          "mint": "4LWpS4ojjNSpQMCw5egCmJon4hL98Ph3VZXTeHHSD9Fh"
+        },
+        {
+          "fdv_usd": 4269.0,
+          "first_pool_at": "2026-12-05T22:40:31Z",
+          "mint": "ATvdpnAhvTgc4gqjkHsrQ8dRBjL3Pjtx5agoE5Evpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796565724,
+      "slot": 478207969,
+      "supply": 957929474.037671
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796565723,
+        "path": "/onchain/networks/solana/tokens/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796565723,
+        "path": "/onchain/networks/solana/tokens/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump/info"
+      },
+      {
+        "fetched_ts": 1796565724,
+        "path": "/onchain/networks/solana/tokens/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796565724,
+        "path": "/onchain/networks/solana/tokens/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump/ohlcv/minute?aggregate=1&before_timestamp=1796565552&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796565724,
+        "path": "/onchain/networks/solana/tokens/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump/ohlcv/hour?aggregate=1&before_timestamp=1796565552&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796565724,
+        "path": "/onchain/search/pools?query=POLYBEAR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6b704147990ea76e9b8a6ca68b0b81d0d6593dbc351fdf20c48f385078d7bdab",
+    "token": {
+      "mint": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+      "name": "POLYBEAR",
+      "supply": 1000000000.0,
+      "symbol": "POLYBEAR",
+      "top_pool": "5Nq4b1SjnzLQrciCVKDxeY3vbukG219QTjRjgM9k8YTW"
+    },
+    "v": 1
+  }
+}

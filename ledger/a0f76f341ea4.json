@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a0f76f341ea40553c9684a6d7dadf675379d82897276e6ca0b37f1f4bc704678",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5HoFaeQxsPYG5XtW4CtnnPs9WrDPrDJs2Y8DJv2DZYcUPjjp9LLhYFNbJZqAdZw83HYXSpxNEAeDKGQ3mTb6xFsL",
+    "slot": 478046527
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -94.8,
+      "checked_ts": 1796534939,
+      "fdv_usd": 2822.0,
+      "last_trade_ts": 1796534700
+    }
+  ],
+  "hash": "a0f76f341ea40553c9684a6d7dadf675379d82897276e6ca0b37f1f4bc704678",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 54361.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1796531251,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 54541.66,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 64888.793146380434,
+          "low": 34911.49458328911
+        },
+        "quote": "Market Cap: $54,541.66",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796531127,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115206"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 13863.0,
+          "first_pool_at": "2026-12-06T04:20:32Z",
+          "mint": "HfCfxUwDeW5h5LPqECV6uvWnKwy5khaVMcnmc73iRBbd"
+        },
+        {
+          "fdv_usd": 10414.0,
+          "first_pool_at": "2026-12-06T04:23:45Z",
+          "mint": "81CCVUQNJrqbPSRBXdiitJPgD5xLXRkFyfgFaTJwiYwG"
+        },
+        {
+          "fdv_usd": 7825.0,
+          "first_pool_at": "2026-12-06T04:25:24Z",
+          "mint": "DvzDpUQVLiXPhTG4xvhpbXmYtWULqkPkkE2Z6cW5Rmy7"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796531251,
+      "slot": 478046522,
+      "supply": 971814166.803763
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796531250,
+        "path": "/onchain/networks/solana/tokens/27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796531250,
+        "path": "/onchain/networks/solana/tokens/27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump/info"
+      },
+      {
+        "fetched_ts": 1796531250,
+        "path": "/onchain/networks/solana/tokens/27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796531250,
+        "path": "/onchain/networks/solana/tokens/27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump/ohlcv/minute?aggregate=1&before_timestamp=1796531127&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796531251,
+        "path": "/onchain/networks/solana/tokens/27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump/ohlcv/hour?aggregate=1&before_timestamp=1796531127&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796531251,
+        "path": "/onchain/search/pools?query=SENDIT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e638715bcdf24f640fa2a798070559249cc079a41e63dfa9ccfc231163789a60",
+    "token": {
+      "mint": "27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump",
+      "name": "Send It",
+      "supply": 998429202.685083,
+      "symbol": "SENDIT",
+      "top_pool": "S6RiHH97NfWQ8XiVnhyb57pkqPNRm8qbpxmmui3YmGQ"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9d1d73e04252ab476454daf0c89046b25704fc9bb6f40ce3bbd97a1b40dba5fa",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "nybXCnqAzQvgs8pRSJw5Cydtfqr1VrYUgABJCjF7uyrY3AL3BguUxANuirrUm1M1zzFLxRmpadvaUgvgAKPRYCJ",
+    "slot": 477781942
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/SeekrTrending/115136), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:9d1d73e04252ab476454daf0c89046b25704fc9bb6f40ce3bbd97a1b40dba5fa",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3ojgnbTC3JULsMjVa1vFBtS23urdgStJ9yVLNCzYSUcPt8HXpdf5jFxoXik15ZDDGzegVTQHV6RCDaqNhpuy7GUY",
+      "slot": 529651961
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -84.5,
+      "checked_ts": 1796455399,
+      "fdv_usd": 9380.0,
+      "last_trade_ts": 1796455080
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.1,
+      "checked_ts": 1796538011,
+      "fdv_usd": 1761.0,
+      "last_trade_ts": 1796535360
+    }
+  ],
+  "hash": "9d1d73e04252ab476454daf0c89046b25704fc9bb6f40ce3bbd97a1b40dba5fa",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 60659.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1796451707,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 48310.26,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 79060.4648859908,
+          "low": 22547.24576671866
+        },
+        "quote": "Market Cap: $48,310.26",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796451503,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115137"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 25715.0,
+          "first_pool_at": "2026-12-05T06:10:57Z",
+          "mint": "Gyp1yKj38yMLrBAsvSBjPcVaeS2iSTjGHLgEX9kx5uks"
+        },
+        {
+          "fdv_usd": 24496.0,
+          "first_pool_at": "2026-12-05T06:16:49Z",
+          "mint": "2W6omafmri6DTDx1Q4fttNtFWUFrLgED1PxEwshg7999"
+        },
+        {
+          "fdv_usd": 1801.0,
+          "first_pool_at": "2026-12-05T06:08:46Z",
+          "mint": "78CAowjiaD2GuAjjEKhdsDUx98BN77bSNG8ic8Gvpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796451707,
+      "slot": 477674154,
+      "supply": 966862712.124278
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796451707,
+        "path": "/onchain/networks/solana/tokens/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796451707,
+        "path": "/onchain/networks/solana/tokens/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump/info"
+      },
+      {
+        "fetched_ts": 1796451707,
+        "path": "/onchain/networks/solana/tokens/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796451707,
+        "path": "/onchain/networks/solana/tokens/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump/ohlcv/minute?aggregate=1&before_timestamp=1796451503&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796451707,
+        "path": "/onchain/networks/solana/tokens/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump/ohlcv/hour?aggregate=1&before_timestamp=1796451503&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796451708,
+        "path": "/onchain/search/pools?query=KNDL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "70daa725f1c32eba8e373c0264b1475f542d417195d361faac0d8f7944ac28af",
+    "token": {
+      "mint": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+      "name": "Kindelia",
+      "supply": 975820054.820104,
+      "symbol": "KNDL",
+      "top_pool": "6L1LcfRHHNuCV2Hg7cYJgGGctTChwVJjda1KCVJW2y2S"
+    },
+    "v": 1
+  }
+}

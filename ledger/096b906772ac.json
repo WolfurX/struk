@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:096b906772acd2fa352650ea896cc1bd03e0bd4d59879fca74d1229e259e0062",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2qsDHJMQ5eNFyeYC76v1ar8mrDwDkjSj8GMCvoxK6kNE4cr3oXVACwbj1VzpELAmwCaQSBGAaiP1Jx9mEHLarmDD",
+    "slot": 477780091
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:096b906772acd2fa352650ea896cc1bd03e0bd4d59879fca74d1229e259e0062",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3kVRZBuHfSYCYjuvmKha5XKKqbKouUaCWoGF8YihtzjbdZ5foNRDvj6iidjBpAjC3mrNoEBqQPEXhQLyeF7Z3rYH",
+      "slot": 529671178
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -82.4,
+      "checked_ts": 1796459709,
+      "fdv_usd": 7539.0,
+      "last_trade_ts": 1796459400
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -45.7,
+      "checked_ts": 1796542326,
+      "fdv_usd": 23300.0,
+      "last_trade_ts": 1796454960
+    }
+  ],
+  "hash": "096b906772acd2fa352650ea896cc1bd03e0bd4d59879fca74d1229e259e0062",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42876.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796456325,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 57009.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 68575.04665833918,
+          "low": 37592.08254208128
+        },
+        "quote": "MC $57,009",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1282.0,
+        "kind": "holders",
+        "lag_s": 508,
+        "observed": {
+          "high": 538.0,
+          "low": 538.0
+        },
+        "quote": "Holders: 1,282",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796455817,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106898"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 74587.0,
+          "first_pool_at": "2026-12-05T07:24:45Z",
+          "mint": "9wePYfsRLHyR3TyUWHcDk8FCKuCPokF9w78sKouaQSfz"
+        },
+        {
+          "fdv_usd": 22387.0,
+          "first_pool_at": "2026-12-05T07:35:22Z",
+          "mint": "6edgyapQQkMydPDR7eT6F85etpVDAVoM9JHSDer3pump"
+        },
+        {
+          "fdv_usd": 10547.0,
+          "first_pool_at": "2026-12-05T07:07:10Z",
+          "mint": "Gpqd2PnKgJbxvENKnDrJNu5tSmS8vC3N6pujozYjcuyP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796456325,
+      "slot": 477695731,
+      "supply": 963974969.370431
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796456324,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796456324,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/info"
+      },
+      {
+        "fetched_ts": 1796456324,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796456324,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/ohlcv/minute?aggregate=1&before_timestamp=1796455817&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796456325,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/ohlcv/hour?aggregate=1&before_timestamp=1796455817&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796456325,
+        "path": "/onchain/search/pools?query=P%3DU55Y&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e672dec8b7e9dc2c11bd717f113eca3258651d8ac495f0064ae0d1405c043d2b",
+    "token": {
+      "mint": "BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump",
+      "name": "P=U55Y",
+      "supply": 999999999.998997,
+      "symbol": "P=U55Y",
+      "top_pool": "AYddYQTLAxbn5wW6EhNNCVDTcan7Tcecb9xqJVUgyGw9"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:dc25a813b197183ffc3fa16f54610e74ddfe12eb1fb903777d1bd1d89da98d61",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2HGfrub917iQxNR37gdaYpR2j2rK8iertcwCBuD776uLHfU8A3jiExgrB4WNvsBggAGYCJzS43az8HTQjz7igSNL",
+    "slot": 478294556
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -67.8,
+      "checked_ts": 1796587909,
+      "fdv_usd": 3476.0,
+      "last_trade_ts": 1796587620
+    }
+  ],
+  "hash": "dc25a813b197183ffc3fa16f54610e74ddfe12eb1fb903777d1bd1d89da98d61",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10806.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1796584216,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14500.0,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 14984.156415824826,
+          "low": 10196.107669618752
+        },
+        "quote": "MC: $14.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796584107,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123533"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 1932.0,
+          "first_pool_at": "2026-12-03T17:56:35Z",
+          "mint": "8CjGsxCVk6mBBNw2R4av9nMAgDtD8MLZRsYUSXDhpump"
+        },
+        {
+          "fdv_usd": 1780.0,
+          "first_pool_at": "2026-12-06T19:09:27Z",
+          "mint": "3NwP6s6JiPVR1T7RWxm7zHTHRZsqvRL9GnXqKp4Fpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796584216,
+      "slot": 478294551,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796584216,
+        "path": "/onchain/networks/solana/tokens/68qW1Vjg4pYtraaPrQJoNq9bqBDGhUzhtgfQRuyG3a4G?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796584216,
+        "path": "/onchain/networks/solana/tokens/68qW1Vjg4pYtraaPrQJoNq9bqBDGhUzhtgfQRuyG3a4G/info"
+      },
+      {
+        "fetched_ts": 1796584216,
+        "path": "/onchain/networks/solana/tokens/68qW1Vjg4pYtraaPrQJoNq9bqBDGhUzhtgfQRuyG3a4G/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796584216,
+        "path": "/onchain/networks/solana/tokens/68qW1Vjg4pYtraaPrQJoNq9bqBDGhUzhtgfQRuyG3a4G/ohlcv/minute?aggregate=1&before_timestamp=1796584107&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796584216,
+        "path": "/onchain/networks/solana/tokens/68qW1Vjg4pYtraaPrQJoNq9bqBDGhUzhtgfQRuyG3a4G/ohlcv/hour?aggregate=1&before_timestamp=1796584107&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796584216,
+        "path": "/onchain/search/pools?query=QNIGGA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "09d1de22858ea76930aed5d0df57749034f5234023830474750ad1e0858270e4",
+    "token": {
+      "mint": "68qW1Vjg4pYtraaPrQJoNq9bqBDGhUzhtgfQRuyG3a4G",
+      "name": "Quantum Nigga",
+      "supply": 1000000000.0,
+      "symbol": "QNIGGA",
+      "top_pool": "CAYoAuN9KfFC15ctRYGMnqCAU9QHBCvZTtbpa1rnFm44"
+    },
+    "v": 1
+  }
+}

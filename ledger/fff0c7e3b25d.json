@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:fff0c7e3b25d844001b8ae93ac923ae8256e2685458e06882b411901da4df56b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3guUKDumV54rrLYJQ4U1FDfsubwzofLHw8AygJYNhAc5JNL42rvJTQqu7JDVizhBAKY58bQ7p2sPyxCrkSo1tJ69",
+    "slot": 477780075
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:fff0c7e3b25d844001b8ae93ac923ae8256e2685458e06882b411901da4df56b",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3JvFCdanc8AHRUk5JsrDVWyeD9VzV1DTA5u3KH5oHErTHYzB3bE4Z3FYdPSgtPZniERc62uqP7aMRuzK4hiuwHur",
+      "slot": 529683934
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.6,
+      "checked_ts": 1796463104,
+      "fdv_usd": 27783.0,
+      "last_trade_ts": 1796462940
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.1,
+      "checked_ts": 1796546016,
+      "fdv_usd": 1087.0,
+      "last_trade_ts": 1796471520
+    }
+  ],
+  "hash": "fff0c7e3b25d844001b8ae93ac923ae8256e2685458e06882b411901da4df56b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27606.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1796459399,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 26400.0,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 28184.41749677087,
+          "low": 26286.167653096225
+        },
+        "quote": "MC: $26.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 6.2,
+        "kind": "top10_pct",
+        "lag_s": 18,
+        "observed": {
+          "high": 8.004600000000002,
+          "low": 8.004600000000002
+        },
+        "quote": "Top 10: 6.2%",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 18,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796459381,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89271"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796459399,
+      "slot": 477710092,
+      "supply": 962589956.026716
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796459398,
+        "path": "/onchain/networks/solana/tokens/Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796459399,
+        "path": "/onchain/networks/solana/tokens/Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump/info"
+      },
+      {
+        "fetched_ts": 1796459399,
+        "path": "/onchain/networks/solana/tokens/Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796459399,
+        "path": "/onchain/networks/solana/tokens/Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump/ohlcv/minute?aggregate=1&before_timestamp=1796459381&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796459399,
+        "path": "/onchain/networks/solana/tokens/Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump/ohlcv/hour?aggregate=1&before_timestamp=1796459381&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796459399,
+        "path": "/onchain/search/pools?query=CAPESTILL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "19a1bf21f3d5672e08af11510ad5b7deed076bf170a9e3255505713f5b879f7d",
+    "token": {
+      "mint": "Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump",
+      "name": "Cape Still On",
+      "supply": 1000000000.0,
+      "symbol": "CAPESTILL",
+      "top_pool": "EXL4KixpkaoqTk1UCdzB1pq3PkTAus7DTWa8QpBdGhcJ"
+    },
+    "v": 1
+  }
+}

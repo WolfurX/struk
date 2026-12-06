@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:6800553c7e955a276067f37824403c6ddc90cf8bde810234527e273dfce0ed76",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5tH4K9ZwU8oicZqHxnwJoApUArMnMWppoH2KTXvys7a3Yy6AyypasgJ2AS28jvRjDvESCKSmSeiX2NoTKiyiXts3",
+    "slot": 477780073
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123136), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:6800553c7e955a276067f37824403c6ddc90cf8bde810234527e273dfce0ed76",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3zyMrWPEPYXLEHZc7N5ynAMAHL8KgYJYdLtZdBA2B5aKoiTs88SMm8Ep86GYs2Z9HC8xRXg8sKBB2BgevW3okq3y",
+      "slot": 529685223
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -41.8,
+      "checked_ts": 1796463413,
+      "fdv_usd": 32344.0,
+      "last_trade_ts": 1796462940
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.3,
+      "checked_ts": 1796546325,
+      "fdv_usd": 932.0,
+      "last_trade_ts": 1796544960
+    }
+  ],
+  "hash": "6800553c7e955a276067f37824403c6ddc90cf8bde810234527e273dfce0ed76",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 55533.0,
+      "last_trade_age_s": 118
+    },
+    "checked_ts": 1796459708,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18700.0,
+        "kind": "market_cap",
+        "lag_s": 118,
+        "observed": {
+          "high": 58883.198909998035,
+          "low": 13436.21059239105
+        },
+        "quote": "MC: $18.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796459638,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123139"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 787740.0,
+          "first_pool_at": "2026-12-04T17:37:35Z",
+          "mint": "3gYXtnRJfjxrEAywkvELoRgy1mQKPwAqDKQh3s29rzzd"
+        },
+        {
+          "fdv_usd": 142669.0,
+          "first_pool_at": "2026-12-04T17:35:56Z",
+          "mint": "3YZ5zdxLCSPi4RjUNNiZ9Lcz3d8WDVwQJRsRmL7hVG6X"
+        },
+        {
+          "fdv_usd": 113886.0,
+          "first_pool_at": "2026-09-20T17:03:53Z",
+          "mint": "4ec7Lf7JuCYQVQnUJCzpW5YvaPMNEAeqDRwGcU5n9GGJ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796459708,
+      "slot": 477711532,
+      "supply": 971539847.172335
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796459706,
+        "path": "/onchain/networks/solana/tokens/4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796459707,
+        "path": "/onchain/networks/solana/tokens/4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump/info"
+      },
+      {
+        "fetched_ts": 1796459707,
+        "path": "/onchain/networks/solana/tokens/4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796459707,
+        "path": "/onchain/networks/solana/tokens/4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump/ohlcv/minute?aggregate=1&before_timestamp=1796459638&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796459708,
+        "path": "/onchain/networks/solana/tokens/4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump/ohlcv/hour?aggregate=1&before_timestamp=1796459638&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796459708,
+        "path": "/onchain/search/pools?query=Satoshi&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "9a0cd1eb49411f9c305df0b1f214f2745abe202e43cefb997d750f82d3c4116f",
+    "token": {
+      "mint": "4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump",
+      "name": "The Frozen Bull",
+      "supply": 1000000000.0,
+      "symbol": "Satoshi",
+      "top_pool": "5q8NaSL9gzQH88grqUv3fyagjkuLhUH2yi7uckYL9Dp"
+    },
+    "v": 1
+  }
+}

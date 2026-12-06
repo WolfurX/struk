@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d14d73d5c09e73bc64a3a82025413626797c2b3feec1cecfc9e17f205d3bd5db",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "33LZdeRhpDYnfbU3NHZjygkmkGWwVCPvKtAa3R8va2EXdHjqKcs1oq34iLCBWM6vzUTLZC7V1QMwynLyafJVwv8r",
+    "slot": 477781925
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/SeekrTrending/115143), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599074
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:d14d73d5c09e73bc64a3a82025413626797c2b3feec1cecfc9e17f205d3bd5db",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3N7M1vNAsUci5m8foAAGdKfJWbyXic5yitBz4WbmMMmrD1PxSjvfx4SXVurnF1eX64b5W9HY1zHmsdpfmbpyRLQ2",
+      "slot": 529666031
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 25.2,
+      "checked_ts": 1796458782,
+      "fdv_usd": 49476.0,
+      "last_trade_ts": 1796458080
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 0.0,
+      "checked_ts": 1796541400,
+      "fdv_usd": 39515.0,
+      "last_trade_ts": 1796454360
+    }
+  ],
+  "hash": "d14d73d5c09e73bc64a3a82025413626797c2b3feec1cecfc9e17f205d3bd5db",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 39515.0,
+      "last_trade_age_s": 539
+    },
+    "checked_ts": 1796455090,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 35886.63,
+        "kind": "market_cap",
+        "lag_s": 539,
+        "observed": {
+          "high": 39514.964996957824,
+          "low": 3541.5279104348433
+        },
+        "quote": "Market Cap: $35,886.63",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796454899,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115145"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 46907.0,
+          "first_pool_at": "2026-12-05T07:15:54Z",
+          "mint": "8sMvgxEF1aJsCwjsumK8HA4iSK9uE3sEykKQLHuQGr1k"
+        },
+        {
+          "fdv_usd": 9476.0,
+          "first_pool_at": "2026-12-05T07:10:52Z",
+          "mint": "57STDcWTNvsBBHLicq45UpJ7DGRTPEN45T1kBew1ZK5u"
+        },
+        {
+          "fdv_usd": 9007.0,
+          "first_pool_at": "2026-12-05T07:14:40Z",
+          "mint": "FvJdWjWfLpRGkJRJR8txZzmmJK9zjd9H85Urac7tNv8v"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796455090,
+      "slot": 477689961,
+      "supply": 937057934.10617
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796455090,
+        "path": "/onchain/networks/solana/tokens/HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796455090,
+        "path": "/onchain/networks/solana/tokens/HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH/info"
+      },
+      {
+        "fetched_ts": 1796455090,
+        "path": "/onchain/networks/solana/tokens/HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796455090,
+        "path": "/onchain/networks/solana/tokens/HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH/ohlcv/minute?aggregate=1&before_timestamp=1796454899&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796455090,
+        "path": "/onchain/networks/solana/tokens/HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH/ohlcv/hour?aggregate=1&before_timestamp=1796454899&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796455091,
+        "path": "/onchain/search/pools?query=D33P&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "620872e86bef304cbdcc31c74570bf26980e6b00f38cf305a957d4e2226aff6a",
+    "token": {
+      "mint": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+      "name": "D33P",
+      "supply": 941241767.062177,
+      "symbol": "D33P",
+      "top_pool": "BPijf3kTyGFG9BPWZ4Lc4SCs6955upnc9LSJPwMT5f3s"
+    },
+    "v": 1
+  }
+}

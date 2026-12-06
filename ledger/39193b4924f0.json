@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:39193b4924f05772b78c55a22c34ccb6b44a74bbdaf69b62b47ffacad93f675b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4MzSNaJoLoxqFnbfonqN3YNJsoRg3RLEvHhbVr9FGuebionXKyjB3Cq8MZ5yPhJxGZXX7KdjDcbgByhLRmEuknMT",
+    "slot": 477781929
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:39193b4924f05772b78c55a22c34ccb6b44a74bbdaf69b62b47ffacad93f675b",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "Uhn2vspYpK3n5paVoKFgP3r3pLQxECQE85gLXPAPaZCR5WUG7jBPjCNWZNZCpU3Hu7hxm2iZJrMtDUwYT8d7JvP",
+      "slot": 529663464
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -52.1,
+      "checked_ts": 1796458170,
+      "fdv_usd": 31058.0,
+      "last_trade_ts": 1796457960
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.0,
+      "checked_ts": 1796541092,
+      "fdv_usd": 3212.0,
+      "last_trade_ts": 1796540640
+    }
+  ],
+  "hash": "39193b4924f05772b78c55a22c34ccb6b44a74bbdaf69b62b47ffacad93f675b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 64786.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796454472,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 120631.5,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 214186.0896600048,
+          "low": 18805.020384083793
+        },
+        "quote": "Market Cap: $120,631.50",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796454416,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115142"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 7393.0,
+          "first_pool_at": "2026-12-05T07:05:28Z",
+          "mint": "J9J1zNRztodiVwoYn5W3JwbzsM2BkqiKA4hPpya8G6xL"
+        },
+        {
+          "fdv_usd": 1832.0,
+          "first_pool_at": "2026-12-05T07:00:05Z",
+          "mint": "9yftiUExePFYe6Dx2o3m4wVuE4bhBLac3jNKt9ckpump"
+        },
+        {
+          "fdv_usd": 1752.0,
+          "first_pool_at": "2026-12-05T07:02:43Z",
+          "mint": "GbKaGF2cwfvrkrE56tsKgCKEv8jxYw4VJ3BAPNSCpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796454472,
+      "slot": 477687068,
+      "supply": 984051664.246867
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796454472,
+        "path": "/onchain/networks/solana/tokens/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796454472,
+        "path": "/onchain/networks/solana/tokens/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump/info"
+      },
+      {
+        "fetched_ts": 1796454472,
+        "path": "/onchain/networks/solana/tokens/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796454472,
+        "path": "/onchain/networks/solana/tokens/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump/ohlcv/minute?aggregate=1&before_timestamp=1796454416&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796454472,
+        "path": "/onchain/networks/solana/tokens/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump/ohlcv/hour?aggregate=1&before_timestamp=1796454416&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796454473,
+        "path": "/onchain/search/pools?query=P%3D3N15&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2d3ca9f310d9108abde410b2d3f2be2f1fe3bb16a65f8731b6c19873b2ddef47",
+    "token": {
+      "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump",
+      "name": "P=3N15",
+      "supply": 997574824.384816,
+      "symbol": "P=3N15",
+      "top_pool": "BUUjHFBwPhwpSAwUfmcabq7dHbJvwapqvMH9QRPZTqDf"
+    },
+    "v": 1
+  }
+}

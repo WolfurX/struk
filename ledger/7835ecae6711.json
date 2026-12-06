@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7835ecae6711f69c834f3d094ba4f4c22f77744500c6fcd0866885dd009e3d81",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "23mXTW1LuZnTnk8AR6QgsE5L4KTJtsa6iDM5JfTQFftHuBEdcRU2aEmVKCjhgRhtGT5FWb1YBrzJ8SgRB58Fpppi",
+    "slot": 477781970
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:7835ecae6711f69c834f3d094ba4f4c22f77744500c6fcd0866885dd009e3d81",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "x6gVMRyDqyxUVwm9Z4jVf8CrJMxtKp1EEGZzxEwqVXeBbrfBRwVeuHyzmJpwnBAmjknZoWGyaQBZa42tPjPuYkf",
+      "slot": 529632756
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.9,
+      "checked_ts": 1796450783,
+      "fdv_usd": 1286.0,
+      "last_trade_ts": 1796450460
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.9,
+      "checked_ts": 1796533397,
+      "fdv_usd": 1256.0,
+      "last_trade_ts": 1796495760
+    }
+  ],
+  "hash": "7835ecae6711f69c834f3d094ba4f4c22f77744500c6fcd0866885dd009e3d81",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 116171.0,
+      "last_trade_age_s": 6
+    },
+    "checked_ts": 1796447092,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 125300.0,
+        "kind": "market_cap",
+        "lag_s": 6,
+        "observed": {
+          "high": 132732.01326649834,
+          "low": 47736.725376856084
+        },
+        "quote": "MC: 31k to 125.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796446926,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193402"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 19798.0,
+          "first_pool_at": "2026-12-01T12:39:53Z",
+          "mint": "AvkukfJ6boTAYgARos8GGtv99hm7rjMJXS1ZU9rSnqhL"
+        },
+        {
+          "fdv_usd": 18661.0,
+          "first_pool_at": "2026-12-01T14:18:19Z",
+          "mint": "68ibKx5BTLNvpzne77ZDCiXYGZeFFWGuk7LcMsfDGZyq"
+        },
+        {
+          "fdv_usd": 2947.0,
+          "first_pool_at": "2026-12-05T03:06:59Z",
+          "mint": "CFBNXkascZYRayVY7164D6kK2bbEiiqfccaWePEGWRLU"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796447092,
+      "slot": 477652622,
+      "supply": 966080155.788444
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796447092,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796447092,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/info"
+      },
+      {
+        "fetched_ts": 1796447092,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796447092,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/ohlcv/minute?aggregate=1&before_timestamp=1796446926&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796447092,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/ohlcv/hour?aggregate=1&before_timestamp=1796446926&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796447093,
+        "path": "/onchain/search/pools?query=NONCE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d9348f0418383d363c989dcaa07da8d630445d6d8bb073fb646b3177bb4cbb92",
+    "token": {
+      "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump",
+      "name": "Nonce Gates",
+      "supply": 970120296.094565,
+      "symbol": "NONCE",
+      "top_pool": "D4RhL1mgg3c76zafForLdY8A9xqBAmD16HsxeLcQAgtY"
+    },
+    "v": 1
+  }
+}

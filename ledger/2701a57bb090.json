@@ -1,0 +1,124 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2701a57bb0908f1c9e663570d7646cf85e1af6958d4881fd8d94d85c603f52a6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4NQUSjEUbE3QuXsAcUw7pf8Vwxry7gfqWp1Hr3pN1DoJXAAFnJZzzV1dPRMm7zFLjrGZpCxJ2jywVu89aC4JNHnT",
+    "slot": 477781950
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123000), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599072
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:2701a57bb0908f1c9e663570d7646cf85e1af6958d4881fd8d94d85c603f52a6",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "5jWRiwGtDzcGnYXeRN6dZtHbrpHsqdTmAeHPv3ucZCNT1UeoTc7p19pyjeFrVvSUkn7F9mZsyyN1fHzdFUFcEq3T",
+      "slot": 529646828
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 22.7,
+      "checked_ts": 1796454164,
+      "fdv_usd": 30331.0,
+      "last_trade_ts": 1796453880
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -10.9,
+      "checked_ts": 1796536780,
+      "fdv_usd": 22029.0,
+      "last_trade_ts": 1796536620
+    }
+  ],
+  "hash": "2701a57bb0908f1c9e663570d7646cf85e1af6958d4881fd8d94d85c603f52a6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 24725.0,
+      "last_trade_age_s": 40
+    },
+    "checked_ts": 1796450475,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14600.0,
+        "kind": "market_cap",
+        "lag_s": 40,
+        "observed": {
+          "high": 29716.107577536375,
+          "low": 21403.0528767515
+        },
+        "quote": "MC: $14.6k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796450320,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123105"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 4218.0,
+          "first_pool_at": "2026-12-04T23:10:37Z",
+          "mint": "rg1JEMS1NAxqF82EKY33kSJgmfJCwKVhQJxYdEbpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796450475,
+      "slot": 477668406,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796450474,
+        "path": "/onchain/networks/solana/tokens/F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796450475,
+        "path": "/onchain/networks/solana/tokens/F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump/info"
+      },
+      {
+        "fetched_ts": 1796450475,
+        "path": "/onchain/networks/solana/tokens/F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796450475,
+        "path": "/onchain/networks/solana/tokens/F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump/ohlcv/minute?aggregate=1&before_timestamp=1796450320&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796450475,
+        "path": "/onchain/networks/solana/tokens/F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump/ohlcv/hour?aggregate=1&before_timestamp=1796450320&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796450475,
+        "path": "/onchain/search/pools?query=LTCE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7bec3cef101b8348960968e862e4485ceb901cdc95fd7fcce92713e486bd3786",
+    "token": {
+      "mint": "F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump",
+      "name": "Lattice",
+      "supply": 1000000000.0,
+      "symbol": "LTCE",
+      "top_pool": "7n3q6mq9g2Y9DVGSgrrgxQevcjcm3nTwPLQxR4tGDczp"
+    },
+    "v": 1
+  }
+}

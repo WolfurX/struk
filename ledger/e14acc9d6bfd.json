@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e14acc9d6bfdf31f140d9cd1ad98c4203958ec6aa836f7b867d964fef473e0dc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2kkk2tKmsLH4QbugbFyyjE5fFZY2WisfkzGByQi69KGPH8XLDDxwY9EX6ZkUBEpbcVm3wGLCDcEP7pbzzroFMcMJ",
+    "slot": 477840786
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -76.5,
+      "checked_ts": 1796490723,
+      "fdv_usd": 13769.0,
+      "last_trade_ts": 1796490600
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -92.7,
+      "checked_ts": 1796573742,
+      "fdv_usd": 4250.0,
+      "last_trade_ts": 1796573340
+    }
+  ],
+  "hash": "e14acc9d6bfdf31f140d9cd1ad98c4203958ec6aa836f7b867d964fef473e0dc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 58561.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1796487329,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 55844.82,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 60802.17984312371,
+          "low": 46062.17905808777
+        },
+        "quote": "Market Cap: $55,844.82",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796487051,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115161"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 3894744.0,
+          "first_pool_at": "2026-10-27T19:13:28Z",
+          "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump"
+        },
+        {
+          "fdv_usd": 466966.0,
+          "first_pool_at": "2026-12-04T07:47:24Z",
+          "mint": "HieHSqtcEaPRTfXmpY4Gu8t5inkcsHHE8hV5JPmqtAHu"
+        },
+        {
+          "fdv_usd": 119867.0,
+          "first_pool_at": "2026-12-05T16:04:09Z",
+          "mint": "93NYEWCX5fFY26veqmD4WhtdAqsLXrJBLP84g1m5BUvV"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796487329,
+      "slot": 477840779,
+      "supply": 964132052.113322
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796487328,
+        "path": "/onchain/networks/solana/tokens/Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796487328,
+        "path": "/onchain/networks/solana/tokens/Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY/info"
+      },
+      {
+        "fetched_ts": 1796487328,
+        "path": "/onchain/networks/solana/tokens/Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796487328,
+        "path": "/onchain/networks/solana/tokens/Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY/ohlcv/minute?aggregate=1&before_timestamp=1796487051&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796487329,
+        "path": "/onchain/networks/solana/tokens/Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY/ohlcv/hour?aggregate=1&before_timestamp=1796487051&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796487329,
+        "path": "/onchain/search/pools?query=JOB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d3953efac9cf2ac1487a98eb86516c6a89a6e35d9b0897bb14e37dfbcbaa1e3d",
+    "token": {
+      "mint": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+      "name": "Jobcoin",
+      "supply": 1000000000.0,
+      "symbol": "JOB",
+      "top_pool": "5fVLJ7Ff1ktqDL3P5AfRJXZGNjmVpLqqFieWkQHN49gL"
+    },
+    "v": 1
+  }
+}

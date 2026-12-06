@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5f382809a34dcbde665c6ae30dc42f09ddbffdd87ff0c6e8da4da1ef465739e4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "37ZyaneNnA4uAC2ixEmR5veGCRvySDPsuDTeWGTcmXqPv38JTjNmtPSYFewsyGB4fZJVccw3anahE3hLuR3JacCj",
+    "slot": 477804759
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -72.8,
+      "checked_ts": 1796483325,
+      "fdv_usd": 3613.0,
+      "last_trade_ts": 1796483040
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -76.7,
+      "checked_ts": 1796566034,
+      "fdv_usd": 3103.0,
+      "last_trade_ts": 1796517480
+    }
+  ],
+  "hash": "5f382809a34dcbde665c6ae30dc42f09ddbffdd87ff0c6e8da4da1ef465739e4",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13299.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796479627,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12400.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 14907.826353317,
+          "low": 9538.398917272005
+        },
+        "quote": "MC: $12.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796479607,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123182"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 10643.0,
+          "first_pool_at": "2026-11-10T21:10:36Z",
+          "mint": "4iJ7xEQrUvVUQH9KVStvw3FaY2PZDd7RtR4L9zx2pump"
+        },
+        {
+          "fdv_usd": 1963.0,
+          "first_pool_at": "2026-12-02T05:53:56Z",
+          "mint": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796479627,
+      "slot": 477804752,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796479626,
+        "path": "/onchain/networks/solana/tokens/CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796479626,
+        "path": "/onchain/networks/solana/tokens/CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1/info"
+      },
+      {
+        "fetched_ts": 1796479626,
+        "path": "/onchain/networks/solana/tokens/CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796479627,
+        "path": "/onchain/networks/solana/tokens/CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1/ohlcv/minute?aggregate=1&before_timestamp=1796479607&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796479627,
+        "path": "/onchain/networks/solana/tokens/CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1/ohlcv/hour?aggregate=1&before_timestamp=1796479607&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796479627,
+        "path": "/onchain/search/pools?query=HOLD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cfd222d2ce150f3e8775638bbe869f1f551e7404f23de54dc7c384dab5e3db0f",
+    "token": {
+      "mint": "CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1",
+      "name": "House + Gold",
+      "supply": 1000000000.0,
+      "symbol": "HOLD",
+      "top_pool": "CPJNKBKUaBKgddSMKHRCxk44jtUwD6Pa1WjgD4vP8jP3"
+    },
+    "v": 1
+  }
+}

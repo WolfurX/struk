@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c3a3492df3807744a84df9fa5f2e4686e320cd6951f59133267bc37bd11d2cea",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "26QmeF7bNJa1LvAowPKGN8cK8YQ2saJQ55CPvu3DNcGGusapPJKoiPcwhbMSAv6Js9znneMu1KXVgjceYe4XnjjN",
+    "slot": 477781936
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:c3a3492df3807744a84df9fa5f2e4686e320cd6951f59133267bc37bd11d2cea",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "21JWX7iJwmow3oKrw7B9gMwfqfmQSKpRMVjCB57Cq1UMm4pfc7efn425EwZR3zJidQPDxhUNJgYzrZeKzXUDVYxo",
+      "slot": 529655805
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 3.5,
+      "checked_ts": 1796456325,
+      "fdv_usd": 20716.0,
+      "last_trade_ts": 1796456100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 123.9,
+      "checked_ts": 1796538936,
+      "fdv_usd": 44810.0,
+      "last_trade_ts": 1796457000
+    }
+  ],
+  "hash": "c3a3492df3807744a84df9fa5f2e4686e320cd6951f59133267bc37bd11d2cea",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 20013.0,
+      "last_trade_age_s": 14
+    },
+    "checked_ts": 1796452633,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 25300.0,
+        "kind": "market_cap",
+        "lag_s": 14,
+        "observed": {
+          "high": 33179.58123829656,
+          "low": 16139.725465014944
+        },
+        "quote": "MC: $25.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796452514,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123110"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 6379.0,
+          "first_pool_at": "2026-04-16T16:53:18Z",
+          "mint": "9GVAasGM7oTptAVqUP7o4Xkf1Q4kHSqG545PGUVvpump"
+        },
+        {
+          "fdv_usd": 2192.0,
+          "first_pool_at": "2026-05-05T01:53:08Z",
+          "mint": "3ykiZQeiiePpjrHY2QbNQPPooc7dGB6qGtNdJLJqVkm6"
+        },
+        {
+          "fdv_usd": 1653.0,
+          "first_pool_at": "2026-12-05T06:36:45Z",
+          "mint": "2oCJGpSZNLG6466rAN66sXt9SGFsgFvnUD8epKNipump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796452633,
+      "slot": 477678453,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796452632,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796452632,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/info"
+      },
+      {
+        "fetched_ts": 1796452632,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796452632,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/ohlcv/minute?aggregate=1&before_timestamp=1796452514&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796452633,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/ohlcv/hour?aggregate=1&before_timestamp=1796452514&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796452633,
+        "path": "/onchain/search/pools?query=Erebor&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "700c749b0823e2f480b60aa7b4dbae4d575ab2552c1b02ab9ec940a594fd2adf",
+    "token": {
+      "mint": "89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump",
+      "name": "Erebor Bank",
+      "supply": 1000000000.0,
+      "symbol": "Erebor",
+      "top_pool": "BZ8N4YVedHyv4ggRNhmnHcmsWfVzxUo51PKixAnVbVFE"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d489adeda53b3d910b2fb7a664b6b3c4d33f424c2d394ee1c8b1b38cecee81f3",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2TiffKTnpa8Jdzv2GWa2DJWgQGBca7DUjs3ALpD6LjA5PpAsNNFD76LScfpzDy2akHLaUM9gtin2DtNy3Gi5N7ZF",
+    "slot": 477780038
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:d489adeda53b3d910b2fb7a664b6b3c4d33f424c2d394ee1c8b1b38cecee81f3",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "5y9nxH9kTjLnCKN1hRLKQypSEDJbZ6G5rXEerFUxpDUuABAGGNJGGXFocUxa9VGdsumagGr5tCLJRMH8m28dGtjT",
+      "slot": 529714632
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -43.5,
+      "checked_ts": 1796470147,
+      "fdv_usd": 18170.0,
+      "last_trade_ts": 1796470020
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -72.0,
+      "checked_ts": 1796553098,
+      "fdv_usd": 9008.0,
+      "last_trade_ts": 1796552820
+    }
+  ],
+  "hash": "d489adeda53b3d910b2fb7a664b6b3c4d33f424c2d394ee1c8b1b38cecee81f3",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 32178.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1796466780,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 40604.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 40456.62054125863,
+          "low": 30841.316086618815
+        },
+        "quote": "MC $40,604",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 754.0,
+        "kind": "holders",
+        "lag_s": 326,
+        "observed": {
+          "high": 264.0,
+          "low": 264.0
+        },
+        "quote": "Holders: 754",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796466454,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106923"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 23180.0,
+          "first_pool_at": "2026-12-05T08:56:43Z",
+          "mint": "4r4oC79L1Rt9inDhsZ4rCK7hjkvfgn5Eev97n7XyeCCu"
+        },
+        {
+          "fdv_usd": 22395.0,
+          "first_pool_at": "2026-12-05T08:45:50Z",
+          "mint": "9N71PpLbFmWbUNH14KQTro26A6WCzvWLJrp43LeoPymA"
+        },
+        {
+          "fdv_usd": 21832.0,
+          "first_pool_at": "2026-12-05T08:54:04Z",
+          "mint": "6jZGJ7SYvnu3aL55jBjmP1RTk1BfMedYnNvA75hEyoXb"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796466780,
+      "slot": 477744645,
+      "supply": 956294659.712228
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796466779,
+        "path": "/onchain/networks/solana/tokens/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796466779,
+        "path": "/onchain/networks/solana/tokens/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump/info"
+      },
+      {
+        "fetched_ts": 1796466780,
+        "path": "/onchain/networks/solana/tokens/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796466780,
+        "path": "/onchain/networks/solana/tokens/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump/ohlcv/minute?aggregate=1&before_timestamp=1796466454&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796466780,
+        "path": "/onchain/networks/solana/tokens/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump/ohlcv/hour?aggregate=1&before_timestamp=1796466454&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796466780,
+        "path": "/onchain/search/pools?query=GHOSTLHQ&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "32912f66ff561588f99b16d87238f9d59982ff2b3e635edb38b28a0f20e4e72e",
+    "token": {
+      "mint": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+      "name": "Ghost Labs",
+      "supply": 999998148.793853,
+      "symbol": "GHOSTLHQ",
+      "top_pool": "EtfHb9q4gnnj2ue9RKaGBUmeQEnxSeeEZL2tRX4SZmHD"
+    },
+    "v": 1
+  }
+}

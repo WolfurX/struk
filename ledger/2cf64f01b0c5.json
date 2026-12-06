@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2cf64f01b0c542db863bf28f5625337807badaad579a7249f55e1d933e344c42",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5T2unBeWPvz25qrweN1xB7Yi3cgZpPCaxCwKKCSS3aj1SYS8LZC6jhdUzXm9Pft1C4pTSVBSLkg1Fp6anVQw274Q",
+    "slot": 477809091
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -3.6,
+      "checked_ts": 1796483942,
+      "fdv_usd": 105975631.0,
+      "last_trade_ts": 1796483700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 2.7,
+      "checked_ts": 1796566651,
+      "fdv_usd": 112829153.0,
+      "last_trade_ts": 1796566500
+    }
+  ],
+  "hash": "2cf64f01b0c542db863bf28f5625337807badaad579a7249f55e1d933e344c42",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 109880129.0,
+      "last_trade_age_s": 2
+    },
+    "checked_ts": 1796480554,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 110000000.0,
+        "kind": "market_cap",
+        "lag_s": 2,
+        "observed": {
+          "high": 111445133.48910692,
+          "low": 109019925.29952855
+        },
+        "quote": "MC: $110M",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 8.0,
+        "kind": "top10_pct",
+        "lag_s": 452,
+        "observed": {
+          "high": 63.7729,
+          "low": 63.7729
+        },
+        "quote": "Top 10: 8.0%",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796480102,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89284"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 4734142.0,
+          "first_pool_at": "2025-06-04T16:19:57Z",
+          "mint": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 8,
+      "freeze_authority": null,
+      "mint_authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+      "program": "token",
+      "read_ts": 1796480554,
+      "slot": 477809084,
+      "supply": 2450.31438906
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796480554,
+        "path": "/onchain/networks/solana/tokens/3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796480554,
+        "path": "/onchain/networks/solana/tokens/3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh/info"
+      },
+      {
+        "fetched_ts": 1796480554,
+        "path": "/onchain/networks/solana/tokens/3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796480554,
+        "path": "/onchain/networks/solana/tokens/3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh/ohlcv/minute?aggregate=1&before_timestamp=1796480102&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796480554,
+        "path": "/onchain/networks/solana/tokens/3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh/ohlcv/hour?aggregate=1&before_timestamp=1796480102&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796480554,
+        "path": "/onchain/search/pools?query=WBTC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2047a6043f9d20cf6b173a304b8ba9a75f9877bf4723faf5b8912a07f003b9d7",
+    "token": {
+      "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "name": "Wrapped BTC (Wormhole)",
+      "supply": 2450.25609105,
+      "symbol": "WBTC",
+      "top_pool": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA"
+    },
+    "v": 1
+  }
+}

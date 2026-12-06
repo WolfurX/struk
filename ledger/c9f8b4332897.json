@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c9f8b43328970d61ec958d8e9011ba5f8c44cd939911ed8c3ca5b1e336fe2aaa",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "42SyjJnQZLJ94EWD9qR7r84iHuAKsgPq11wgjaQjs3JqHyfPadwWjPHNScExbNCYeKcPAeSuEUU4e9Q2uZf71Ecc",
+    "slot": 478148942
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123405), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -43.9,
+      "checked_ts": 1796556168,
+      "fdv_usd": 95249.0,
+      "last_trade_ts": 1796555940
+    }
+  ],
+  "hash": "c9f8b43328970d61ec958d8e9011ba5f8c44cd939911ed8c3ca5b1e336fe2aaa",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 169764.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796553098,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 52600.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 184233.65875060443,
+          "low": 127612.67460338133
+        },
+        "quote": "MC: $52.6k",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796552349,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123416"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 165586.0,
+          "first_pool_at": "2026-12-06T10:19:40Z",
+          "mint": "9tME6ijsht5VRsNzCysFSFhxY2rkmqwxSgf1wAzRpEdn"
+        },
+        {
+          "fdv_usd": 54432.0,
+          "first_pool_at": "2026-12-06T10:11:19Z",
+          "mint": "EUhia1F6KwAeCLJqpmUjCt42CeGtz6fsvsfGAunATic"
+        },
+        {
+          "fdv_usd": 53245.0,
+          "first_pool_at": "2026-12-06T08:59:14Z",
+          "mint": "QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796553098,
+      "slot": 478148938,
+      "supply": 961060635.726925
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796553097,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796553097,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/info"
+      },
+      {
+        "fetched_ts": 1796553098,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796553098,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/ohlcv/minute?aggregate=1&before_timestamp=1796552349&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796553098,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/ohlcv/hour?aggregate=1&before_timestamp=1796552349&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796553098,
+        "path": "/onchain/search/pools?query=%E3%82%AF%E3%83%9E&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "844f88da0efca7184515d64dbfed9725c40e8b971e5362cff3b9cb5d3b9ae7b8",
+    "token": {
+      "mint": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+      "name": "The Odyssean Bear",
+      "supply": 982697777.078074,
+      "symbol": "クマ",
+      "top_pool": "BA6KA61XAV8VHtgMLuWV7MvvhcFtJLgUjVpCpjX7RAtu"
+    },
+    "v": 1
+  }
+}

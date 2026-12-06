@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9b79922d0e1a05c736caead157c4871a3b569b4c76862f451a7b84003d52df9f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4Srhk7ZoxPQw7tBSsAbtYC5MQnAktkhpdeerYPCf4rWqgsSVBJHj6MbtMYwJDbzLRBBeauZRJYoPBGze5DdeaVmg",
+    "slot": 477829234
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -89.4,
+      "checked_ts": 1796487947,
+      "fdv_usd": 5549.0,
+      "last_trade_ts": 1796487660
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.0,
+      "checked_ts": 1796570657,
+      "fdv_usd": 2595.0,
+      "last_trade_ts": 1796570100
+    }
+  ],
+  "hash": "9b79922d0e1a05c736caead157c4871a3b569b4c76862f451a7b84003d52df9f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 52406.0,
+      "last_trade_age_s": 12
+    },
+    "checked_ts": 1796484867,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 67403.0,
+        "kind": "market_cap",
+        "lag_s": 12,
+        "observed": {
+          "high": 95327.74168830615,
+          "low": 47698.03818653737
+        },
+        "quote": "MC $67,403",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1963.0,
+        "kind": "holders",
+        "lag_s": 795,
+        "observed": null,
+        "quote": "Holders: 1,963",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796484072,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106944"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 682065.0,
+          "first_pool_at": "2026-12-05T14:51:29Z",
+          "mint": "HTdXx6BshkhMkQpAxo6i7Ujf2MSpxNmw6t16skJBkP2L"
+        },
+        {
+          "fdv_usd": 295904.0,
+          "first_pool_at": "2026-12-05T15:13:03Z",
+          "mint": "BhxJZjaYQFqroL5sV2onf4iF2Atb1GDYoqMQz9moqZB3"
+        },
+        {
+          "fdv_usd": 45194.0,
+          "first_pool_at": "2026-12-05T15:16:42Z",
+          "mint": "9ZH7GMvgcvSzoZnQ6NWAkoeUoudiJ234BQV2W7Cc9Eaf"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796484867,
+      "slot": 477829228,
+      "supply": 967690763.594629
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796484866,
+        "path": "/onchain/networks/solana/tokens/CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796484866,
+        "path": "/onchain/networks/solana/tokens/CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump/info"
+      },
+      {
+        "fetched_ts": 1796484867,
+        "path": "/onchain/networks/solana/tokens/CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796484867,
+        "path": "/onchain/networks/solana/tokens/CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump/ohlcv/minute?aggregate=1&before_timestamp=1796484072&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796484867,
+        "path": "/onchain/networks/solana/tokens/CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump/ohlcv/hour?aggregate=1&before_timestamp=1796484072&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796484867,
+        "path": "/onchain/search/pools?query=FEAR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ea8d5a354d7c99f513c226e110677b03ad03a71b0b852acacf510ae5185f2627",
+    "token": {
+      "mint": "CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump",
+      "name": "Fearcoin",
+      "supply": 999999845.146355,
+      "symbol": "FEAR",
+      "top_pool": "GcEF2JKdBNk6BfU45gA2WxRTrR4HJi34ky7CVcYoCQ6T"
+    },
+    "v": 1
+  }
+}

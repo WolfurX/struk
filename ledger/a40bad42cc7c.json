@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a40bad42cc7c4096120360efcbd79faf90071d086a88f91e08225f384adb9108",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ZH8UvajAFCLLyheZHqf8x8xgUFQSh1CwKNxzPMRWNNMofPk9P5WH5sksEKiw5wngdq5dVohKMSyYyqWLvCFykWn",
+    "slot": 477781974
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:a40bad42cc7c4096120360efcbd79faf90071d086a88f91e08225f384adb9108",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3WUEzTD9fp9hQcc1wBF9NJ5MzE257fxAzi3RoBKqX7t4Ti99V29MQPc64oNxyxrELHEWjpgRxVN3gKXuZPuhjqd9",
+      "slot": 529627670
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 34.3,
+      "checked_ts": 1796449551,
+      "fdv_usd": 96450.0,
+      "last_trade_ts": 1796449440
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.2,
+      "checked_ts": 1796532478,
+      "fdv_usd": 1307.0,
+      "last_trade_ts": 1796512980
+    }
+  ],
+  "hash": "a40bad42cc7c4096120360efcbd79faf90071d086a88f91e08225f384adb9108",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 71840.0,
+      "last_trade_age_s": 3
+    },
+    "checked_ts": 1796445871,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 78800.0,
+        "kind": "market_cap",
+        "lag_s": 3,
+        "observed": {
+          "high": 81911.88678759006,
+          "low": 64935.22459000636
+        },
+        "quote": "MC: 38.9k to 78.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796445843,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193400"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796445871,
+      "slot": 477646899,
+      "supply": 969634914.688032
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796445870,
+        "path": "/onchain/networks/solana/tokens/AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796445870,
+        "path": "/onchain/networks/solana/tokens/AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump/info"
+      },
+      {
+        "fetched_ts": 1796445871,
+        "path": "/onchain/networks/solana/tokens/AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796445871,
+        "path": "/onchain/networks/solana/tokens/AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump/ohlcv/minute?aggregate=1&before_timestamp=1796445843&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796445871,
+        "path": "/onchain/networks/solana/tokens/AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump/ohlcv/hour?aggregate=1&before_timestamp=1796445843&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796445871,
+        "path": "/onchain/search/pools?query=VOLTAGEMS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d225eb148fba9b4d0ed6513de882f31cec39aa78c46ff57f91f4ef3e96578db9",
+    "token": {
+      "mint": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+      "name": "VOLTA GEMS",
+      "supply": 1000000000.0,
+      "symbol": "VOLTAGEMS",
+      "top_pool": "3uhgCHa9eFLpJM3Adqj7zJyqfdGwY43vBvwmWpqMkb9E"
+    },
+    "v": 1
+  }
+}

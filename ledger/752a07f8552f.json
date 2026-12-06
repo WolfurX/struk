@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:752a07f8552fcee26e324ad9c5960f6ff2a3dae18dab1c6a1fc40c9fdd60b3c6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5ECBR882i6YUDgYDUeLe1hzFRqNRE8GsGHMjvkHn1xfmnHs1Wu4eTQFCrUg4bhs7smmJSkd38YFjU6a1gUXP7whH",
+    "slot": 478134506
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -31.8,
+      "checked_ts": 1796553407,
+      "fdv_usd": 51834.0,
+      "last_trade_ts": 1796553300
+    }
+  ],
+  "hash": "752a07f8552fcee26e324ad9c5960f6ff2a3dae18dab1c6a1fc40c9fdd60b3c6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 75960.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1796550017,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 71800.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 77654.55704631495,
+          "low": 65385.39647680791
+        },
+        "quote": "MC: $71.8k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 39.6,
+        "kind": "top10_pct",
+        "lag_s": 294,
+        "observed": {
+          "high": 38.3532,
+          "low": 38.3532
+        },
+        "quote": "Top 10: 39.6%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 294,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796549723,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89344"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 2732.0,
+          "first_pool_at": "2026-11-30T06:49:42Z",
+          "mint": "EVg5oykT8Yz36LyGLPrfi2GozEiyW1UEc99mHoQpump"
+        },
+        {
+          "fdv_usd": 1656.0,
+          "first_pool_at": "2026-12-06T08:18:14Z",
+          "mint": "G3NCmQBiEKqX12Qwi3RGSQqHrBYuUge7v3GU4xqopump"
+        },
+        {
+          "fdv_usd": 1367.0,
+          "first_pool_at": "2026-12-06T08:30:53Z",
+          "mint": "4qjrnvh74esUkufS9Ev6JgnNhRtZsTC1RFKmUz21pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796550017,
+      "slot": 478134501,
+      "supply": 966064084.587218
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796550017,
+        "path": "/onchain/networks/solana/tokens/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796550017,
+        "path": "/onchain/networks/solana/tokens/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump/info"
+      },
+      {
+        "fetched_ts": 1796550017,
+        "path": "/onchain/networks/solana/tokens/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796550017,
+        "path": "/onchain/networks/solana/tokens/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump/ohlcv/minute?aggregate=1&before_timestamp=1796549723&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796550017,
+        "path": "/onchain/networks/solana/tokens/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump/ohlcv/hour?aggregate=1&before_timestamp=1796549723&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796550018,
+        "path": "/onchain/search/pools?query=MPC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "960db0915e21fcf772684baa3f1f1a6f180925f789ecef29dc1ab4fb179e43ae",
+    "token": {
+      "mint": "8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump",
+      "name": "Global MPC",
+      "supply": 994518725.215213,
+      "symbol": "MPC",
+      "top_pool": "BdiHRaMiRATfoKbaUvEBA5Xjc8Xcje2MGTBPMAzXMPEn"
+    },
+    "v": 1
+  }
+}

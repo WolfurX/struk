@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d353d6724a018c673d197b3c0bb52e48d9216079555636b1df5066d8b4e75868",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5biRbJC6XYP4fYMdaPHEVCRV6bkk8XkZc7E76PovZLBnHu1vtXdqSJuHFsKa3jC2fbqv7fj2Pjfgf1Xbfxucu1o7",
+    "slot": 478228155
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -23.4,
+      "checked_ts": 1796573742,
+      "fdv_usd": 11134.0,
+      "last_trade_ts": 1796573460
+    }
+  ],
+  "hash": "d353d6724a018c673d197b3c0bb52e48d9216079555636b1df5066d8b4e75868",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14544.0,
+      "last_trade_age_s": 50
+    },
+    "checked_ts": 1796570038,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14100.0,
+        "kind": "market_cap",
+        "lag_s": 50,
+        "observed": {
+          "high": 18625.118565802135,
+          "low": 12926.103581703366
+        },
+        "quote": "MC: $14.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796569910,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123469"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 681639.0,
+          "first_pool_at": "2026-12-05T15:02:03Z",
+          "mint": "EhQPyeQv7mQzWXAwTzPr2qWb6pQFMSyWMJPf5JZnVaVD"
+        },
+        {
+          "fdv_usd": 43451.0,
+          "first_pool_at": "2026-12-05T14:47:11Z",
+          "mint": "7oMGCW2mXowYCrD7ke7AZ5k6ThRey1NgxUXC9q5daRD3"
+        },
+        {
+          "fdv_usd": 36867.0,
+          "first_pool_at": "2026-12-06T14:29:06Z",
+          "mint": "4SRMqrKVBs5oRrbWwavAMorCDRTGFo6tJsmYTHGdg3QY"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796570038,
+      "slot": 478228149,
+      "supply": 999999884.493341
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796570037,
+        "path": "/onchain/networks/solana/tokens/6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796570037,
+        "path": "/onchain/networks/solana/tokens/6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse/info"
+      },
+      {
+        "fetched_ts": 1796570038,
+        "path": "/onchain/networks/solana/tokens/6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796570038,
+        "path": "/onchain/networks/solana/tokens/6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse/ohlcv/minute?aggregate=1&before_timestamp=1796569910&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796570038,
+        "path": "/onchain/networks/solana/tokens/6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse/ohlcv/hour?aggregate=1&before_timestamp=1796569910&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796570038,
+        "path": "/onchain/search/pools?query=QC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0fea967b703cdd6129ed707c909eba7e9af2dd84dca7983feb53f85132c27f69",
+    "token": {
+      "mint": "6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse",
+      "name": "Qubit Cat",
+      "supply": 1000000000.0,
+      "symbol": "QC",
+      "top_pool": "C39EfSibwQDgAg9qWDigm8zL2HmPgRHiWDW24x5qich9"
+    },
+    "v": 1
+  }
+}

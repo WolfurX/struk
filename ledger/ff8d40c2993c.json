@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ff8d40c2993ce50964756b06053b7a2bec947a617868eb3787c3263ee63d3b08",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5LsiySH8ddX3N7pvADrUqJUvMGKKMSoUjSwkDgneBz2N54NfT9sn6YX9DpynLAE9rJVyXSgdL3Kj69PJiAcoW52o",
+    "slot": 478213734
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.0,
+      "checked_ts": 1796570656,
+      "fdv_usd": 1358.0,
+      "last_trade_ts": 1796570160
+    }
+  ],
+  "hash": "ff8d40c2993ce50964756b06053b7a2bec947a617868eb3787c3263ee63d3b08",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 69382.0,
+      "last_trade_age_s": 36
+    },
+    "checked_ts": 1796566958,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 68800.0,
+        "kind": "market_cap",
+        "lag_s": 36,
+        "observed": {
+          "high": 70829.12712550978,
+          "low": 22307.973349306863
+        },
+        "quote": "MC: 30.2k to 68.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796566776,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193517"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 125417.0,
+          "first_pool_at": "2026-12-06T14:18:08Z",
+          "mint": "Eyr1wYCC2XCiXP5cqQZb9ce7JzBvLZhs9Yg1ae6UyRti"
+        },
+        {
+          "fdv_usd": 116886.0,
+          "first_pool_at": "2026-12-06T14:15:26Z",
+          "mint": "C5hDE1ixGuWqHsJU7wooDBT3SKMtWXNgpE1HjvpmfkDx"
+        },
+        {
+          "fdv_usd": 52534.0,
+          "first_pool_at": "2026-12-06T14:04:00Z",
+          "mint": "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796566958,
+      "slot": 478213729,
+      "supply": 965028150.39054
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796566958,
+        "path": "/onchain/networks/solana/tokens/5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796566958,
+        "path": "/onchain/networks/solana/tokens/5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump/info"
+      },
+      {
+        "fetched_ts": 1796566958,
+        "path": "/onchain/networks/solana/tokens/5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796566958,
+        "path": "/onchain/networks/solana/tokens/5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump/ohlcv/minute?aggregate=1&before_timestamp=1796566776&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796566958,
+        "path": "/onchain/networks/solana/tokens/5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump/ohlcv/hour?aggregate=1&before_timestamp=1796566776&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796566959,
+        "path": "/onchain/search/pools?query=Orion&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "56a22dee4800f08c5d6c403297e30d9f5f09f07619052daab4175b9ff6c81a94",
+    "token": {
+      "mint": "5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump",
+      "name": "Flying Whale Dick",
+      "supply": 972877302.810131,
+      "symbol": "Orion",
+      "top_pool": "GA1DyX58Y4SiGSnbfn6cL8jaJRy14N85S5Fg6zNzQb1b"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:dcee51167d0c6f107cd30f8d7eb8af3f3d66a64835992c84535d001b981529e2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "33FCmFeuFGms3HMEpdZfSyQHztPb4QDbS57GkF7XmF6Xd6nXudHq6zpEaejNyDqDqL2EEEVZaj2QutPUrR6VjrYq",
+    "slot": 477781982
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:dcee51167d0c6f107cd30f8d7eb8af3f3d66a64835992c84535d001b981529e2",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3nqtNYjjVwqDS3gqqz1zQfeBUaYZpjDXRymsMYUcGbqrFUisegbZdQHXEHAYYagZv3JiqhnCJuuDJoFKDG9FiTsA",
+      "slot": 529622540
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 19.6,
+      "checked_ts": 1796448325,
+      "fdv_usd": 141562.0,
+      "last_trade_ts": 1796448060
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -63.8,
+      "checked_ts": 1796530943,
+      "fdv_usd": 42823.0,
+      "last_trade_ts": 1796530860
+    }
+  ],
+  "hash": "dcee51167d0c6f107cd30f8d7eb8af3f3d66a64835992c84535d001b981529e2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 118400.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796444638,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 104500.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 118399.67653957442,
+          "low": 73699.84825695079
+        },
+        "quote": "MC: 30.5k to 104.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796444469,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193398"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796444638,
+      "slot": 477641092,
+      "supply": 954546894.717213
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796444637,
+        "path": "/onchain/networks/solana/tokens/CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796444637,
+        "path": "/onchain/networks/solana/tokens/CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r/info"
+      },
+      {
+        "fetched_ts": 1796444638,
+        "path": "/onchain/networks/solana/tokens/CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796444638,
+        "path": "/onchain/networks/solana/tokens/CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r/ohlcv/minute?aggregate=1&before_timestamp=1796444469&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796444638,
+        "path": "/onchain/networks/solana/tokens/CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r/ohlcv/hour?aggregate=1&before_timestamp=1796444469&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796444638,
+        "path": "/onchain/search/pools?query=safecoin&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "45294cd374dac93cdeaede0f41317ce6b6e42ab95639b09f2cd05ac1d0a05fa7",
+    "token": {
+      "mint": "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r",
+      "name": "safecoin",
+      "supply": 1000000000.0,
+      "symbol": "safecoin",
+      "top_pool": "2HauUWcALJNLDmaYQhKNJKK8y2ryWtvBFABSVLhS2iWY"
+    },
+    "v": 1
+  }
+}

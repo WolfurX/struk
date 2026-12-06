@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e806822affbf6bdc48ff5fb0077e640709fe992d7f915a1fd4ec4f36ba9726b7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "dou6f91itv1bvaaPd7HXvSRdxdMwN5RVEzJfPMDRZ4kG3yJs73qt1Yq9Qfn14mQ2uqfq9f4Tn9PHX3oqC3hjart",
+    "slot": 477781988
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:e806822affbf6bdc48ff5fb0077e640709fe992d7f915a1fd4ec4f36ba9726b7",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "2nTZZ7MfYeionH8qfx8hBHzuDRPLopqHGUpUxBKDHSSBovPNLyDHHAbLvYLskphWSsmwSj9tNuWGrWe3FV4rvGpF",
+      "slot": 529618680
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.3,
+      "checked_ts": 1796447093,
+      "fdv_usd": 1090.0,
+      "last_trade_ts": 1796446680
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.4,
+      "checked_ts": 1796530017,
+      "fdv_usd": 1045.0,
+      "last_trade_ts": 1796478480
+    }
+  ],
+  "hash": "e806822affbf6bdc48ff5fb0077e640709fe992d7f915a1fd4ec4f36ba9726b7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 40978.0,
+      "last_trade_age_s": 43
+    },
+    "checked_ts": 1796443711,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 39018.0,
+        "kind": "market_cap",
+        "lag_s": 43,
+        "observed": {
+          "high": 40982.44369316068,
+          "low": 37607.17064912953
+        },
+        "quote": "MC $39,018",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2738.0,
+        "kind": "holders",
+        "lag_s": 228,
+        "observed": {
+          "high": 2675.0,
+          "low": 2675.0
+        },
+        "quote": "Holders: 2,738",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796443483,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106879"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 2843433.0,
+          "first_pool_at": "2026-12-05T03:54:11Z",
+          "mint": "E7FEamNSVG77BJvpexiqSKF2nQjb5u9G8J6eRdRpump"
+        },
+        {
+          "fdv_usd": 22237.0,
+          "first_pool_at": "2026-12-05T02:02:13Z",
+          "mint": "6hFPesh4LG8YacsHqobNJwGGQHC5y8BBuSPTrGqQ7Fqk"
+        },
+        {
+          "fdv_usd": 4900.0,
+          "first_pool_at": "2026-12-04T12:46:50Z",
+          "mint": "AE5UMnwnHxuD5egdcGh4ZjPixpf5h72hZykaT2mzpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796443711,
+      "slot": 477636774,
+      "supply": 962184144.952344
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796443710,
+        "path": "/onchain/networks/solana/tokens/3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796443710,
+        "path": "/onchain/networks/solana/tokens/3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump/info"
+      },
+      {
+        "fetched_ts": 1796443710,
+        "path": "/onchain/networks/solana/tokens/3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796443710,
+        "path": "/onchain/networks/solana/tokens/3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump/ohlcv/minute?aggregate=1&before_timestamp=1796443483&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796443711,
+        "path": "/onchain/networks/solana/tokens/3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump/ohlcv/hour?aggregate=1&before_timestamp=1796443483&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796443711,
+        "path": "/onchain/search/pools?query=QPANIC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "960de4a9dc87ea7a02fc798325eaca268d8067ac7706ff6f48c9747bfd489eb7",
+    "token": {
+      "mint": "3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump",
+      "name": "Quantum Panic",
+      "supply": 1000000000.0,
+      "symbol": "QPANIC",
+      "top_pool": "EhyDE7tEPJF7JMDA9MEvwG7LL6Rwzr5BJMuDzbpQgJW3"
+    },
+    "v": 1
+  }
+}

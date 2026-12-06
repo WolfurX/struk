@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d8d37dfb2297b36878a6d0527440f4e7e5c01d547dd2fec33e6a4d94eb0e09c0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2eeQgU5hatr4GdR7N3cNHQNpQaodU3e6dPbhDpuC4m7UFQJAsi9iXdBtvn6RFxeQCqRqWQSx4xhsdCGNh72WRq3Z",
+    "slot": 478226693
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -67.6,
+      "checked_ts": 1796573432,
+      "fdv_usd": 35275.0,
+      "last_trade_ts": 1796573220
+    }
+  ],
+  "hash": "d8d37dfb2297b36878a6d0527440f4e7e5c01d547dd2fec33e6a4d94eb0e09c0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 108781.0,
+      "last_trade_age_s": 15
+    },
+    "checked_ts": 1796569729,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 99899.79,
+        "kind": "market_cap",
+        "lag_s": 15,
+        "observed": {
+          "high": 113112.4368347993,
+          "low": 74047.51554788894
+        },
+        "quote": "Now Marketcap: $46,501.89 To $99,899.79",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796569635,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115891"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 757329.0,
+          "first_pool_at": "2026-12-06T14:18:08Z",
+          "mint": "Eyr1wYCC2XCiXP5cqQZb9ce7JzBvLZhs9Yg1ae6UyRti"
+        },
+        {
+          "fdv_usd": 399087.0,
+          "first_pool_at": "2026-12-06T14:33:33Z",
+          "mint": "AUTovSQpFgUs1PpMut9u9PUMhT9rMGpNGkMzYUK2a9XL"
+        },
+        {
+          "fdv_usd": 23923.0,
+          "first_pool_at": "2026-12-06T15:00:00Z",
+          "mint": "HVEnD2UDv1RnebiQD5MxB3TYhXAjCcu9Ro2uMo1SFBu1"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796569729,
+      "slot": 478226687,
+      "supply": 956384681.057482
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796569728,
+        "path": "/onchain/networks/solana/tokens/J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796569728,
+        "path": "/onchain/networks/solana/tokens/J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q/info"
+      },
+      {
+        "fetched_ts": 1796569729,
+        "path": "/onchain/networks/solana/tokens/J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796569729,
+        "path": "/onchain/networks/solana/tokens/J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q/ohlcv/minute?aggregate=1&before_timestamp=1796569635&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796569729,
+        "path": "/onchain/networks/solana/tokens/J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q/ohlcv/hour?aggregate=1&before_timestamp=1796569635&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796569729,
+        "path": "/onchain/search/pools?query=Orion&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "12f8862f39ae72756b565f022526897f181fcc4065c8ca7724454b59bb4f297a",
+    "token": {
+      "mint": "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q",
+      "name": "Free Willy",
+      "supply": 1000000000.0,
+      "symbol": "Orion",
+      "top_pool": "7STmJwxNC4K25B1f7qiqMiA3BusFMB7H8u7QGVWUHiZe"
+    },
+    "v": 1
+  }
+}

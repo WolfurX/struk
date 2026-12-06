@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2b7c3f437b71f1508e3a777564b4c0b4753e377fa1fd7bcb0e6436929b3fd0c5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3Z7EhKunhQKjd4goLNR8vQt3Fo332Qfwo7gzhcKVY3WWGS17koqss6rjt6NUjkMHKmJfRQMZxtHnvLkvYGLvRTKX",
+    "slot": 477807654
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -90.0,
+      "checked_ts": 1796483942,
+      "fdv_usd": 2365.0,
+      "last_trade_ts": 1796483700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -92.1,
+      "checked_ts": 1796566650,
+      "fdv_usd": 1856.0,
+      "last_trade_ts": 1796566020
+    }
+  ],
+  "hash": "2b7c3f437b71f1508e3a777564b4c0b4753e377fa1fd7bcb0e6436929b3fd0c5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 23577.0,
+      "last_trade_age_s": 182
+    },
+    "checked_ts": 1796480246,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31600.0,
+        "kind": "market_cap",
+        "lag_s": 182,
+        "observed": {
+          "high": 23634.5900321844,
+          "low": 6928.801371782347
+        },
+        "quote": "MC: $31.6k",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 24.0,
+        "kind": "top10_pct",
+        "lag_s": 144,
+        "observed": null,
+        "quote": "Top 10: 24.0%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 144,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796480102,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89283"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 93181.0,
+          "first_pool_at": "2026-12-05T14:13:36Z",
+          "mint": "Ej7sduTvrG5AHLeHyxFrrWJz6vL1Wz52sJRsGRhc3CT2"
+        },
+        {
+          "fdv_usd": 43086.0,
+          "first_pool_at": "2026-11-10T10:01:56Z",
+          "mint": "GxRPJsRK9TE9EgBhLxrFGcRYLGqPJe4fxtiPmdXCpump"
+        },
+        {
+          "fdv_usd": 24045.0,
+          "first_pool_at": "2026-12-05T06:50:29Z",
+          "mint": "6a4cD4t73q5duGAznCzR7pG2ucFPzFFQkzH28G2e6Vz8"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796480246,
+      "slot": 477807650,
+      "supply": 20999989.475086
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796480245,
+        "path": "/onchain/networks/solana/tokens/AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796480246,
+        "path": "/onchain/networks/solana/tokens/AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx/info"
+      },
+      {
+        "fetched_ts": 1796480246,
+        "path": "/onchain/networks/solana/tokens/AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796480246,
+        "path": "/onchain/networks/solana/tokens/AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx/ohlcv/minute?aggregate=1&before_timestamp=1796480102&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796480246,
+        "path": "/onchain/networks/solana/tokens/AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx/ohlcv/hour?aggregate=1&before_timestamp=1796480102&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796480246,
+        "path": "/onchain/search/pools?query=HOPE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "baa1afb17aef7845a0e8f79b3a4cf851adf413d6fb13a59fb3d4efce63ae9179",
+    "token": {
+      "mint": "AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx",
+      "name": "Hopecoin",
+      "supply": 20999989.475086,
+      "symbol": "HOPE",
+      "top_pool": "GwydX9vt4piQsCJrvnkykoNTWJYoMfVCuMBMECQD5s66"
+    },
+    "v": 1
+  }
+}

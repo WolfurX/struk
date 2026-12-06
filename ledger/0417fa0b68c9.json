@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0417fa0b68c99ea8f0a1734de71a049ff70016305dfb2b1ecaab979e9ef31bcf",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "37haUknXerd2moMfhAAw4NGcDmt2kom6PzVYePsXDefHH3qsAD5K7rCHD7YdWBXpzAePZg3xYWNMhcx62DziDFoP",
+    "slot": 477780094
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123120), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599071
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:0417fa0b68c99ea8f0a1734de71a049ff70016305dfb2b1ecaab979e9ef31bcf",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "5TLqZxm7zo6JbrphPVmBQJf635durHU2SyYBDuCwTfjto2e5d9RviBrwAuMAmkV5YPjnWKLjQ5e1k6tuFQ3HQBY3",
+      "slot": 529668605
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -89.9,
+      "checked_ts": 1796459400,
+      "fdv_usd": 5756.0,
+      "last_trade_ts": 1796459100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -59.1,
+      "checked_ts": 1796542017,
+      "fdv_usd": 23300.0,
+      "last_trade_ts": 1796454960
+    }
+  ],
+  "hash": "0417fa0b68c99ea8f0a1734de71a049ff70016305dfb2b1ecaab979e9ef31bcf",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 56969.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796455707,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 20000.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 59734.7319486383,
+          "low": 32261.968114717365
+        },
+        "quote": "MC: $20k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796455547,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123122"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 33528.0,
+          "first_pool_at": "2026-12-05T07:24:45Z",
+          "mint": "9wePYfsRLHyR3TyUWHcDk8FCKuCPokF9w78sKouaQSfz"
+        },
+        {
+          "fdv_usd": 13897.0,
+          "first_pool_at": "2026-12-05T07:25:50Z",
+          "mint": "NNfuMEEg4M8MzFbwHwhdFaApu8j21tkhiyxs6gjrqcA"
+        },
+        {
+          "fdv_usd": 10696.0,
+          "first_pool_at": "2026-12-05T07:07:10Z",
+          "mint": "Gpqd2PnKgJbxvENKnDrJNu5tSmS8vC3N6pujozYjcuyP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796455707,
+      "slot": 477692826,
+      "supply": 963974969.370431
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796455706,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796455706,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/info"
+      },
+      {
+        "fetched_ts": 1796455706,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796455706,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/ohlcv/minute?aggregate=1&before_timestamp=1796455547&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796455707,
+        "path": "/onchain/networks/solana/tokens/BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump/ohlcv/hour?aggregate=1&before_timestamp=1796455547&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796455707,
+        "path": "/onchain/search/pools?query=P%3DU55Y&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a523d17270357424a2cd1139145661863497d11884778ac16149a38819dcfa67",
+    "token": {
+      "mint": "BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump",
+      "name": "P=U55Y",
+      "supply": 999999999.998997,
+      "symbol": "P=U55Y",
+      "top_pool": "AYddYQTLAxbn5wW6EhNNCVDTcan7Tcecb9xqJVUgyGw9"
+    },
+    "v": 1
+  }
+}

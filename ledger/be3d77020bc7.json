@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:be3d77020bc7ae7871b2dddc64a0fa553ba4773ba88b0d8024c8082e517d1c0a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ho1Uw3Kvw8zFivVQgUbyKtcXyiWZxeDNghkBCVjm8WivAuDMa2fvdmNRoMwPsBtdQ2vwCjGZCK6qZvP7XVjVKaD",
+    "slot": 478174872
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -40.6,
+      "checked_ts": 1796562030,
+      "fdv_usd": 8161.0,
+      "last_trade_ts": 1796561940
+    }
+  ],
+  "hash": "be3d77020bc7ae7871b2dddc64a0fa553ba4773ba88b0d8024c8082e517d1c0a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13732.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1796558637,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 21300.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 21323.225877521098,
+          "low": 11200.862324928697
+        },
+        "quote": "MC: $21.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796558358,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123432"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 27073.0,
+          "first_pool_at": "2026-12-02T16:11:26Z",
+          "mint": "8axvkczsV8EVeFCgzLgkVXpUDbZRodeF95ABJYyL45dF"
+        },
+        {
+          "fdv_usd": 24431.0,
+          "first_pool_at": "2026-12-02T17:58:00Z",
+          "mint": "FFtbUjpFAMg5GTyCMHC7MFvMRcVJQkwLUn2JsooKdvE9"
+        },
+        {
+          "fdv_usd": 21843.0,
+          "first_pool_at": "2026-12-02T17:50:09Z",
+          "mint": "DvxxW21Wk4uCXUCrhSW8r1B7Y5RfGT2WHDdkjhKYcpio"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796558637,
+      "slot": 478174866,
+      "supply": 999372559.497265
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796558636,
+        "path": "/onchain/networks/solana/tokens/H258pSFEVue1pxDYHgRbkePEhjX41Csabq1Quja2pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796558636,
+        "path": "/onchain/networks/solana/tokens/H258pSFEVue1pxDYHgRbkePEhjX41Csabq1Quja2pump/info"
+      },
+      {
+        "fetched_ts": 1796558637,
+        "path": "/onchain/networks/solana/tokens/H258pSFEVue1pxDYHgRbkePEhjX41Csabq1Quja2pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796558637,
+        "path": "/onchain/networks/solana/tokens/H258pSFEVue1pxDYHgRbkePEhjX41Csabq1Quja2pump/ohlcv/minute?aggregate=1&before_timestamp=1796558358&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796558637,
+        "path": "/onchain/networks/solana/tokens/H258pSFEVue1pxDYHgRbkePEhjX41Csabq1Quja2pump/ohlcv/hour?aggregate=1&before_timestamp=1796558358&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796558637,
+        "path": "/onchain/search/pools?query=%E7%81%AD%E9%9C%B8&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ebfd690d27ab4cbfb53697469fb676251e2c54f4f7473d4f1e7ca3df5d2a02be",
+    "token": {
+      "mint": "H258pSFEVue1pxDYHgRbkePEhjX41Csabq1Quja2pump",
+      "name": "Chinese Thanos",
+      "supply": 1000000000.0,
+      "symbol": "灭霸",
+      "top_pool": "HZhvqRXAJeBcj1mbGj6WjP9xRsdAHkQLFwYkfvAL9tNU"
+    },
+    "v": 1
+  }
+}

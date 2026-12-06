@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a1b2510de565d3bdc7960600094e68b6d6f618970aa46bc5db127e5fca71f77f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3jCvZ5BhY9MhDjkhzyHnNckaANgsJWcCKyusFD4MUV9WtNCZc2GrWHA9qUGSzsdHT6Nkxwf2Hp4QW6hDC6caj6mT",
+    "slot": 477781940
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:a1b2510de565d3bdc7960600094e68b6d6f618970aa46bc5db127e5fca71f77f",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "5uHKKerSuRZSdRv1Cj1Gdxu1qt2ns71h6sivyrubJdC16H5HYg2mEqa5FNAHkNccVYMAUb71Q26jLF42tMj5jozR",
+      "slot": 529653242
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -21.7,
+      "checked_ts": 1796455708,
+      "fdv_usd": 229034.0,
+      "last_trade_ts": 1796455500
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -30.5,
+      "checked_ts": 1796538628,
+      "fdv_usd": 203258.0,
+      "last_trade_ts": 1796538300
+    }
+  ],
+  "hash": "a1b2510de565d3bdc7960600094e68b6d6f618970aa46bc5db127e5fca71f77f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 292521.0,
+      "last_trade_age_s": 38
+    },
+    "checked_ts": 1796452016,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 315700.0,
+        "kind": "market_cap",
+        "lag_s": 38,
+        "observed": {
+          "high": 361602.5014037713,
+          "low": 106063.84269212966
+        },
+        "quote": "MC: 153.9k to 315.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796451938,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193408"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 13989710.0,
+          "first_pool_at": "2026-12-04T20:22:15Z",
+          "mint": "9S93qswKs8U2hFPXiU96KECcgJ6Fs1JLdv3uLJGzaJbe"
+        },
+        {
+          "fdv_usd": 12069769.0,
+          "first_pool_at": "2026-12-05T05:25:32Z",
+          "mint": "DhenMhyJvqJHPFCEB5nxywx7VYe9GrnsPyHqavWfwFQu"
+        },
+        {
+          "fdv_usd": 11970004.0,
+          "first_pool_at": "2026-12-05T02:40:01Z",
+          "mint": "E1jSPfy44qoKgyzAzSvkGMkfaUHgNQWcJ6n5eZcdoXw4"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796452016,
+      "slot": 477675589,
+      "supply": 938865758.471144
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796452015,
+        "path": "/onchain/networks/solana/tokens/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796452016,
+        "path": "/onchain/networks/solana/tokens/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump/info"
+      },
+      {
+        "fetched_ts": 1796452016,
+        "path": "/onchain/networks/solana/tokens/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796452016,
+        "path": "/onchain/networks/solana/tokens/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump/ohlcv/minute?aggregate=1&before_timestamp=1796451938&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796452016,
+        "path": "/onchain/networks/solana/tokens/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump/ohlcv/hour?aggregate=1&before_timestamp=1796451938&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796452016,
+        "path": "/onchain/search/pools?query=SQI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6348c19f1b622cea5dbbaf29bc713531244802cc38777c92b412998720337596",
+    "token": {
+      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SUPER QUANTUM INU",
+      "supply": 947331187.346237,
+      "symbol": "SQI",
+      "top_pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo"
+    },
+    "v": 1
+  }
+}

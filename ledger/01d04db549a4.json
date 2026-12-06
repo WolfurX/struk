@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:01d04db549a4d78a3013fda44ecfbac0f20d3da7c058648f22c1b90fdca1026e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "49hQSr4E9MQ97q4YQzatKj2Ja1UT4kkHFKTzkp6U3rZtPSc9U7VYT9Z2qmwH2U2nHc78R5sQcfeL5eA2u9s5hY9N",
+    "slot": 478179200
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 10.0,
+      "checked_ts": 1796563266,
+      "fdv_usd": 16835.0,
+      "last_trade_ts": 1796563080
+    }
+  ],
+  "hash": "01d04db549a4d78a3013fda44ecfbac0f20d3da7c058648f22c1b90fdca1026e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 15300.0,
+      "last_trade_age_s": 90
+    },
+    "checked_ts": 1796559564,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14800.0,
+        "kind": "market_cap",
+        "lag_s": 90,
+        "observed": {
+          "high": 15818.993777395559,
+          "low": 5531.674065054158
+        },
+        "quote": "MC: $14.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796559510,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123434"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1904.0,
+          "first_pool_at": "2026-12-06T12:11:52Z",
+          "mint": "DEAN189fDhqDUShPSyVYABXad7rcSBuBAFvUYGzLpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796559564,
+      "slot": 478179197,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796559563,
+        "path": "/onchain/networks/solana/tokens/AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796559563,
+        "path": "/onchain/networks/solana/tokens/AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT/info"
+      },
+      {
+        "fetched_ts": 1796559564,
+        "path": "/onchain/networks/solana/tokens/AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796559564,
+        "path": "/onchain/networks/solana/tokens/AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT/ohlcv/minute?aggregate=1&before_timestamp=1796559510&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796559564,
+        "path": "/onchain/networks/solana/tokens/AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT/ohlcv/hour?aggregate=1&before_timestamp=1796559510&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796559564,
+        "path": "/onchain/search/pools?query=AIRTIGHT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6e131a01ee68a90f61f65096ad52a73758c66aa04c4ad7d9b25a1c5f07b1b18b",
+    "token": {
+      "mint": "AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT",
+      "name": "AIRTIGHT",
+      "supply": 1000000000.0,
+      "symbol": "AIRTIGHT",
+      "top_pool": "2dgH3dyggNAPbPipfNbgRgs2sTY6jfm8bXNQSBGk8RX7"
+    },
+    "v": 1
+  }
+}

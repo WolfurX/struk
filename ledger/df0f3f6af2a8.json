@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:df0f3f6af2a85858a7cba52b295b52c24c4948a0b15594938aceaa5e62e0dacd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4EA3nFmzdB2TuB9zc3MWfyDCPE28HEeq6NrtRNvXxGftjFFH3BDMWCaCytgPeAeh71FojWqRC6gZvFK3Kmo5BsVH",
+    "slot": 478236846
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -26.1,
+      "checked_ts": 1796575599,
+      "fdv_usd": 13831.0,
+      "last_trade_ts": 1796575380
+    }
+  ],
+  "hash": "df0f3f6af2a85858a7cba52b295b52c24c4948a0b15594938aceaa5e62e0dacd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 18718.0,
+      "last_trade_age_s": 26
+    },
+    "checked_ts": 1796571892,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 35000.0,
+        "kind": "market_cap",
+        "lag_s": 26,
+        "observed": {
+          "high": 71864.7745607878,
+          "low": 14023.615898342614
+        },
+        "quote": "MC: $35k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796571806,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123478"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 83934.0,
+          "first_pool_at": "2026-12-06T15:34:18Z",
+          "mint": "AUJVQB5wk1nFqgQRinKT78s2GeCq5cLmFNoRfssMCH9E"
+        },
+        {
+          "fdv_usd": 78706.0,
+          "first_pool_at": "2026-12-06T15:34:15Z",
+          "mint": "BtWxixngSURjjNkYm4NKmCdKnbK8rRcf48TKgDr4qCw4"
+        },
+        {
+          "fdv_usd": 33577.0,
+          "first_pool_at": "2026-12-06T15:38:36Z",
+          "mint": "BYeefRVSRMfrVaanQacqB7gMPRphYXrGr4yWVhUuw999"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796571892,
+      "slot": 478236839,
+      "supply": 973551706.912081
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796571891,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796571892,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/info"
+      },
+      {
+        "fetched_ts": 1796571892,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796571892,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/ohlcv/minute?aggregate=1&before_timestamp=1796571806&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796571892,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/ohlcv/hour?aggregate=1&before_timestamp=1796571806&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796571892,
+        "path": "/onchain/search/pools?query=GNOCCHI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "03bb25c0e8073554920c53d407b1b855c967e2e87e9d2fc628b1e22559116ff2",
+    "token": {
+      "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
+      "name": "Gnocchicoin",
+      "supply": 976054497.814518,
+      "symbol": "GNOCCHI",
+      "top_pool": "C78T11QA8aBKy8B4A9jovneg6BzA8dxBR1hHaQs3vaPX"
+    },
+    "v": 1
+  }
+}

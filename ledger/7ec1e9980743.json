@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7ec1e9980743c1fb498f79c09f22567f8c9512c00fd2bb8363a36b1043acac24",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5Qj7VJxPDEKeietaZtbZt8jMG76FbNAAFLyXSd2duwGU69KUCJPDUie2hMTibg86c7SvA9rgWW5KChLf4RuiaZX3",
+    "slot": 478190715
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.5,
+      "checked_ts": 1796565724,
+      "fdv_usd": 1397.0,
+      "last_trade_ts": 1796565540
+    }
+  ],
+  "hash": "7ec1e9980743c1fb498f79c09f22567f8c9512c00fd2bb8363a36b1043acac24",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 91073.0,
+      "last_trade_age_s": 5
+    },
+    "checked_ts": 1796562029,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28544.25,
+        "kind": "market_cap",
+        "lag_s": 5,
+        "observed": {
+          "high": 91072.70730389512,
+          "low": 23468.392076475364
+        },
+        "quote": "Market Cap: $28,544.25",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796561945,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115226"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 24409.0,
+          "first_pool_at": "2026-12-06T03:44:08Z",
+          "mint": "G5aZoN124gWidrx6r73JMSJ7vDYo7SSGdxkUa4Hwm999"
+        },
+        {
+          "fdv_usd": 3639.0,
+          "first_pool_at": "2026-12-06T03:28:19Z",
+          "mint": "3oRrSb5fLrVR1BXpLMG7FVbboicAnYHobFFCxDFPpump"
+        },
+        {
+          "fdv_usd": 2486.0,
+          "first_pool_at": "2026-12-06T03:29:29Z",
+          "mint": "Egs1Bp4VUgUzh6Ue3kwXgboBfM8cYPi2e1mEiBo64e1a"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796562029,
+      "slot": 478190708,
+      "supply": 988451422.32294
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796562028,
+        "path": "/onchain/networks/solana/tokens/GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796562029,
+        "path": "/onchain/networks/solana/tokens/GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump/info"
+      },
+      {
+        "fetched_ts": 1796562029,
+        "path": "/onchain/networks/solana/tokens/GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796562029,
+        "path": "/onchain/networks/solana/tokens/GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump/ohlcv/minute?aggregate=1&before_timestamp=1796561945&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796562029,
+        "path": "/onchain/networks/solana/tokens/GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump/ohlcv/hour?aggregate=1&before_timestamp=1796561945&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796562029,
+        "path": "/onchain/search/pools?query=CALIMERO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4ea7cf62e96784212b6da8110ed708ba35a447f9ea4c4c90a25f3b367a8fa2f5",
+    "token": {
+      "mint": "GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump",
+      "name": "カリメロ",
+      "supply": 1000000000.0,
+      "symbol": "CALIMERO",
+      "top_pool": "J2g6x1QCGJh5nHfC1oj7JwEoMq7Eh4PhpyNmkUhXMKR4"
+    },
+    "v": 1
+  }
+}

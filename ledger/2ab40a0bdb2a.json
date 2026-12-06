@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2ab40a0bdb2a92c210e783dee5ed05379659daab71fe20ca2ff568180e5f17d2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4dSQnTj1xQgc3d47MELKm6RgKfgLUoAqQyUdQHwsaHM1GBmsnSWdGzDThBwSZC7ZeAR1dDin1NKF7Tu4AJhU7Ntc",
+    "slot": 478284433
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.5,
+      "checked_ts": 1796585759,
+      "fdv_usd": 1237.0,
+      "last_trade_ts": 1796585580
+    }
+  ],
+  "hash": "2ab40a0bdb2a92c210e783dee5ed05379659daab71fe20ca2ff568180e5f17d2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 35032.0,
+      "last_trade_age_s": 2
+    },
+    "checked_ts": 1796582061,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 39224.0,
+        "kind": "market_cap",
+        "lag_s": 2,
+        "observed": {
+          "high": 43312.27582556572,
+          "low": 33991.74284363912
+        },
+        "quote": "MC $39,224",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 813.0,
+        "kind": "holders",
+        "lag_s": 79,
+        "observed": null,
+        "quote": "Holders: 813",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796581982,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107165"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 1761.0,
+          "first_pool_at": "2026-12-06T15:31:30Z",
+          "mint": "GMrHpLYFdxzano7m7YtkkZMKdSMto9DmPp56ctwZpump"
+        },
+        {
+          "fdv_usd": 1760.0,
+          "first_pool_at": "2026-12-06T15:42:03Z",
+          "mint": "35GAgzg7McmrFo3zoWL6ygU14rWqcduQj6LjBKcHpump"
+        },
+        {
+          "fdv_usd": 1758.0,
+          "first_pool_at": "2026-12-06T15:44:02Z",
+          "mint": "6cYXEhiRdzQxskmMcqyxmiiQUMTFdiRsFeT1zs7Tpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796582061,
+      "slot": 478284427,
+      "supply": 960183564.942416
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796582060,
+        "path": "/onchain/networks/solana/tokens/3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796582060,
+        "path": "/onchain/networks/solana/tokens/3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump/info"
+      },
+      {
+        "fetched_ts": 1796582060,
+        "path": "/onchain/networks/solana/tokens/3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796582061,
+        "path": "/onchain/networks/solana/tokens/3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump/ohlcv/minute?aggregate=1&before_timestamp=1796581982&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796582061,
+        "path": "/onchain/networks/solana/tokens/3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump/ohlcv/hour?aggregate=1&before_timestamp=1796581982&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796582061,
+        "path": "/onchain/search/pools?query=Elon%20TRUE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "975e43433bc2d73a992814722e34d118a90a25f1231ef9f9b96b6ffa5ed4a433",
+    "token": {
+      "mint": "3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump",
+      "name": "Elon Endorses Bitcoin",
+      "supply": 988666955.990986,
+      "symbol": "Elon TRUE",
+      "top_pool": "B8M4H4CG7axEASg6kcJWB5oMH6mWB1wjo4r7ymBymmV8"
+    },
+    "v": 1
+  }
+}

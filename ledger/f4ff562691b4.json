@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f4ff562691b45b1677992df5eccf0a8f94579db31d020235d0799b3d4ffdca76",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2fKhQPBVvgXUzJkFqvqBSHduSAdECrb2wrNt8vSWzoALGjq2V7STPNWgQ3APCBgVin7Eax9gGveEA3FXSiiXQGcj",
+    "slot": 478082587
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -32.5,
+      "checked_ts": 1796542637,
+      "fdv_usd": 13999.0,
+      "last_trade_ts": 1796542440
+    }
+  ],
+  "hash": "f4ff562691b45b1677992df5eccf0a8f94579db31d020235d0799b3d4ffdca76",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 20739.0,
+      "last_trade_age_s": 29
+    },
+    "checked_ts": 1796538936,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 21300.0,
+        "kind": "market_cap",
+        "lag_s": 29,
+        "observed": {
+          "high": 21726.082005829685,
+          "low": 17700.16255540774
+        },
+        "quote": "MC: $21.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796538869,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123380"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 3017.0,
+          "first_pool_at": "2026-12-06T05:40:28Z",
+          "mint": "5Kwhck5cnRJ5tWxhrcZyUPFztETH2NN2Fv9R5mAEpump"
+        },
+        {
+          "fdv_usd": 2988.0,
+          "first_pool_at": "2026-12-06T05:34:53Z",
+          "mint": "4UFfQ1Akrs2MQvyqSLKm5ydygouaYu76SDz6hjj2pump"
+        },
+        {
+          "fdv_usd": 1768.0,
+          "first_pool_at": "2026-12-05T23:09:50Z",
+          "mint": "25qBqVxhnARCy77iifDECM6A1iypGTNp4PEawrxgpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796538936,
+      "slot": 478082582,
+      "supply": 999554570.052899
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796538935,
+        "path": "/onchain/networks/solana/tokens/FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796538935,
+        "path": "/onchain/networks/solana/tokens/FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump/info"
+      },
+      {
+        "fetched_ts": 1796538936,
+        "path": "/onchain/networks/solana/tokens/FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796538936,
+        "path": "/onchain/networks/solana/tokens/FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump/ohlcv/minute?aggregate=1&before_timestamp=1796538869&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796538936,
+        "path": "/onchain/networks/solana/tokens/FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump/ohlcv/hour?aggregate=1&before_timestamp=1796538869&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796538936,
+        "path": "/onchain/search/pools?query=RISKYGIGA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3095947dcdc2572db7f79495921d04e5d451f238bf2aa70002ab7f57c963babc",
+    "token": {
+      "mint": "FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump",
+      "name": "Risky Giga",
+      "supply": 1000000000.0,
+      "symbol": "RISKYGIGA",
+      "top_pool": "Ap7VtRgMain4pT3k9oSkuT3EHJJETnCUu9PF3mpBhPVR"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:75dd747c4fae21b6365c1e7fe5a4ddf9d7ca64bc4b3afac44c130d3dd87e9ea7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5EiiDsG4bRsmMayWFe2peCRvFPLeudtMy2aZLzibxQRXhJ9jiWkUEB5QzP6sbLhK1nDnrUv3j9nxGfNPsLPdiXoy",
+    "slot": 478167626
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.1,
+      "checked_ts": 1796560799,
+      "fdv_usd": 1664.0,
+      "last_trade_ts": 1796560500
+    }
+  ],
+  "hash": "75dd747c4fae21b6365c1e7fe5a4ddf9d7ca64bc4b3afac44c130d3dd87e9ea7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42961.0,
+      "last_trade_age_s": 22
+    },
+    "checked_ts": 1796557092,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 38528.0,
+        "kind": "market_cap",
+        "lag_s": 22,
+        "observed": {
+          "high": 49663.62641577692,
+          "low": 23837.052144579782
+        },
+        "quote": "MC $38,528",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 855.0,
+        "kind": "holders",
+        "lag_s": 170,
+        "observed": null,
+        "quote": "Holders: 855",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796556922,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107114"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 88799.0,
+          "first_pool_at": "2026-12-06T11:33:28Z",
+          "mint": "6FuYU5JuxvvRXpDTqTXk9vVvzifftUSVAi1Ju1sV6Wiz"
+        },
+        {
+          "fdv_usd": 54916.0,
+          "first_pool_at": "2026-12-06T11:19:52Z",
+          "mint": "GdfkFXx8QT6BaSLooTyAViy4m4xuVGG6LDnpQcRiqCit"
+        },
+        {
+          "fdv_usd": 36207.0,
+          "first_pool_at": "2026-07-06T18:11:27Z",
+          "mint": "FSS6412bQYgcpF5sKwhXq1cv9TgktHYsXJnCzFahtxRK"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796557092,
+      "slot": 478167621,
+      "supply": 960276346.422416
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796557092,
+        "path": "/onchain/networks/solana/tokens/9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796557092,
+        "path": "/onchain/networks/solana/tokens/9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump/info"
+      },
+      {
+        "fetched_ts": 1796557092,
+        "path": "/onchain/networks/solana/tokens/9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796557092,
+        "path": "/onchain/networks/solana/tokens/9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump/ohlcv/minute?aggregate=1&before_timestamp=1796556922&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796557092,
+        "path": "/onchain/networks/solana/tokens/9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump/ohlcv/hour?aggregate=1&before_timestamp=1796556922&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796557093,
+        "path": "/onchain/search/pools?query=Higher&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bfe0a01d55e2333e6d05a10e033a667e3f6b5b1ebd6fdb4c0f7c7b538b9e96fc",
+    "token": {
+      "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump",
+      "name": "Fuck You Higher",
+      "supply": 1000000000.0,
+      "symbol": "Higher",
+      "top_pool": "3o4TEuiZ2aNAwCQmgMWBqPmTDZ6hhvf81yRFrrekqFvV"
+    },
+    "v": 1
+  }
+}

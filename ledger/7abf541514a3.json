@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7abf541514a3587112fe0e4a68c7d7524f1eb495486bfb9ae929388286469e00",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3DBXHdCTuVHohYvafGGU1w5xj84xrFHDqeM7SYoPTvWHBcnP34JnLnUVTrGrq25auNeowVcDrKcasTXrp2n68o6j",
+    "slot": 477850925
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/SeekrTrending/115163), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -31.5,
+      "checked_ts": 1796493150,
+      "fdv_usd": 35614.0,
+      "last_trade_ts": 1796492940
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.7,
+      "checked_ts": 1796575904,
+      "fdv_usd": 3254.0,
+      "last_trade_ts": 1796575560
+    }
+  ],
+  "hash": "7abf541514a3587112fe0e4a68c7d7524f1eb495486bfb9ae929388286469e00",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 51981.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796489490,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 40580.57,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 61795.21563493404,
+          "low": 20934.894050096857
+        },
+        "quote": "Market Cap: $40,580.57",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796489396,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115164"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 831886986.0,
+          "first_pool_at": "2026-12-05T16:45:49Z",
+          "mint": "3ahwjuzfTVVN12nGyS8B5NQM6eKZaUQCnXAp9FJSmqXm"
+        },
+        {
+          "fdv_usd": 71397.0,
+          "first_pool_at": "2026-12-05T16:46:48Z",
+          "mint": "F3wWvgmbrL7WpsyQWEnNYPBqx76JXRhPBnyMaLpxPRAp"
+        },
+        {
+          "fdv_usd": 22310.0,
+          "first_pool_at": "2026-12-05T16:48:21Z",
+          "mint": "Dsqn6jPPaLBNKYshtaJW78RZDrkvj3CbqdeRfA6gpqGQ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796489490,
+      "slot": 477850921,
+      "supply": 965024338.521011
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796489490,
+        "path": "/onchain/networks/solana/tokens/GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796489490,
+        "path": "/onchain/networks/solana/tokens/GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump/info"
+      },
+      {
+        "fetched_ts": 1796489490,
+        "path": "/onchain/networks/solana/tokens/GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796489490,
+        "path": "/onchain/networks/solana/tokens/GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump/ohlcv/minute?aggregate=1&before_timestamp=1796489396&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796489490,
+        "path": "/onchain/networks/solana/tokens/GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump/ohlcv/hour?aggregate=1&before_timestamp=1796489396&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796489491,
+        "path": "/onchain/search/pools?query=Blep&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "281ad19bab6133260bf167a6624122d6ee882882a6ba28381f11cd54b2a35701",
+    "token": {
+      "mint": "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump",
+      "name": "Blep",
+      "supply": 1000000000.0,
+      "symbol": "Blep",
+      "top_pool": "BEPEw8otwKV7fd1Lj1pyARjdaLiAAdZhMcjTknUzSdNb"
+    },
+    "v": 1
+  }
+}

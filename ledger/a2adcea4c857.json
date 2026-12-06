@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a2adcea4c857edf2c67c2487a30ac94ba1f682dff533804d48985768e3ddf353",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5XusatGtY3924pMxHg5CWcrbzYy1Ei1copXWoq6peX2xcZt6ejuUonhRMp8SkRdTbTYQykY9XL8qZhVqv5tUz8gz",
+    "slot": 478166187
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 27.1,
+      "checked_ts": 1796560490,
+      "fdv_usd": 20865.0,
+      "last_trade_ts": 1796560260
+    }
+  ],
+  "hash": "a2adcea4c857edf2c67c2487a30ac94ba1f682dff533804d48985768e3ddf353",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16420.0,
+      "last_trade_age_s": 52
+    },
+    "checked_ts": 1796556783,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17000.0,
+        "kind": "market_cap",
+        "lag_s": 52,
+        "observed": {
+          "high": 16985.461293084412,
+          "low": 13881.3983463908
+        },
+        "quote": "MC: $17k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796556712,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123427"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 11707.0,
+          "first_pool_at": "2026-08-13T19:19:33Z",
+          "mint": "3MmfrJHide83fSV2jc22wq9QgJZ6JofLrwtoRyCtpump"
+        },
+        {
+          "fdv_usd": 1883.0,
+          "first_pool_at": "2026-12-05T06:47:07Z",
+          "mint": "BsWuekAed8W89uJFRC3ArDdLddzimUocfvxXf7r6pump"
+        },
+        {
+          "fdv_usd": 1772.0,
+          "first_pool_at": "2026-12-06T04:09:25Z",
+          "mint": "3xB2bs11ikJK645LuRik7zyJX1upHBLj4ENjP3DyB4US"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796556783,
+      "slot": 478166175,
+      "supply": 999651374.970853
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796556781,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796556781,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/info"
+      },
+      {
+        "fetched_ts": 1796556782,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796556782,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/ohlcv/minute?aggregate=1&before_timestamp=1796556712&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796556783,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/ohlcv/hour?aggregate=1&before_timestamp=1796556712&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796556784,
+        "path": "/onchain/search/pools?query=Oscar&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "541b451c224bfc09337d266c0afa1b12baaa14c16dbdddfd8cc0dadbb7bd8efe",
+    "token": {
+      "mint": "94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump",
+      "name": "Oscar's Pajama Party",
+      "supply": 1000000000.0,
+      "symbol": "Oscar",
+      "top_pool": "9ncagjd8ye6dMjEDYHZ1Se4hoVW23ng3ucz1q4XhyECn"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:53723b8cc3b6c7a960d4bbfc560bfc1fe556ddfb550ce813c18a64ae8e7bf54f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5ZRDcro6HtwC5S7QLfmJzKCx6Zjd4yQte2yjPPuvwDpymxSEAoAzbLy1SaifdR8zuy3Ut4ypr7nQM5XFN8sfDb3E",
+    "slot": 477780049
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:53723b8cc3b6c7a960d4bbfc560bfc1fe556ddfb550ce813c18a64ae8e7bf54f",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "22o3GPRVs1V29NdKje57HekqkV4sjjJMFbv65RXqCxrJFUexgmTPR4fRNGK7whtYPg7eDoxbDGMHyMs1Z5ddpmpZ",
+      "slot": 529703166
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.9,
+      "checked_ts": 1796467704,
+      "fdv_usd": 8.0,
+      "last_trade_ts": 1796467200
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.9,
+      "checked_ts": 1796550628,
+      "fdv_usd": 6.0,
+      "last_trade_ts": 1796543640
+    }
+  ],
+  "hash": "53723b8cc3b6c7a960d4bbfc560bfc1fe556ddfb550ce813c18a64ae8e7bf54f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 11755.0,
+      "last_trade_age_s": 69
+    },
+    "checked_ts": 1796464024,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18800.0,
+        "kind": "market_cap",
+        "lag_s": 69,
+        "observed": {
+          "high": 128513.254222659,
+          "low": 1808.9538797475952
+        },
+        "quote": "MC: $18.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796463969,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123153"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 44577.0,
+          "first_pool_at": "2026-12-04T13:06:18Z",
+          "mint": "FmgpTG2VwCD9PUyWcohvauvT7yqoRrunWcPZmRTppump"
+        },
+        {
+          "fdv_usd": 10518.0,
+          "first_pool_at": "2026-12-04T21:10:24Z",
+          "mint": "5r6jgf9GcGiQm28hCCaBq3vGT5Xrbebix5CtJ8pgpump"
+        },
+        {
+          "fdv_usd": 9144.0,
+          "first_pool_at": "2026-12-04T16:41:37Z",
+          "mint": "EVqMEy83B83t3QMF6ef4eLcnEFsjKhmAwjpDQnP9pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796464024,
+      "slot": 477731736,
+      "supply": 2000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796464023,
+        "path": "/onchain/networks/solana/tokens/B3aG2KAZe3UHzgU4B5H5uAZNiBJaJctybfg8ujDdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796464024,
+        "path": "/onchain/networks/solana/tokens/B3aG2KAZe3UHzgU4B5H5uAZNiBJaJctybfg8ujDdpump/info"
+      },
+      {
+        "fetched_ts": 1796464024,
+        "path": "/onchain/networks/solana/tokens/B3aG2KAZe3UHzgU4B5H5uAZNiBJaJctybfg8ujDdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796464024,
+        "path": "/onchain/networks/solana/tokens/B3aG2KAZe3UHzgU4B5H5uAZNiBJaJctybfg8ujDdpump/ohlcv/minute?aggregate=1&before_timestamp=1796463969&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796464024,
+        "path": "/onchain/networks/solana/tokens/B3aG2KAZe3UHzgU4B5H5uAZNiBJaJctybfg8ujDdpump/ohlcv/hour?aggregate=1&before_timestamp=1796463969&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796464025,
+        "path": "/onchain/search/pools?query=FERSPE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7f6e675026d6d16b02df9a40133718eb6b5d36dd12c06e37efba91387e187386",
+    "token": {
+      "mint": "B3aG2KAZe3UHzgU4B5H5uAZNiBJaJctybfg8ujDdpump",
+      "name": "Feral Specter",
+      "supply": 2000000000.0,
+      "symbol": "FERSPE",
+      "top_pool": "Hmx8njed3x6RRzzXeL9P7AN512VDiffemGvRWDrjsAE9"
+    },
+    "v": 1
+  }
+}

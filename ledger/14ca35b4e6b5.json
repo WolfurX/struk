@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:14ca35b4e6b5548f3ab01a9893ca66455befac8e54aa9219aa664bfc97ccb7b9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5Xde5tudxuQMiJk1wfB9Uc2WDfdqPMP6jLKmo3R9VbdzRzhNpbSE9BRz7jZ2A6dwrPuf8E93L3J7nhv7Do5Ff8dG",
+    "slot": 478143155
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -24.6,
+      "checked_ts": 1796555559,
+      "fdv_usd": 109791.0,
+      "last_trade_ts": 1796555340
+    }
+  ],
+  "hash": "14ca35b4e6b5548f3ab01a9893ca66455befac8e54aa9219aa664bfc97ccb7b9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 145646.0,
+      "last_trade_age_s": 7
+    },
+    "checked_ts": 1796551864,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 135400.0,
+        "kind": "market_cap",
+        "lag_s": 7,
+        "observed": {
+          "high": 156515.9755126867,
+          "low": 82072.73112248366
+        },
+        "quote": "MC: 30.1k to 135.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796551747,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193504"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 540146.0,
+          "first_pool_at": "2026-12-06T10:07:38Z",
+          "mint": "7mDFy7TAWG4MiJ4jnsdUnk4rr7G13vik1GUVpXhyDPZS"
+        },
+        {
+          "fdv_usd": 120099.0,
+          "first_pool_at": "2026-12-06T09:13:36Z",
+          "mint": "C9cpchGAjYEqvfqw4MkU7BHLM7MVheT5zrG1772dPxT"
+        },
+        {
+          "fdv_usd": 49030.0,
+          "first_pool_at": "2026-12-06T08:59:14Z",
+          "mint": "QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796551864,
+      "slot": 478143149,
+      "supply": 961060635.727323
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796551863,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796551863,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/info"
+      },
+      {
+        "fetched_ts": 1796551864,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796551864,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/ohlcv/minute?aggregate=1&before_timestamp=1796551747&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796551864,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/ohlcv/hour?aggregate=1&before_timestamp=1796551747&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796551864,
+        "path": "/onchain/search/pools?query=%E3%82%AF%E3%83%9E&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f05a8d857bec5e31a97aef0b97afd6f0fcaba23a2b68c57ecb22fec5398dd5c7",
+    "token": {
+      "mint": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+      "name": "The Odyssean Bear",
+      "supply": 982697777.078074,
+      "symbol": "クマ",
+      "top_pool": "BA6KA61XAV8VHtgMLuWV7MvvhcFtJLgUjVpCpjX7RAtu"
+    },
+    "v": 1
+  }
+}

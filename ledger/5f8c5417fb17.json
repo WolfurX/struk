@@ -1,0 +1,95 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5f8c5417fb170886f1d984b4d816a11637ab92dcd8c1cbb70b12f6342a3afc69",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3bnCtmcLi4rc64ySAheQLjK85h4sCJHMtJiMWXXWGA7azXHUsrWGAR6WBfXCSMKMqeiomr1UR2SzRvTpqhpnWFry",
+    "slot": 478013331
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -46.1,
+      "checked_ts": 1796527871,
+      "fdv_usd": 72586.0,
+      "last_trade_ts": 1796527560
+    }
+  ],
+  "hash": "5f8c5417fb170886f1d984b4d816a11637ab92dcd8c1cbb70b12f6342a3afc69",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 134611.0,
+      "last_trade_age_s": 54
+    },
+    "checked_ts": 1796524182,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 107400.0,
+        "kind": "market_cap",
+        "lag_s": 54,
+        "observed": {
+          "high": 161987.49238288822,
+          "low": 124838.26730543592
+        },
+        "quote": "MC: $107.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796524014,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123346"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796524182,
+      "slot": 478013324,
+      "supply": 782317592.97575
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796524181,
+        "path": "/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796524181,
+        "path": "/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump/info"
+      },
+      {
+        "fetched_ts": 1796524181,
+        "path": "/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796524182,
+        "path": "/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump/ohlcv/minute?aggregate=1&before_timestamp=1796524014&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796524182,
+        "path": "/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump/ohlcv/hour?aggregate=1&before_timestamp=1796524014&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796524182,
+        "path": "/onchain/search/pools?query=HKR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "87a9bca07abd709c9518b665b37a0ffda35e299dc5d97f84f49656a19c0e61d6",
+    "token": {
+      "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+      "name": "HOKORI",
+      "supply": 1000000000.0,
+      "symbol": "HKR",
+      "top_pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT"
+    },
+    "v": 1
+  }
+}

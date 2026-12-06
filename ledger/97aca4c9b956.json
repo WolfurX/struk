@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:97aca4c9b956399f7669c0704f7706ff1362d0610e6a3aae96d549767f0581b5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4wdfgZ2PKRMEQ92UdqAPqwsu21KN5M1bbUJaobPy6y8qQCVbR8Duc8A234jzKNUUHM2yHyjnXAsx2Nj7h7hyGbkh",
+    "slot": 478164744
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -71.6,
+      "checked_ts": 1796560181,
+      "fdv_usd": 4058.0,
+      "last_trade_ts": 1796559840
+    }
+  ],
+  "hash": "97aca4c9b956399f7669c0704f7706ff1362d0610e6a3aae96d549767f0581b5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14308.0,
+      "last_trade_age_s": 26
+    },
+    "checked_ts": 1796556473,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17300.0,
+        "kind": "market_cap",
+        "lag_s": 26,
+        "observed": {
+          "high": 21918.56068339739,
+          "low": 14241.657006237998
+        },
+        "quote": "MC: $17.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796556326,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123424"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 13488.0,
+          "first_pool_at": "2026-12-06T11:20:37Z",
+          "mint": "C4Jo5ixaa4NVzkksJMsm5HUFq141Aps5nUwEQeW8TPPm"
+        },
+        {
+          "fdv_usd": 8422.0,
+          "first_pool_at": "2026-11-03T12:26:07Z",
+          "mint": "3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump"
+        },
+        {
+          "fdv_usd": 8058.0,
+          "first_pool_at": "2026-11-15T19:27:35Z",
+          "mint": "Bj6yoCzmZ1wSK9hR2wFNPfKp6QoG1TU74AgbfgQSpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796556473,
+      "slot": 478164737,
+      "supply": 999999999.999
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796556473,
+        "path": "/onchain/networks/solana/tokens/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796556473,
+        "path": "/onchain/networks/solana/tokens/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB/info"
+      },
+      {
+        "fetched_ts": 1796556473,
+        "path": "/onchain/networks/solana/tokens/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796556473,
+        "path": "/onchain/networks/solana/tokens/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB/ohlcv/minute?aggregate=1&before_timestamp=1796556326&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796556473,
+        "path": "/onchain/networks/solana/tokens/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB/ohlcv/hour?aggregate=1&before_timestamp=1796556326&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796556473,
+        "path": "/onchain/search/pools?query=WILBUR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e674ae3097d4a2129b6cb2ea349b7bb7e4e62d14d1237415da57116f37f1e6c0",
+    "token": {
+      "mint": "EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB",
+      "name": "Justice For Wilbur",
+      "supply": 1000000000.0,
+      "symbol": "WILBUR",
+      "top_pool": "GDE1AX6YNLLRosH2Q5JYCkwVY8vjkgYVb38XchfZPmxc"
+    },
+    "v": 1
+  }
+}

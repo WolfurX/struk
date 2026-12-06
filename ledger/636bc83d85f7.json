@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:636bc83d85f7342fd701f6652cf367f090287f48b999b07fc298996bbdcf40ef",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "46JZtqeD6tNZmsJxmm3YzCkpCcVoLXifcFVBWXiDLLQ28pp4J3BbPm1XhhEmv3Dx1ykEWmNTcxdqzbiB6vq3ZuNH",
+    "slot": 477787582
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123167), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599072
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 49.0,
+      "checked_ts": 1796479318,
+      "fdv_usd": 86778.0,
+      "last_trade_ts": 1796479140
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.0,
+      "checked_ts": 1796562030,
+      "fdv_usd": 2940.0,
+      "last_trade_ts": 1796561040
+    }
+  ],
+  "hash": "636bc83d85f7342fd701f6652cf367f090287f48b999b07fc298996bbdcf40ef",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 58247.0,
+      "last_trade_age_s": 6
+    },
+    "checked_ts": 1796475951,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19700.0,
+        "kind": "market_cap",
+        "lag_s": 6,
+        "observed": {
+          "high": 67214.53034536059,
+          "low": 32210.50071389959
+        },
+        "quote": "MC: $19.7k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796475546,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123169"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 122552.0,
+          "first_pool_at": "2026-12-05T12:32:48Z",
+          "mint": "AaxD2wxnFi96SGsHEv2thkwLFSbRd4FA37SNehchC3nq"
+        },
+        {
+          "fdv_usd": 86526.0,
+          "first_pool_at": "2026-12-05T12:54:37Z",
+          "mint": "3nqJcDodmXUsTpRyh3hsZip3ZJbVP1HNz8Zk1Q4Sxdf6"
+        },
+        {
+          "fdv_usd": 74103.0,
+          "first_pool_at": "2026-12-05T13:00:39Z",
+          "mint": "DwM5whMq45EKnGVARtqcCgQRoazLNua79s7HU38jiCQd"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796475951,
+      "slot": 477787575,
+      "supply": 953387283.386587
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796475950,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796475950,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/info"
+      },
+      {
+        "fetched_ts": 1796475950,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796475950,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/ohlcv/minute?aggregate=1&before_timestamp=1796475546&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796475951,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/ohlcv/hour?aggregate=1&before_timestamp=1796475546&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796475951,
+        "path": "/onchain/search/pools?query=988&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4d8813f6e443adc2e9e5914b822b98f06cf820b1a4d3673309405aa33cdd7659",
+    "token": {
+      "mint": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
+      "name": "Never Kill Yourself",
+      "supply": 999996379.928916,
+      "symbol": "988",
+      "top_pool": "9GQgt2AxGbcfZCaA7UikPCRBfGcusB4sTssBaBXGcia5"
+    },
+    "v": 1
+  }
+}

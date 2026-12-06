@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e718ec8e961918faadfaf0754391d0524c1a53b74d2f86f4cb151200d857cae8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "AGALuQt1oULie4ysBhM5ykBQLQaxPgZ8Z1shZH2GJQJUreWziU2kG4gR4yMDrfAhRxkekwjjDJ3gmFzPmRXA74u",
+    "slot": 478192171
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -15.0,
+      "checked_ts": 1796566033,
+      "fdv_usd": 81723.0,
+      "last_trade_ts": 1796565900
+    }
+  ],
+  "hash": "e718ec8e961918faadfaf0754391d0524c1a53b74d2f86f4cb151200d857cae8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 96117.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796562340,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 87933.59,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 98268.18907106304,
+          "low": 79433.68928891522
+        },
+        "quote": "Now Marketcap: $42,925.33 To $87,933.59",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796562308,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115885"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 29307.0,
+          "first_pool_at": "2026-12-06T12:13:07Z",
+          "mint": "77JBMmFqi32GQ3cSgroJDW9CjnjQeH71N6jGNAxXj3GG"
+        },
+        {
+          "fdv_usd": 14212.0,
+          "first_pool_at": "2026-12-04T22:04:07Z",
+          "mint": "Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H"
+        },
+        {
+          "fdv_usd": 5795.0,
+          "first_pool_at": "2026-12-04T16:12:11Z",
+          "mint": "Bha943yCBrJNaZeNxmR6MoQVn67YbP9BELDbipjY5p1h"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796562341,
+      "slot": 478192166,
+      "supply": 966263229.560209
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796562339,
+        "path": "/onchain/networks/solana/tokens/2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796562339,
+        "path": "/onchain/networks/solana/tokens/2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk/info"
+      },
+      {
+        "fetched_ts": 1796562340,
+        "path": "/onchain/networks/solana/tokens/2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796562340,
+        "path": "/onchain/networks/solana/tokens/2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk/ohlcv/minute?aggregate=1&before_timestamp=1796562308&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796562340,
+        "path": "/onchain/networks/solana/tokens/2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk/ohlcv/hour?aggregate=1&before_timestamp=1796562308&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796562341,
+        "path": "/onchain/search/pools?query=PQSB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d5886910c9cdc65e74454310a8fd79a0aa9201ab9214fcf5071ed3de945001da",
+    "token": {
+      "mint": "2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk",
+      "name": "Practical Quantum Safe Bitcoin",
+      "supply": 999999999.999998,
+      "symbol": "PQSB",
+      "top_pool": "GBtMxxp7ddmUGQjaXgmD4pPFNu2EtgxJApJ7WLuiFYR5"
+    },
+    "v": 1
+  }
+}

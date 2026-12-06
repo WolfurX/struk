@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9e20092ff41616aa4166d01f8961031e13f01c2dd215cdf1e7353c2cfe0d8c12",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "a1UMwPEU4Lpm3ZCkiudSGZYYPw9Xhx1Na8YWtWu8yEnhX8QA3U3Lh8YfboHHLU9HLhRJ1hL9bn9KWo4oJpfa5L6",
+    "slot": 477781984
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:9e20092ff41616aa4166d01f8961031e13f01c2dd215cdf1e7353c2cfe0d8c12",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "41bm5jVMaCjxhxe1anFMPgfosSFETD8pEe3kFPfZ5vNfEEpgyHrbEn8TRy2N24hgYsrijQjAgqAbQ13sBj2Yqyt4",
+      "slot": 529621254
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.1,
+      "checked_ts": 1796448017,
+      "fdv_usd": 1550.0,
+      "last_trade_ts": 1796447640
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.5,
+      "checked_ts": 1796530635,
+      "fdv_usd": 2030.0,
+      "last_trade_ts": 1796527200
+    }
+  ],
+  "hash": "9e20092ff41616aa4166d01f8961031e13f01c2dd215cdf1e7353c2cfe0d8c12",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 31390.0,
+      "last_trade_age_s": 38
+    },
+    "checked_ts": 1796444329,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31957.12,
+        "kind": "market_cap",
+        "lag_s": 38,
+        "observed": {
+          "high": 39219.678203763724,
+          "low": 21267.253167951785
+        },
+        "quote": "Market Cap: $31,957.12",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796444198,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115129"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 48702.0,
+          "first_pool_at": "2026-12-05T04:17:10Z",
+          "mint": "3XLhUhLX1xG6BmgY3kxYsFsHYdxdABDtjeP4SiW8AGT7"
+        },
+        {
+          "fdv_usd": 37185.0,
+          "first_pool_at": "2026-12-05T04:14:45Z",
+          "mint": "J5bNHAr5JPyyWNXt85AHrA7BhBEhr8RQ1gcMTcXX6Cc9"
+        },
+        {
+          "fdv_usd": 11162.0,
+          "first_pool_at": "2026-02-15T22:43:19Z",
+          "mint": "78KiD7Y4rWuKQeyfnue9ayYNTzqxXvv2DK4bBj8Wbonk"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796444329,
+      "slot": 477639652,
+      "supply": 973047776.794746
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796444328,
+        "path": "/onchain/networks/solana/tokens/BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796444328,
+        "path": "/onchain/networks/solana/tokens/BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z/info"
+      },
+      {
+        "fetched_ts": 1796444329,
+        "path": "/onchain/networks/solana/tokens/BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796444329,
+        "path": "/onchain/networks/solana/tokens/BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z/ohlcv/minute?aggregate=1&before_timestamp=1796444198&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796444329,
+        "path": "/onchain/networks/solana/tokens/BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z/ohlcv/hour?aggregate=1&before_timestamp=1796444198&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796444329,
+        "path": "/onchain/search/pools?query=BTC2&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8607bebf6c1c9e2d8df190a122ee59c550c23ddc598e4e98d3b91383afef26df",
+    "token": {
+      "mint": "BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z",
+      "name": "BITCOIN2",
+      "supply": 1000000000.0,
+      "symbol": "BTC2",
+      "top_pool": "4ggEhZRsQ9iTxsVhYqjQrj32ofnAcTZZiGG1kXwR24Fg"
+    },
+    "v": 1
+  }
+}

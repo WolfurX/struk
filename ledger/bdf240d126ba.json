@@ -1,0 +1,151 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:bdf240d126bafbc89f45d0f40cc6772ee629ac79d97f37864d0f7b2003130502",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "qad5xZXtyt6U9Uqn6gbYuR1BMExBoBjZRTAMaBAjyyQTcFuNNC3W8r6h7W7poPF9yz6E7vJMtBiRFL7WZYSMGLG",
+    "slot": 477780025
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:bdf240d126bafbc89f45d0f40cc6772ee629ac79d97f37864d0f7b2003130502",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "gxzE9VGzfp6q5y6ACpvJnkRqdFDZDJENjPqeVJUvaygQxAm3z3vLK1et3yWvbKp9QG4sgkxffDNgBzDkjARXkhM",
+      "slot": 529736247
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -54.4,
+      "checked_ts": 1796475548,
+      "fdv_usd": 12439.0,
+      "last_trade_ts": 1796475300
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -83.0,
+      "checked_ts": 1796558329,
+      "fdv_usd": 4642.0,
+      "last_trade_ts": 1796556780
+    }
+  ],
+  "hash": "bdf240d126bafbc89f45d0f40cc6772ee629ac79d97f37864d0f7b2003130502",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27281.0,
+      "last_trade_age_s": 58
+    },
+    "checked_ts": 1796471972,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28100.0,
+        "kind": "market_cap",
+        "lag_s": 58,
+        "observed": {
+          "high": 28178.766763542444,
+          "low": 10758.898724613122
+        },
+        "quote": "MC: $28.1k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 30.0,
+        "kind": "top10_pct",
+        "lag_s": 154,
+        "observed": {
+          "high": 23.733699999999995,
+          "low": 23.733699999999995
+        },
+        "quote": "Top 10: 30.0%",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 154,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796471818,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89280"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 1392091.0,
+          "first_pool_at": "2026-02-12T19:48:33Z",
+          "mint": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump"
+        },
+        {
+          "fdv_usd": 84796.0,
+          "first_pool_at": "2026-10-01T04:57:52Z",
+          "mint": "6roVXGp6izrreewkZNbuAd5yZrzwLfX4Zmyh1U5nLeEp"
+        },
+        {
+          "fdv_usd": 19789.0,
+          "first_pool_at": "2025-07-19T18:29:09Z",
+          "mint": "84NdpWVhTGVuPFximNBXHQyQQPKumTjBYfFYGqt4bonk"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796471972,
+      "slot": 477768951,
+      "supply": 999994379.964873
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796471971,
+        "path": "/onchain/networks/solana/tokens/HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796471971,
+        "path": "/onchain/networks/solana/tokens/HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb/info"
+      },
+      {
+        "fetched_ts": 1796471971,
+        "path": "/onchain/networks/solana/tokens/HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796471971,
+        "path": "/onchain/networks/solana/tokens/HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb/ohlcv/minute?aggregate=1&before_timestamp=1796471818&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796471972,
+        "path": "/onchain/networks/solana/tokens/HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb/ohlcv/hour?aggregate=1&before_timestamp=1796471818&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796471972,
+        "path": "/onchain/search/pools?query=HODL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f1a8a349d980e54a1a11b36bd398800f56afaf2ad337e67b52099978d0d8b744",
+    "token": {
+      "mint": "HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb",
+      "name": "HODL",
+      "supply": 1000000000.0,
+      "symbol": "HODL",
+      "top_pool": "HAf5FYAqemJpM2A6XymA5CiscHfuCU1wmzYhzfkw5CVr"
+    },
+    "v": 1
+  }
+}

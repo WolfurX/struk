@@ -1,16 +1,25 @@
 {
   "anchor": {
-    "cluster": "devnet",
+    "cluster": "mainnet-beta",
     "memo": "struk:v1:cb36dbc7e35cb120ff3454b45920ee7118ec506939979b4a6eb0d128d01edfea",
     "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
-    "signature": "TEvRAiXRv9bZ8FMQfRsgY3sKjLzUP88pK1iAakAPC3gpfFFBcL6NZjC3sAG1dHWwyjumCJmhAa4bomr2WvmwfCV",
-    "slot": 529299232
+    "signature": "512znh3Arkqq82rJT2kuAqxEXqrFEVMUQaJnZjoErpvaAUTfnc4Q6hyfPNfwpk3QKt115quD99svxNHFeSB3BmAa",
+    "slot": 477791520
   },
   "corrections": [
     {
       "kind": "holders",
       "note": "Coingecko's holder count differs from the chain's by up to 45% (measured 2026-12-05), so a difference this size is not judged",
       "ts": 1796442489
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:cb36dbc7e35cb120ff3454b45920ee7118ec506939979b4a6eb0d128d01edfea",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "TEvRAiXRv9bZ8FMQfRsgY3sKjLzUP88pK1iAakAPC3gpfFFBcL6NZjC3sAG1dHWwyjumCJmhAa4bomr2WvmwfCV",
+      "slot": 529299232
     }
   ],
   "followups": [
@@ -20,6 +29,13 @@
       "checked_ts": 1796370446,
       "fdv_usd": 120724.0,
       "last_trade_ts": 1796370120
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.0,
+      "checked_ts": 1796453251,
+      "fdv_usd": 1090.0,
+      "last_trade_ts": 1796444340
     }
   ],
   "hash": "cb36dbc7e35cb120ff3454b45920ee7118ec506939979b4a6eb0d128d01edfea",

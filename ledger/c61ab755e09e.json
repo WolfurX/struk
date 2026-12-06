@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c61ab755e09e4f883ff0c2e79c36c033d71231e37ad36a4842eb8ff029e6df4a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5M86qDofzWY5bTm3VwPJXU9qEMoYAXLDhjX9MbRr59tM4oCWZi6qq3vBJRARafVB3P2QYx7mDUUkH7qeEv1dsjrp",
+    "slot": 477781986
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:c61ab755e09e4f883ff0c2e79c36c033d71231e37ad36a4842eb8ff029e6df4a",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "2JanZEUJhmUTfa3fiaPzcS3Cvw9w5haY5Hfe742LpztVVePTYA7dk4diJpmRLXHvC5BUh5rx8jsUnnDztjtPpSqL",
+      "slot": 529619975
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 43.6,
+      "checked_ts": 1796447710,
+      "fdv_usd": 90439.0,
+      "last_trade_ts": 1796447520
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.0,
+      "checked_ts": 1796530635,
+      "fdv_usd": 1256.0,
+      "last_trade_ts": 1796495760
+    }
+  ],
+  "hash": "c61ab755e09e4f883ff0c2e79c36c033d71231e37ad36a4842eb8ff029e6df4a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 62974.0,
+      "last_trade_age_s": 94
+    },
+    "checked_ts": 1796444020,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 68300.0,
+        "kind": "market_cap",
+        "lag_s": 94,
+        "observed": {
+          "high": 65834.5367482025,
+          "low": 45646.7537751328
+        },
+        "quote": "MC: 31k to 68.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796443954,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193396"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 19798.0,
+          "first_pool_at": "2026-12-01T12:39:53Z",
+          "mint": "AvkukfJ6boTAYgARos8GGtv99hm7rjMJXS1ZU9rSnqhL"
+        },
+        {
+          "fdv_usd": 18661.0,
+          "first_pool_at": "2026-12-01T14:18:19Z",
+          "mint": "68ibKx5BTLNvpzne77ZDCiXYGZeFFWGuk7LcMsfDGZyq"
+        },
+        {
+          "fdv_usd": 2947.0,
+          "first_pool_at": "2026-12-05T03:06:59Z",
+          "mint": "CFBNXkascZYRayVY7164D6kK2bbEiiqfccaWePEGWRLU"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796444020,
+      "slot": 477638222,
+      "supply": 966080155.788444
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796444019,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796444020,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/info"
+      },
+      {
+        "fetched_ts": 1796444020,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796444020,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/ohlcv/minute?aggregate=1&before_timestamp=1796443954&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796444020,
+        "path": "/onchain/networks/solana/tokens/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump/ohlcv/hour?aggregate=1&before_timestamp=1796443954&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796444021,
+        "path": "/onchain/search/pools?query=NONCE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "958da91a5526d29f9f40f7ab0f647d02510245a7c5a68ef79c3d4347abb69cda",
+    "token": {
+      "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump",
+      "name": "Nonce Gates",
+      "supply": 970120296.094565,
+      "symbol": "NONCE",
+      "top_pool": "D4RhL1mgg3c76zafForLdY8A9xqBAmD16HsxeLcQAgtY"
+    },
+    "v": 1
+  }
+}

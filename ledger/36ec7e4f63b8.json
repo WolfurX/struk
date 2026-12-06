@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:36ec7e4f63b8131edb5ebbafe28262b4a65f81a2fa934fa9b08a058ae563e467",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4PVnh9exrY3yf2bgggnS3bTpBeuTHKCSrZf8DG8WPmU9kxiG9cpC4FtTYBuy5Wz2merXztTBbKbGqEoegym4rmmC",
+    "slot": 477781946
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:36ec7e4f63b8131edb5ebbafe28262b4a65f81a2fa934fa9b08a058ae563e467",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "62yXc6qVCERCTjnYRo2UJu4U8dhCWZ36xgMX9Y1EstFSLYWp75GiAmoQ4EHZVEUPSX1GP3WYmvENeq6Ua4niuhBL",
+      "slot": 529649396
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -9.6,
+      "checked_ts": 1796454783,
+      "fdv_usd": 35370.0,
+      "last_trade_ts": 1796454540
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -60.7,
+      "checked_ts": 1796537702,
+      "fdv_usd": 15390.0,
+      "last_trade_ts": 1796537280
+    }
+  ],
+  "hash": "36ec7e4f63b8131edb5ebbafe28262b4a65f81a2fa934fa9b08a058ae563e467",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 39115.0,
+      "last_trade_age_s": 58
+    },
+    "checked_ts": 1796451091,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41864.0,
+        "kind": "market_cap",
+        "lag_s": 58,
+        "observed": {
+          "high": 42156.21921580349,
+          "low": 11478.826270533014
+        },
+        "quote": "MC $41,864",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 722.0,
+        "kind": "holders",
+        "lag_s": 93,
+        "observed": {
+          "high": 307.0,
+          "low": 307.0
+        },
+        "quote": "Holders: 722",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796450998,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/106890"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 8526.0,
+          "first_pool_at": "2025-12-19T03:33:31Z",
+          "mint": "8CNiG2vFsr4BcvJKSLTp8FU23ViXo2TXFK3kbxhbpump"
+        },
+        {
+          "fdv_usd": 5439.0,
+          "first_pool_at": "2026-11-29T00:40:27Z",
+          "mint": "3RCsNE9Ma7BunqvWAfz6tqoFMrbeREVhV5o6ReNGdoom"
+        },
+        {
+          "fdv_usd": 2626.0,
+          "first_pool_at": "2025-06-09T06:25:49Z",
+          "mint": "HQdGM6WDryZziCwQZSq8F6Z7AqEgq4yN4vTtx2Hfpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796451091,
+      "slot": 477671280,
+      "supply": 946757376.090873
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796451091,
+        "path": "/onchain/networks/solana/tokens/2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796451091,
+        "path": "/onchain/networks/solana/tokens/2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump/info"
+      },
+      {
+        "fetched_ts": 1796451091,
+        "path": "/onchain/networks/solana/tokens/2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796451091,
+        "path": "/onchain/networks/solana/tokens/2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump/ohlcv/minute?aggregate=1&before_timestamp=1796450998&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796451091,
+        "path": "/onchain/networks/solana/tokens/2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump/ohlcv/hour?aggregate=1&before_timestamp=1796450998&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796451092,
+        "path": "/onchain/search/pools?query=DOOMER&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3cb1a64e3da434f94a3c931e44578065ac54caefb6ae2a24d0fec9f99fd2504f",
+    "token": {
+      "mint": "2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump",
+      "name": "Doomer",
+      "supply": 987798106.219801,
+      "symbol": "DOOMER",
+      "top_pool": "FRNQB9qUGWFxtvdogWPtnt4xrRYc26iFmvWDCp3tTxMW"
+    },
+    "v": 1
+  }
+}

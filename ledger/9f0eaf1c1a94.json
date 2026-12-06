@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9f0eaf1c1a94d8658deb9f84b69020c46e0323a4ecaad11387fcd4234367884d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5jmWumNZqcXAoWJa491rwNAbnCYGW1xd8S49pSXoJ1TZGiUjsEA4SuiJa9hmVr73cRErnBq8xWXXVwaoh45J3nmc",
+    "slot": 477990225
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.5,
+      "checked_ts": 1796522949,
+      "fdv_usd": 1844.0,
+      "last_trade_ts": 1796522460
+    }
+  ],
+  "hash": "9f0eaf1c1a94d8658deb9f84b69020c46e0323a4ecaad11387fcd4234367884d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 119561.0,
+      "last_trade_age_s": 58
+    },
+    "checked_ts": 1796519257,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 121500.0,
+        "kind": "market_cap",
+        "lag_s": 58,
+        "observed": {
+          "high": 149871.77674384933,
+          "low": 64597.38638964258
+        },
+        "quote": "MC: 34.4k to 121.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796519098,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193474"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 34240190.0,
+          "first_pool_at": "2026-07-01T14:01:42Z",
+          "mint": "47fwKU1UvbtatYoFYp7ThLkYjqBudAv8UbuhBLf2CK4G"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796519257,
+      "slot": 477990215,
+      "supply": 976688246.137787
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796519256,
+        "path": "/onchain/networks/solana/tokens/EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796519256,
+        "path": "/onchain/networks/solana/tokens/EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump/info"
+      },
+      {
+        "fetched_ts": 1796519256,
+        "path": "/onchain/networks/solana/tokens/EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796519257,
+        "path": "/onchain/networks/solana/tokens/EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump/ohlcv/minute?aggregate=1&before_timestamp=1796519098&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796519257,
+        "path": "/onchain/networks/solana/tokens/EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump/ohlcv/hour?aggregate=1&before_timestamp=1796519098&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796519258,
+        "path": "/onchain/search/pools?query=AI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cde1f213f97de1aae8783c481c7985e96bc5edb4b7823731a946627052c400e7",
+    "token": {
+      "mint": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+      "name": "Animal Influencers",
+      "supply": 979725338.701451,
+      "symbol": "AI",
+      "top_pool": "EXGC1ioDc3Zd8DoaixbUT7orsUoerPq1gcfPeSE7EWT9"
+    },
+    "v": 1
+  }
+}

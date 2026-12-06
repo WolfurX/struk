@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8bebe35418b230dfd6d765d02f008cfa9b1dd1a21455ccbe12f24620928c0ee7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3RQ71PqEz9FqGhjAvztfmtijbNjqG55jyzfZ8bx3e3GJ9E14ZZPn9aNtiZGvPmZMVMMhg5jhTCovnb4TMYPjwZku",
+    "slot": 478235401
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/SeekrTrending/115245), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -32.4,
+      "checked_ts": 1796575290,
+      "fdv_usd": 32944.0,
+      "last_trade_ts": 1796575020
+    }
+  ],
+  "hash": "8bebe35418b230dfd6d765d02f008cfa9b1dd1a21455ccbe12f24620928c0ee7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 48738.0,
+      "last_trade_age_s": 44
+    },
+    "checked_ts": 1796571583,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 40128.82,
+        "kind": "market_cap",
+        "lag_s": 44,
+        "observed": {
+          "high": 74391.7130398851,
+          "low": 18042.131982010967
+        },
+        "quote": "Market Cap: $40,128.82",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796571464,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115246"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 60247.0,
+          "first_pool_at": "2026-12-06T15:34:18Z",
+          "mint": "AUJVQB5wk1nFqgQRinKT78s2GeCq5cLmFNoRfssMCH9E"
+        },
+        {
+          "fdv_usd": 59214.0,
+          "first_pool_at": "2026-12-06T15:34:15Z",
+          "mint": "BtWxixngSURjjNkYm4NKmCdKnbK8rRcf48TKgDr4qCw4"
+        },
+        {
+          "fdv_usd": 27409.0,
+          "first_pool_at": "2026-12-06T15:38:36Z",
+          "mint": "BYeefRVSRMfrVaanQacqB7gMPRphYXrGr4yWVhUuw999"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796571583,
+      "slot": 478235397,
+      "supply": 973551706.912081
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796571583,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796571583,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/info"
+      },
+      {
+        "fetched_ts": 1796571583,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796571583,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/ohlcv/minute?aggregate=1&before_timestamp=1796571464&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796571583,
+        "path": "/onchain/networks/solana/tokens/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump/ohlcv/hour?aggregate=1&before_timestamp=1796571464&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796571584,
+        "path": "/onchain/search/pools?query=GNOCCHI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "80714a815cbd6cda57ee10ed1741cb98192cd5afdd9b8a7d3ce773402df957ce",
+    "token": {
+      "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
+      "name": "Gnocchicoin",
+      "supply": 976054497.814518,
+      "symbol": "GNOCCHI",
+      "top_pool": "C78T11QA8aBKy8B4A9jovneg6BzA8dxBR1hHaQs3vaPX"
+    },
+    "v": 1
+  }
+}

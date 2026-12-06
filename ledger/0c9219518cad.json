@@ -1,0 +1,95 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0c9219518cad6de1d0738af11bfd3de94f10cc00859f44150a13f7149376c388",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2QD1DXHYuRWXMkcTXMDMM9MFHsHePytPkn52uNMKKRahgB2rfffrKhDTh7UuN5acKQC75tNTPttYqDJWjEYbCS5Z",
+    "slot": 478039283
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -69.5,
+      "checked_ts": 1796533397,
+      "fdv_usd": 5009.0,
+      "last_trade_ts": 1796532600
+    }
+  ],
+  "hash": "0c9219518cad6de1d0738af11bfd3de94f10cc00859f44150a13f7149376c388",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16413.0,
+      "last_trade_age_s": 4
+    },
+    "checked_ts": 1796529709,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 21100.0,
+        "kind": "market_cap",
+        "lag_s": 4,
+        "observed": {
+          "high": 24214.80638385302,
+          "low": 6969.679468340786
+        },
+        "quote": "MC: $21.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796529604,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123361"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796529709,
+      "slot": 478039279,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796529708,
+        "path": "/onchain/networks/solana/tokens/8f1S72QaDT1vjoQdM2u76SzWH8AdeSJ7j4h2xFnpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796529709,
+        "path": "/onchain/networks/solana/tokens/8f1S72QaDT1vjoQdM2u76SzWH8AdeSJ7j4h2xFnpump/info"
+      },
+      {
+        "fetched_ts": 1796529709,
+        "path": "/onchain/networks/solana/tokens/8f1S72QaDT1vjoQdM2u76SzWH8AdeSJ7j4h2xFnpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796529709,
+        "path": "/onchain/networks/solana/tokens/8f1S72QaDT1vjoQdM2u76SzWH8AdeSJ7j4h2xFnpump/ohlcv/minute?aggregate=1&before_timestamp=1796529604&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796529709,
+        "path": "/onchain/networks/solana/tokens/8f1S72QaDT1vjoQdM2u76SzWH8AdeSJ7j4h2xFnpump/ohlcv/hour?aggregate=1&before_timestamp=1796529604&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796529709,
+        "path": "/onchain/search/pools?query=STARKPAD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d4f62a8fbf976117ccc37ad5122828649313e10bc95b83ffb06eca8925d90c37",
+    "token": {
+      "mint": "8f1S72QaDT1vjoQdM2u76SzWH8AdeSJ7j4h2xFnpump",
+      "name": "Starkpad",
+      "supply": 1000000000.0,
+      "symbol": "STARKPAD",
+      "top_pool": "2cbwrsr2qMUtRyTtWCYR9beszWBWEvL7aHsPGraSKekS"
+    },
+    "v": 1
+  }
+}

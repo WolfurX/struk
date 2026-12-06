@@ -1,0 +1,95 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:437c7d198f23d83cd30d05c2f230bc68c0b2b48eb8599d9837774f77b257c643",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5joLeKHwRSbFGF1aPojzgR5dc9SRhkTbwp5c1LHDMDVuD3Vim2dBKyKZrkhRKb8TzwiBuW1gDF5sGQe2bSUxGYN3",
+    "slot": 478144601
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 2.6,
+      "checked_ts": 1796555865,
+      "fdv_usd": 14675.0,
+      "last_trade_ts": 1796555520
+    }
+  ],
+  "hash": "437c7d198f23d83cd30d05c2f230bc68c0b2b48eb8599d9837774f77b257c643",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14301.0,
+      "last_trade_age_s": 84
+    },
+    "checked_ts": 1796552172,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14500.0,
+        "kind": "market_cap",
+        "lag_s": 84,
+        "observed": {
+          "high": 14301.311320579489,
+          "low": 14076.862774668592
+        },
+        "quote": "MC: $14.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796552004,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123415"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796552172,
+      "slot": 478144596,
+      "supply": 999949235.812879
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796552172,
+        "path": "/onchain/networks/solana/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796552172,
+        "path": "/onchain/networks/solana/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump/info"
+      },
+      {
+        "fetched_ts": 1796552172,
+        "path": "/onchain/networks/solana/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796552172,
+        "path": "/onchain/networks/solana/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump/ohlcv/minute?aggregate=1&before_timestamp=1796552004&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796552172,
+        "path": "/onchain/networks/solana/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump/ohlcv/hour?aggregate=1&before_timestamp=1796552004&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796552173,
+        "path": "/onchain/search/pools?query=LUNARIANS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "9a396df430559306bb781e42b5bcf3b5e8e501b3004fc28f38745a72bb0a191e",
+    "token": {
+      "mint": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
+      "name": "Lunarians",
+      "supply": 1000000000.0,
+      "symbol": "LUNARIANS",
+      "top_pool": "HmsHB66oNbcWxEFMR616uYmgJHKdiYBHhJ1LsNR24sAg"
+    },
+    "v": 1
+  }
+}

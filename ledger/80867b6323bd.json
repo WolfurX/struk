@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:80867b6323bd23ffc8b713cdfd4f4da604152fe89dc3d03728a8157e00492030",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "64LgRD97RYzpQmz4i8vSeqNABM7scJeVp8kAM1ESZGKg8BRjnUAf4tT4YRNss5zU1ob7M3xJJFeH5vGkvhchGXRa",
+    "slot": 478140241
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 42.6,
+      "checked_ts": 1796554939,
+      "fdv_usd": 128298.0,
+      "last_trade_ts": 1796554680
+    }
+  ],
+  "hash": "80867b6323bd23ffc8b713cdfd4f4da604152fe89dc3d03728a8157e00492030",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 89968.0,
+      "last_trade_age_s": 53
+    },
+    "checked_ts": 1796551245,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 89996.94,
+        "kind": "market_cap",
+        "lag_s": 53,
+        "observed": {
+          "high": 100109.28563150507,
+          "low": 78112.64226280882
+        },
+        "quote": "Now Marketcap: $43,747.53 To $89,996.94",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796551133,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115879"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 218216.0,
+          "first_pool_at": "2026-12-06T09:25:25Z",
+          "mint": "ADzmETxrmoDEt1TQwwDcLy9ghzvERVV27ioNkduhM2be"
+        },
+        {
+          "fdv_usd": 152348.0,
+          "first_pool_at": "2026-12-06T09:13:36Z",
+          "mint": "C9cpchGAjYEqvfqw4MkU7BHLM7MVheT5zrG1772dPxT"
+        },
+        {
+          "fdv_usd": 62051.0,
+          "first_pool_at": "2026-12-06T09:21:32Z",
+          "mint": "BoTFDSKaGM5s2LSmAphJpf85quiaRiraYv3o9ZaUzh3"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796551245,
+      "slot": 478140236,
+      "supply": 961060635.727323
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796551244,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796551244,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/info"
+      },
+      {
+        "fetched_ts": 1796551244,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796551245,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/ohlcv/minute?aggregate=1&before_timestamp=1796551133&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796551245,
+        "path": "/onchain/networks/solana/tokens/21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump/ohlcv/hour?aggregate=1&before_timestamp=1796551133&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796551245,
+        "path": "/onchain/search/pools?query=%E3%82%AF%E3%83%9E&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "466ea8a79e70accf841669f1d66678f27100d22beab3e1e336c67321dce43b2b",
+    "token": {
+      "mint": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+      "name": "The Odyssean Bear",
+      "supply": 982697777.078074,
+      "symbol": "クマ",
+      "top_pool": "BA6KA61XAV8VHtgMLuWV7MvvhcFtJLgUjVpCpjX7RAtu"
+    },
+    "v": 1
+  }
+}

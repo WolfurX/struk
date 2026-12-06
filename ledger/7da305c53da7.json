@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7da305c53da77edbdce1ff35d488e711580be7deed874fd9a5a6e798dafbaa86",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "374K6SwgRVLdxZqUdSY9eUPji7BAkMM8Loy7aZFdJBnL8CTd3tjSJmMdjPLZmEY5xc9AMZE1UEjg5QznyunfrgG2",
+    "slot": 477780018
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123163), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:7da305c53da77edbdce1ff35d488e711580be7deed874fd9a5a6e798dafbaa86",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "2N4MgV5YMBbhUo3nL33DE6cjHCRs3tipUTopk51HFpuSndb9stH8T5uVg4yLwE6KwqSfQ6B5mnM8iJTwVGsy4KVq",
+      "slot": 529743901
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -19.0,
+      "checked_ts": 1796477599,
+      "fdv_usd": 13223.0,
+      "last_trade_ts": 1796477160
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -90.7,
+      "checked_ts": 1796560181,
+      "fdv_usd": 1523.0,
+      "last_trade_ts": 1796557680
+    }
+  ],
+  "hash": "7da305c53da77edbdce1ff35d488e711580be7deed874fd9a5a6e798dafbaa86",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16325.0,
+      "last_trade_age_s": 36
+    },
+    "checked_ts": 1796473810,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12400.0,
+        "kind": "market_cap",
+        "lag_s": 36,
+        "observed": {
+          "high": 20923.652863398016,
+          "low": 11593.570477606434
+        },
+        "quote": "MC: $12.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796473596,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123165"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 68420.0,
+          "first_pool_at": "2026-12-05T12:08:00Z",
+          "mint": "7X6xnTHhofHGv9JjNhRY83A1RVUYPZhFRts1D92e6tNM"
+        },
+        {
+          "fdv_usd": 19763.0,
+          "first_pool_at": "2026-12-05T12:27:29Z",
+          "mint": "3sGrzMAckQupU29h4bYtLN4XdE18WNW4DhrA3ALWpump"
+        },
+        {
+          "fdv_usd": 19305.0,
+          "first_pool_at": "2026-12-05T12:14:21Z",
+          "mint": "Cp8oxebFUpYWqZMLgEtJ2WS9MCZ51MBV6kBotYbWpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796473810,
+      "slot": 477777571,
+      "supply": 999983401.402811
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796473809,
+        "path": "/onchain/networks/solana/tokens/4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796473809,
+        "path": "/onchain/networks/solana/tokens/4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa/info"
+      },
+      {
+        "fetched_ts": 1796473809,
+        "path": "/onchain/networks/solana/tokens/4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796473810,
+        "path": "/onchain/networks/solana/tokens/4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa/ohlcv/minute?aggregate=1&before_timestamp=1796473596&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796473810,
+        "path": "/onchain/networks/solana/tokens/4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa/ohlcv/hour?aggregate=1&before_timestamp=1796473596&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796473810,
+        "path": "/onchain/search/pools?query=Sitoshi&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3b12a38f80815f940d002bcc4325c2fa39bf4a91bb1f85c101b4148de878c0ea",
+    "token": {
+      "mint": "4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa",
+      "name": "Sitoshi",
+      "supply": 999994614.677415,
+      "symbol": "Sitoshi",
+      "top_pool": "GwLPkxnYUZAdwY8goYMjD9sASMdzRLwPyEsaMAvWgutN"
+    },
+    "v": 1
+  }
+}

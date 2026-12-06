@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:243ce90b48635e3dbdffcab28d8d08f2e0c31a612cf223dcfe7a1125766cb821",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "z9GtkXbgezii2BUFU4XZf7HHdBzcdQ37k1yPVgcK7ZUyhpSHfU3Rv4MrmQKdXqEANeXyKwdAkUvRojAJUb7msw2",
+    "slot": 477974370
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -56.6,
+      "checked_ts": 1796519567,
+      "fdv_usd": 8915.0,
+      "last_trade_ts": 1796519220
+    }
+  ],
+  "hash": "243ce90b48635e3dbdffcab28d8d08f2e0c31a612cf223dcfe7a1125766cb821",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 20562.0,
+      "last_trade_age_s": 21
+    },
+    "checked_ts": 1796515875,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12700.0,
+        "kind": "market_cap",
+        "lag_s": 21,
+        "observed": {
+          "high": 22696.143751795727,
+          "low": 4790.762968061709
+        },
+        "quote": "MC: $12.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796515761,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123316"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 401297.0,
+          "first_pool_at": "2026-07-28T13:30:15Z",
+          "mint": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796515875,
+      "slot": 477974363,
+      "supply": 999999945.149792
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796515875,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796515875,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/info"
+      },
+      {
+        "fetched_ts": 1796515875,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796515875,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/ohlcv/minute?aggregate=1&before_timestamp=1796515761&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796515875,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/ohlcv/hour?aggregate=1&before_timestamp=1796515761&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796515875,
+        "path": "/onchain/search/pools?query=MSTR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "de8da7aef1019fdc2f5b1f059619b8f50a359778c94f3ad2771946a605249aa7",
+    "token": {
+      "mint": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+      "name": "Musk Strategy",
+      "supply": 1000000000.0,
+      "symbol": "MSTR",
+      "top_pool": "gsxeF3La29xCwsPcGPvRKvoPat4y2oPR7QvWwnFMBAK"
+    },
+    "v": 1
+  }
+}

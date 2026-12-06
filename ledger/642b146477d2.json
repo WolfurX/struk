@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:642b146477d2055a705fb651a795cac00d60a22529f0451fc538ae38f9d3173b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "29dayL5e2YKtkXuViAFCuv7sxazH3UjadrDd7R9Q8rUxoVKdcFCFtv3dgkMgzAgDV9Gq3atE5o5bjMp1gQ5FWsNP",
+    "slot": 477795275
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -21.9,
+      "checked_ts": 1796481169,
+      "fdv_usd": 70159.0,
+      "last_trade_ts": 1796481120
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.8,
+      "checked_ts": 1796564192,
+      "fdv_usd": 2878.0,
+      "last_trade_ts": 1796563860
+    }
+  ],
+  "hash": "642b146477d2055a705fb651a795cac00d60a22529f0451fc538ae38f9d3173b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 89887.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796477598,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 70000.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 102995.93537617003,
+          "low": 42449.0793947356
+        },
+        "quote": "MC: 31k to 70k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796477528,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193417"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 102357.0,
+          "first_pool_at": "2026-12-05T13:06:54Z",
+          "mint": "Ba8RmZqwN3U1HStVu7yrUP4XnxyB9uGJdwixwAhLCwZn"
+        },
+        {
+          "fdv_usd": 75696.0,
+          "first_pool_at": "2026-12-05T12:46:41Z",
+          "mint": "HH3udqtUZZKhpZS8ffozfKdzdiy1ZLN2cxsUcF2ytDTu"
+        },
+        {
+          "fdv_usd": 56715.0,
+          "first_pool_at": "2026-12-05T13:17:54Z",
+          "mint": "8gAM5ZBfgL5rP8cdeK4pCzhncsPHXW4Rh5xUvaBm1gUK"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796477598,
+      "slot": 477795270,
+      "supply": 953387283.386587
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796477598,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796477598,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/info"
+      },
+      {
+        "fetched_ts": 1796477598,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796477598,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/ohlcv/minute?aggregate=1&before_timestamp=1796477528&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796477598,
+        "path": "/onchain/networks/solana/tokens/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump/ohlcv/hour?aggregate=1&before_timestamp=1796477528&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796477598,
+        "path": "/onchain/search/pools?query=988&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cd6198daae8c9b4f695c116bdea363e147a0edbc9f8e5903f75ede4a39af7813",
+    "token": {
+      "mint": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
+      "name": "Never Kill Yourself",
+      "supply": 999996379.928916,
+      "symbol": "988",
+      "top_pool": "9GQgt2AxGbcfZCaA7UikPCRBfGcusB4sTssBaBXGcia5"
+    },
+    "v": 1
+  }
+}

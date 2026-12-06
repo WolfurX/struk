@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8e5d30a5fb7282537a5eb7afb8f1f905163d8b78b4b26b7d9fc4326d0385d4be",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "agGSHvDzJU4LRL8gCm2MrEM7bJAqCTugLEirCDZV6MFUL3pmnZH6FyqECzFwhvFYnjZu4rX2Gh127BbarNvfycQ",
+    "slot": 478056574
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1796537086,
+      "fdv_usd": 55269.0,
+      "last_trade_ts": 1796525280
+    }
+  ],
+  "hash": "8e5d30a5fb7282537a5eb7afb8f1f905163d8b78b4b26b7d9fc4326d0385d4be",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 55269.0,
+      "last_trade_age_s": 7913
+    },
+    "checked_ts": 1796533396,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 132300.0,
+        "kind": "market_cap",
+        "lag_s": 7913,
+        "observed": {
+          "high": 55820.360787906524,
+          "low": 53640.2298094428
+        },
+        "quote": "MC: 56.6k to 132.3k",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796533193,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193487"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 4405.0,
+          "first_pool_at": "2026-12-06T03:09:23Z",
+          "mint": "GjQ98BDjHsGDtLvrLXga3fKCjz3ZKZREitKVE75Lpump"
+        },
+        {
+          "fdv_usd": 3168.0,
+          "first_pool_at": "2026-11-30T17:14:09Z",
+          "mint": "2x7uEbYQCfhYJjiN92oYHp2ZgkQdHgSAmPzsDguLgzUC"
+        },
+        {
+          "fdv_usd": 3144.0,
+          "first_pool_at": "2026-11-30T17:13:54Z",
+          "mint": "88mrhCLnG9NRUkDZri852wYgGbBCyRvkt36o4kjgdNC3"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796533396,
+      "slot": 478056567,
+      "supply": 954150520.64728
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796533395,
+        "path": "/onchain/networks/solana/tokens/9AsedYw9mCCCa7mFpQ97QDAcJ1sGtYxx9G9REcYupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796533396,
+        "path": "/onchain/networks/solana/tokens/9AsedYw9mCCCa7mFpQ97QDAcJ1sGtYxx9G9REcYupump/info"
+      },
+      {
+        "fetched_ts": 1796533396,
+        "path": "/onchain/networks/solana/tokens/9AsedYw9mCCCa7mFpQ97QDAcJ1sGtYxx9G9REcYupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796533396,
+        "path": "/onchain/networks/solana/tokens/9AsedYw9mCCCa7mFpQ97QDAcJ1sGtYxx9G9REcYupump/ohlcv/minute?aggregate=1&before_timestamp=1796533193&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796533396,
+        "path": "/onchain/networks/solana/tokens/9AsedYw9mCCCa7mFpQ97QDAcJ1sGtYxx9G9REcYupump/ohlcv/hour?aggregate=1&before_timestamp=1796533193&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796533397,
+        "path": "/onchain/search/pools?query=Stories&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d1fbf3a9df0b3f77f1f16ef852d5aa60d9f2a8aeaab0284095b1fdd359ccf3c9",
+    "token": {
+      "mint": "9AsedYw9mCCCa7mFpQ97QDAcJ1sGtYxx9G9REcYupump",
+      "name": "Roblox stories",
+      "supply": 1000000000.0,
+      "symbol": "Stories",
+      "top_pool": "7NbKFgwtDXbJrvHdKAbhcZy8TRQD6dv4ArTwU6Uq4P3w"
+    },
+    "v": 1
+  }
+}

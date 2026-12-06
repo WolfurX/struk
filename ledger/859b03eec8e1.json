@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:859b03eec8e121a82c742e3866559f66e592594563780cacd62f732026ed7192",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3yCQ5da64G6CqUBv59aZgFMiSZ3oabc29C97zYg94kn4vqfF48Tym6D3A7KUFDuvcn6sL76TCVG1pFDJnamBxBYg",
+    "slot": 478130155
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -51.1,
+      "checked_ts": 1796552481,
+      "fdv_usd": 9632.0,
+      "last_trade_ts": 1796552400
+    }
+  ],
+  "hash": "859b03eec8e121a82c742e3866559f66e592594563780cacd62f732026ed7192",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 19683.0,
+      "last_trade_age_s": 5
+    },
+    "checked_ts": 1796549091,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 20800.0,
+        "kind": "market_cap",
+        "lag_s": 5,
+        "observed": {
+          "high": 23140.354652020542,
+          "low": 2089.7811017169156
+        },
+        "quote": "MC: $20.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796548865,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123408"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 40502.0,
+          "first_pool_at": "2026-12-06T09:21:04Z",
+          "mint": "CEWbgVQpK2xnXpjkSQvfeCcLVxs6XXKRNoNiobYKzx8Q"
+        },
+        {
+          "fdv_usd": 23015.0,
+          "first_pool_at": "2026-12-06T08:57:50Z",
+          "mint": "BVN8YGPTQWMuMaZwP97ohDNGWeSBLoKT6FKbiALC764a"
+        },
+        {
+          "fdv_usd": 18059.0,
+          "first_pool_at": "2026-12-06T08:56:44Z",
+          "mint": "JDLK9VqfUUyr4xJdEv4K2M2ibgyRbCaFXXQMNvUSngKd"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796549091,
+      "slot": 478130149,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796549090,
+        "path": "/onchain/networks/solana/tokens/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796549090,
+        "path": "/onchain/networks/solana/tokens/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj/info"
+      },
+      {
+        "fetched_ts": 1796549091,
+        "path": "/onchain/networks/solana/tokens/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796549091,
+        "path": "/onchain/networks/solana/tokens/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj/ohlcv/minute?aggregate=1&before_timestamp=1796548865&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796549091,
+        "path": "/onchain/networks/solana/tokens/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj/ohlcv/hour?aggregate=1&before_timestamp=1796548865&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796549091,
+        "path": "/onchain/search/pools?query=PICOLAS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a469fa21584c88ce56bb66947d35ca14532831bfbd64d254c0b6c486d7a36ca1",
+    "token": {
+      "mint": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+      "name": "Picolas Cage",
+      "supply": 1000000000.0,
+      "symbol": "PICOLAS",
+      "top_pool": "CEuMUJuuMmXoojs5pV3MSyDUkXhUQDeVsWoX7kPVmGPW"
+    },
+    "v": 1
+  }
+}

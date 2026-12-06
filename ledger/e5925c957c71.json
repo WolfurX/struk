@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e5925c957c716f5ae8e07ffad86ada1d643071bf5493c2cee162fd3ac6a0096e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "FaKSmi27t9JYPWEzgZenatLj2NtWxbq3NBDn55vExf2Fyq1q4jph22yS1yCpdzConagx9HM9TQ7F9G7hwDs3Tkj",
+    "slot": 478047976
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -62.2,
+      "checked_ts": 1796534938,
+      "fdv_usd": 2854.0,
+      "last_trade_ts": 1796534820
+    }
+  ],
+  "hash": "e5925c957c716f5ae8e07ffad86ada1d643071bf5493c2cee162fd3ac6a0096e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 7547.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796531559,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13400.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 14977.49599230177,
+          "low": 6937.396079669252
+        },
+        "quote": "MC: $13.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796531228,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123363"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 55157368.0,
+          "first_pool_at": "2026-12-01T15:51:22Z",
+          "mint": "DLp9NAmY1UHsxhPMRNxr8ntZNBCdg3njRAATrgxtH4Vy"
+        },
+        {
+          "fdv_usd": 184661.0,
+          "first_pool_at": "2026-11-23T21:11:11Z",
+          "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump"
+        },
+        {
+          "fdv_usd": 5732.0,
+          "first_pool_at": "2026-08-29T11:16:03Z",
+          "mint": "CyRF4NpJ7dsVkxTZq8AvTtGmxJFCaJCz7b1x3WD8TRiX"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796531559,
+      "slot": 478047967,
+      "supply": 999999898.387707
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796531558,
+        "path": "/onchain/networks/solana/tokens/EvRnMDS9uvvFH1ocrd9YWyUvwRDn3jz3Q795WY43pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796531558,
+        "path": "/onchain/networks/solana/tokens/EvRnMDS9uvvFH1ocrd9YWyUvwRDn3jz3Q795WY43pump/info"
+      },
+      {
+        "fetched_ts": 1796531558,
+        "path": "/onchain/networks/solana/tokens/EvRnMDS9uvvFH1ocrd9YWyUvwRDn3jz3Q795WY43pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796531559,
+        "path": "/onchain/networks/solana/tokens/EvRnMDS9uvvFH1ocrd9YWyUvwRDn3jz3Q795WY43pump/ohlcv/minute?aggregate=1&before_timestamp=1796531228&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796531559,
+        "path": "/onchain/networks/solana/tokens/EvRnMDS9uvvFH1ocrd9YWyUvwRDn3jz3Q795WY43pump/ohlcv/hour?aggregate=1&before_timestamp=1796531228&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796531559,
+        "path": "/onchain/search/pools?query=Jimmy&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "52ce9b0c5c96e5c373a92ac2ab209484bc9a1cdd563a9e847a4b000ccd1bf1f5",
+    "token": {
+      "mint": "EvRnMDS9uvvFH1ocrd9YWyUvwRDn3jz3Q795WY43pump",
+      "name": "Callout or he dies",
+      "supply": 999999898.387707,
+      "symbol": "Jimmy",
+      "top_pool": "5fHSs3r56uGWiFTYPpeuKigRDPHPGG8DMi7QdGV6Csny"
+    },
+    "v": 1
+  }
+}

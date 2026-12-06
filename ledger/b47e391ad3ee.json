@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b47e391ad3ee14f09896ac77d906d0a1b647f7bdf4afb86bd515e8beb383f717",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "mqxBp2xU2ZSD6woNnNqPPTe9WKxr2JpTSYxyZM9iEASGxa6d9Ce7Qetbgp8eX61Va1FquoWzhSPXHhogkjbGbrs",
+    "slot": 477780062
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123110), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:b47e391ad3ee14f09896ac77d906d0a1b647f7bdf4afb86bd515e8beb383f717",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "N6Xv7CoXSKGx6HEtWbfxcF4phghoqFB5n3fYi7UacvYAdPx22BWKA9Ej6i2EFfuGSYQ167jt3by8UVAfLUMrxWo",
+      "slot": 529691641
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1796464936,
+      "fdv_usd": 44810.0,
+      "last_trade_ts": 1796457000
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 0.0,
+      "checked_ts": 1796547550,
+      "fdv_usd": 44810.0,
+      "last_trade_ts": 1796457000
+    }
+  ],
+  "hash": "b47e391ad3ee14f09896ac77d906d0a1b647f7bdf4afb86bd515e8beb383f717",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44810.0,
+      "last_trade_age_s": 4045
+    },
+    "checked_ts": 1796461250,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 25300.0,
+        "kind": "market_cap",
+        "lag_s": 4045,
+        "observed": {
+          "high": 45719.037040111536,
+          "low": 38262.865105406716
+        },
+        "quote": "MC: $25.3k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796461045,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123146"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 42461.0,
+          "first_pool_at": "2026-12-05T08:59:05Z",
+          "mint": "8htVEe8aAtGJBxCdGrATtTpofrbWHKF4FKFu3AgB9dGy"
+        },
+        {
+          "fdv_usd": 23168.0,
+          "first_pool_at": "2026-12-05T08:58:24Z",
+          "mint": "5PQGjuHWGhRJAPGNxXoZsatGi1VtrBYt73KNJZLf3gUV"
+        },
+        {
+          "fdv_usd": 4632.0,
+          "first_pool_at": "2026-04-16T16:53:18Z",
+          "mint": "9GVAasGM7oTptAVqUP7o4Xkf1Q4kHSqG545PGUVvpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796461250,
+      "slot": 477718757,
+      "supply": 957140370.461818
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796461250,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796461250,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/info"
+      },
+      {
+        "fetched_ts": 1796461250,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796461250,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/ohlcv/minute?aggregate=1&before_timestamp=1796461045&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796461250,
+        "path": "/onchain/networks/solana/tokens/89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump/ohlcv/hour?aggregate=1&before_timestamp=1796461045&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796461251,
+        "path": "/onchain/search/pools?query=Erebor&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "439ad783c7696923659670db0184c4ec4060be0ef4436e4acdc834f833f8454c",
+    "token": {
+      "mint": "89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump",
+      "name": "Erebor Bank",
+      "supply": 1000000000.0,
+      "symbol": "Erebor",
+      "top_pool": "BZ8N4YVedHyv4ggRNhmnHcmsWfVzxUo51PKixAnVbVFE"
+    },
+    "v": 1
+  }
+}

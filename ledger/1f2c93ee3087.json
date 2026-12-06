@@ -1,0 +1,107 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1f2c93ee3087cd681d22ab09fea21575284fb78124801d0202494786c23739dd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2bZzybm3E9j14ufeXPZNFCLe8PpGkPVdrCRXhgyhMeUQCtsGz4cFLzJoaJQr2tfES6Teaby3Hx8NXhEGyNSje6PB",
+    "slot": 478210847
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 24.3,
+      "checked_ts": 1796569729,
+      "fdv_usd": 95514.0,
+      "last_trade_ts": 1796569680
+    }
+  ],
+  "hash": "1f2c93ee3087cd681d22ab09fea21575284fb78124801d0202494786c23739dd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 76870.0,
+      "last_trade_age_s": 16
+    },
+    "checked_ts": 1796566341,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 71275.0,
+        "kind": "market_cap",
+        "lag_s": 16,
+        "observed": {
+          "high": 77599.9077157349,
+          "low": 54239.17987034134
+        },
+        "quote": "MC $71,275",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1804.0,
+        "kind": "holders",
+        "lag_s": 245,
+        "observed": {
+          "high": 4.0,
+          "low": 4.0
+        },
+        "quote": "Holders: 1,804",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796566096,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107135"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796566341,
+      "slot": 478210841,
+      "supply": 962125357.850763
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796566341,
+        "path": "/onchain/networks/solana/tokens/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796566341,
+        "path": "/onchain/networks/solana/tokens/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump/info"
+      },
+      {
+        "fetched_ts": 1796566341,
+        "path": "/onchain/networks/solana/tokens/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796566341,
+        "path": "/onchain/networks/solana/tokens/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump/ohlcv/minute?aggregate=1&before_timestamp=1796566096&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796566341,
+        "path": "/onchain/networks/solana/tokens/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump/ohlcv/hour?aggregate=1&before_timestamp=1796566096&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796566342,
+        "path": "/onchain/search/pools?query=NVIDIA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0f165d8bad65a7f26179438f3fe7d77b66a88747116d503dfd7d3418a4dae1fd",
+    "token": {
+      "mint": "C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump",
+      "name": "NVIDIA AI",
+      "supply": 1000000000.0,
+      "symbol": "NVIDIA",
+      "top_pool": "6foAK1RRaZWW5Y8BkYsTXaLJnLVxq252GsbTQCyPbChE"
+    },
+    "v": 1
+  }
+}

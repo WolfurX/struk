@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4fb5963b22a80c97f684b0085397bddae571be5108b2e1af4eb09f750c5ff546",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4caTWK1nL5Tf2cX9R8PzWQsn7KhKC1ceNhSrTqVTeF32LZHH5EkFHmgBMQpsda9CDsJk1gGzXMh2DG1yhLkdUirP",
+    "slot": 477975819
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123316), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599072
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -74.9,
+      "checked_ts": 1796519876,
+      "fdv_usd": 8921.0,
+      "last_trade_ts": 1796519520
+    }
+  ],
+  "hash": "4fb5963b22a80c97f684b0085397bddae571be5108b2e1af4eb09f750c5ff546",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 35589.0,
+      "last_trade_age_s": 29
+    },
+    "checked_ts": 1796516184,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12700.0,
+        "kind": "market_cap",
+        "lag_s": 29,
+        "observed": {
+          "high": 36879.594961591014,
+          "low": 30802.281861734293
+        },
+        "quote": "MC: $12.7k",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796516009,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123318"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 401297.0,
+          "first_pool_at": "2026-07-28T13:30:15Z",
+          "mint": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz"
+        },
+        {
+          "fdv_usd": 8130.0,
+          "first_pool_at": "2026-12-06T00:14:43Z",
+          "mint": "GV4GPW7LQaq2PuLR9mNQs4N7xfNxaJ1GFY9SBRm3s6WB"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796516184,
+      "slot": 477975812,
+      "supply": 989488519.557385
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796516183,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796516183,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/info"
+      },
+      {
+        "fetched_ts": 1796516183,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796516184,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/ohlcv/minute?aggregate=1&before_timestamp=1796516009&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796516184,
+        "path": "/onchain/networks/solana/tokens/67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump/ohlcv/hour?aggregate=1&before_timestamp=1796516009&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796516184,
+        "path": "/onchain/search/pools?query=MSTR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "29a24639d8aa547b5488ea0fc8b88c8623fcc486e8fecbc7d767b0be1d415522",
+    "token": {
+      "mint": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+      "name": "Musk Strategy",
+      "supply": 1000000000.0,
+      "symbol": "MSTR",
+      "top_pool": "37y18dPDYbbKjV9C1j7ySeYiEEKPXHizEtUN3D78YgzS"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b617e1f724b79406b763fa2faf04e861e0e23a45b8d1ef10c0e08c6328c17806",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2FGuoWhAGX7cpAQBwJiuntm1BCWSaGx5yjrAyg1konzUhF9KTGFYdr9uWepTAh2P3V2SvrGrB48NWnHtPgJJp7nx",
+    "slot": 478153290
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -17.3,
+      "checked_ts": 1796557402,
+      "fdv_usd": 9652.0,
+      "last_trade_ts": 1796557080
+    }
+  ],
+  "hash": "b617e1f724b79406b763fa2faf04e861e0e23a45b8d1ef10c0e08c6328c17806",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 11665.0,
+      "last_trade_age_s": 3
+    },
+    "checked_ts": 1796554024,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13000.0,
+        "kind": "market_cap",
+        "lag_s": 3,
+        "observed": {
+          "high": 13019.97272438604,
+          "low": 8865.29586549841
+        },
+        "quote": "MC: $13k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796553603,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123419"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 27346.0,
+          "first_pool_at": "2026-12-04T20:59:15Z",
+          "mint": "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9"
+        },
+        {
+          "fdv_usd": 17770.0,
+          "first_pool_at": "2026-11-12T02:49:04Z",
+          "mint": "FiVRbrKNxzVotLBc8QMrhEJSK9qtF3uu5QkY3GcHpump"
+        },
+        {
+          "fdv_usd": 5798.0,
+          "first_pool_at": "2024-11-15T22:57:42Z",
+          "mint": "AMwxLkhQB54VF2PQgfK2LLf4q8UL1dYsQKVTwHjJpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796554024,
+      "slot": 478153285,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796554023,
+        "path": "/onchain/networks/solana/tokens/E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796554023,
+        "path": "/onchain/networks/solana/tokens/E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump/info"
+      },
+      {
+        "fetched_ts": 1796554024,
+        "path": "/onchain/networks/solana/tokens/E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796554024,
+        "path": "/onchain/networks/solana/tokens/E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump/ohlcv/minute?aggregate=1&before_timestamp=1796553603&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796554024,
+        "path": "/onchain/networks/solana/tokens/E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump/ohlcv/hour?aggregate=1&before_timestamp=1796553603&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796554024,
+        "path": "/onchain/search/pools?query=RUDOLPH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c60045681192be65bb7f32e59d4ca448545e6f52a5d6faf9ae807f3a1d76bc4a",
+    "token": {
+      "mint": "E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump",
+      "name": "DEGEN RUDOLPH",
+      "supply": 1000000000.0,
+      "symbol": "RUDOLPH",
+      "top_pool": "2HiFZ8Dq27HBCcJU2BvyT6XSKksBcQrtMnGAfcs1z3tZ"
+    },
+    "v": 1
+  }
+}

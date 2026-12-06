@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9e6ea8014d5db823a82d04242cea76152940986bacda12d1daaa59928a8220a9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "42gKcZdUPT5jW5bwBrzgo9GCi67rGaScNEm7EF2kSxmQcRaCNduNfbz5hcHRD4pG9pji34TWPDVQayWxTas3iuS2",
+    "slot": 477780054
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:9e6ea8014d5db823a82d04242cea76152940986bacda12d1daaa59928a8220a9",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "3K7VrjMi5v27sc1nv9ajU1GgF7fzb6FLLY27ViFrnknd14Uga9EoKwnesFNx8TfUboxeWED4LFRvhHXBcmPY8cbf",
+      "slot": 529698058
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -60.5,
+      "checked_ts": 1796466166,
+      "fdv_usd": 146023.0,
+      "last_trade_ts": 1796466060
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -94.8,
+      "checked_ts": 1796549092,
+      "fdv_usd": 19353.0,
+      "last_trade_ts": 1796548920
+    }
+  ],
+  "hash": "9e6ea8014d5db823a82d04242cea76152940986bacda12d1daaa59928a8220a9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 369900.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796462795,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 360000.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 393515.85460214375,
+          "low": 290033.0311094859
+        },
+        "quote": "MC Now: $360k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796462537,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89273"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 327183.0,
+          "first_pool_at": "2026-12-05T08:32:29Z",
+          "mint": "9ZCa8C6xfb8pKyFGMiiurni49vAGQyuLYaed2hFrue3e"
+        },
+        {
+          "fdv_usd": 72915.0,
+          "first_pool_at": "2026-12-05T08:30:42Z",
+          "mint": "HseW1EbwaymaEGyPaiv91pwbjg19K9PSaV6jNrb2S2UN"
+        },
+        {
+          "fdv_usd": 69943.0,
+          "first_pool_at": "2026-12-05T08:18:30Z",
+          "mint": "7xxbSTY1nMB6d9ciacMSdidBRFcoHtSKuLC2CPMd3bNw"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796462795,
+      "slot": 477726002,
+      "supply": 971485011.921139
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796462794,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796462794,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/info"
+      },
+      {
+        "fetched_ts": 1796462794,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796462794,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/ohlcv/minute?aggregate=1&before_timestamp=1796462537&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796462795,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/ohlcv/hour?aggregate=1&before_timestamp=1796462537&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796462795,
+        "path": "/onchain/search/pools?query=NO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "dc59cd58b97dacf6459938722a781a25589367152a9fd25a4b4d828857f29bc3",
+    "token": {
+      "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
+      "name": "No Freeze",
+      "supply": 1000000000.0,
+      "symbol": "NO",
+      "top_pool": "F1vsxqAFUNk22jCcTSMF6FYBgGwpdWDyVXNVtWRLc9uE"
+    },
+    "v": 1
+  }
+}

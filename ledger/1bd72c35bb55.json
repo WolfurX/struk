@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1bd72c35bb55f6c581eb8d2d3461c824dc9ea59f0109b2de5fe2a59810c2f90a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3ytDpTfGuVSiawejjdjD3MaYaX69EthCfDJoZ1xj9UUPyUJjHQ9RVShf6ZeTEDYu6Mt8AVTyTzHmm1zzeqgmQMuz",
+    "slot": 478242588
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1796576824,
+      "fdv_usd": 24853.0,
+      "last_trade_ts": 1796572020
+    }
+  ],
+  "hash": "1bd72c35bb55f6c581eb8d2d3461c824dc9ea59f0109b2de5fe2a59810c2f90a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 24853.0,
+      "last_trade_age_s": 903
+    },
+    "checked_ts": 1796573123,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 63100.0,
+        "kind": "market_cap",
+        "lag_s": 903,
+        "observed": {
+          "high": 24853.09526194257,
+          "low": 21700.496190981656
+        },
+        "quote": "MC: $63.1k",
+        "verdict": "far_off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 25.4,
+        "kind": "top10_pct",
+        "lag_s": 200,
+        "observed": {
+          "high": 24.432000000000002,
+          "low": 24.432000000000002
+        },
+        "quote": "Top 10: 25.4%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 200,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796572923,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89364"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 5092.0,
+          "first_pool_at": "2026-12-05T22:04:26Z",
+          "mint": "ArB5DFLtysbfV8i4cvcJxv4gYZ9mxZXDiiq4qA7UKrRv"
+        },
+        {
+          "fdv_usd": 2694.0,
+          "first_pool_at": "2026-12-05T22:00:48Z",
+          "mint": "EMDPFzEeicgtk411VYzZCyuSTDVcs2XxJYMxR5cXY5gw"
+        },
+        {
+          "fdv_usd": 2600.0,
+          "first_pool_at": "2026-12-05T23:29:44Z",
+          "mint": "B6M4ct79uWirw8xviyat7Ly9u1ovb5j5YBuSfwEPwFkS"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796573123,
+      "slot": 478242582,
+      "supply": 965892637.27828
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796573122,
+        "path": "/onchain/networks/solana/tokens/6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796573122,
+        "path": "/onchain/networks/solana/tokens/6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb/info"
+      },
+      {
+        "fetched_ts": 1796573123,
+        "path": "/onchain/networks/solana/tokens/6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796573123,
+        "path": "/onchain/networks/solana/tokens/6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb/ohlcv/minute?aggregate=1&before_timestamp=1796572923&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796573123,
+        "path": "/onchain/networks/solana/tokens/6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb/ohlcv/hour?aggregate=1&before_timestamp=1796572923&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796573123,
+        "path": "/onchain/search/pools?query=OPSEC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0c0c87914972a205af9e5d54d78ff872f3073f004c10785938f3c916d603c393",
+    "token": {
+      "mint": "6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb",
+      "name": "OPSEC Squirrel",
+      "supply": 1000000000.0,
+      "symbol": "OPSEC",
+      "top_pool": "hUxoETgLKpX5vpTkQ6Y1zbdiPAfLtsNvd3DyWeg2WnM"
+    },
+    "v": 1
+  }
+}

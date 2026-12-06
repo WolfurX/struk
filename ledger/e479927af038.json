@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e479927af03857901ddab3eceec4154e1981f23eb896804d5c2ec3e9f1872510",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "mDvEr8BZXCTk5WbST8duZReaiMaysKUNg8oQ6QgW8THq5zcASAYRczNiCBbAiumuMqVPu6UFAHrd5jMWZ3uNuVL",
+    "slot": 478021995
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.4,
+      "checked_ts": 1796529401,
+      "fdv_usd": 1777.0,
+      "last_trade_ts": 1796528580
+    }
+  ],
+  "hash": "e479927af03857901ddab3eceec4154e1981f23eb896804d5c2ec3e9f1872510",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 69178.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796526026,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 69800.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 96429.77577564897,
+          "low": 34379.81815602705
+        },
+        "quote": "MC: 32.7k to 69.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796525516,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193482"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 65512.0,
+          "first_pool_at": "2025-06-24T16:36:19Z",
+          "mint": "FyhMHc7gese1Qwn8tXsk1tVjEVdgqEqQJbPXrH69aw6i"
+        },
+        {
+          "fdv_usd": 21463.0,
+          "first_pool_at": "2026-12-06T02:47:05Z",
+          "mint": "CdP74Xvepuj7oNHkyHnKiJcwjG59YpQnLj9Eqhku8Mdj"
+        },
+        {
+          "fdv_usd": 1668.0,
+          "first_pool_at": "2026-12-06T02:43:03Z",
+          "mint": "Ak1V5Efvzf3pyU5cuBXeagKjbrSJFD5HwdaMAdF6pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796526026,
+      "slot": 478021990,
+      "supply": 973646567.148629
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796526026,
+        "path": "/onchain/networks/solana/tokens/2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796526026,
+        "path": "/onchain/networks/solana/tokens/2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump/info"
+      },
+      {
+        "fetched_ts": 1796526026,
+        "path": "/onchain/networks/solana/tokens/2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796526026,
+        "path": "/onchain/networks/solana/tokens/2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump/ohlcv/minute?aggregate=1&before_timestamp=1796525516&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796526026,
+        "path": "/onchain/networks/solana/tokens/2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump/ohlcv/hour?aggregate=1&before_timestamp=1796525516&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796526027,
+        "path": "/onchain/search/pools?query=Ark&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bc5409fee60c0e97fcff32b37708a37dac523283ed335440fead994322d65ff5",
+    "token": {
+      "mint": "2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump",
+      "name": "Ark",
+      "supply": 975744456.506741,
+      "symbol": "Ark",
+      "top_pool": "WCr6AUbFU2mmLUWUcWftVkRAj612fW4wXmwBj7WS94D"
+    },
+    "v": 1
+  }
+}

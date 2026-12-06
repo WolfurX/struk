@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ff09adc1107691cdba90d4c40bb75ccb3b62a96ec42ff612424073789d9a3036",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "kW3FVSxbiABrjjRhmq8XoVdY3co1EBo5JqkK4FyUWarebCzi9SgHGAhzk8ztHNkF8VNMPBA7H4oyA4GEig9BVXU",
+    "slot": 478091259
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.2,
+      "checked_ts": 1796543861,
+      "fdv_usd": 1324.0,
+      "last_trade_ts": 1796543640
+    }
+  ],
+  "hash": "ff09adc1107691cdba90d4c40bb75ccb3b62a96ec42ff612424073789d9a3036",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 161176.0,
+      "last_trade_age_s": 30
+    },
+    "checked_ts": 1796540783,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 159218.74,
+        "kind": "market_cap",
+        "lag_s": 30,
+        "observed": {
+          "high": 168541.65504586452,
+          "low": 72480.85255478903
+        },
+        "quote": "Now Marketcap: $42,122.32 To $159,218.74",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796540070,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115875"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 3648.0,
+          "first_pool_at": "2026-12-06T05:00:06Z",
+          "mint": "CpvkuaP78xTifj42vqdJJBC5xE8szTWHCe1mPkucpump"
+        },
+        {
+          "fdv_usd": 2995.0,
+          "first_pool_at": "2025-08-12T01:39:03Z",
+          "mint": "HceqPawNiPsH9AEUJehvkPHnEJnQKigHoQgHxYqF7E5Y"
+        },
+        {
+          "fdv_usd": 2867.0,
+          "first_pool_at": "2026-12-06T05:06:03Z",
+          "mint": "CMRSxy9krjrpx3dv3aC23zrK62YGqFL2KCyBMVXDpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796540783,
+      "slot": 478091255,
+      "supply": 958915141.178457
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796540782,
+        "path": "/onchain/networks/solana/tokens/7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796540782,
+        "path": "/onchain/networks/solana/tokens/7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump/info"
+      },
+      {
+        "fetched_ts": 1796540782,
+        "path": "/onchain/networks/solana/tokens/7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796540783,
+        "path": "/onchain/networks/solana/tokens/7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump/ohlcv/minute?aggregate=1&before_timestamp=1796540070&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796540783,
+        "path": "/onchain/networks/solana/tokens/7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump/ohlcv/hour?aggregate=1&before_timestamp=1796540070&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796540783,
+        "path": "/onchain/search/pools?query=POGE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "58083723f64e7d7aaa06d9cd8fa8f62cfa1582f74c31601a6479f6edf3cfd5cd",
+    "token": {
+      "mint": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+      "name": "Pepe Doge",
+      "supply": 962772356.008756,
+      "symbol": "POGE",
+      "top_pool": "3wa93L8rnC8uq8wu6iUcLrQLJsyUem9gokgDCirTozLY"
+    },
+    "v": 1
+  }
+}

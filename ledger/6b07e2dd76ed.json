@@ -1,0 +1,123 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:6b07e2dd76ed0f8843bcf75bfa8adb2ab52573d85aec5a1178d066c0d150a2b0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4ST6Hvk4UdCn66Bvsst9JFPiLgEVw61cLQpdr3WHcHHXaHh2Uw6f9E6izvEHnrBHDi6VPiVUP5qJg1HUMfz99dTu",
+    "slot": 478173433
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -24.8,
+      "checked_ts": 1796562030,
+      "fdv_usd": 23803.0,
+      "last_trade_ts": 1796561700
+    }
+  ],
+  "hash": "6b07e2dd76ed0f8843bcf75bfa8adb2ab52573d85aec5a1178d066c0d150a2b0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 31640.0,
+      "last_trade_age_s": 30
+    },
+    "checked_ts": 1796558328,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 52103.0,
+        "kind": "market_cap",
+        "lag_s": 30,
+        "observed": {
+          "high": 61649.18363782342,
+          "low": 30651.198671758604
+        },
+        "quote": "MC $52,103",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 660.0,
+        "kind": "holders",
+        "lag_s": 198,
+        "observed": {
+          "high": 2.0,
+          "low": 2.0
+        },
+        "quote": "Holders: 660",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796558130,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107117"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 8466.0,
+          "first_pool_at": "2026-11-15T19:27:35Z",
+          "mint": "Bj6yoCzmZ1wSK9hR2wFNPfKp6QoG1TU74AgbfgQSpump"
+        },
+        {
+          "fdv_usd": 6295.0,
+          "first_pool_at": "2026-12-06T11:09:52Z",
+          "mint": "EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB"
+        },
+        {
+          "fdv_usd": 2128.0,
+          "first_pool_at": "2026-12-06T11:26:48Z",
+          "mint": "DozKu9BX25sY1UmbRwFX3CB2snzMdXNNJPwBMG5Jpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796558328,
+      "slot": 478173427,
+      "supply": 964581910.044384
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796558328,
+        "path": "/onchain/networks/solana/tokens/3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796558328,
+        "path": "/onchain/networks/solana/tokens/3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump/info"
+      },
+      {
+        "fetched_ts": 1796558328,
+        "path": "/onchain/networks/solana/tokens/3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796558328,
+        "path": "/onchain/networks/solana/tokens/3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump/ohlcv/minute?aggregate=1&before_timestamp=1796558130&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796558328,
+        "path": "/onchain/networks/solana/tokens/3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump/ohlcv/hour?aggregate=1&before_timestamp=1796558130&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796558329,
+        "path": "/onchain/search/pools?query=Wilbur&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c8241f7d2b0c9cf8b54f8fc5e7c77a2f9b5aea47448826c7021c5c2c9499289f",
+    "token": {
+      "mint": "3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump",
+      "name": "Justice For Wilbur",
+      "supply": 1000000000.0,
+      "symbol": "Wilbur",
+      "top_pool": "7wMu9Rdgd3xdTZhz6yEBin59Mo7JcnDACJNF2g5WrRdv"
+    },
+    "v": 1
+  }
+}

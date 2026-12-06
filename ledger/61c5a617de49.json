@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:61c5a617de495e0909c74a23a290503edef1b35ebcaab7728c6abb4a9c5d028f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "msVrMFAhCJJSqwT6QWAHxJy2CYN6r7sc5Wa8rYFKgwnHs6qD1XyPCo1zKw2KRRQv7d54AUL7z7riWmkRvjtusmx",
+    "slot": 478094133
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -82.4,
+      "checked_ts": 1796545092,
+      "fdv_usd": 2521.0,
+      "last_trade_ts": 1796544960
+    }
+  ],
+  "hash": "61c5a617de495e0909c74a23a290503edef1b35ebcaab7728c6abb4a9c5d028f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14322.0,
+      "last_trade_age_s": 3
+    },
+    "checked_ts": 1796541399,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14800.0,
+        "kind": "market_cap",
+        "lag_s": 3,
+        "observed": {
+          "high": 17519.234502377956,
+          "low": 3305.515128333307
+        },
+        "quote": "MC: $14.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796541363,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123385"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 31937.0,
+          "first_pool_at": "2026-12-06T07:15:45Z",
+          "mint": "DY2GzAiszgUzeAKhK2ajVcmKNaz3zW5qhhHXAcqRhvjF"
+        },
+        {
+          "fdv_usd": 15504.0,
+          "first_pool_at": "2026-12-06T07:05:52Z",
+          "mint": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq"
+        },
+        {
+          "fdv_usd": 9884.0,
+          "first_pool_at": "2026-12-06T07:12:25Z",
+          "mint": "24S9L9nTrTtKmiwPQ2q3HiBRTuCLL1iuTH8PWKGSRneq"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796541399,
+      "slot": 478094128,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796541399,
+        "path": "/onchain/networks/solana/tokens/ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796541399,
+        "path": "/onchain/networks/solana/tokens/ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump/info"
+      },
+      {
+        "fetched_ts": 1796541399,
+        "path": "/onchain/networks/solana/tokens/ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796541399,
+        "path": "/onchain/networks/solana/tokens/ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump/ohlcv/minute?aggregate=1&before_timestamp=1796541363&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796541399,
+        "path": "/onchain/networks/solana/tokens/ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump/ohlcv/hour?aggregate=1&before_timestamp=1796541363&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796541400,
+        "path": "/onchain/search/pools?query=SCUM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6d0acccc60fae665c8238d6e6f9339106238f2e3f8a53101550ae8959c1e9700",
+    "token": {
+      "mint": "ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump",
+      "name": "scum gates",
+      "supply": 1000000000.0,
+      "symbol": "SCUM",
+      "top_pool": "5k8zEquRrEPF1rATDBJAbLmErCCtQczXDhXbsCNWtQct"
+    },
+    "v": 1
+  }
+}

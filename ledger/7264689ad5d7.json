@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7264689ad5d7afde0ae227cee214a5e24c9927483ec3a1ab998cbbd626fb7365",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "439TC2vFr8g3XbUzNiNahoJtwd2rBbqwJyBxYojtmW4GiPj7ZQ8cCcXqnVSoqCxPCFjRhLR86tTEF6QfFoh46kLo",
+    "slot": 477781972
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123088), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:7264689ad5d7afde0ae227cee214a5e24c9927483ec3a1ab998cbbd626fb7365",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "2NjKw8No4WemVMCuapwTaVTExJhCszopgA1DfP9PCGUmYpigHkjcbVe2HuJ4WAHDqPnC9k2fc2NZbnswFVh9qCa8",
+      "slot": 529628953
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -81.9,
+      "checked_ts": 1796449859,
+      "fdv_usd": 5481.0,
+      "last_trade_ts": 1796449740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -91.1,
+      "checked_ts": 1796532786,
+      "fdv_usd": 2687.0,
+      "last_trade_ts": 1796528580
+    }
+  ],
+  "hash": "7264689ad5d7afde0ae227cee214a5e24c9927483ec3a1ab998cbbd626fb7365",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 30239.0,
+      "last_trade_age_s": 63
+    },
+    "checked_ts": 1796446179,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18500.0,
+        "kind": "market_cap",
+        "lag_s": 63,
+        "observed": {
+          "high": 30238.860339926327,
+          "low": 13262.401639365755
+        },
+        "quote": "MC: $18.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796446143,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123093"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 14111.0,
+          "first_pool_at": "2026-12-05T04:49:04Z",
+          "mint": "28UsthutAjDBvXynJfZDBJcBPHqxGLBTzDTGeNGEpump"
+        },
+        {
+          "fdv_usd": 7886.0,
+          "first_pool_at": "2025-06-17T14:13:38Z",
+          "mint": "7YdAFt1TdntrhS3sFUdKEnmJhDQ6z3EHcmuQrcfMpump"
+        },
+        {
+          "fdv_usd": 3087.0,
+          "first_pool_at": "2026-12-05T03:56:28Z",
+          "mint": "8tyUcz6Y4aaxJUfJ5FewBQQswP9RaAiYKzTcY8Phpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796446179,
+      "slot": 477648327,
+      "supply": 988528927.672219
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796446178,
+        "path": "/onchain/networks/solana/tokens/3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796446178,
+        "path": "/onchain/networks/solana/tokens/3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump/info"
+      },
+      {
+        "fetched_ts": 1796446178,
+        "path": "/onchain/networks/solana/tokens/3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796446178,
+        "path": "/onchain/networks/solana/tokens/3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump/ohlcv/minute?aggregate=1&before_timestamp=1796446143&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796446179,
+        "path": "/onchain/networks/solana/tokens/3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump/ohlcv/hour?aggregate=1&before_timestamp=1796446143&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796446179,
+        "path": "/onchain/search/pools?query=CRAPTO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3ca5df6553a4912e9d583447a437dc8f66dc66860ee244cdc1d86e8e9e2446e2",
+    "token": {
+      "mint": "3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump",
+      "name": "Crapto",
+      "supply": 1000000000.0,
+      "symbol": "CRAPTO",
+      "top_pool": "DEjxh8tLJC2JyaLSwYwd347wwfvD9hRDroM7NWbkDeJx"
+    },
+    "v": 1
+  }
+}

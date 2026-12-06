@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:974e51c71e68457b7c07ee5f7d6203240a66647e5afeebb3e513955dc6ebd0ca",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5UjdLRUYah3y59dDjJDfG8ot6ptSXZxs1MGRnpWeTzgx4s4GSSRrbmCUBJsgeBNqnXcQpjvzECGekf4r8HxXGK7L",
+    "slot": 477781944
+  },
+  "corrections": [
+    {
+      "kind": "market_cap",
+      "note": "This post is a reply. The figure was read from the post it quotes (https://t.me/kolsignal/123056), not from its own text; the reader took the quoted block first (fixed 2026-12-06).",
+      "ts": 1796599073
+    }
+  ],
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:974e51c71e68457b7c07ee5f7d6203240a66647e5afeebb3e513955dc6ebd0ca",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "4Qxv9X9dLBU1c7zESt6MwUB49z1ps4dhu1iF4h13FfRijJzzfHdh4ALPfJX12BvVjD4aV8oyAgH9oxoUMfmwy4Lt",
+      "slot": 529650681
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -6.0,
+      "checked_ts": 1796455091,
+      "fdv_usd": 129256.0,
+      "last_trade_ts": 1796454900
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -63.1,
+      "checked_ts": 1796538012,
+      "fdv_usd": 50776.0,
+      "last_trade_ts": 1796537700
+    }
+  ],
+  "hash": "974e51c71e68457b7c07ee5f7d6203240a66647e5afeebb3e513955dc6ebd0ca",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 137532.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1796451399,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 61100.0,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 151147.67055485045,
+          "low": 118022.8335197497
+        },
+        "quote": "MC: $61.1k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796451351,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123108"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 25044.0,
+          "first_pool_at": "2026-12-04T20:45:34Z",
+          "mint": "EVh6eZ87DkrDK3zAR4zzrVqHEFJmChcsLP8YkmLhC8ry"
+        },
+        {
+          "fdv_usd": 17045.0,
+          "first_pool_at": "2025-06-30T04:01:04Z",
+          "mint": "2KiHzSXdnenDoDNsVsjU6VcvgyyDK27iSoZv6TNDpump"
+        },
+        {
+          "fdv_usd": 6191.0,
+          "first_pool_at": "2026-12-03T23:54:24Z",
+          "mint": "7Bya94jh1KY7d5stSNzE7YufXEMpSAFBkkUUePmfpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796451400,
+      "slot": 477672715,
+      "supply": 964027792.041422
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796451399,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796451399,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/info"
+      },
+      {
+        "fetched_ts": 1796451399,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796451399,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/ohlcv/minute?aggregate=1&before_timestamp=1796451351&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796451399,
+        "path": "/onchain/networks/solana/tokens/9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw/ohlcv/hour?aggregate=1&before_timestamp=1796451351&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796451400,
+        "path": "/onchain/search/pools?query=Poop&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "690f1728f6860064f1e32918b8e0cf7b24bd70a948642fb556afe5fabbc2ef8b",
+    "token": {
+      "mint": "9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw",
+      "name": "Poopcoin",
+      "supply": 1000000000.0,
+      "symbol": "Poop",
+      "top_pool": "6LwoH5AV1yub2jVvcbfaK6VfnfANsWhX5mYpUiLiP51f"
+    },
+    "v": 1
+  }
+}

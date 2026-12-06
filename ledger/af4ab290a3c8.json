@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:af4ab290a3c82496dbefb6d25eed5c1dd0450f16084b47cf8a3cae41acbc0074",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4uW1TNxavjzckHs76geVCqamfcWazV8PQbA4PiGWUjgztyV44DefyGJ2NjPg5YZeN2xPvusqsBp88Sx2SbVuKYEm",
+    "slot": 478262806
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 1.6,
+      "checked_ts": 1796581133,
+      "fdv_usd": 41281.0,
+      "last_trade_ts": 1796580840
+    }
+  ],
+  "hash": "af4ab290a3c82496dbefb6d25eed5c1dd0450f16084b47cf8a3cae41acbc0074",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 40620.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796577441,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37900.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 42898.38405353396,
+          "low": 36715.8292351236
+        },
+        "quote": "MC: $37.9k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 29.2,
+        "kind": "top10_pct",
+        "lag_s": 192,
+        "observed": {
+          "high": 27.774100000000004,
+          "low": 27.774100000000004
+        },
+        "quote": "Top 10: 29.2%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 192,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796577249,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89369"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 3082.0,
+          "first_pool_at": "2026-12-06T12:12:58Z",
+          "mint": "4UaEK5KrZdwCh3Wu8NAuWEeEQz8VQJ3fCRdR7UbAoq7z"
+        },
+        {
+          "fdv_usd": 2175.0,
+          "first_pool_at": "2026-08-30T20:55:40Z",
+          "mint": "UJ6gxj23qDyUJUXpRbZtvaGpwPfuGWr5mGTT7YFpump"
+        },
+        {
+          "fdv_usd": 1885.0,
+          "first_pool_at": "2026-12-06T15:47:19Z",
+          "mint": "Ca82nb6q8HFNq9qnZETHYkM4NYAfMVZW1qF3h5bypump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796577441,
+      "slot": 478262799,
+      "supply": 949642558.516891
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796577440,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796577440,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/info"
+      },
+      {
+        "fetched_ts": 1796577441,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796577441,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/ohlcv/minute?aggregate=1&before_timestamp=1796577249&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796577441,
+        "path": "/onchain/networks/solana/tokens/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump/ohlcv/hour?aggregate=1&before_timestamp=1796577249&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796577441,
+        "path": "/onchain/search/pools?query=Oscar&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "fd6c2df8e65540bb3e2c183ebfaf4f4eb4fa8fd3e1eb71df4adf03f237872313",
+    "token": {
+      "mint": "94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump",
+      "name": "Oscar's Pajama Party",
+      "supply": 1000000000.0,
+      "symbol": "Oscar",
+      "top_pool": "He3um3nwZTJmCkZ4r6rZ2jZSzr8AwYHFsNVFrfbsTPXq"
+    },
+    "v": 1
+  }
+}

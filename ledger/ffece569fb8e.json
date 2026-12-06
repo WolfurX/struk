@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ffece569fb8e4bcd18508b4526de4435a926320c576d70d8f9c6f0f6e59d86fc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5ra6k6qE2gLRF1LnsyEemiygnzyPyY2PicuX2oL58ejcZWBRMrHwfk1kodJGhK9AynGCETSijjmi6c2g9VSnhAzm",
+    "slot": 478232507
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 34.5,
+      "checked_ts": 1796574671,
+      "fdv_usd": 35628.0,
+      "last_trade_ts": 1796574420
+    }
+  ],
+  "hash": "ffece569fb8e4bcd18508b4526de4435a926320c576d70d8f9c6f0f6e59d86fc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 26484.0,
+      "last_trade_age_s": 35
+    },
+    "checked_ts": 1796570965,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28400.0,
+        "kind": "market_cap",
+        "lag_s": 35,
+        "observed": {
+          "high": 33591.86954409347,
+          "low": 25364.541613341145
+        },
+        "quote": "MC: $28.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796570855,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123474"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 53379.0,
+          "first_pool_at": "2026-12-05T02:43:04Z",
+          "mint": "2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk"
+        },
+        {
+          "fdv_usd": 29307.0,
+          "first_pool_at": "2026-12-06T12:13:07Z",
+          "mint": "77JBMmFqi32GQ3cSgroJDW9CjnjQeH71N6jGNAxXj3GG"
+        },
+        {
+          "fdv_usd": 5241.0,
+          "first_pool_at": "2026-12-04T16:12:11Z",
+          "mint": "Bha943yCBrJNaZeNxmR6MoQVn67YbP9BELDbipjY5p1h"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796570966,
+      "slot": 478232500,
+      "supply": 956317403.466612
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796570965,
+        "path": "/onchain/networks/solana/tokens/Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796570965,
+        "path": "/onchain/networks/solana/tokens/Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H/info"
+      },
+      {
+        "fetched_ts": 1796570965,
+        "path": "/onchain/networks/solana/tokens/Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796570965,
+        "path": "/onchain/networks/solana/tokens/Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H/ohlcv/minute?aggregate=1&before_timestamp=1796570855&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796570965,
+        "path": "/onchain/networks/solana/tokens/Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H/ohlcv/hour?aggregate=1&before_timestamp=1796570855&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796570966,
+        "path": "/onchain/search/pools?query=PQSB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1be2898dc29bd61810f7e7f4c0368333e717a196d8aa4c5a672b547115bfd4a9",
+    "token": {
+      "mint": "Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H",
+      "name": "Practical Quantum Safe Bitcoin",
+      "supply": 999999920.364827,
+      "symbol": "PQSB",
+      "top_pool": "3ZTEN2n4w41Kng3YDL1zDURc7Qu54hzNRxMtNmjGkkRV"
+    },
+    "v": 1
+  }
+}

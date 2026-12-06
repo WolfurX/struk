@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:84a7adb246b980913503f3bfdb00b85f9fe2ec7c23403bc9c2d32a514cdd02a0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5Eww2SwJHpEnrB79xjbryCWD2g8AWEDKzS2poFKrv7WP7eh66QGYWGtHrfpLMUVp9J6c6EuKXog3r6TDHq88nPqv",
+    "slot": 477780076
+  },
+  "earlier_anchors": [
+    {
+      "cluster": "devnet",
+      "memo": "struk:v1:84a7adb246b980913503f3bfdb00b85f9fe2ec7c23403bc9c2d32a514cdd02a0",
+      "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+      "signature": "43dn6WmVD9QYh7D35rbS5eJzS3SMjY46nFhLnakfhaNAxumfWcYdHg2dix9BHvo7BtKqMpxHZATndgpPmeFyQMcz",
+      "slot": 529682660
+    }
+  ],
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 99.3,
+      "checked_ts": 1796462487,
+      "fdv_usd": 318130.0,
+      "last_trade_ts": 1796462340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -88.0,
+      "checked_ts": 1796545400,
+      "fdv_usd": 19177.0,
+      "last_trade_ts": 1796545140
+    }
+  ],
+  "hash": "84a7adb246b980913503f3bfdb00b85f9fe2ec7c23403bc9c2d32a514cdd02a0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 159625.0,
+      "last_trade_age_s": 49
+    },
+    "checked_ts": 1796459090,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 175187.83,
+        "kind": "market_cap",
+        "lag_s": 49,
+        "observed": {
+          "high": 203488.92773701102,
+          "low": 112518.62283428891
+        },
+        "quote": "Market Cap: $175,187.83",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796458789,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115147"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 66418.0,
+          "first_pool_at": "2026-12-05T08:20:52Z",
+          "mint": "BQ6gMEFfVPg2QCAMKd8dyra3cSfo6aiP2ManS3bt7Qta"
+        },
+        {
+          "fdv_usd": 56297.0,
+          "first_pool_at": "2026-05-19T08:28:17Z",
+          "mint": "6PuC6gyVfZAATJwoArT49ajY9dibXc3YX9WyfXZbpmrQ"
+        },
+        {
+          "fdv_usd": 41824.0,
+          "first_pool_at": "2026-12-05T07:45:08Z",
+          "mint": "AEasY7fRUKqDTVXCSmDneJvVxPuq6BmznAnFbpxSgYv"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796459090,
+      "slot": 477708639,
+      "supply": 971485029.495096
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796459089,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796459089,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/info"
+      },
+      {
+        "fetched_ts": 1796459089,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796459090,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/ohlcv/minute?aggregate=1&before_timestamp=1796458789&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796459090,
+        "path": "/onchain/networks/solana/tokens/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump/ohlcv/hour?aggregate=1&before_timestamp=1796458789&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796459090,
+        "path": "/onchain/search/pools?query=NO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "835e1120a2bd7eff2fdc6d47110d1083485a31b2f0175c2bcff12188597310f4",
+    "token": {
+      "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
+      "name": "No Freeze",
+      "supply": 1000000000.0,
+      "symbol": "NO",
+      "top_pool": "F1vsxqAFUNk22jCcTSMF6FYBgGwpdWDyVXNVtWRLc9uE"
+    },
+    "v": 1
+  }
+}

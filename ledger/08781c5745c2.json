@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:08781c5745c219b69cb7b76553ebd155ddbcda38078aff2ec66689290d80514a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4Jyyja67wGi78r5B8RMQSM9ew1SxKfvgXEpgVP5hV4wRZv5pixwsafCYVouf3toEDnkpA7zpeNE5sbEfs4sNsU1N",
+    "slot": 478098488
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.6,
+      "checked_ts": 1796546017,
+      "fdv_usd": 1152.0,
+      "last_trade_ts": 1796545680
+    }
+  ],
+  "hash": "08781c5745c219b69cb7b76553ebd155ddbcda38078aff2ec66689290d80514a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 84165.0,
+      "last_trade_age_s": 72
+    },
+    "checked_ts": 1796542325,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 89576.05,
+        "kind": "market_cap",
+        "lag_s": 72,
+        "observed": {
+          "high": 84838.71571414264,
+          "low": 69519.60340336786
+        },
+        "quote": "Now Marketcap: $40,453.28 To $89,576.05",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796542272,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115876"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 183287918.0,
+          "first_pool_at": "2026-01-21T14:23:07Z",
+          "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+        },
+        {
+          "fdv_usd": 11192530.0,
+          "first_pool_at": "2026-11-30T06:01:12Z",
+          "mint": "CoQsVXH5koYTM9jFP42iZhtUiYxFe7eK9uAgazPLc4Bo"
+        },
+        {
+          "fdv_usd": 134874.0,
+          "first_pool_at": "2024-07-13T22:59:16Z",
+          "mint": "KMnDBXcPXoz6oMJW5XG4tXdwSWpmWEP2RQM1Uujpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796542325,
+      "slot": 478098480,
+      "supply": 962487231.46463
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796542325,
+        "path": "/onchain/networks/solana/tokens/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796542325,
+        "path": "/onchain/networks/solana/tokens/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump/info"
+      },
+      {
+        "fetched_ts": 1796542325,
+        "path": "/onchain/networks/solana/tokens/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796542325,
+        "path": "/onchain/networks/solana/tokens/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump/ohlcv/minute?aggregate=1&before_timestamp=1796542272&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796542325,
+        "path": "/onchain/networks/solana/tokens/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump/ohlcv/hour?aggregate=1&before_timestamp=1796542272&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796542326,
+        "path": "/onchain/search/pools?query=FIGHT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4408d0ed4c73e7243573e22e64c1cd34170ad61800e15fa6df360e9f4c396142",
+    "token": {
+      "mint": "DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump",
+      "name": "FIGHT",
+      "supply": 991860854.335864,
+      "symbol": "FIGHT",
+      "top_pool": "5aEsQTKPW2vUcRLaKRCdEbRaDk71Twx2DoypbtwgEiLT"
+    },
+    "v": 1
+  }
+}

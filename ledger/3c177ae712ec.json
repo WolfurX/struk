@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3c177ae712ecf263544d39a42e9a09fd9a4062d1fa10c1e9ea9f0d34d1c70cfc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5uaMWQc2CCnveHWpo2dNBDZEAAeBGg6YBYSyvWS7ZJp8s1tQXAwD5W1i2wcqMJP7ooUcSABjmGF9R9xC3eTKx4G3",
+    "slot": 477789478
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -1.3,
+      "checked_ts": 1796479938,
+      "fdv_usd": 72146.0,
+      "last_trade_ts": 1796479740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -87.0,
+      "checked_ts": 1796562650,
+      "fdv_usd": 9533.0,
+      "last_trade_ts": 1796562480
+    }
+  ],
+  "hash": "3c177ae712ecf263544d39a42e9a09fd9a4062d1fa10c1e9ea9f0d34d1c70cfc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 73113.0,
+      "last_trade_age_s": 45
+    },
+    "checked_ts": 1796476357,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 69600.0,
+        "kind": "market_cap",
+        "lag_s": 45,
+        "observed": {
+          "high": 77921.86483344504,
+          "low": 61145.17932232359
+        },
+        "quote": "MC: $69.6k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 18.9,
+        "kind": "top10_pct",
+        "lag_s": 172,
+        "observed": {
+          "high": 17.209799999999998,
+          "low": 17.209799999999998
+        },
+        "quote": "Top 10: 18.9%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 172,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796476185,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89282"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 11888474.0,
+          "first_pool_at": "2026-12-05T11:34:48Z",
+          "mint": "BzVtE98MtrhXeh3oHGsjbt1fw3S2wbKjZQDXHLbSKXka"
+        },
+        {
+          "fdv_usd": 787740.0,
+          "first_pool_at": "2026-12-04T17:37:35Z",
+          "mint": "3gYXtnRJfjxrEAywkvELoRgy1mQKPwAqDKQh3s29rzzd"
+        },
+        {
+          "fdv_usd": 695746.0,
+          "first_pool_at": "2026-12-05T11:38:07Z",
+          "mint": "8uWYhwPf2Jitc7JpC1Pr4MU8BEJePor49t9pEBdzRUyJ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796476357,
+      "slot": 477789474,
+      "supply": 937764128.791778
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796476357,
+        "path": "/onchain/networks/solana/tokens/4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796476357,
+        "path": "/onchain/networks/solana/tokens/4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump/info"
+      },
+      {
+        "fetched_ts": 1796476357,
+        "path": "/onchain/networks/solana/tokens/4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796476357,
+        "path": "/onchain/networks/solana/tokens/4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump/ohlcv/minute?aggregate=1&before_timestamp=1796476185&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796476357,
+        "path": "/onchain/networks/solana/tokens/4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump/ohlcv/hour?aggregate=1&before_timestamp=1796476185&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796476358,
+        "path": "/onchain/search/pools?query=Satoshi&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "23a6dd9be457fb6fa9250f8fb2fed060aa1c96972105285aff83348dd02f0c24",
+    "token": {
+      "mint": "4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump",
+      "name": "Satoshi  Coin",
+      "supply": 1000000000.0,
+      "symbol": "Satoshi",
+      "top_pool": "Gni89vAjeqJRtrUu821AniUEUV5ECrSoWa6RrrVyb16E"
+    },
+    "v": 1
+  }
+}

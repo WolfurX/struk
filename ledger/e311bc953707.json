@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e311bc9537070d0fdfe439dbc0f49f3de6fb5f99dc9c5f757b72a24ea0a3c90a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "65RCJuWKQT5rP6PZUxTdPf9JSEu4Cu7WkJxuR4KLNk4a9hpiRgPCoCUdBxwACUncjXmFoeWNg9UNjqv82fArmkVD",
+    "slot": 477971480
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -33.1,
+      "checked_ts": 1796518949,
+      "fdv_usd": 19064.0,
+      "last_trade_ts": 1796518740
+    }
+  ],
+  "hash": "e311bc9537070d0fdfe439dbc0f49f3de6fb5f99dc9c5f757b72a24ea0a3c90a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 28507.0,
+      "last_trade_age_s": 12
+    },
+    "checked_ts": 1796515256,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 27000.0,
+        "kind": "market_cap",
+        "lag_s": 12,
+        "observed": {
+          "high": 39454.57521947916,
+          "low": 26182.35351395172
+        },
+        "quote": "MC: $27k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796515212,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123315"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 3236.0,
+          "first_pool_at": "2026-12-05T02:00:24Z",
+          "mint": "8gdpHaWQPjreTBMqBAC2A569yZ6rVbm4jWxw5LtHNiGZ"
+        },
+        {
+          "fdv_usd": 2937.0,
+          "first_pool_at": "2026-12-05T02:00:23Z",
+          "mint": "H4EToUgqeL3HuUW8k8SnHWUZYwn1VJycDwTrwE52pump"
+        },
+        {
+          "fdv_usd": 2908.0,
+          "first_pool_at": "2026-12-05T02:05:34Z",
+          "mint": "26LpySYaMpaxEW4o5Y9aWdvfKrjj7L6ECBcMynkrpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796515256,
+      "slot": 477971472,
+      "supply": 960506412.219978
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796515255,
+        "path": "/onchain/networks/solana/tokens/Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796515255,
+        "path": "/onchain/networks/solana/tokens/Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2/info"
+      },
+      {
+        "fetched_ts": 1796515255,
+        "path": "/onchain/networks/solana/tokens/Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796515256,
+        "path": "/onchain/networks/solana/tokens/Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2/ohlcv/minute?aggregate=1&before_timestamp=1796515212&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796515256,
+        "path": "/onchain/networks/solana/tokens/Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2/ohlcv/hour?aggregate=1&before_timestamp=1796515212&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796515256,
+        "path": "/onchain/search/pools?query=JACKY&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "474fd3fbf8e3104418defae90f43860540366dad91ec1474ef7f19ff63137758",
+    "token": {
+      "mint": "Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2",
+      "name": "Justice For Jacky Liang",
+      "supply": 1000000000.0,
+      "symbol": "JACKY",
+      "top_pool": "FPFcp2PokBxhRKVKsetA5j5GSvuM5EH6si8Je94kTbbQ"
+    },
+    "v": 1
+  }
+}
