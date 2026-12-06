@@ -93,22 +93,19 @@ form summary{font-size:.875rem}
 .bars i::after{content:"";position:absolute;left:0;right:var(--g,1px);top:var(--top);height:var(--h);background:var(--soft)}
 .bars i.d::after{background:var(--bad)}
 .bars i.u::after{background:var(--ok)}
-.chart{height:10rem;margin:.75rem 0 .5rem;padding-left:3.25rem}
-.chart b{position:absolute;left:0;right:0;border-top:1px solid var(--line);font:400 .75rem/1 var(--mono);color:var(--muted)}
-.chart b span{position:absolute;left:0;top:-.4rem;background:var(--paper);padding-right:.375rem}
-.lines{position:relative;height:15rem;padding-right:0}
-.lines svg{display:block;width:100%;height:100%;overflow:visible}
-.lines polyline{fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.lines .d{stroke:var(--bad);opacity:.5}
-.lines .u{stroke:var(--ok)}
-.lines .m{stroke:var(--ink);stroke-width:3}
-.lines em{position:absolute;right:0;transform:translateY(-135%);font:600 .875rem/1 var(--mono);font-style:normal;background:var(--paper);padding:.125rem 0 .125rem .25rem}
-.ticks{display:flex;justify-content:space-between;max-width:none;padding-left:3.25rem;margin:.375rem 0 .5rem;font:400 .75rem/1 var(--mono);color:var(--muted)}
-.key .ln::before{height:2px;vertical-align:middle}
+.path{position:relative;height:13rem;margin:1rem 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.path svg{display:block;width:100%;height:100%;overflow:visible}
+.path polyline{fill:none;stroke:var(--bad);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.path polygon{fill:var(--bad);opacity:.08}
+.path line{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
+.path i{position:absolute;width:.75rem;height:.75rem;margin:-.375rem 0 0 -.375rem;border-radius:50%;background:var(--bad);box-shadow:0 0 0 3px var(--paper)}
+.path u{position:absolute;left:0;bottom:.375rem;font:400 .75rem/1 var(--mono);color:var(--muted);text-decoration:none}
+.steps{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;max-width:none;margin:.625rem 0 1rem;text-align:center;font-size:.8125rem;line-height:1.3;color:var(--muted)}
+.steps b{display:block;font:700 1.5rem/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--ink)}
+.steps b.down{color:var(--bad)}
+.steps b.up{color:var(--ok)}
 .strip{display:inline-flex;width:9rem;height:1.5rem;vertical-align:middle}
 .strip i{max-width:.5rem}
-.key{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-size:.875rem;color:var(--muted);margin:0 0 .75rem}
-.key span::before{content:"";display:inline-block;width:.625rem;height:.625rem;margin-right:.375rem;background:var(--c)}
 @media (prefers-reduced-motion:no-preference){
  .slip:target .gap i{animation:part .3s var(--out) .15s backwards}
  .post .strike path,.post .tick path{animation:draw .25s var(--out) calc(.3s + var(--i)*.12s) backwards}
@@ -493,60 +490,56 @@ fn bars(changes: &[f64]) -> String {
         .collect()
 }
 
-/// Every token as one line from its first post through the measured points, 1 hour and 24 hours
-/// later, like a price chart that starts at the post; the typical (median) path is drawn bold.
-/// Lines stop at +100%, which the axis says. Nothing is drawn for fewer than five tokens.
+/// The typical token as one line, like a price chart that starts at the post: the median change
+/// at each follow-up, each counted over the tokens that have that figure (a point needs five).
+/// Empty without the 24 hour point.
 fn outcome_chart(all: &[ledger::Summary]) -> String {
-    // The first listed post of each token that has its 24 hour figure: (posted, change at 1 h, change at 24 h).
-    let mut first: std::collections::HashMap<&str, (i64, Option<f64>, f64)> = std::collections::HashMap::new();
-    for s in all.iter().filter(|s| s.listed && !s.mint.is_empty()) {
-        if let Some(day) = s.change_after(86_400) {
-            let slot = first.entry(&s.mint).or_insert((s.posted_ts, s.change_after(3_600), day));
-            if s.posted_ts < slot.0 {
-                *slot = (s.posted_ts, s.change_after(3_600), day);
-            }
-        }
-    }
-    if first.len() < 5 {
-        return String::new();
-    }
-    let median = |mut v: Vec<f64>| {
-        v.sort_by(f64::total_cmp);
-        let n = v.len();
-        if n % 2 == 1 { v[n / 2] } else { (v[n / 2 - 1] + v[n / 2]) / 2.0 }
-    };
-    let y = |change: f64| 50.0 - change.clamp(-100.0, 100.0) / 2.0;
-    let path = |hour: Option<f64>, day: f64| match hour {
-        Some(h) => format!("0,50 50,{:.1} 100,{:.1}", y(h), y(day)),
-        None => format!("0,50 100,{:.1}", y(day)),
-    };
-    // Losers under the winners, the worst last among the losers, so the red field reads as one.
-    let mut tokens: Vec<&(i64, Option<f64>, f64)> = first.values().collect();
-    tokens.sort_by(|a, b| b.2.total_cmp(&a.2).then(a.0.cmp(&b.0)));
-    type Path<'a> = &'a (i64, Option<f64>, f64);
-    let (ups, downs): (Vec<Path>, Vec<Path>) = tokens.into_iter().partition(|t| t.2 > 0.0);
-    let lines: String = downs
+    // (seconds after the post, median change, tokens counted)
+    let points: Vec<(i64, f64, usize)> = ledger::FOLLOW_AFTER_S
         .iter()
-        .chain(ups.iter())
-        .map(|t| {
-            let class = if t.2 > 0.0 { " class=\"u\"" } else if t.2 <= -90.0 { " class=\"d\"" } else { "" };
-            format!("<polyline{class} points=\"{}\"/>", path(t.1, t.2))
+        .filter_map(|after| {
+            let mut changes = ledger::per_token(all, *after);
+            changes.sort_by(f64::total_cmp);
+            let n = changes.len();
+            (n >= 5).then(|| (*after, if n % 2 == 1 { changes[n / 2] } else { (changes[n / 2 - 1] + changes[n / 2]) / 2.0 }, n))
         })
         .collect();
-    let hours: Vec<f64> = first.values().filter_map(|t| t.1).collect();
-    let (mid_hour, mid_day) = ((!hours.is_empty()).then(|| median(hours)), median(first.values().map(|t| t.2).collect()));
-    let (n, lost, up) = (first.len(), first.values().filter(|t| t.2 <= -90.0).count(), ups.len());
+    if !points.iter().any(|p| p.0 == 86_400) {
+        return String::new();
+    }
+    let day = ledger::per_token(all, 86_400);
+    // The post and each point sit at the middle of equal columns, so the figures line up under them.
+    // The plot runs from the highest point (0% at least) down to -100%.
+    let top = points.iter().map(|p| p.1).fold(0.0, f64::max);
+    let x = |i: usize| (i as f64 + 0.5) * 100.0 / (points.len() + 1) as f64;
+    let y = |change: f64| (top - change.max(-100.0)) / (top + 100.0) * 100.0;
+    let (mut line, mut drops, mut dots) = (String::new(), String::new(), String::new());
+    let mut steps = "<span><b>0%</b>the post</span>".to_string();
+    for (i, change) in std::iter::once(0.0).chain(points.iter().map(|p| p.1)).enumerate() {
+        let (px, py) = (x(i), y(change));
+        line += &format!("{px:.1},{py:.1} ");
+        drops += &format!("<line x1=\"{px:.1}\" y1=\"{py:.1}\" x2=\"{px:.1}\" y2=\"100\"/>");
+        dots += &format!("<i style=\"left:{px:.1}%;top:{py:.1}%\"></i>");
+    }
+    for (after, change, _) in &points {
+        steps += &format!("<span><b class=\"{}\">{}</b>{} later</span>", if *change < 0.0 { "down" } else { "up" }, pct_text(*change), span_words(*after));
+    }
+    let said: Vec<String> = points.iter().map(|(after, change, _)| format!("{} after {}", pct_text(*change), span_words(*after))).collect();
+    let counted: Vec<String> = points.iter().map(|(after, _, n)| format!("{n} at {}", span_words(*after))).collect();
     format!(
-        "<div class=\"chart lines\" role=\"img\" aria-label=\"{n} tokens from their first post to 24 hours later: the typical one ends at {mid}, {lost} lost 90% or more, {up} went up.\">\
-         <b style=\"top:0\"><span>+100%</span></b><b style=\"top:50%\"><span>0%</span></b><b style=\"top:100%\"><span>-100%</span></b>\
-         <svg viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\">{lines}<polyline class=\"m\" points=\"{}\"/></svg>\
-         <em style=\"top:{:.1}%\">typical {mid}</em></div>\
-         <p class=\"ticks\"><span>the post</span><span>1 hour later</span><span>24 hours later</span></p>\
-         <p class=\"key\"><span class=\"ln\" style=\"--c:var(--bad)\">lost 90% or more</span><span class=\"ln\" style=\"--c:var(--soft)\">lost less</span><span class=\"ln\" style=\"--c:var(--ok)\">went up</span>\
-         Each line is one token, measured 1 hour and 24 hours after its first post.</p>",
-        path(mid_hour, mid_day),
-        y(mid_day),
-        mid = pct_text(mid_day),
+        "<div class=\"path\" role=\"img\" aria-label=\"The typical token from its first post: {}.\">\
+         <svg viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\">{drops}<polygon points=\"{first:.1},100 {line} {last:.1},100\"/><polyline points=\"{line}\"/></svg>{dots}<u>-100%</u></div>\
+         <p class=\"steps\">{steps}</p>\
+         <p>Within 24 hours, <b>{lost} of {n} tokens lost 90% or more</b> and {up} went up.</p>\
+         <p class=\"muted\">Typical means the middle token: half did better, half did worse. Tokens measured: {}. Each is counted once, from its first post.</p>",
+        said.join(", "),
+        counted.join(", "),
+        first = x(0),
+        last = x(points.len()),
+        line = line.trim_end(),
+        lost = day.iter().filter(|c| **c <= -90.0).count(),
+        n = day.len(),
+        up = day.iter().filter(|c| **c > 0.0).count(),
     )
 }
 
@@ -585,8 +578,11 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
             ))
         })
         .collect();
-    if !headline.is_empty() {
-        body += &format!("<h2>What the tokens did next</h2>{}<ul class=\"claims\">{}</ul>", outcome_chart(all), headline.join(""));
+    let chart = outcome_chart(all);
+    if !chart.is_empty() {
+        body += &format!("<h2>What the typical token did after the post</h2>{chart}");
+    } else if !headline.is_empty() {
+        body += &format!("<h2>What the tokens did next</h2><ul class=\"claims\">{}</ul>", headline.join(""));
     }
     let day_ago = now - 86_400;
     let agent_day = ledger::filed_since(all, day_ago, Some("telegram"));
