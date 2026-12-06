@@ -47,8 +47,12 @@ button:active{background:#3a414c}
 button:disabled{background:var(--muted);cursor:default}
 .alert{color:var(--bad)}
 footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
-.top{display:grid;gap:2.5rem;align-items:start}
+.top{display:grid;gap:1.5rem;align-items:start;grid-template-areas:"a" "m" "f"}
 .top>*{min-width:0}
+.top .a{grid-area:a}
+.top .m{grid-area:m}
+.top .f{grid-area:f}
+.top form{margin-top:0}
 .slip{max-width:30rem;margin:1.5rem 0 0;scroll-margin-top:6rem;font-family:var(--mono);font-size:.875rem;font-variant-numeric:tabular-nums;font-variant-ligatures:none}
 .slip h2{font-size:.875rem;margin:1.25rem 0 .25rem;padding-top:1rem;border-top:1px dashed #7b8492}
 .slip dl{margin:0;display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.125rem .75rem}
@@ -62,13 +66,21 @@ form summary{font-size:.875rem}
 .slip details{margin-top:1.25rem;border-top:1px dashed #7b8492}
 .slip .gap{margin:.5rem 0 .125rem}
 .slip .ends{display:none}
-.caught{border-top:1px solid var(--ink);padding-top:1rem;max-width:30rem}
-.caught .q{font:600 1.5rem/1.2 var(--mono);font-variant-ligatures:none;margin:.75rem 0 1rem;overflow-wrap:anywhere}
-.caught .v{font-size:1.125rem;margin:.75rem 0 .25rem}
-.caught .v b{font-weight:700}
-.caught .gap{height:2.75rem;margin:1rem 0 .375rem}
-.caught .gap u{top:.875rem;bottom:.875rem}
-.caught .gap i::after{left:-2px;width:4px}
+.marked{max-width:30rem}
+.marked .v{font-size:1.0625rem;font-weight:600;margin:.875rem 0 .25rem}
+.post{position:relative;background:#f2f4f7;border-radius:4px;padding:1rem 1.125rem 1.125rem}
+.post .by{font-size:.875rem;color:var(--muted);margin:0 0 .5rem;padding-right:4.75rem}
+.grade{position:absolute;top:-1rem;right:.625rem;width:4.25rem;height:3.25rem;display:grid;place-items:center;font:400 1.625rem/1 Kalam,"Comic Sans MS",cursive;color:var(--bad);transform:rotate(-7deg)}
+.grade svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.grade path{fill:none;stroke:var(--bad);stroke-width:2;stroke-linecap:round;stroke-dasharray:1}
+.post ul{list-style:none;margin:0;padding:0}
+.post li{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;min-height:2.75rem;font:500 1.1875rem/1.4 var(--mono);font-variant-ligatures:none}
+.q{position:relative;display:inline-block;overflow-wrap:anywhere}
+.strike{position:absolute;left:-.3rem;top:0;width:calc(100% + .6rem);height:100%;overflow:visible;pointer-events:none}
+.strike path,.tick path{fill:none;stroke:var(--bad);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1}
+.tick{width:1.25rem;height:1rem;flex:none;overflow:visible;vertical-align:-.125rem}
+.tick path{stroke:var(--ok);stroke-width:2.6}
+.pen{font:400 1.75rem/1 Kalam,"Comic Sans MS",cursive;color:var(--bad);transform:rotate(-2deg);white-space:nowrap}
 .gap{position:relative;height:1.75rem;margin:.5rem 0 .25rem;overflow:hidden}
 .gap::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
 .gap u{position:absolute;top:.5rem;bottom:.5rem;left:var(--l);width:max(var(--w),.375rem);background:var(--ink)}
@@ -90,11 +102,16 @@ form summary{font-size:.875rem}
 .key span::before{content:"";display:inline-block;width:.625rem;height:.625rem;margin-right:.375rem;background:var(--c)}
 @media (prefers-reduced-motion:no-preference){
  .slip:target .gap i{animation:part .3s var(--out) .15s backwards}
+ .post .strike path,.post .tick path{animation:draw .25s var(--out) calc(.3s + var(--i)*.12s) backwards}
+ .post .pen,.grade span{animation:ink .2s var(--out) calc(.45s + var(--i)*.12s) backwards}
+ .grade path{animation:draw .3s var(--out) calc(.3s + var(--i)*.12s) backwards}
 }
 @keyframes part{from{transform:translateX(var(--from))}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes ink{from{opacity:0}}
 @media (min-width:60rem){
- .top{grid-template-columns:minmax(0,1fr) 23rem;gap:3.5rem}
- .caught{margin-top:1.75rem}
+ .top{grid-template-columns:minmax(0,1fr) 24rem;grid-template-rows:auto 1fr;gap:1.5rem 3.5rem;grid-template-areas:"a m" "f m"}
+ .marked{margin-top:2.25rem}
 }
 @media (min-width:48rem){
  .rows>li{grid-template-columns:13rem 8rem minmax(0,1fr) 12rem}
@@ -384,26 +401,70 @@ fn gap(f: &Value) -> Option<String> {
     ))
 }
 
-/// The newest market cap claim that was far off, drawn beside the form.
-fn caught(entry: &Value, now: i64) -> Option<String> {
-    let receipt = &entry["receipt"];
-    let f = receipt["findings"].as_array()?.iter().find(|f| f["kind"] == "market_cap" && f["verdict"] == "far_off")?;
-    if ledger::correction(entry, "market_cap").is_some() {
-        return None;
+/// A claim's quote with the pen's mark on it: struck when the data disagrees, ticked when it
+/// agrees, bare when it was not judged or the finding was withdrawn.
+fn marked_quote(entry: &Value, f: &Value, i: usize) -> String {
+    const STROKES: [&str; 3] = ["M1 7 C 22 3 45 10 99 5", "M1 5 C 30 9 62 2 99 7", "M1 6 C 18 8 70 3 99 6"];
+    let quote = esc(&crate::feed::unescape(f["quote"].as_str().unwrap_or("")));
+    let live = ledger::correction(entry, f["kind"].as_str().unwrap_or("")).is_none();
+    match f["verdict"].as_str() {
+        Some("off" | "far_off") if live => format!(
+            "<span class=\"q\">{quote}<svg class=\"strike\" viewBox=\"0 0 100 12\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path pathLength=\"1\" d=\"{}\"/></svg></span>",
+            STROKES[i % 3]
+        ),
+        Some("matches") if live => {
+            format!("<span class=\"q\">{quote}</span> <svg class=\"tick\" viewBox=\"0 0 22 18\" aria-hidden=\"true\"><path pathLength=\"1\" d=\"M2 10 L8 16 L20 2\"/></svg>")
+        }
+        _ => format!("<span class=\"q\">{quote}</span>"),
     }
-    let (said, low, high) = (f["claimed"].as_f64()?, f["observed"]["low"].as_f64()?, f["observed"]["high"].as_f64()?);
-    let (times, way) = if said > high && high > 0.0 { (said / high, "higher") } else if said > 0.0 { (low / said, "lower") } else { return None };
-    let times = if times >= 10.0 { format!("{times:.0}") } else { format!("{times:.1}") };
-    let next = followups(entry, false).into_iter().next().filter(|_| entry["followups"].as_array().is_some_and(|a| !a.is_empty()));
+}
+
+/// A recent post beside the form, marked like corrected homework: each claim's own words, the
+/// wrong ones struck with the data's figure written next to them, the true ones ticked. Prefers
+/// the newest post with both kinds; every line shown was judged and still stands.
+fn marked_post(rows: &[Value], now: i64) -> Option<String> {
+    // A post with ticks beside its strike shows the idea best (2 a true claim, up to two), then a
+    // wrong market cap (1); the newest wins a tie.
+    let score = |e: &Value| -> Option<usize> {
+        let findings = e["receipt"]["findings"].as_array()?;
+        let judged = findings.iter().all(|f| matches!(f["verdict"].as_str(), Some("matches" | "off" | "far_off")) && ledger::correction(e, f["kind"].as_str().unwrap_or("")).is_none());
+        let wrong = findings.iter().filter(|f| f["verdict"] != "matches").count();
+        let cap = findings.iter().any(|f| f["kind"] == "market_cap" && f["verdict"] != "matches");
+        (ledger::listed(e) && judged && (1..=4).contains(&findings.len()) && wrong > 0).then_some(2 * (findings.len() - wrong).min(2) + usize::from(cap))
+    };
+    let best = rows.iter().filter_map(score).max()?;
+    let entry = rows.iter().find(|e| score(e) == Some(best))?;
+    let receipt = &entry["receipt"];
+    let findings = receipt["findings"].as_array()?;
+    let right = findings.iter().filter(|f| f["verdict"] == "matches").count();
+    let items: String = receipt["findings"]
+        .as_array()?
+        .iter()
+        .enumerate()
+        .map(|(i, f)| {
+            let kind = f["kind"].as_str().unwrap_or("");
+            let pen = match (f["verdict"] != "matches", f["observed"]["low"].as_f64(), f["observed"]["high"].as_f64()) {
+                (true, _, _) if kind.ends_with("_revoked") => "not revoked".to_string(),
+                (true, Some(low), Some(high)) if figure(kind, low) == figure(kind, high) => figure(kind, low),
+                (true, Some(low), Some(high)) => format!("{} to {}", figure(kind, low), figure(kind, high)),
+                _ => String::new(),
+            };
+            let pen = if pen.is_empty() { pen } else { format!(" <span class=\"pen\">{pen}</span>") };
+            format!("<li style=\"--i:{}\">{}{pen}</li>", i.min(4), marked_quote(entry, f, i))
+        })
+        .collect();
+    let next = followups(entry, true).into_iter().next().filter(|_| entry["followups"].as_array().is_some_and(|a| !a.is_empty()));
     Some(format!(
-        "<div class=\"caught\"><p class=\"muted\">{} ago, {} on {}</p><p class=\"q\">\u{201c}{}\u{201d}</p>{}\
-         <p class=\"v\"><b class=\"far_off\">Far off:</b> {times}x {way} than the data.</p>{}\
-         <p><a href=\"/r/{}.html\">See the full check</a></p></div>",
-        span((now - receipt["post"]["posted_ts"].as_i64().unwrap_or(now)).max(0)),
+        "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Kalam&amp;display=swap\">\
+         <div class=\"marked m\"><div class=\"post\"><p class=\"by\">{}, {} ago, on {}</p><ul>{items}</ul>\
+         <p class=\"grade\" style=\"--i:{}\" aria-hidden=\"true\"><svg viewBox=\"0 0 68 52\" preserveAspectRatio=\"none\"><path pathLength=\"1\" d=\"M36 4 C 14 2 3 14 4 27 C 5 42 20 49 37 48 C 55 47 65 36 64 24 C 63 10 48 3 30 6\"/></svg><span>{right}/{}</span></p></div>\
+         <p class=\"v\">{}</p>{}<p><a href=\"/r/{}.html\">See the full check</a></p></div>",
         author_html(receipt),
+        span((now - receipt["post"]["posted_ts"].as_i64().unwrap_or(now)).max(0)),
         esc(&symbol(receipt)),
-        esc(&crate::feed::unescape(f["quote"].as_str().unwrap_or(""))),
-        gap(f)?,
+        findings.len().min(4),
+        findings.len(),
+        verdict_sentence(entry),
         next.map(|n| format!("<p>{n}</p>")).unwrap_or_default(),
         esc(ledger::id(entry)),
     ))
@@ -449,7 +510,7 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
     let count = |v: &str| verdicts().filter(|x| *x == v).count();
     let (matches, off, far) = (count("matches"), count("off"), count("far_off"));
     let mut body = format!(
-        "<div class=\"top\"><div><h2 class=\"hero\">Fact checker for crypto KOLs.</h2><p class=\"lede\">{}</p>",
+        "<div class=\"top\"><div class=\"a\"><h2 class=\"hero\">Fact checker for crypto KOLs.</h2><p class=\"lede\">{}</p></div><div class=\"f\">",
         if form { LEDE } else { "struk checks the claims in posts about Solana tokens against on-chain data, then follows each price for a week." }
     );
     if let Some(alert) = alert {
@@ -459,7 +520,7 @@ pub fn index(all: &[ledger::Summary], rows: &[Value], form: bool, alert: Option<
         body += FORM;
     }
     body += "</div>";
-    body += &rows.iter().filter(|e| ledger::listed(e)).find_map(|e| caught(e, now)).unwrap_or_default();
+    body += &marked_post(rows, now).unwrap_or_default();
     body += "</div>";
     let headline: Vec<String> = [86_400, 3_600]
         .iter()
@@ -623,14 +684,13 @@ pub fn receipt_page(entry: &Value, cluster: &str, track: Option<&ledger::Track>)
 
     body += "<h2>The claims</h2><ul>";
     let findings = receipt["findings"].as_array().map(Vec::as_slice).unwrap_or(&[]);
-    for f in findings {
+    for (i, f) in findings.iter().enumerate() {
         // The scale is drawn for a finding that was judged and still stands.
         let judged = matches!(f["verdict"].as_str(), Some("matches" | "off" | "far_off")) && ledger::correction(entry, f["kind"].as_str().unwrap_or("")).is_none();
         body += &format!(
-            "<li>{}<br><span class=\"muted\">\u{201c}{}\u{201d}</span>{}{}<br>{}</li>",
+            "<li>{}<br><span class=\"muted\">{}</span>{}{}<br>{}</li>",
             kind_label(f["kind"].as_str().unwrap_or("")),
-            // Some sources hand over text with HTML entities already in it.
-            esc(&crate::feed::unescape(f["quote"].as_str().unwrap_or(""))),
+            marked_quote(entry, f, i),
             gap(f).filter(|_| judged).unwrap_or_else(|| "<br>".to_string()),
             esc(&finding_text(f, receipt["at_post"]["fdv_usd"].as_f64())),
             verdict_html(entry, f)
