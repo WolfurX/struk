@@ -93,7 +93,8 @@ fn parse_messages(html: &str) -> Vec<(Post, bool)> {
     for block in html.split("data-post=\"").skip(1) {
         let Some(id) = block.split('"').next() else { continue };
         let edited = block.contains("tgme_widget_message_meta\">edited");
-        let text = block.find("<div class=\"tgme_widget_message_text").and_then(|at| div_body(block, at)).map(plain);
+        // The message's own text: a reply quotes its parent first, in `js-message_reply_text`.
+        let text = block.find("<div class=\"tgme_widget_message_text js-message_text\"").and_then(|at| div_body(block, at)).map(plain);
         let posted = block.rfind("<time datetime=\"").and_then(|at| time::parse(block[at + 16..].split('"').next()?));
         if let (Some(text), Some(posted_ts), Some((channel, _))) = (text, posted, id.split_once('/')) {
             let post = Post { url: format!("https://t.me/{id}"), author: format!("t.me/{channel}"), posted_ts, text, source: "telegram".to_string() };
@@ -173,5 +174,19 @@ mod tests {
         assert_eq!(posts[0].text, "Test Coin $TEST\n\nCA: So11111111111111111111111111111111111111112\nMC: $15.8k & risingx");
         assert!(looks_like_pitch(&posts[0].text));
         assert!(!looks_like_pitch("gm, market is up $2 today"));
+    }
+
+    #[test]
+    fn a_reply_is_read_by_its_own_text_not_the_quoted_one() {
+        // A reply's block quotes its parent before its own text (shape of t.me/s/kolsignal, 2026-12-06):
+        // the parent's figures are an earlier call, not what the reply states at its own time.
+        let html = r#"<div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="examplecalls/50">
+<a class="tgme_widget_message_reply" href="https://t.me/examplecalls/44"><div class="tgme_widget_message_author">Example Calls</div>
+<div class="tgme_widget_message_text js-message_reply_text" dir="auto">Test Coin $TEST CA: So11111111111111111111111111111111111111112 MC: $13.1k</div></a>
+<div class="tgme_widget_message_text js-message_text" dir="auto">#TEST 44.4x $13.1k to $583.2k</div>
+<a class="tgme_widget_message_date" href="https://t.me/examplecalls/50"><time datetime="2026-12-06T08:15:00+00:00" class="time">08:15</time></a></div></div>"#;
+        let posts = parse_channel(html);
+        assert_eq!(posts.len(), 1);
+        assert_eq!(posts[0].text, "#TEST 44.4x $13.1k to $583.2k");
     }
 }
