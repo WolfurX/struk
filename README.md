@@ -8,7 +8,7 @@ A fact checker for crypto KOLs. An agent reads posts that pitch Solana tokens in
 - **Telegram:** [@wolfur_neutron_bot](https://t.me/wolfur_neutron_bot) (shown as "struk"): forward it a pitch from a public channel and it answers with the receipt; its menu button opens the app inside Telegram
 - **Demo video (2:37):** https://youtu.be/9ND8SYvXyO8
 
-Built for the Coingecko Long Tail hackathon (AI agents track), from 2026-12-03. Data by [Coingecko API](https://www.coingecko.com/en/api).
+Built for the Coingecko Long Tail hackathon, from 2026-12-03. This is the server and agent behind [struk for Seeker](https://github.com/WolfurX/struk-seeker), the Android app entered in the Seeker Mobile Apps track. Data by [Coingecko API](https://www.coingecko.com/en/api).
 
 ![The front page](docs/ledger.png)
 
