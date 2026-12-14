@@ -18,17 +18,17 @@ Someone in a Telegram call channel looking at "$PEPE2 at 30K MC, CA below, don't
 
 ## What the agent found so far
 
-Counted from the snapshot in `ledger/` at tag [`results-2026-12-06`](https://github.com/WolfurX/struk/tree/results-2026-12-06), taken 2026-12-06 23:18 UTC: 560 public posts, 536 from 6 Telegram channels and 24 from 17 accounts on X, posted 2026-12-02 to 12-06. The live ledger keeps growing; later snapshots in `ledger/` will not match these figures.
+Counted from the snapshot in `ledger/` at tag [`results-2026-12-14`](https://github.com/WolfurX/struk/tree/results-2026-12-14), taken 2026-12-14 06:36 UTC: 2,027 public posts, 2,003 from 6 Telegram channels and 24 from 17 accounts on X, posted 2026-12-02 to 12-14. The live ledger keeps growing; later snapshots in `ledger/` will not match these figures.
 
-| Each token counted once, from its first pitch | After 1 hour | After 24 hours |
-|---|---|---|
-| Tokens followed | 332 | 197 |
-| Median change in value | -56% | -86% |
-| Down 90% or more | 71 | 82 |
-| Higher than at the pitch | 82 | 20 |
+| Each token counted once, from its first pitch | After 1 hour | After 24 hours | After 7 days |
+|---|---|---|---|
+| Tokens followed | 1,314 | 1,189 | 379 |
+| Median change in value | -61% | -88% | -92% |
+| Down 90% or more | 320 | 542 | 203 |
+| Higher than at the pitch | 297 | 113 | 43 |
 
-- The stated numbers were mostly true: of 496 judged claims, 455 match the data at the post's minute, 17 are off and 24 far off (146 more were withdrawn, see below). The channels are largely bots that print live figures. The figures were right; what came after is the finding.
-- All six channels have pitches 24 hours old: four lost a median of 94% to 98% in that time, the other two 78% and 63% (track records on the live page; 18 to 158 pitches each so far).
+- The stated numbers were mostly true: of 2,111 judged claims, 1,972 match the data at the post's minute, 73 are off and 66 far off (146 more were withdrawn, see below). The channels are largely bots that print live figures. The figures were right; what came after is the finding.
+- All six channels have pitches 24 hours old: four lost a median of 93.5% to 98.1% in that time, the other two 82% and 69% (track records on the live page; 130 to 892 pitches each so far).
 - The largest single gap: a post on X stating "$1.4M MC" for a token worth $61.8K to $64.3K in the 5 minutes before the post ([receipt](https://struk-3ui.pages.dev/r/61363fe46d87.html)).
 - Spot-checked against an outside source: for ten tokens, DexScreener's current values agree with struk's follow-ups within a few percent. The tokens that fell 90% or more are pools where everyone has sold; their liquidity equals their whole value.
 
