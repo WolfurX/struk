@@ -4,8 +4,8 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    // Digital Asset Links for the Android app live beside the snapshot, not on the origin.
-    if (url.pathname.startsWith("/.well-known/")) return env.ASSETS.fetch(request);
+    // Digital Asset Links for the Android app and the terms and privacy pages live beside the snapshot, not on the origin.
+    if (url.pathname.startsWith("/.well-known/") || url.pathname === "/terms" || url.pathname === "/privacy") return env.ASSETS.fetch(request);
     const headers = new Headers(request.headers);
     headers.set("x-struk-origin", env.ORIGIN_KEY);
     headers.set("x-struk-client", request.headers.get("cf-connecting-ip") || "");

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><link rel="icon" href="/icon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><title>struk: privacy</title><meta name="description" content="What struk receives, what it keeps and what is public."><style>
+:root{--paper:#fff;--ink:#14171c;--muted:#565e6a;--line:#d5d9df;--link:#1d3fbb;--mono:ui-monospace,"SF Mono","Cascadia Mono","Roboto Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:60rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+a{color:var(--link);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1{font:600 1.25rem/1.2 var(--mono);margin:0}
+h1 a{color:inherit;text-decoration:none}
+h2{font-size:1rem;font-weight:600;margin:2.5rem 0 .5rem}
+p{margin:.25rem 0 .75rem;max-width:65ch}
+ul{margin:.25rem 0;padding-left:1.25rem;max-width:65ch}
+li{margin:.375rem 0}
+.hero{font:600 1.75rem/1.15 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em;margin:1.5rem 0 .5rem}
+.muted{color:var(--muted)}
+footer{margin-top:3rem;color:var(--muted);font-size:.875rem}
+</style></head><body><main>
+<h1><a href="/">struk</a></h1>
+<p class="hero">Privacy</p>
+<p class="muted">Last changed 2026-12-14. This page covers the struk site (struk-3ui.pages.dev) and struk for Seeker, the Android app.</p>
+<h2>What struk receives</h2>
+<ul>
+<li>The post you check: the Telegram link, or the text you paste or share. The server sends the text to Anthropic's Claude, which reads the figures the post states. It sends the token's address to Coingecko API and to a Solana node to get the data.</li>
+<li>Your network address. The server holds it in memory to count five checks in ten minutes per person and does not write it to disk. Cloudflare carries every request to the server and keeps its own logs.</li>
+</ul>
+<h2>What struk keeps</h2>
+<ul>
+<li>One result per check: the token, the figures the post stated, what the data showed, the times, and a SHA-256 hash of the post's text. The text itself is not kept.</li>
+<li>What the token did 1 hour, 24 hours and 7 days later, added to the same result.</li>
+<li>A fingerprint of every result, written to Solana by struk's own wallet. It stays there.</li>
+</ul>
+<h2>What is public</h2>
+<ul>
+<li>A check of a Telegram link joins the list on the site, with the channel's name and the link to the post.</li>
+<li>A check of pasted text is left off the list. Its result has a page of its own, and anyone who has that page's address can open it.</li>
+<li>A stamp you make from your own wallet is a Solana transaction. It shows your wallet's address and the result's hash, and it cannot be removed.</li>
+</ul>
+<h2>The app</h2>
+<ul>
+<li>There is no account, no analytics and no advertising code.</li>
+<li>The results you checked are stored on the phone. Clearing the app's data or removing the app deletes them from the phone.</li>
+<li>The wallet connects through Mobile Wallet Adapter. The app learns the wallet's public address and never its keys. It sends the address to a public Solana node to read the Seeker Genesis Token and the SKR balance, and to look for an earlier stamp of the same result. It does not send the address to struk's server.</li>
+<li>Follow-up notifications are scheduled on the phone, which asks the server for the result when each one is due. No push service is used.</li>
+<li>The clipboard is read only when you tap "Paste text".</li>
+</ul>
+<h2>Contact</h2>
+<p>Open an issue at <a href="https://github.com/WolfurX/struk-seeker/issues">github.com/WolfurX/struk-seeker</a>, or write to <a href="https://x.com/wolfur">@wolfur</a> on X.</p>
+<footer><p>Data by <a href="https://www.coingecko.com/en/api">Coingecko API</a>. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="https://github.com/WolfurX/struk-seeker">Code</a></p></footer></main></body></html>
