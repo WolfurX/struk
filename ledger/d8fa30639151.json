@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d8fa30639151b2439aac80fad94e15837c4ec5771189c473e9806034efd3789b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4fK5k8hUssdtKJ96fMKHUGMRQMiqkwniDrg1Mixzi5eqJaLwwW22UjKsgLDTqcdPprvv1AEb1nDxbwowWrjiHXyN",
+    "slot": 480089709
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -41.3,
+      "checked_ts": 1796971642,
+      "fdv_usd": 101106.0,
+      "last_trade_ts": 1796971440
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.3,
+      "checked_ts": 1797054533,
+      "fdv_usd": 1278.0,
+      "last_trade_ts": 1797052140
+    }
+  ],
+  "hash": "d8fa30639151b2439aac80fad94e15837c4ec5771189c473e9806034efd3789b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 172227.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1796967941,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 161000.0,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 172226.8871120233,
+          "low": 116415.59119803151
+        },
+        "quote": "MC: $161k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 8.5,
+        "kind": "top10_pct",
+        "lag_s": 50,
+        "observed": null,
+        "quote": "Top 10: 8.5%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 50,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796967891,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89701"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 21778.0,
+          "first_pool_at": "2026-12-11T02:48:42Z",
+          "mint": "JAnLfGQNV5N92L9PJAeYdDSsadAmFz13dnQS2tZtpump"
+        },
+        {
+          "fdv_usd": 1646.0,
+          "first_pool_at": "2026-12-11T04:19:54Z",
+          "mint": "ANR3jMoiSxENQB2Lm8HbjuoM5ueSFgL8sPxeht4Gpump"
+        },
+        {
+          "fdv_usd": 1645.0,
+          "first_pool_at": "2026-12-11T04:18:18Z",
+          "mint": "9jtzGoxWjdmLs6CPNmrJg5NQEjB2qTz7jhrBYWBopump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796967941,
+      "slot": 480089704,
+      "supply": 953497015.155846
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796967940,
+        "path": "/onchain/networks/solana/tokens/3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796967941,
+        "path": "/onchain/networks/solana/tokens/3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump/info"
+      },
+      {
+        "fetched_ts": 1796967941,
+        "path": "/onchain/networks/solana/tokens/3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796967941,
+        "path": "/onchain/networks/solana/tokens/3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump/ohlcv/minute?aggregate=1&before_timestamp=1796967891&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796967941,
+        "path": "/onchain/networks/solana/tokens/3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump/ohlcv/hour?aggregate=1&before_timestamp=1796967891&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796967941,
+        "path": "/onchain/search/pools?query=Bubblana&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8986f0af9199426d4cebda2f7f902e1aa519ed4685e3f289b10bb0d12f920711",
+    "token": {
+      "mint": "3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump",
+      "name": "Bubblana",
+      "supply": 989283385.756876,
+      "symbol": "Bubblana",
+      "top_pool": "5KKAVShG7te453pB5kV7mzdoSS1efcZT4FhNgARWVk4G"
+    },
+    "v": 1
+  }
+}

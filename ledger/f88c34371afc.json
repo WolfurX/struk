@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f88c34371afc6af9ff404a17ce4c8c7e75d8e919f53bca49e8aa7da863597b71",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2deUwdaNfZLnn2ueNd7XQijoaSbPsA6NyqRU3GtddK757X1g6Yy59KEWYGgrBWDAJVj3oEsz971KX52XTQBdqNi7",
+    "slot": 479739636
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -74.1,
+      "checked_ts": 1796895986,
+      "fdv_usd": 9594.0,
+      "last_trade_ts": 1796895840
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.4,
+      "checked_ts": 1796979040,
+      "fdv_usd": 1703.0,
+      "last_trade_ts": 1796978640
+    }
+  ],
+  "hash": "f88c34371afc6af9ff404a17ce4c8c7e75d8e919f53bca49e8aa7da863597b71",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37108.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796892852,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 42400.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 43867.59793985043,
+          "low": 22086.432419414126
+        },
+        "quote": "MC: $42.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 24.4,
+        "kind": "top10_pct",
+        "lag_s": 505,
+        "observed": null,
+        "quote": "Top 10: 24.4%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 505,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796892347,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89633"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 118156.0,
+          "first_pool_at": "2026-12-10T08:49:30Z",
+          "mint": "JnUXYPN23tWQ14tv4yMZ3T799wyvqLPLW9dCJC5uZMV"
+        },
+        {
+          "fdv_usd": 96169.0,
+          "first_pool_at": "2026-12-10T08:47:16Z",
+          "mint": "4TLoGmumynJ9srrE1MbQCvZ9JDMpo9G37cnP2SsB79Tn"
+        },
+        {
+          "fdv_usd": 69037.0,
+          "first_pool_at": "2026-12-10T08:45:52Z",
+          "mint": "DmZn8JYJTT3PRQiWGv2LbMxX3vWemFay5xX9rRWWr7MN"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796892852,
+      "slot": 479739630,
+      "supply": 972454162.853491
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796892851,
+        "path": "/onchain/networks/solana/tokens/Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796892852,
+        "path": "/onchain/networks/solana/tokens/Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump/info"
+      },
+      {
+        "fetched_ts": 1796892852,
+        "path": "/onchain/networks/solana/tokens/Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796892852,
+        "path": "/onchain/networks/solana/tokens/Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump/ohlcv/minute?aggregate=1&before_timestamp=1796892347&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796892852,
+        "path": "/onchain/networks/solana/tokens/Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump/ohlcv/hour?aggregate=1&before_timestamp=1796892347&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796892852,
+        "path": "/onchain/search/pools?query=DEBTDOG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ee76ad7f51682eb8873e885fc9ecdaaa08dc48ec1e857a73a4145a2168dff278",
+    "token": {
+      "mint": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump",
+      "name": "Debtdog",
+      "supply": 972454162.853491,
+      "symbol": "DEBTDOG",
+      "top_pool": "9DuvB3ckrhGnjr6QFatyrNBP9yjBP7b2rsTgi7BhUGiu"
+    },
+    "v": 1
+  }
+}

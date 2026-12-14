@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d915bbb5b0f6fd4e021e36d69de9eb44cf1b514dbbf45d77d458112af367f157",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "62spESPSLm5DWR2upfNKTCXK24qgCNgLv8rh56oXwckJw6AyhMstGzwKfAmUuc2DkAwvkvmwL7YxsDfaZEA9NfJp",
+    "slot": 480244881
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1797004637,
+      "fdv_usd": 103259.0,
+      "last_trade_ts": 1796969820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -56.6,
+      "checked_ts": 1797087498,
+      "fdv_usd": 44805.0,
+      "last_trade_ts": 1796966760
+    }
+  ],
+  "hash": "d915bbb5b0f6fd4e021e36d69de9eb44cf1b514dbbf45d77d458112af367f157",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 103259.0,
+      "last_trade_age_s": 31127
+    },
+    "checked_ts": 1797001242,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 39400.0,
+        "kind": "market_cap",
+        "lag_s": 31127,
+        "observed": {
+          "high": 104247.92488714834,
+          "low": 103258.95028918803
+        },
+        "quote": "MC: $39.4k",
+        "verdict": "far_off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 20.2,
+        "kind": "top10_pct",
+        "lag_s": 295,
+        "observed": {
+          "high": 22.046000000000003,
+          "low": 22.046000000000003
+        },
+        "quote": "Top 10: 20.2%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 295,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797000947,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89739"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 246923357.0,
+          "first_pool_at": "2026-09-08T15:25:37Z",
+          "mint": "9sv5QghJXkZ2NMHy7tugdbHYfRhPNE88atLke7Lnvgc8"
+        },
+        {
+          "fdv_usd": 2724317.0,
+          "first_pool_at": "2026-04-17T06:11:47Z",
+          "mint": "8PQwWoXHZZYEZmx6JRvWWz4hzqXGHeJgAbbrgC9RW7SK"
+        },
+        {
+          "fdv_usd": 15069.0,
+          "first_pool_at": "2026-11-17T00:56:00Z",
+          "mint": "3gNDxWeQL4jNam53wtukt4fmLotWYRuDTKtk7C3Mpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797001242,
+      "slot": 480244875,
+      "supply": 973479463.502396
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797001241,
+        "path": "/onchain/networks/solana/tokens/7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797001242,
+        "path": "/onchain/networks/solana/tokens/7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM/info"
+      },
+      {
+        "fetched_ts": 1797001242,
+        "path": "/onchain/networks/solana/tokens/7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797001242,
+        "path": "/onchain/networks/solana/tokens/7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM/ohlcv/minute?aggregate=1&before_timestamp=1797000947&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797001242,
+        "path": "/onchain/networks/solana/tokens/7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM/ohlcv/hour?aggregate=1&before_timestamp=1797000947&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797001243,
+        "path": "/onchain/search/pools?query=DOT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "9f0944072bbdc4ebdac8002cd1bec651131fdf510625157de57afa05e63c07dc",
+    "token": {
+      "mint": "7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM",
+      "name": "Dot",
+      "supply": 973479967.719087,
+      "symbol": "DOT",
+      "top_pool": "EZVzwngodX8PoCnJ8H5t4ZNzM3KHmKXYUiDajuqCKq2B"
+    },
+    "v": 1
+  }
+}

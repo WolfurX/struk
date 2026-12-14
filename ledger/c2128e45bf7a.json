@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c2128e45bf7a9b67982aee0a47ecb40331b5b95cb70be88cb991f168350282a0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2fJTkrz2i4bRgtCV7o3HnGhZuW9exAGpFifv8MturSN6cb5y8u3VzdV6RHCN1i6qDfAPwswsFtvy1bphVEUj8Y97",
+    "slot": 478412508
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -94.0,
+      "checked_ts": 1796613071,
+      "fdv_usd": 2060.0,
+      "last_trade_ts": 1796612760
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.3,
+      "checked_ts": 1796695725,
+      "fdv_usd": 1260.0,
+      "last_trade_ts": 1796690100
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -96.4,
+      "checked_ts": 1797214087,
+      "fdv_usd": 1222.0,
+      "last_trade_ts": 1797198720
+    }
+  ],
+  "hash": "c2128e45bf7a9b67982aee0a47ecb40331b5b95cb70be88cb991f168350282a0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 34122.0,
+      "last_trade_age_s": 16
+    },
+    "checked_ts": 1796609371,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 39756.59,
+        "kind": "market_cap",
+        "lag_s": 16,
+        "observed": {
+          "high": 45779.021030643715,
+          "low": 16270.735668547964
+        },
+        "quote": "Market Cap: $39,756.59",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796609176,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115315"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 5187.0,
+          "first_pool_at": "2026-12-07T02:05:25Z",
+          "mint": "8jZDdefmGntrs2EakejeM1fVbsZvhHf1PDbds3jtpump"
+        },
+        {
+          "fdv_usd": 2730.0,
+          "first_pool_at": "2026-12-07T02:02:47Z",
+          "mint": "129YdxePvRJiY7YEonDzvz9u5Wm4m1CUVo1gq9Uipump"
+        },
+        {
+          "fdv_usd": 2020.0,
+          "first_pool_at": "2026-12-07T02:01:42Z",
+          "mint": "CGzZf4R66npASituDHLhRNNusYjiuTQhkCBdfmK2pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796609371,
+      "slot": 478412501,
+      "supply": 956619819.696022
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796609371,
+        "path": "/onchain/networks/solana/tokens/97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796609371,
+        "path": "/onchain/networks/solana/tokens/97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump/info"
+      },
+      {
+        "fetched_ts": 1796609371,
+        "path": "/onchain/networks/solana/tokens/97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796609371,
+        "path": "/onchain/networks/solana/tokens/97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump/ohlcv/minute?aggregate=1&before_timestamp=1796609176&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796609371,
+        "path": "/onchain/networks/solana/tokens/97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump/ohlcv/hour?aggregate=1&before_timestamp=1796609176&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796609372,
+        "path": "/onchain/search/pools?query=0xB00B5&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2dc6e73d1a2cd51249010c2b532da9841786370a2319f17a609b1e46a0501bbf",
+    "token": {
+      "mint": "97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump",
+      "name": "Quantum Boobs",
+      "supply": 990658255.3026,
+      "symbol": "0xB00B5",
+      "top_pool": "AQzW3Zw1uoQwhHJcKzJDoM9B4Fy7kppEqTBxwUR5AvEL"
+    },
+    "v": 1
+  }
+}

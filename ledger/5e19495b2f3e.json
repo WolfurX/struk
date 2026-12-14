@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5e19495b2f3ec7a8dccc2176c21d2c43fb91a9ae5a2b0d56a2a39e05c6228fb8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2UQjzXYuX7ZRAxiiEcwz975wkrDFiNgoaS8GKq7xpBR1WqGJctTSofN3BQQrULoGqVZ7ZE2rGJJw5EDgmVAS5Loa",
+    "slot": 478905606
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -73.8,
+      "checked_ts": 1796718193,
+      "fdv_usd": 9307.0,
+      "last_trade_ts": 1796717880
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -80.1,
+      "checked_ts": 1796800964,
+      "fdv_usd": 7070.0,
+      "last_trade_ts": 1796800020
+    }
+  ],
+  "hash": "5e19495b2f3ec7a8dccc2176c21d2c43fb91a9ae5a2b0d56a2a39e05c6228fb8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 35581.0,
+      "last_trade_age_s": 22
+    },
+    "checked_ts": 1796714505,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 32800.0,
+        "kind": "market_cap",
+        "lag_s": 22,
+        "observed": {
+          "high": 37910.87020336547,
+          "low": 21943.81724434198
+        },
+        "quote": "MC: $32.8k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 27.2,
+        "kind": "top10_pct",
+        "lag_s": 203,
+        "observed": null,
+        "quote": "Top 10: 27.2%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 203,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796714302,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89462"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 1101933706.0,
+          "first_pool_at": "2026-06-03T03:26:15Z",
+          "mint": "MpMB29LRmotKP7LHKcpcT6iWASJeJ6j6x91hob1nqsc"
+        },
+        {
+          "fdv_usd": 12729382.0,
+          "first_pool_at": "2026-12-08T06:39:27Z",
+          "mint": "8WCzaPbxBmHvqAee4966XS98SH7t6iu4LUiWAMNCpump"
+        },
+        {
+          "fdv_usd": 737760.0,
+          "first_pool_at": "2026-12-08T06:40:44Z",
+          "mint": "98Whz9G618yomEcTP6STcN1nTsFrfE738oaRyKYu9rsY"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796714505,
+      "slot": 478905602,
+      "supply": 956802325.676506
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796714504,
+        "path": "/onchain/networks/solana/tokens/D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796714504,
+        "path": "/onchain/networks/solana/tokens/D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ/info"
+      },
+      {
+        "fetched_ts": 1796714504,
+        "path": "/onchain/networks/solana/tokens/D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796714504,
+        "path": "/onchain/networks/solana/tokens/D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ/ohlcv/minute?aggregate=1&before_timestamp=1796714302&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796714505,
+        "path": "/onchain/networks/solana/tokens/D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ/ohlcv/hour?aggregate=1&before_timestamp=1796714302&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796714505,
+        "path": "/onchain/search/pools?query=ALM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b8ae5635e586e483fea1ade661040d9b1bacff0500ad28db0579c69bdea9f76d",
+    "token": {
+      "mint": "D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ",
+      "name": "Asian Lives Matter",
+      "supply": 999999999.999,
+      "symbol": "ALM",
+      "top_pool": "9RMYTiFBjQX7vWqf9JvBgZgLq1ga5MRBjHwrWpivgSLm"
+    },
+    "v": 1
+  }
+}

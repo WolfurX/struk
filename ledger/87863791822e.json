@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:87863791822e68a72dac30309430e630a1ed055bc8055db28de9d4869732241f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2Ukam46brGdUWzPXgzAHyWPn7rJVPnEQ7NSatxAifaPFmDWCv1ze5r2RDPrW673LYRQHqP1jPwB9pZERb1jzATEz",
+    "slot": 478976308
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -7.4,
+      "checked_ts": 1796733290,
+      "fdv_usd": 16182.0,
+      "last_trade_ts": 1796732820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -88.7,
+      "checked_ts": 1796816056,
+      "fdv_usd": 1973.0,
+      "last_trade_ts": 1796815140
+    }
+  ],
+  "hash": "87863791822e68a72dac30309430e630a1ed055bc8055db28de9d4869732241f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 17477.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1796729591,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17300.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 17477.063833908323,
+          "low": 17096.579783623678
+        },
+        "quote": "MC: $17.3k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 17.4,
+        "kind": "top10_pct",
+        "lag_s": 172,
+        "observed": {
+          "high": 17.3784,
+          "low": 17.3784
+        },
+        "quote": "Top 10: 17.4%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 172,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796729419,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89471"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 43579.0,
+          "first_pool_at": "2026-12-08T08:40:23Z",
+          "mint": "CjuHTJDbrMMdKcq3CVoTabVdaoaqXSdMAwPTWzpDu23Q"
+        },
+        {
+          "fdv_usd": 9793.0,
+          "first_pool_at": "2025-09-27T00:19:15Z",
+          "mint": "H8bYkBYZZfGhvvZqLojVzG5Jn9avwrypnkEBeJEnpump"
+        },
+        {
+          "fdv_usd": 3156.0,
+          "first_pool_at": "2026-11-08T01:43:58Z",
+          "mint": "Ud65YKKLXy3z9wopbSTXcnXwJVC9gVgX9F3Kn5upump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796729591,
+      "slot": 478976279,
+      "supply": 999998835.550553
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796729590,
+        "path": "/onchain/networks/solana/tokens/AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796729590,
+        "path": "/onchain/networks/solana/tokens/AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump/info"
+      },
+      {
+        "fetched_ts": 1796729591,
+        "path": "/onchain/networks/solana/tokens/AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796729591,
+        "path": "/onchain/networks/solana/tokens/AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump/ohlcv/minute?aggregate=1&before_timestamp=1796729419&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796729591,
+        "path": "/onchain/networks/solana/tokens/AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump/ohlcv/hour?aggregate=1&before_timestamp=1796729419&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796729596,
+        "path": "/onchain/search/pools?query=CORGI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ed8ff9e9c18d725526ffe56875f1027d11ec0c8956251cde3e6162cb54504624",
+    "token": {
+      "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump",
+      "name": "CORGI INU",
+      "supply": 999998835.550553,
+      "symbol": "CORGI",
+      "top_pool": "E8NzmMSw2H4LotBX8u7s7emn2xGHUMkhKBR8W51hAVH8"
+    },
+    "v": 1
+  }
+}

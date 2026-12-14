@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:99f18753214eb489a1a1e364fd05c3a462fc8f66c7ddab4388e0e98c8b813c3e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3awXUJwNhquHS8GNk1FmjpGENcdnQ9p2HkWs6krbeoVecLiiy1KbDgkq2S4r7MCHNN1D8YnC4nGiasNgptUq4rj3",
+    "slot": 480140012
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -5.9,
+      "checked_ts": 1796982126,
+      "fdv_usd": 56066.0,
+      "last_trade_ts": 1796982060
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -73.8,
+      "checked_ts": 1797065007,
+      "fdv_usd": 15628.0,
+      "last_trade_ts": 1797064680
+    }
+  ],
+  "hash": "99f18753214eb489a1a1e364fd05c3a462fc8f66c7ddab4388e0e98c8b813c3e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 59562.0,
+      "last_trade_age_s": 3
+    },
+    "checked_ts": 1796978731,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 57300.0,
+        "kind": "market_cap",
+        "lag_s": 3,
+        "observed": {
+          "high": 60552.6792217759,
+          "low": 53883.03860148172
+        },
+        "quote": "MC: $57.3k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 29.5,
+        "kind": "top10_pct",
+        "lag_s": 208,
+        "observed": {
+          "high": 29.518300000000004,
+          "low": 29.518300000000004
+        },
+        "quote": "Top 10: 29.5%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 208,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796978523,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89712"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 92692.0,
+          "first_pool_at": "2026-12-10T10:22:52Z",
+          "mint": "EGvQjuRBcc7vV7YaLjYVwuYfgwhYTBijoxQxCPYCKtUq"
+        },
+        {
+          "fdv_usd": 88081.0,
+          "first_pool_at": "2026-12-10T10:20:29Z",
+          "mint": "vYoNRmbJJ2x7HXugqxahRjXHL8NGJfoj9f7ixrRtF4C"
+        },
+        {
+          "fdv_usd": 64062.0,
+          "first_pool_at": "2026-12-10T10:23:10Z",
+          "mint": "Ey2CPspMCWz1SnU9bgh1v7ErGwykScb8Lz7HRtX4irqf"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796978731,
+      "slot": 480140008,
+      "supply": 974483095.362402
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796978731,
+        "path": "/onchain/networks/solana/tokens/B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796978731,
+        "path": "/onchain/networks/solana/tokens/B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump/info"
+      },
+      {
+        "fetched_ts": 1796978731,
+        "path": "/onchain/networks/solana/tokens/B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796978731,
+        "path": "/onchain/networks/solana/tokens/B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump/ohlcv/minute?aggregate=1&before_timestamp=1796978523&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796978731,
+        "path": "/onchain/networks/solana/tokens/B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump/ohlcv/hour?aggregate=1&before_timestamp=1796978523&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796978731,
+        "path": "/onchain/search/pools?query=TAPPR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f7e0f7f518459cb3a8f470a8cc9fd06057d29bbe918510bf2a0b9bfffc4dc2ef",
+    "token": {
+      "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
+      "name": "Tappr",
+      "supply": 974483095.362402,
+      "symbol": "TAPPR",
+      "top_pool": "7N4eDa6Cp7GRa9jEYpt5pCJ5UJgqvFqEqysugxeGk4kx"
+    },
+    "v": 1
+  }
+}

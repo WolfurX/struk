@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:62e61994f780711b7c28470cda78dd95422538e42e178cba93bc1d822ef0bb72",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5YS3BvKGxbA9mLrJf5Vcf87UnayCYtCavTEj4bWxJLwVMTcNDsutzCDEtYmd13yLzrdjJQR84F7eCpwU6aGRhhM2",
+    "slot": 480584026
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -87.9,
+      "checked_ts": 1797077631,
+      "fdv_usd": 1774.0,
+      "last_trade_ts": 1797077340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -88.7,
+      "checked_ts": 1797160406,
+      "fdv_usd": 1654.0,
+      "last_trade_ts": 1797124440
+    }
+  ],
+  "hash": "62e61994f780711b7c28470cda78dd95422538e42e178cba93bc1d822ef0bb72",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14660.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1797073937,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13700.0,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 15739.655333299988,
+          "low": 6319.89667797742
+        },
+        "quote": "MC: $13.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797073884,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126150"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 7413229.0,
+          "first_pool_at": "2024-10-01T00:25:41Z",
+          "mint": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump"
+        },
+        {
+          "fdv_usd": 72773.0,
+          "first_pool_at": "2026-12-12T11:10:36Z",
+          "mint": "9TxzUJtMGEVqH8NnoMacQcQouejw7h3vVEwA1mv6poV5"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797073937,
+      "slot": 480584021,
+      "supply": 999999122.806543
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797073936,
+        "path": "/onchain/networks/solana/tokens/CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797073937,
+        "path": "/onchain/networks/solana/tokens/CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d/info"
+      },
+      {
+        "fetched_ts": 1797073937,
+        "path": "/onchain/networks/solana/tokens/CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797073937,
+        "path": "/onchain/networks/solana/tokens/CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d/ohlcv/minute?aggregate=1&before_timestamp=1797073884&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797073937,
+        "path": "/onchain/networks/solana/tokens/CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d/ohlcv/hour?aggregate=1&before_timestamp=1797073884&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797073937,
+        "path": "/onchain/search/pools?query=Bert&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "94afa690007ba5fa7ddc72a6260a85b526d39a97ad183297d0d4345f1fc27c10",
+    "token": {
+      "mint": "CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d",
+      "name": "Pondering Kangaroo",
+      "supply": 999999122.806543,
+      "symbol": "Bert",
+      "top_pool": "6eDU7EMWnn5fcn1ouKr6xLav7KJmK5hNMbc4iTahRExb"
+    },
+    "v": 1
+  }
+}

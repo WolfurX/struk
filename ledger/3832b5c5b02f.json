@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3832b5c5b02f4193e0715b8b0b382784fffd84e785893882fc6745e34ef6b572",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2Ye5A4f4tSf6VyQFdewVe4SHavHSzGjWp6b8JssKi8nnGvd8fKRKamwt5yLCTqQdhXKq8Xxmyr6P79UjmXVo1SGw",
+    "slot": 480929438
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.6,
+      "checked_ts": 1797151779,
+      "fdv_usd": 152547.0,
+      "last_trade_ts": 1797151440
+    }
+  ],
+  "hash": "3832b5c5b02f4193e0715b8b0b382784fffd84e785893882fc6745e34ef6b572",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 159858.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1797148071,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 158000.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 202586.25556806038,
+          "low": 137393.53289370486
+        },
+        "quote": "MC: $158k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 17.7,
+        "kind": "top10_pct",
+        "lag_s": 175,
+        "observed": {
+          "high": 17.2112,
+          "low": 17.2112
+        },
+        "quote": "Top 10: 17.7%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 175,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797147896,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89869"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 181648.0,
+          "first_pool_at": "2026-12-12T23:18:20Z",
+          "mint": "2o25dv5swZ6wD8FhEe6Sxg3Pj1SWQHfT3SPRr8H4HAHB"
+        },
+        {
+          "fdv_usd": 122479.0,
+          "first_pool_at": "2026-12-13T01:59:44Z",
+          "mint": "EQc45AcABeobN2Jhjn9LwaD7da18iF524SP3fgVKYtoX"
+        },
+        {
+          "fdv_usd": 14813.0,
+          "first_pool_at": "2026-12-13T01:23:16Z",
+          "mint": "1Wmd9p2rmhjD9s4DNwyKLbaohzLUgqPMxxejaGQfhtL"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797148071,
+      "slot": 480929430,
+      "supply": 973290222.108011
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797148071,
+        "path": "/onchain/networks/solana/tokens/AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797148071,
+        "path": "/onchain/networks/solana/tokens/AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump/info"
+      },
+      {
+        "fetched_ts": 1797148071,
+        "path": "/onchain/networks/solana/tokens/AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797148071,
+        "path": "/onchain/networks/solana/tokens/AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump/ohlcv/minute?aggregate=1&before_timestamp=1797147896&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797148071,
+        "path": "/onchain/networks/solana/tokens/AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump/ohlcv/hour?aggregate=1&before_timestamp=1797147896&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797148072,
+        "path": "/onchain/search/pools?query=CONCENTRIC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7f9c2dd1c0ef8926b152398edc5d46f1717d030182ca203f4df18d24f7f7de89",
+    "token": {
+      "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+      "name": "Concentric",
+      "supply": 1000000000.0,
+      "symbol": "CONCENTRIC",
+      "top_pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+    },
+    "v": 1
+  }
+}

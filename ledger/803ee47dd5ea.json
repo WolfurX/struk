@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:803ee47dd5eae9975cd804db4972fde067c6110ac615e3616c81d16c9772c92f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3TvN9xUSNgBU9rRfuuzUiLF68wv5gcqBWNbttAsKd7KfSHBoLWu9bddtjkeduFPCsk1iWMnWvpW78VYt3pUD421G",
+    "slot": 481285709
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -45.8,
+      "checked_ts": 1797228277,
+      "fdv_usd": 7560.0,
+      "last_trade_ts": 1797227940
+    }
+  ],
+  "hash": "803ee47dd5eae9975cd804db4972fde067c6110ac615e3616c81d16c9772c92f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13938.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1797224576,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17000.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 17300.702775649366,
+          "low": 4939.668636859112
+        },
+        "quote": "MC: $17k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797224387,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126999"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 3078.0,
+          "first_pool_at": "2026-12-14T04:53:32Z",
+          "mint": "CWydZ8nR5brZ6AKymMiBTfbAxEzGTX163Vnzme5Ekr3y"
+        },
+        {
+          "fdv_usd": 1669.0,
+          "first_pool_at": "2026-12-14T05:00:37Z",
+          "mint": "9S7r2c4TbuqqhdEXNNBzwcZSEUbHRcNQkVGzYEtppump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797224576,
+      "slot": 481285701,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797224575,
+        "path": "/onchain/networks/solana/tokens/DMiPEnB6x1JCrNcAMde6JV61bEJzM5dp6teiV3FdETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797224575,
+        "path": "/onchain/networks/solana/tokens/DMiPEnB6x1JCrNcAMde6JV61bEJzM5dp6teiV3FdETCH/info"
+      },
+      {
+        "fetched_ts": 1797224575,
+        "path": "/onchain/networks/solana/tokens/DMiPEnB6x1JCrNcAMde6JV61bEJzM5dp6teiV3FdETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797224575,
+        "path": "/onchain/networks/solana/tokens/DMiPEnB6x1JCrNcAMde6JV61bEJzM5dp6teiV3FdETCH/ohlcv/minute?aggregate=1&before_timestamp=1797224387&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797224576,
+        "path": "/onchain/networks/solana/tokens/DMiPEnB6x1JCrNcAMde6JV61bEJzM5dp6teiV3FdETCH/ohlcv/hour?aggregate=1&before_timestamp=1797224387&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797224576,
+        "path": "/onchain/search/pools?query=BTCSEAL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d5a793283507ce40bb578b5313b244b4ea36dbc4cc89d8f7b2735955ac4cd14e",
+    "token": {
+      "mint": "DMiPEnB6x1JCrNcAMde6JV61bEJzM5dp6teiV3FdETCH",
+      "name": "BITCOIN•SEAL",
+      "supply": 1000000000.0,
+      "symbol": "BTCSEAL",
+      "top_pool": "GiQwddBisZYTkyJX6XgZafpSdK6xGPMGyyr5X4UcYb5k"
+    },
+    "v": 1
+  }
+}

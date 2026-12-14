@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8d62ad3e7bc4aa1f4f7ee637255c09f98f5769ca6a4f1342864118fdd9db5369",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5QGTSHUapSDiH2n8zA8a48MNjMNP3oofUyVZ9o4Jp2xsmmoZATgpJVMfTrkhKthmq3JsFmM55qiAyro6SznbXp8e",
+    "slot": 478568605
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -28.5,
+      "checked_ts": 1796646013,
+      "fdv_usd": 14041.0,
+      "last_trade_ts": 1796645940
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -76.5,
+      "checked_ts": 1796728982,
+      "fdv_usd": 4615.0,
+      "last_trade_ts": 1796727540
+    }
+  ],
+  "hash": "8d62ad3e7bc4aa1f4f7ee637255c09f98f5769ca6a4f1342864118fdd9db5369",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 19642.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1796642620,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19300.0,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 33114.71291476732,
+          "low": 13629.47446485559
+        },
+        "quote": "MC: $19.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796642391,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123729"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 88274.0,
+          "first_pool_at": "2026-12-07T11:18:18Z",
+          "mint": "DT2hhEjmJ4h1uatJvKNBRUiX9AJ6JrypD37madnzLQDR"
+        },
+        {
+          "fdv_usd": 8786.0,
+          "first_pool_at": "2026-11-26T03:27:26Z",
+          "mint": "9RNAAkCGERNqW4FYn6WtzfAgsW4WmX6JrE9Xgziqpump"
+        },
+        {
+          "fdv_usd": 4049.0,
+          "first_pool_at": "2026-12-07T11:15:38Z",
+          "mint": "C7Zcf51UXxDYw1vrnhE4aRcmZa2aT4sMY7RCtQBRQRwd"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796642620,
+      "slot": 478568600,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796642620,
+        "path": "/onchain/networks/solana/tokens/EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796642620,
+        "path": "/onchain/networks/solana/tokens/EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump/info"
+      },
+      {
+        "fetched_ts": 1796642620,
+        "path": "/onchain/networks/solana/tokens/EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796642620,
+        "path": "/onchain/networks/solana/tokens/EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump/ohlcv/minute?aggregate=1&before_timestamp=1796642391&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796642620,
+        "path": "/onchain/networks/solana/tokens/EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump/ohlcv/hour?aggregate=1&before_timestamp=1796642391&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796642621,
+        "path": "/onchain/search/pools?query=UNIVERSITY&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "815fdb31cfb38357ad3bda80b7314b3d06d4df8f53962e1660970c013aa77f38",
+    "token": {
+      "mint": "EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump",
+      "name": "Grok University",
+      "supply": 1000000000.0,
+      "symbol": "UNIVERSITY",
+      "top_pool": "221vkkX3py8HqWUU9Q3VhHY2B8G5hZezWsCTr7Mxnos8"
+    },
+    "v": 1
+  }
+}

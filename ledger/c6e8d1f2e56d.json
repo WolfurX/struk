@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c6e8d1f2e56d4fc1f127b0e71657a15dcfbff00b731cf07a3cb204340a944844",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3hH6DVog5X5AqYdfNzUPc6xxCg2nhDr4ho1buC6C58HiUym6y56HwFmGWPxszNL6WQgwgX7jAmSd4Yn14GFP2ibB",
+    "slot": 479142396
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -62.6,
+      "checked_ts": 1796768736,
+      "fdv_usd": 319361.0,
+      "last_trade_ts": 1796768580
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -89.2,
+      "checked_ts": 1796851436,
+      "fdv_usd": 92033.0,
+      "last_trade_ts": 1796850900
+    }
+  ],
+  "hash": "c6e8d1f2e56d4fc1f127b0e71657a15dcfbff00b731cf07a3cb204340a944844",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 854924.0,
+      "last_trade_age_s": 46
+    },
+    "checked_ts": 1796765071,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 791681.97,
+        "kind": "market_cap",
+        "lag_s": 46,
+        "observed": {
+          "high": 1235101.1471177042,
+          "low": 99845.23144088265
+        },
+        "quote": "Now Marketcap: $96,432.16 To $791,681.97",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796765026,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116094"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 240361.0,
+          "first_pool_at": "2026-12-08T19:26:16Z",
+          "mint": "A7WLmRUBeQekCZDBvUwusMJZ4N1Ur8su67fvc8Uynxgq"
+        },
+        {
+          "fdv_usd": 196052.0,
+          "first_pool_at": "2026-12-08T19:10:19Z",
+          "mint": "AQqurosj2P3bBMSyRopMFe3AhmCX4KUZ7yzuUuFux2Y4"
+        },
+        {
+          "fdv_usd": 19624.0,
+          "first_pool_at": "2026-12-08T19:22:30Z",
+          "mint": "HeUb52Whd8WarTHe9jatm4f8kQhtLZ1akgVTQoq6BAGS"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 9,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796765071,
+      "slot": 479142391,
+      "supply": 999998375.8493303
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796765071,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796765071,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/info"
+      },
+      {
+        "fetched_ts": 1796765071,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796765071,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/ohlcv/minute?aggregate=1&before_timestamp=1796765026&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796765071,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/ohlcv/hour?aggregate=1&before_timestamp=1796765026&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796765072,
+        "path": "/onchain/search/pools?query=SMOOTH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "aeecaa154c777bdde3c49e87dd2c478b4a36ba3a82910c8d383220fdb312a679",
+    "token": {
+      "mint": "GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS",
+      "name": "Smooth Brain Capital",
+      "supply": 1000000000.0,
+      "symbol": "SMOOTH",
+      "top_pool": "Cd6V71iJnG98cNjjt2MG51u1r6Js823S8786X26B8tRU"
+    },
+    "v": 1
+  }
+}

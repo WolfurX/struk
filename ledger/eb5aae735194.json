@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:eb5aae7351946b1673cd5180507eaf52923d5813552a3908b457110c43c013d7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5xcnzMN1kYQs7JEVnHFy5NvVPcduhcJz91xgoK2BSwPcWYJtEGJ5ebWG5FCAPU6YC2j4TSfzkNQxx43AP618PLFK",
+    "slot": 481088031
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.5,
+      "checked_ts": 1797185869,
+      "fdv_usd": 1097.0,
+      "last_trade_ts": 1797184380
+    }
+  ],
+  "hash": "eb5aae7351946b1673cd5180507eaf52923d5813552a3908b457110c43c013d7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 70976.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1797182130,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 89482.32,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 105337.65238094972,
+          "low": 40112.27023700436
+        },
+        "quote": "Now Marketcap: $43,965.91 To $89,482.32",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797182067,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116494"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 532.0,
+          "first_pool_at": "2026-12-13T17:02:14Z",
+          "mint": "8YDRKcZdTRYEz3he7ZGhuDd2k5fidLQdp4mxPK2DNoHz"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797182130,
+      "slot": 481088022,
+      "supply": 990283801.16754
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797182129,
+        "path": "/onchain/networks/solana/tokens/icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797182129,
+        "path": "/onchain/networks/solana/tokens/icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump/info"
+      },
+      {
+        "fetched_ts": 1797182130,
+        "path": "/onchain/networks/solana/tokens/icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797182130,
+        "path": "/onchain/networks/solana/tokens/icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump/ohlcv/minute?aggregate=1&before_timestamp=1797182067&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797182130,
+        "path": "/onchain/networks/solana/tokens/icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump/ohlcv/hour?aggregate=1&before_timestamp=1797182067&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797182130,
+        "path": "/onchain/search/pools?query=ETDONUT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d1f590b9ba3c03008981a8727cc40164f8acc03c7070005c479a49feedaae5d7",
+    "token": {
+      "mint": "icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump",
+      "name": "Take Me to Your Donuts",
+      "supply": 990868024.817018,
+      "symbol": "ETDONUT",
+      "top_pool": "AzFVhC6DtbgdSp6aRkeDgVwphNVz2iv8FMLFySjuSLno"
+    },
+    "v": 1
+  }
+}

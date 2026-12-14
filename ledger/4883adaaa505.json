@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4883adaaa505885a70d419916213d844f6e22d34f9749e90dda86cc74edb0fda",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5x34ELMD5evRwq8VNjJecW8CDSb4NEYSFzBJLAv2BApF79d44u8xWoUap3oFgVbc7aveyvRGY5z1wuqb7qojcchr",
+    "slot": 480249187
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.2,
+      "checked_ts": 1797005570,
+      "fdv_usd": 1112.0,
+      "last_trade_ts": 1797005460
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.2,
+      "checked_ts": 1797088425,
+      "fdv_usd": 1108.0,
+      "last_trade_ts": 1797064440
+    }
+  ],
+  "hash": "4883adaaa505885a70d419916213d844f6e22d34f9749e90dda86cc74edb0fda",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 29087.0,
+      "last_trade_age_s": 52
+    },
+    "checked_ts": 1797002171,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 30700.0,
+        "kind": "market_cap",
+        "lag_s": 52,
+        "observed": {
+          "high": 35202.812829834096,
+          "low": 23254.340015764315
+        },
+        "quote": "MC: $30.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797001912,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125712"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797002171,
+      "slot": 480249181,
+      "supply": 963069639.984788
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797002171,
+        "path": "/onchain/networks/solana/tokens/vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797002171,
+        "path": "/onchain/networks/solana/tokens/vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump/info"
+      },
+      {
+        "fetched_ts": 1797002171,
+        "path": "/onchain/networks/solana/tokens/vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797002171,
+        "path": "/onchain/networks/solana/tokens/vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump/ohlcv/minute?aggregate=1&before_timestamp=1797001912&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797002171,
+        "path": "/onchain/networks/solana/tokens/vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump/ohlcv/hour?aggregate=1&before_timestamp=1797001912&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797002172,
+        "path": "/onchain/search/pools?query=INKLOW&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c6781c349ff01e09b521c62571bf21ce547c0bc908c9e329eb96ca51659ebca9",
+    "token": {
+      "mint": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+      "name": "Low Orange Ink",
+      "supply": 1000000000.0,
+      "symbol": "INKLOW",
+      "top_pool": "8p9LtvfoEjHwgudwpPPA3kiMrJNJtoQeEAgdv9xr2jnW"
+    },
+    "v": 1
+  }
+}

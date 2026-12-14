@@ -1,0 +1,149 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c31dfe2d699289251fa97d95d64bcd57a2fcf5ebbd337292215aead21cca158e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "39JnT3736KZaF54iPaZ7eGWXYzmEPgrJMp1oMKCrXo4CZVHmvDnqWdBGgKk4frjQ3FtqesiKHth4wEDokpMTmjNW",
+    "slot": 478398108
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -81.0,
+      "checked_ts": 1796609989,
+      "fdv_usd": 4365.0,
+      "last_trade_ts": 1796609340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -84.7,
+      "checked_ts": 1796692652,
+      "fdv_usd": 3515.0,
+      "last_trade_ts": 1796687040
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -85.6,
+      "checked_ts": 1797211312,
+      "fdv_usd": 3319.0,
+      "last_trade_ts": 1797151080
+    }
+  ],
+  "hash": "c31dfe2d699289251fa97d95d64bcd57a2fcf5ebbd337292215aead21cca158e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 23024.0,
+      "last_trade_age_s": 3
+    },
+    "checked_ts": 1796606296,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 27200.0,
+        "kind": "market_cap",
+        "lag_s": 3,
+        "observed": {
+          "high": 32542.71574523023,
+          "low": 11671.256775527172
+        },
+        "quote": "MC: $27.2k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 25.9,
+        "kind": "top10_pct",
+        "lag_s": 73,
+        "observed": {
+          "high": 23.315199999999997,
+          "low": 23.315199999999997
+        },
+        "quote": "Top 10: 25.9%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 73,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796606223,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89387"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 5997.0,
+          "first_pool_at": "2026-12-07T00:14:44Z",
+          "mint": "C4Rh4ArwWYxnUStD6DeMc59bhMbwQYD3gbwFxiUkETCH"
+        },
+        {
+          "fdv_usd": 5621.0,
+          "first_pool_at": "2026-12-07T00:21:10Z",
+          "mint": "5TLyPU8WoVmMHWGPsM8MbqEeGU1aS63zsMCADGKvETCH"
+        },
+        {
+          "fdv_usd": 3388.0,
+          "first_pool_at": "2026-12-07T00:14:20Z",
+          "mint": "BSMuu9cPaHNc9gzbAmYcWkbJmWzsmMMD92YukyuHUpaN"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796606296,
+      "slot": 478398102,
+      "supply": 999999999.999998
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796606295,
+        "path": "/onchain/networks/solana/tokens/9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796606295,
+        "path": "/onchain/networks/solana/tokens/9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump/info"
+      },
+      {
+        "fetched_ts": 1796606296,
+        "path": "/onchain/networks/solana/tokens/9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796606296,
+        "path": "/onchain/networks/solana/tokens/9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump/ohlcv/minute?aggregate=1&before_timestamp=1796606223&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796606296,
+        "path": "/onchain/networks/solana/tokens/9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump/ohlcv/hour?aggregate=1&before_timestamp=1796606223&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796606296,
+        "path": "/onchain/search/pools?query=ADC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1b79c8dcddd450716023e5da9418469bbbed408b7e6c39c0b58b4968c01aa870",
+    "token": {
+      "mint": "9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump",
+      "name": "Adamcoin",
+      "supply": 999999999.999999,
+      "symbol": "ADC",
+      "top_pool": "8pyZdGvrnyVax5YBXWg1wgjckBkb8Tp265VMa7wr73og"
+    },
+    "v": 1
+  }
+}

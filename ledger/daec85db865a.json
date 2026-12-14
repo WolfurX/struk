@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:daec85db865a4ebd3d84d50b63c6dd5f695699b221f0b5c5cd5d1ce46f2e1a47",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "37QR7m928pybVrXiYfxff3JQekjFSgPMAFog9fKEkPAF2x9uqQya3FZDyrUsUAwAfnZJedvKjKoer2ZPtCg54ybT",
+    "slot": 481093807
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.6,
+      "checked_ts": 1797187111,
+      "fdv_usd": 1151.0,
+      "last_trade_ts": 1797185580
+    }
+  ],
+  "hash": "daec85db865a4ebd3d84d50b63c6dd5f695699b221f0b5c5cd5d1ce46f2e1a47",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 85120.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1797183373,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 88796.04,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 113287.31555592931,
+          "low": 39084.11100804795
+        },
+        "quote": "Now Marketcap: $40,831.07 To $88,796.04",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797183309,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116495"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 1352819.0,
+          "first_pool_at": "2025-07-01T12:32:06Z",
+          "mint": "3rprVcCfWHpqhjj2gLiPWSQoMnQY9vhz5Avjb4kMGdya"
+        },
+        {
+          "fdv_usd": 834874.0,
+          "first_pool_at": "2022-05-08T19:54:08Z",
+          "mint": "5cKFNtooCQSkLhdFukk8R3PTdT4Rvm9cJr8Et49TxchR"
+        },
+        {
+          "fdv_usd": 24726.0,
+          "first_pool_at": "2026-12-13T17:35:15Z",
+          "mint": "ANzfuXFzDGDH5hRgSngANzehTgK8MKMo1mPryGgsdTSL"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797183373,
+      "slot": 481093798,
+      "supply": 971003035.334547
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797183372,
+        "path": "/onchain/networks/solana/tokens/G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797183372,
+        "path": "/onchain/networks/solana/tokens/G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump/info"
+      },
+      {
+        "fetched_ts": 1797183373,
+        "path": "/onchain/networks/solana/tokens/G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797183373,
+        "path": "/onchain/networks/solana/tokens/G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump/ohlcv/minute?aggregate=1&before_timestamp=1797183309&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797183373,
+        "path": "/onchain/networks/solana/tokens/G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump/ohlcv/hour?aggregate=1&before_timestamp=1797183309&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797183373,
+        "path": "/onchain/search/pools?query=TSI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a11e6a12e33d81d324fd0a9622155c67d5e2dffd9abab9007910a79496b9bb7a",
+    "token": {
+      "mint": "G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump",
+      "name": "Too Super Inu",
+      "supply": 982184770.915232,
+      "symbol": "TSI",
+      "top_pool": "AC8N4TRD6pRLuW1TjV1kUkfVpMCX4FNnosotvnsZgP6n"
+    },
+    "v": 1
+  }
+}

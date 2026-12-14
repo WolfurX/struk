@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4103044c27ea59f06bebb244f008add7e5b1cf83a2e6bb3ce2dba803261a2c6c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "658qPetMEWoagGHRnbRkZStVBDcTYyCycXHzr3fS7kLChK3V3979e39uuuLtc8Ss6DiPVkFQAyzZJQ4iQdhcBB2Z",
+    "slot": 481290026
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -3.4,
+      "checked_ts": 1797229206,
+      "fdv_usd": 21961.0,
+      "last_trade_ts": 1797228780
+    }
+  ],
+  "hash": "4103044c27ea59f06bebb244f008add7e5b1cf83a2e6bb3ce2dba803261a2c6c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 22744.0,
+      "last_trade_age_s": 37
+    },
+    "checked_ts": 1797225503,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 20900.0,
+        "kind": "market_cap",
+        "lag_s": 37,
+        "observed": {
+          "high": 22803.950924430428,
+          "low": 10708.732911571284
+        },
+        "quote": "MC: $20.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797225397,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/127007"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 4278.0,
+          "first_pool_at": "2026-12-14T01:41:07Z",
+          "mint": "HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump"
+        },
+        {
+          "fdv_usd": 3275.0,
+          "first_pool_at": "2026-12-13T15:08:57Z",
+          "mint": "FgeSam9zKu1CDJ5Vg1YskmdKBftBxFhf9Kby7PFtpump"
+        },
+        {
+          "fdv_usd": 3175.0,
+          "first_pool_at": "2026-12-13T14:50:54Z",
+          "mint": "J3nBbtU1kvVwknUYP4frNgthBawfUH4dcjiPPFXcpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797225503,
+      "slot": 481290017,
+      "supply": 999999999.999998
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797225503,
+        "path": "/onchain/networks/solana/tokens/4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797225503,
+        "path": "/onchain/networks/solana/tokens/4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump/info"
+      },
+      {
+        "fetched_ts": 1797225503,
+        "path": "/onchain/networks/solana/tokens/4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797225503,
+        "path": "/onchain/networks/solana/tokens/4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump/ohlcv/minute?aggregate=1&before_timestamp=1797225397&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797225503,
+        "path": "/onchain/networks/solana/tokens/4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump/ohlcv/hour?aggregate=1&before_timestamp=1797225397&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797225504,
+        "path": "/onchain/search/pools?query=illusion&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "30602ed6892fc08f822b0d38892caaa207d36191dfc3eb0ca5d46197a94d57e8",
+    "token": {
+      "mint": "4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump",
+      "name": "Illusionification",
+      "supply": 999999999.999998,
+      "symbol": "illusion",
+      "top_pool": "GJURAAewLv7j4PSd912whdL4pg8TmvrCHnmkwzffgRK"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:97997a4497e906b8bc3a92df5ba9438c7a7e80673a4632ea2ae9187a4c3bd4e2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "43m29vyFbPGczZ75PNLJb7c2yNzcFM42WoUkEquTxpkiu54j2QTEGBwj5v7SZZQGFP6vSRkf93JTHkVhSDYiX9DP",
+    "slot": 479831823
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.6,
+      "checked_ts": 1796916017,
+      "fdv_usd": 1165.0,
+      "last_trade_ts": 1796915820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.7,
+      "checked_ts": 1796998776,
+      "fdv_usd": 1159.0,
+      "last_trade_ts": 1796933160
+    }
+  ],
+  "hash": "97997a4497e906b8bc3a92df5ba9438c7a7e80673a4632ea2ae9187a4c3bd4e2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 49463.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796912617,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 47063.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 49463.13857551074,
+          "low": 41443.7874535951
+        },
+        "quote": "MC $47,063",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 822.0,
+        "kind": "holders",
+        "lag_s": 290,
+        "observed": null,
+        "quote": "Holders: 822",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796912327,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107817"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 1726.0,
+          "first_pool_at": "2026-12-10T00:19:54Z",
+          "mint": "Eks7sySxARm5UuWxj9LvikSmm53ZV4pqwoj4F9SBpump"
+        },
+        {
+          "fdv_usd": 1713.0,
+          "first_pool_at": "2026-12-10T00:09:13Z",
+          "mint": "EPJrff9oDu3bBvFgrkcGMfHaTAYBWJzBRgnUzy6mpump"
+        },
+        {
+          "fdv_usd": 1713.0,
+          "first_pool_at": "2026-12-10T00:20:18Z",
+          "mint": "BkKVQh6hExN77NUvAQLE7tPcWJjeuDp5D1tLBstRpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796912617,
+      "slot": 479831816,
+      "supply": 961297196.60501
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796912616,
+        "path": "/onchain/networks/solana/tokens/CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796912616,
+        "path": "/onchain/networks/solana/tokens/CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump/info"
+      },
+      {
+        "fetched_ts": 1796912616,
+        "path": "/onchain/networks/solana/tokens/CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796912616,
+        "path": "/onchain/networks/solana/tokens/CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump/ohlcv/minute?aggregate=1&before_timestamp=1796912327&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796912617,
+        "path": "/onchain/networks/solana/tokens/CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump/ohlcv/hour?aggregate=1&before_timestamp=1796912327&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796912617,
+        "path": "/onchain/search/pools?query=END%20THE%20FED&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "592b2728a1a412cee042f19e3340ff1cfc3976a93b888f6a265d1b755b0a31ad",
+    "token": {
+      "mint": "CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump",
+      "name": "Abolish the Fed",
+      "supply": 1000000000.0,
+      "symbol": "END THE FED",
+      "top_pool": "8Bdxvuy9PRoETxsTxpvtHuDewwdLJc5wz5rSdsL7R2jN"
+    },
+    "v": 1
+  }
+}

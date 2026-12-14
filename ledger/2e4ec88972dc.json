@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2e4ec88972dc97a2802beedacfc352aeeb911af46ba716dd8d0ac0565b0b5372",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "31oUXt3abwXybYDEwZKRBqvp5QUEoTJXc2EXZL2jDU7TsvcABsv5ZZkFAWt3jJjo6sRuymXdJRwFqZtvDJASWEYy",
+    "slot": 478517868
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -68.7,
+      "checked_ts": 1796635239,
+      "fdv_usd": 3252.0,
+      "last_trade_ts": 1796635080
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -71.7,
+      "checked_ts": 1796718193,
+      "fdv_usd": 2944.0,
+      "last_trade_ts": 1796714940
+    }
+  ],
+  "hash": "2e4ec88972dc97a2802beedacfc352aeeb911af46ba716dd8d0ac0565b0b5372",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10393.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1796631839,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13500.0,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 14515.897969268917,
+          "low": 5830.7651808347155
+        },
+        "quote": "MC: $13.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796631507,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123700"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796631839,
+      "slot": 478517863,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796631838,
+        "path": "/onchain/networks/solana/tokens/EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796631838,
+        "path": "/onchain/networks/solana/tokens/EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump/info"
+      },
+      {
+        "fetched_ts": 1796631839,
+        "path": "/onchain/networks/solana/tokens/EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796631839,
+        "path": "/onchain/networks/solana/tokens/EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump/ohlcv/minute?aggregate=1&before_timestamp=1796631507&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796631839,
+        "path": "/onchain/networks/solana/tokens/EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump/ohlcv/hour?aggregate=1&before_timestamp=1796631507&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796631839,
+        "path": "/onchain/search/pools?query=BitCurve&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "61c90ee41183ef7af73475c6d67e4533fb7913940e92e3390068eb315700f950",
+    "token": {
+      "mint": "EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump",
+      "name": "BitCurve",
+      "supply": 1000000000.0,
+      "symbol": "BitCurve",
+      "top_pool": "EVXqWUauC15mSRZg6iTecgedm9etvsabudvmrmxeECSQ"
+    },
+    "v": 1
+  }
+}

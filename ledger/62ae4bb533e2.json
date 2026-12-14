@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:62ae4bb533e242f3593a7c8ca9dd566b04691199fe2ccb8f8cc0955f0811b830",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "63CtCvWjwxVKhPD46itRzJ36nmKAPV4F1QbMv616ekHwD4qmbeZkhmGgEENacB6wQs2yZdPwa2v7MCvMmHRvKirE",
+    "slot": 480922239
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -90.8,
+      "checked_ts": 1797150225,
+      "fdv_usd": 1423.0,
+      "last_trade_ts": 1797149940
+    }
+  ],
+  "hash": "62ae4bb533e242f3593a7c8ca9dd566b04691199fe2ccb8f8cc0955f0811b830",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 15526.0,
+      "last_trade_age_s": 57
+    },
+    "checked_ts": 1797146525,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12100.0,
+        "kind": "market_cap",
+        "lag_s": 57,
+        "observed": {
+          "high": 30564.99711142622,
+          "low": 8889.055194882287
+        },
+        "quote": "MC: $12.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797146457,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126594"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 104054.0,
+          "first_pool_at": "2026-12-13T06:34:31Z",
+          "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
+        },
+        {
+          "fdv_usd": 97839.0,
+          "first_pool_at": "2026-12-13T07:17:52Z",
+          "mint": "HDzN3GPVrG3RhWcJZTY3gK2vrCrJk6Cb7eba4K3Z22ak"
+        },
+        {
+          "fdv_usd": 94195.0,
+          "first_pool_at": "2026-12-13T07:16:46Z",
+          "mint": "DQtyg2AYae4yna7JiKWm8m5GxPbYkdTHm7NVLU7Z2QS8"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797146525,
+      "slot": 480922230,
+      "supply": 913426525.599925
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797146525,
+        "path": "/onchain/networks/solana/tokens/3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797146525,
+        "path": "/onchain/networks/solana/tokens/3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump/info"
+      },
+      {
+        "fetched_ts": 1797146525,
+        "path": "/onchain/networks/solana/tokens/3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797146525,
+        "path": "/onchain/networks/solana/tokens/3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump/ohlcv/minute?aggregate=1&before_timestamp=1797146457&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797146525,
+        "path": "/onchain/networks/solana/tokens/3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump/ohlcv/hour?aggregate=1&before_timestamp=1797146457&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797146526,
+        "path": "/onchain/search/pools?query=ZKOIN&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e49d82f1898cd0d146bcfcd774bb940484a2c6af3c1dbb012a71cb1602126559",
+    "token": {
+      "mint": "3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump",
+      "name": "ZK256",
+      "supply": 967479782.422224,
+      "symbol": "ZKOIN",
+      "top_pool": "3dW3Hjr31RwKb4r4CLqDzJgzsQtpveqWLRXBTkukJcYj"
+    },
+    "v": 1
+  }
+}

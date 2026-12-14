@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2349fa94226e71519902a2d973f2d9dcaaa909c54bec32e5c1a1c3526d619cec",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4wcNvN3Qz2PQNsdFB7hadLe4mX8wewCGj4DTjdyixshG2Fa36NztqkYiD8gbmTLzPshjg7XJ5NseYGLousGFhVK6",
+    "slot": 481063546
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 13.6,
+      "checked_ts": 1797180576,
+      "fdv_usd": 23495.0,
+      "last_trade_ts": 1797176880
+    }
+  ],
+  "hash": "2349fa94226e71519902a2d973f2d9dcaaa909c54bec32e5c1a1c3526d619cec",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 20676.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1797176868,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13400.0,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 21047.08573023949,
+          "low": 8308.783550232898
+        },
+        "quote": "MC: $13.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797176844,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126705"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 19924.0,
+          "first_pool_at": "2026-01-07T20:11:29Z",
+          "mint": "NoVpnNV3Mj6ozo6SF2E2DAGkQZ1DmBcsKuSL1xz5a69"
+        },
+        {
+          "fdv_usd": 11866.0,
+          "first_pool_at": "2026-12-13T15:39:43Z",
+          "mint": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt"
+        },
+        {
+          "fdv_usd": 2122.0,
+          "first_pool_at": "2026-11-26T13:22:18Z",
+          "mint": "6LqXiJSdR3Cc4RkZNtqpaamyXcyp1m5qEkJTiJ7kXErb"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797176868,
+      "slot": 481063537,
+      "supply": 999999999.405795
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797176868,
+        "path": "/onchain/networks/solana/tokens/eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797176868,
+        "path": "/onchain/networks/solana/tokens/eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump/info"
+      },
+      {
+        "fetched_ts": 1797176868,
+        "path": "/onchain/networks/solana/tokens/eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797176868,
+        "path": "/onchain/networks/solana/tokens/eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump/ohlcv/minute?aggregate=1&before_timestamp=1797176844&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797176868,
+        "path": "/onchain/networks/solana/tokens/eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump/ohlcv/hour?aggregate=1&before_timestamp=1797176844&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797176869,
+        "path": "/onchain/search/pools?query=NoV&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bfdc03adf80ad41e0c0bafdb25a1fb2aca13663cb2308da8bc2f5f5a5f339731",
+    "token": {
+      "mint": "eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump",
+      "name": "Norovirus",
+      "supply": 1000000000.0,
+      "symbol": "NoV",
+      "top_pool": "fFq2DpFhuHqWhNmz3bvBmo862bcLPqCW1VBAsHKoJMV"
+    },
+    "v": 1
+  }
+}

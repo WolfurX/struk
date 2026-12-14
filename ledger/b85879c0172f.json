@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b85879c0172fbbdb8d78d842221f9926b48795e9bf410ba6ba29f3c32c7d88bd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5JT9hM398kYUmcBNTRS1xREfiR23n3DZFoJdXZbtjemWPswGkZ36WpogWYdJWhrM7HuSdwr8VwgfU31cXR82e1N7",
+    "slot": 481014327
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -53.2,
+      "checked_ts": 1797169690,
+      "fdv_usd": 24426.0,
+      "last_trade_ts": 1797169500
+    }
+  ],
+  "hash": "b85879c0172fbbdb8d78d842221f9926b48795e9bf410ba6ba29f3c32c7d88bd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 52164.0,
+      "last_trade_age_s": 53
+    },
+    "checked_ts": 1797166289,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 64600.0,
+        "kind": "market_cap",
+        "lag_s": 53,
+        "observed": {
+          "high": 63101.519459172676,
+          "low": 50372.384751618105
+        },
+        "quote": "MC: 30.2k to 64.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797166073,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194544"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 1847.0,
+          "first_pool_at": "2026-12-12T08:26:56Z",
+          "mint": "28jKCVq5wiWSkyq1THexBtoRVXaqHXDk8ZHgnsBepump"
+        },
+        {
+          "fdv_usd": 1647.0,
+          "first_pool_at": "2026-12-13T06:35:36Z",
+          "mint": "4DeT4HPuxw9J5MXUTFb9hawofggUJJVjJ5jk7SaHSKoU"
+        },
+        {
+          "fdv_usd": 1603.0,
+          "first_pool_at": "2026-12-11T16:38:12Z",
+          "mint": "hKCkXCCbQs9DM3EgDhuJB8pm5UsC8TVw8Ap16bzpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797166289,
+      "slot": 481014318,
+      "supply": 961899621.207251
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797166288,
+        "path": "/onchain/networks/solana/tokens/GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797166289,
+        "path": "/onchain/networks/solana/tokens/GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump/info"
+      },
+      {
+        "fetched_ts": 1797166289,
+        "path": "/onchain/networks/solana/tokens/GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797166289,
+        "path": "/onchain/networks/solana/tokens/GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump/ohlcv/minute?aggregate=1&before_timestamp=1797166073&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797166289,
+        "path": "/onchain/networks/solana/tokens/GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump/ohlcv/hour?aggregate=1&before_timestamp=1797166073&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797166289,
+        "path": "/onchain/search/pools?query=HORSEPOWER&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "373bf8e99b01e94da6336022a2beddb708b16e8c29240d7f3362648a4d6326f4",
+    "token": {
+      "mint": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+      "name": "One-Horsepower Boardroom",
+      "supply": 961899621.207251,
+      "symbol": "HORSEPOWER",
+      "top_pool": "B5Je3fFHu798BZQqsRbXv7EK9YjMnX8h9AVuPsXGLRgH"
+    },
+    "v": 1
+  }
+}

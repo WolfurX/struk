@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:016b99ee48cd7e10f2bb2aa4301185a6e52a2335189a1c9435acabbf1cebe8d4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4SfTuDpCPMknGVjqC5qemTPsPaMgbfDNL3k9WLm5aLbeRHcLeYxThJxuPCrg3qieiQ5cD9nQTJkv2coBtccSZ5Ha",
+    "slot": 480604059
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -85.3,
+      "checked_ts": 1797081942,
+      "fdv_usd": 2319.0,
+      "last_trade_ts": 1797080820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -89.7,
+      "checked_ts": 1797164741,
+      "fdv_usd": 1629.0,
+      "last_trade_ts": 1797088260
+    }
+  ],
+  "hash": "016b99ee48cd7e10f2bb2aa4301185a6e52a2335189a1c9435acabbf1cebe8d4",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 15828.0,
+      "last_trade_age_s": 40
+    },
+    "checked_ts": 1797078240,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13000.0,
+        "kind": "market_cap",
+        "lag_s": 40,
+        "observed": {
+          "high": 17343.331637676944,
+          "low": 2208.096535731302
+        },
+        "quote": "MC: $13k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797078100,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126159"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 214421765052.0,
+          "first_pool_at": "2026-06-26T00:38:07Z",
+          "mint": "4Qt3gW7sB66Kqko5GtSNXMwDtwVhNVnpAx7rmyCwgALY"
+        },
+        {
+          "fdv_usd": 2166528707.0,
+          "first_pool_at": "2026-06-26T00:39:29Z",
+          "mint": "5Yn5PHY3eKa1Zbxab9YJGgskSiQgtiXcHD84ZLtrDZo2"
+        },
+        {
+          "fdv_usd": 3257.0,
+          "first_pool_at": "2026-12-12T12:06:19Z",
+          "mint": "DBv8GEfe3a2VKM48vN3bKjPZrUs1aXGFESuSBn1DLJV8"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797078240,
+      "slot": 480604051,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797078240,
+        "path": "/onchain/networks/solana/tokens/8f2cZ1D229bguXnM2drVLsk859miQdi4JdyD27wTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797078240,
+        "path": "/onchain/networks/solana/tokens/8f2cZ1D229bguXnM2drVLsk859miQdi4JdyD27wTpump/info"
+      },
+      {
+        "fetched_ts": 1797078240,
+        "path": "/onchain/networks/solana/tokens/8f2cZ1D229bguXnM2drVLsk859miQdi4JdyD27wTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797078240,
+        "path": "/onchain/networks/solana/tokens/8f2cZ1D229bguXnM2drVLsk859miQdi4JdyD27wTpump/ohlcv/minute?aggregate=1&before_timestamp=1797078100&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797078240,
+        "path": "/onchain/networks/solana/tokens/8f2cZ1D229bguXnM2drVLsk859miQdi4JdyD27wTpump/ohlcv/hour?aggregate=1&before_timestamp=1797078100&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797078241,
+        "path": "/onchain/search/pools?query=ACTD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bee9dd24fe0d886a4e827b0d3f39711a8d9538335e0e5d286f678fcc11cb61d0",
+    "token": {
+      "mint": "8f2cZ1D229bguXnM2drVLsk859miQdi4JdyD27wTpump",
+      "name": "Act D: The Doomsday",
+      "supply": 1000000000.0,
+      "symbol": "ACTD",
+      "top_pool": "BBAsSDRRCo9vtqyUb4t2RoKDVNPtQFeBWfuwvRK7rHLz"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:50fa63b5fd2fe1512466bd3451701adc744e18465a009a07d9254d1e61db1457",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "jPr9jCEktTX9oYML676DrEurGUBSwe5ZNApqsD6ALqgRyhce4KqVcQm3pSsbVo6AkAbYKuPqE5sBrfXqG8YRv4V",
+    "slot": 480961077
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 23.4,
+      "checked_ts": 1797157930,
+      "fdv_usd": 51451.0,
+      "last_trade_ts": 1797157860
+    }
+  ],
+  "hash": "50fa63b5fd2fe1512466bd3451701adc744e18465a009a07d9254d1e61db1457",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 41698.0,
+      "last_trade_age_s": 45
+    },
+    "checked_ts": 1797154855,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31500.0,
+        "kind": "market_cap",
+        "lag_s": 45,
+        "observed": {
+          "high": 49839.12513503968,
+          "low": 30706.687215396098
+        },
+        "quote": "MC: $31.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797154305,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126627"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1725.0,
+          "first_pool_at": "2026-12-11T10:47:36Z",
+          "mint": "DiAV8ia6rM7Z66FAK9cuUZYtvJxthk1nTAKKv5NHu4PE"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1797154855,
+      "slot": 480961071,
+      "supply": 999181461.455984
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797154854,
+        "path": "/onchain/networks/solana/tokens/2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797154854,
+        "path": "/onchain/networks/solana/tokens/2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa/info"
+      },
+      {
+        "fetched_ts": 1797154855,
+        "path": "/onchain/networks/solana/tokens/2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797154855,
+        "path": "/onchain/networks/solana/tokens/2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa/ohlcv/minute?aggregate=1&before_timestamp=1797154305&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797154855,
+        "path": "/onchain/networks/solana/tokens/2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa/ohlcv/hour?aggregate=1&before_timestamp=1797154305&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797154855,
+        "path": "/onchain/search/pools?query=GUISE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c7f5891526a4422b511ef4589357587485ad78c5d4b433ab6af119e3af7ba357",
+    "token": {
+      "mint": "2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa",
+      "name": "Guise",
+      "supply": 999181461.455984,
+      "symbol": "GUISE",
+      "top_pool": "5s9UgbFZxz3H2dajAyP3EEh4zBFmtATfDAjWxJTJHSZQ"
+    },
+    "v": 1
+  }
+}

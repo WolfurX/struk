@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e9ad5ec363493114ab50184a9569d8fc7d29ab70e3f8d4b0d251eb832a4bcfb9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5QYxosik2P9xRsQkEF9qUhZVGB256peUEGwiVX6CJorn7NoTaYXYnsU4sbvZHf6g6EtW7kwEMSxsfnPYFegGmvhH",
+    "slot": 480612681
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.4,
+      "checked_ts": 1797083488,
+      "fdv_usd": 1266.0,
+      "last_trade_ts": 1797083400
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.8,
+      "checked_ts": 1797166290,
+      "fdv_usd": 1166.0,
+      "last_trade_ts": 1797155280
+    }
+  ],
+  "hash": "e9ad5ec363493114ab50184a9569d8fc7d29ab70e3f8d4b0d251eb832a4bcfb9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27656.0,
+      "last_trade_age_s": 45
+    },
+    "checked_ts": 1797080084,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 22400.0,
+        "kind": "market_cap",
+        "lag_s": 45,
+        "observed": {
+          "high": 28602.335882843065,
+          "low": 16982.259751483183
+        },
+        "quote": "MC: $22.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 15.7,
+        "kind": "top10_pct",
+        "lag_s": 239,
+        "observed": null,
+        "quote": "Top 10: 15.7%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 239,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797079845,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89809"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 88557.0,
+          "first_pool_at": "2026-12-12T12:50:54Z",
+          "mint": "Gu7U1QPW747SWhwSJYxH8dcHzV9ZesddYDKD8jFzqNoG"
+        },
+        {
+          "fdv_usd": 60118.0,
+          "first_pool_at": "2026-12-12T12:52:01Z",
+          "mint": "ANhLjq17X7oVySj91iDGXTkg8zU5SDz3fUGwvAFuFfiU"
+        },
+        {
+          "fdv_usd": 57271.0,
+          "first_pool_at": "2026-12-12T12:49:46Z",
+          "mint": "8hXX2UWSzfuFMzngdsY9FwxPXCERDJ1AN6W59NrkVabu"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797080084,
+      "slot": 480612675,
+      "supply": 970017509.72143
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797080084,
+        "path": "/onchain/networks/solana/tokens/A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797080084,
+        "path": "/onchain/networks/solana/tokens/A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump/info"
+      },
+      {
+        "fetched_ts": 1797080084,
+        "path": "/onchain/networks/solana/tokens/A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797080084,
+        "path": "/onchain/networks/solana/tokens/A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump/ohlcv/minute?aggregate=1&before_timestamp=1797079845&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797080084,
+        "path": "/onchain/networks/solana/tokens/A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump/ohlcv/hour?aggregate=1&before_timestamp=1797079845&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797080084,
+        "path": "/onchain/search/pools?query=STORYLENS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c8620e387355d6c21e4c7639125822628c53add890e71153bd8cac9c07d6aabe",
+    "token": {
+      "mint": "A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump",
+      "name": "StoryLens",
+      "supply": 974911719.878631,
+      "symbol": "STORYLENS",
+      "top_pool": "HbFR2HNZ6Qpe1LZ6sUXaX25ut1MsS7wrzTwsVAhBxbF3"
+    },
+    "v": 1
+  }
+}

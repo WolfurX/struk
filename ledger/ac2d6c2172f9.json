@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ac2d6c2172f968ec0cdfd5595d82e1100ceed14747c59ee3e85a62fb808ce776",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2i71MFcUXuMPnE6oZwgjHsAVQX4Jgt8vUo9oCK7ztQmy1SCWd5k2SMcBzaeDbzHmmdyKPSjnRg5Dr6WUoHpYzfLd",
+    "slot": 480616983
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -32.8,
+      "checked_ts": 1797084413,
+      "fdv_usd": 1644.0,
+      "last_trade_ts": 1797082380
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -33.5,
+      "checked_ts": 1797167214,
+      "fdv_usd": 1628.0,
+      "last_trade_ts": 1797090180
+    }
+  ],
+  "hash": "ac2d6c2172f968ec0cdfd5595d82e1100ceed14747c59ee3e85a62fb808ce776",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 2448.0,
+      "last_trade_age_s": 10
+    },
+    "checked_ts": 1797081013,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 20000.0,
+        "kind": "market_cap",
+        "lag_s": 10,
+        "observed": {
+          "high": 22945.507701586754,
+          "low": 2159.6191570479723
+        },
+        "quote": "MC: $20k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797080710,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126173"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 4084.0,
+          "first_pool_at": "2026-12-12T13:04:29Z",
+          "mint": "JDDU1yLc4X2e9JSWtfrvUAmCEFxpADsYXwYL7UgW8MYe"
+        },
+        {
+          "fdv_usd": 3072.0,
+          "first_pool_at": "2026-12-12T13:02:11Z",
+          "mint": "8R8DrWX1SBmCXy31ZocYN3P5JFE2RVLEc7F4CfKxHy3E"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797081013,
+      "slot": 480616974,
+      "supply": 999970188.315667
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797081012,
+        "path": "/onchain/networks/solana/tokens/9HEJ62DPWBcxdzyQoEbgen79Y8h5iRJSWKWPgzMjpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797081013,
+        "path": "/onchain/networks/solana/tokens/9HEJ62DPWBcxdzyQoEbgen79Y8h5iRJSWKWPgzMjpump/info"
+      },
+      {
+        "fetched_ts": 1797081013,
+        "path": "/onchain/networks/solana/tokens/9HEJ62DPWBcxdzyQoEbgen79Y8h5iRJSWKWPgzMjpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797081013,
+        "path": "/onchain/networks/solana/tokens/9HEJ62DPWBcxdzyQoEbgen79Y8h5iRJSWKWPgzMjpump/ohlcv/minute?aggregate=1&before_timestamp=1797080710&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797081013,
+        "path": "/onchain/networks/solana/tokens/9HEJ62DPWBcxdzyQoEbgen79Y8h5iRJSWKWPgzMjpump/ohlcv/hour?aggregate=1&before_timestamp=1797080710&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797081014,
+        "path": "/onchain/search/pools?query=ACT%3AS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "49d4d92f484225830bb50d2a6b1884175f6d154da2f03ed958bc2be8784a4871",
+    "token": {
+      "mint": "9HEJ62DPWBcxdzyQoEbgen79Y8h5iRJSWKWPgzMjpump",
+      "name": "Act S: SAVE America Act",
+      "supply": 999970188.315667,
+      "symbol": "ACT:S",
+      "top_pool": "Betc1JzyT7EBxh7uFYzBme9pvyr5LraV6cw9zHRZcWWi"
+    },
+    "v": 1
+  }
+}

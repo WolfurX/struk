@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5670b02eedc12a588fea79db0e49811f4199947981b1fbf0ade3bf0778ddbd83",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "tX3Uxh4uKPUYTX92JkercU8Z4ExYBmCm9n1o48qRXUBmJdqvr9PRX2kJCeH784Cixn7kia8ioyh1C6Q9UwVD9pT",
+    "slot": 480857592
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.0,
+      "checked_ts": 1797136360,
+      "fdv_usd": 1082.0,
+      "last_trade_ts": 1797135900
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.0,
+      "checked_ts": 1797219336,
+      "fdv_usd": 1082.0,
+      "last_trade_ts": 1797216960
+    }
+  ],
+  "hash": "5670b02eedc12a588fea79db0e49811f4199947981b1fbf0ade3bf0778ddbd83",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 26866.0,
+      "last_trade_age_s": 45
+    },
+    "checked_ts": 1797132661,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 26400.0,
+        "kind": "market_cap",
+        "lag_s": 45,
+        "observed": {
+          "high": 31693.517004565616,
+          "low": 25752.004183806897
+        },
+        "quote": "MC: $26.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797132645,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126532"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797132661,
+      "slot": 480857578,
+      "supply": 965171539.409698
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797132660,
+        "path": "/onchain/networks/solana/tokens/FfdKaDHRqBuvdGADFM6ddUuz4qLmYvMyxnFtB66mpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797132660,
+        "path": "/onchain/networks/solana/tokens/FfdKaDHRqBuvdGADFM6ddUuz4qLmYvMyxnFtB66mpump/info"
+      },
+      {
+        "fetched_ts": 1797132661,
+        "path": "/onchain/networks/solana/tokens/FfdKaDHRqBuvdGADFM6ddUuz4qLmYvMyxnFtB66mpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797132661,
+        "path": "/onchain/networks/solana/tokens/FfdKaDHRqBuvdGADFM6ddUuz4qLmYvMyxnFtB66mpump/ohlcv/minute?aggregate=1&before_timestamp=1797132645&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797132661,
+        "path": "/onchain/networks/solana/tokens/FfdKaDHRqBuvdGADFM6ddUuz4qLmYvMyxnFtB66mpump/ohlcv/hour?aggregate=1&before_timestamp=1797132645&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797132661,
+        "path": "/onchain/search/pools?query=TYPEPICNIC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4899b33c5c18ab56be8c973eacf8d37f7fadb4d20e6ec9345c8b4ee8251c37a1",
+    "token": {
+      "mint": "FfdKaDHRqBuvdGADFM6ddUuz4qLmYvMyxnFtB66mpump",
+      "name": "Typing Picnic",
+      "supply": 987402346.689091,
+      "symbol": "TYPEPICNIC",
+      "top_pool": "3ScednecsdQPGwEinYQf1bfiUfp5g4rGhivCf9YRm5d3"
+    },
+    "v": 1
+  }
+}

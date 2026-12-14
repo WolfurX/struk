@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:fd18927ee7c348713b4f2e563eab291432f0fae03c3bdb6432deba9c568c5f61",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "Wn8nTRPXXjuXWbiziG1ad79Kq536gCb4t1Hi2KTfVK12NRHd4v5gZ4tMGLnqAdYTdrgtrfdeva7B2675W1abVit",
+    "slot": 480658782
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -92.9,
+      "checked_ts": 1797093072,
+      "fdv_usd": 1779.0,
+      "last_trade_ts": 1797092760
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.1,
+      "checked_ts": 1797175625,
+      "fdv_usd": 1225.0,
+      "last_trade_ts": 1797169620
+    }
+  ],
+  "hash": "fd18927ee7c348713b4f2e563eab291432f0fae03c3bdb6432deba9c568c5f61",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 25178.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1797089974,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 16600.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 25178.231806254196,
+          "low": 24682.55574887155
+        },
+        "quote": "MC: $16.6k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797089208,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126228"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 103586.0,
+          "first_pool_at": "2026-12-12T15:34:35Z",
+          "mint": "vseWSb9S91wfi8ABu6eH4XdxP7VPbfmqLQ1B3HW1MAC"
+        },
+        {
+          "fdv_usd": 21882.0,
+          "first_pool_at": "2026-12-12T15:27:44Z",
+          "mint": "8GCK5aksReFjia1fz48WLsgUpbKGFHzt1Rz5JL4RKvCR"
+        },
+        {
+          "fdv_usd": 21519.0,
+          "first_pool_at": "2026-12-12T15:28:43Z",
+          "mint": "3St7BKoNxXDniJ8hrzYuwWxNbEVjTqou1JZrHtm9mXwM"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797089974,
+      "slot": 480658774,
+      "supply": 961453381.23553
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797089973,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797089973,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/info"
+      },
+      {
+        "fetched_ts": 1797089973,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797089973,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/ohlcv/minute?aggregate=1&before_timestamp=1797089208&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797089974,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/ohlcv/hour?aggregate=1&before_timestamp=1797089208&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797089974,
+        "path": "/onchain/search/pools?query=Robloxrot&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "54d5deae7517fffffd178c53880d3579570d16dcf784b0e10dfa4ad41b01e8b5",
+    "token": {
+      "mint": "5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL",
+      "name": "Robloxrot",
+      "supply": 1000000000.0,
+      "symbol": "Robloxrot",
+      "top_pool": "Cy9WysHnP7dCZQJsqy9MDENcJ2RQMEHp7BafwvWKarLD"
+    },
+    "v": 1
+  }
+}

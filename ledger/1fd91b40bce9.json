@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1fd91b40bce90130c0ecd983b94508aa09e9f5d1045bea1454c276a50d83e8ca",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2fHnFngupkHoVRLRMiFKKhMKdZKj5H1guJn3vAcdHLeBHQFaokCcr79GuWq9cLbmcVfg1N6QLoThsXT3xUYWigS7",
+    "slot": 478849489
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 69.6,
+      "checked_ts": 1796706227,
+      "fdv_usd": 28709.0,
+      "last_trade_ts": 1796706000
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -47.5,
+      "checked_ts": 1796788958,
+      "fdv_usd": 8886.0,
+      "last_trade_ts": 1796788680
+    }
+  ],
+  "hash": "1fd91b40bce90130c0ecd983b94508aa09e9f5d1045bea1454c276a50d83e8ca",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16923.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1796702524,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14300.0,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 19176.37394217784,
+          "low": 6398.343645076678
+        },
+        "quote": "MC: $14.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796702424,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124034"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 12127.0,
+          "first_pool_at": "2026-12-06T21:28:41Z",
+          "mint": "2po49S2LqJyiwDfCEBab1por9fcB8YhzBwG7cgufLoat"
+        },
+        {
+          "fdv_usd": 10027.0,
+          "first_pool_at": "2026-11-17T21:26:45Z",
+          "mint": "FcqhcP7ULFftAP3va1yLBCHKb1SjxCjhtfs8MXTupump"
+        },
+        {
+          "fdv_usd": 3783.0,
+          "first_pool_at": "2026-11-17T21:26:45Z",
+          "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796702524,
+      "slot": 478849483,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796702523,
+        "path": "/onchain/networks/solana/tokens/DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796702523,
+        "path": "/onchain/networks/solana/tokens/DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump/info"
+      },
+      {
+        "fetched_ts": 1796702523,
+        "path": "/onchain/networks/solana/tokens/DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796702523,
+        "path": "/onchain/networks/solana/tokens/DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump/ohlcv/minute?aggregate=1&before_timestamp=1796702424&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796702524,
+        "path": "/onchain/networks/solana/tokens/DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump/ohlcv/hour?aggregate=1&before_timestamp=1796702424&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796702524,
+        "path": "/onchain/search/pools?query=Asami&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "da82bc10b5f41d85676c2ce4a3a3b9d582afec49941671c639551c5ec68bb3e3",
+    "token": {
+      "mint": "DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump",
+      "name": "Asami Animates Companion",
+      "supply": 1000000000.0,
+      "symbol": "Asami",
+      "top_pool": "A8HMuqN9gQMorHoCUUfGSKXWbhWqiRkP6zNxRbpLmL6D"
+    },
+    "v": 1
+  }
+}

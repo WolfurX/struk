@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ebcf6808c0c9b76df9907fd21588bd299959cfbf656485d6853a4a7e3ddaf18c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5bLxJiKgy8KWDU1UUenLkaaTvf2kjnAanrmT5UyVEp5nFpkhsXmxEgoNYiQeCNGaNyuuNf7T4YSLPkVQHGgZPPFq",
+    "slot": 480292325
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -93.7,
+      "checked_ts": 1797015134,
+      "fdv_usd": 3291.0,
+      "last_trade_ts": 1797014940
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.4,
+      "checked_ts": 1797098011,
+      "fdv_usd": 2379.0,
+      "last_trade_ts": 1797096540
+    }
+  ],
+  "hash": "ebcf6808c0c9b76df9907fd21588bd299959cfbf656485d6853a4a7e3ddaf18c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 52266.0,
+      "last_trade_age_s": 26
+    },
+    "checked_ts": 1797011427,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 82100.0,
+        "kind": "market_cap",
+        "lag_s": 26,
+        "observed": {
+          "high": 70511.40641801231,
+          "low": 49231.732006815415
+        },
+        "quote": "MC: $82.1k",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 11.9,
+        "kind": "top10_pct",
+        "lag_s": 61,
+        "observed": null,
+        "quote": "Top 10: 11.9%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 61,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797011366,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89746"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 645099790.0,
+          "first_pool_at": "2026-12-11T15:35:15Z",
+          "mint": "3LKPeCJXVGNAk5rqk5aJKwYk9KS7nwE2fitTaQ2ax7e6"
+        },
+        {
+          "fdv_usd": 453246375.0,
+          "first_pool_at": "2026-12-11T15:39:47Z",
+          "mint": "9NFKKFRFKo5oPYCEtY3Jng14V6FyDgJgBu7Q8jMXqeWT"
+        },
+        {
+          "fdv_usd": 459826.0,
+          "first_pool_at": "2025-10-02T14:13:26Z",
+          "mint": "C2omVhcvt3DDY77S2KZzawFJQeETZofgZ4eNWWkXpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797011427,
+      "slot": 480292319,
+      "supply": 993293108.807017
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797011427,
+        "path": "/onchain/networks/solana/tokens/Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797011427,
+        "path": "/onchain/networks/solana/tokens/Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump/info"
+      },
+      {
+        "fetched_ts": 1797011427,
+        "path": "/onchain/networks/solana/tokens/Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797011427,
+        "path": "/onchain/networks/solana/tokens/Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump/ohlcv/minute?aggregate=1&before_timestamp=1797011366&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797011427,
+        "path": "/onchain/networks/solana/tokens/Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump/ohlcv/hour?aggregate=1&before_timestamp=1797011366&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797011428,
+        "path": "/onchain/search/pools?query=BULLISH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "32b8579e90a5ac99b4379268b23bf58491f47919819f87049379626514c2c5b7",
+    "token": {
+      "mint": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+      "name": "Bullish Coin",
+      "supply": 993640511.297309,
+      "symbol": "BULLISH",
+      "top_pool": "BeLS5rL1MifimSi6UTJUpr4FKVdXNL6nXbxMrazimNQZ"
+    },
+    "v": 1
+  }
+}

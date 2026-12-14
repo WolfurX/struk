@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1fa088ea214fdf884df87349db9304fdf14778325e2019f54efa5c03b942db4b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "EGmdpyrjYxskbPyoyGUF4vMgFNkSkWfsbSnnxHMgMeJMuB7iFakCUUPs6YJMQF946JzRLX8Yb4pmWgxet9ASyeK",
+    "slot": 479126586
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 33.1,
+      "checked_ts": 1796765380,
+      "fdv_usd": 100342.0,
+      "last_trade_ts": 1796765160
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -91.3,
+      "checked_ts": 1796848010,
+      "fdv_usd": 6543.0,
+      "last_trade_ts": 1796846160
+    }
+  ],
+  "hash": "1fa088ea214fdf884df87349db9304fdf14778325e2019f54efa5c03b942db4b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 75410.0,
+      "last_trade_age_s": 13
+    },
+    "checked_ts": 1796761687,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 78460.74,
+        "kind": "market_cap",
+        "lag_s": 13,
+        "observed": {
+          "high": 101657.01811238746,
+          "low": 12119.678383275703
+        },
+        "quote": "Market Cap: $78,460.74",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796761573,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115512"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 728875.0,
+          "first_pool_at": "2026-12-08T00:15:54Z",
+          "mint": "4jnpj2jYG9kSbNv5YwEG81S3RpHaGHhYrqMUaswsxnhW"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796761687,
+      "slot": 479126577,
+      "supply": 999999841.755528
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796761686,
+        "path": "/onchain/networks/solana/tokens/A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796761686,
+        "path": "/onchain/networks/solana/tokens/A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A/info"
+      },
+      {
+        "fetched_ts": 1796761687,
+        "path": "/onchain/networks/solana/tokens/A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796761687,
+        "path": "/onchain/networks/solana/tokens/A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A/ohlcv/minute?aggregate=1&before_timestamp=1796761573&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796761687,
+        "path": "/onchain/networks/solana/tokens/A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A/ohlcv/hour?aggregate=1&before_timestamp=1796761573&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796761688,
+        "path": "/onchain/search/pools?query=INU&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4761c7a624a37184bf2e937e53aa147b6ebfc9840a9b1a743557b132b7990660",
+    "token": {
+      "mint": "A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A",
+      "name": "0.2863, 0.3059, 0.3333",
+      "supply": 1000000000.0,
+      "symbol": "INU",
+      "top_pool": "3brXPWppqeXs3LpFmx5YAvZ7qVtocYrHCNythv7XQUBv"
+    },
+    "v": 1
+  }
+}

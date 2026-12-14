@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9b60657663bfd98e789577f10c569e07bf66e98c2a880219c2f25412a0c97b12",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "qtuC4doM1p8jedqK3vXCa7zEbmER8a9fca4RRjD4cej6ZfnbjnqyHtwVqW5F2WUAET1FpMQfRyxq7ENEPcjhXA7",
+    "slot": 478382198
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -85.4,
+      "checked_ts": 1796606605,
+      "fdv_usd": 3633.0,
+      "last_trade_ts": 1796606460
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -86.6,
+      "checked_ts": 1796689272,
+      "fdv_usd": 3331.0,
+      "last_trade_ts": 1796687760
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -73.9,
+      "checked_ts": 1797207914,
+      "fdv_usd": 6511.0,
+      "last_trade_ts": 1797207540
+    }
+  ],
+  "hash": "9b60657663bfd98e789577f10c569e07bf66e98c2a880219c2f25412a0c97b12",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 24899.0,
+      "last_trade_age_s": 127
+    },
+    "checked_ts": 1796602909,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 56700.15,
+        "kind": "market_cap",
+        "lag_s": 127,
+        "observed": {
+          "high": 25114.016580528452,
+          "low": 9235.700776780908
+        },
+        "quote": "Market Cap: $56,700.15",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796602867,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115301"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 12103.0,
+          "first_pool_at": "2026-09-09T13:10:12Z",
+          "mint": "EWgq2xUb6eVCApeQombkPxd6uFjM8j9zRUXFS9MjKTiv"
+        },
+        {
+          "fdv_usd": 10810.0,
+          "first_pool_at": "2026-09-01T08:17:43Z",
+          "mint": "8K5X85PAJHAAVSvYaAzgVPPAPsqqHmvx16ZyBiscYF8L"
+        },
+        {
+          "fdv_usd": 8468.0,
+          "first_pool_at": "2025-01-20T12:19:29Z",
+          "mint": "HEU3Gb66S6wAa3S2bByB6gV5snQoNLsbXQmLPnrRpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796602909,
+      "slot": 478382193,
+      "supply": 989438293.062718
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796602908,
+        "path": "/onchain/networks/solana/tokens/8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796602909,
+        "path": "/onchain/networks/solana/tokens/8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC/info"
+      },
+      {
+        "fetched_ts": 1796602909,
+        "path": "/onchain/networks/solana/tokens/8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796602909,
+        "path": "/onchain/networks/solana/tokens/8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC/ohlcv/minute?aggregate=1&before_timestamp=1796602867&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796602909,
+        "path": "/onchain/networks/solana/tokens/8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC/ohlcv/hour?aggregate=1&before_timestamp=1796602867&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796602909,
+        "path": "/onchain/search/pools?query=CTO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7d9b6fdc84fe735e56b448b18392f413d120a0c571416426ab7cc2274dd2e9a6",
+    "token": {
+      "mint": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC",
+      "name": "Cuba Take Over",
+      "supply": 1000000000.0,
+      "symbol": "CTO",
+      "top_pool": "4Gfcz9LZXEe9C3fiSo33rxgfTskfyaCy2y3R9nwqwJ9c"
+    },
+    "v": 1
+  }
+}

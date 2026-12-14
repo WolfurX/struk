@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:fd16a1996acbd8e4b6082738a244e04911a2a4271f0effe784f13dd7259c8bfc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5MkrewRQcMrUbxJ7d8Txge9RjDYZsKDjzmW97mqxNUHUbDvBL6Q4hobq9ub8KKySn5GjtxDQ4bYJ8cdJcdwz1M2g",
+    "slot": 480079661
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 5.0,
+      "checked_ts": 1796969481,
+      "fdv_usd": 13105.0,
+      "last_trade_ts": 1796967780
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 0.7,
+      "checked_ts": 1797052374,
+      "fdv_usd": 12561.0,
+      "last_trade_ts": 1797052020
+    }
+  ],
+  "hash": "fd16a1996acbd8e4b6082738a244e04911a2a4271f0effe784f13dd7259c8bfc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 12477.0,
+      "last_trade_age_s": 0
+    },
+    "checked_ts": 1796965783,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 11044.0,
+        "kind": "market_cap",
+        "lag_s": 0,
+        "observed": {
+          "high": 12476.706821288568,
+          "low": 10565.477493718327
+        },
+        "quote": "MC $11,044",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796965680,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107946"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 236591.0,
+          "first_pool_at": "2024-09-05T00:54:00Z",
+          "mint": "AJGCyXxJV9JpN8WYDL4fBxBfXyP2qpC27iMujzPEcwMd"
+        },
+        {
+          "fdv_usd": 180688.0,
+          "first_pool_at": "2024-02-03T20:14:00Z",
+          "mint": "AUp7vfh42taAU1k1eZs8fwskcyjik1ugqAz5qvvtWVvy"
+        },
+        {
+          "fdv_usd": 3286.0,
+          "first_pool_at": "2024-05-20T05:28:10Z",
+          "mint": "5rzXqUEbh6TNBKw38QLndu2UKXWqgktwM1KTL6d77bGP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796965783,
+      "slot": 480079655,
+      "supply": 995257857.291148
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796965782,
+        "path": "/onchain/networks/solana/tokens/33ouUYb1SrGTPBGvrGTo3w4eLgVcvmZJGAFb75ch1b9c?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796965782,
+        "path": "/onchain/networks/solana/tokens/33ouUYb1SrGTPBGvrGTo3w4eLgVcvmZJGAFb75ch1b9c/info"
+      },
+      {
+        "fetched_ts": 1796965782,
+        "path": "/onchain/networks/solana/tokens/33ouUYb1SrGTPBGvrGTo3w4eLgVcvmZJGAFb75ch1b9c/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796965783,
+        "path": "/onchain/networks/solana/tokens/33ouUYb1SrGTPBGvrGTo3w4eLgVcvmZJGAFb75ch1b9c/ohlcv/minute?aggregate=1&before_timestamp=1796965680&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796965783,
+        "path": "/onchain/networks/solana/tokens/33ouUYb1SrGTPBGvrGTo3w4eLgVcvmZJGAFb75ch1b9c/ohlcv/hour?aggregate=1&before_timestamp=1796965680&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796965783,
+        "path": "/onchain/search/pools?query=MARCO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b5935b2ac2099c27a45955cdc089ee78e26662cce020ea36f4e806da7a23f07b",
+    "token": {
+      "mint": "33ouUYb1SrGTPBGvrGTo3w4eLgVcvmZJGAFb75ch1b9c",
+      "name": "MARCO RUBIO",
+      "supply": 995523663.603015,
+      "symbol": "MARCO",
+      "top_pool": "APJAA4P2G99R7dityZrPNGJ2bLeknLMFcsGjMqh3Qcve"
+    },
+    "v": 1
+  }
+}

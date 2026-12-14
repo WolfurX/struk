@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a864e2ae752b4f21ba28536902428e7bbcad10987aa3dac95acb9daef66a793e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3RzHzxmQe7cYVf9yXgRwnDrSDmGMy4odac14jop6C9vzmF2f8T4FAMrzFfC4m96MnHCHrWDaEzBqrq2zfYYm8NU1",
+    "slot": 479000828
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.1,
+      "checked_ts": 1796738532,
+      "fdv_usd": 14648.0,
+      "last_trade_ts": 1796738220
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -3.2,
+      "checked_ts": 1796821299,
+      "fdv_usd": 14778.0,
+      "last_trade_ts": 1796821020
+    }
+  ],
+  "hash": "a864e2ae752b4f21ba28536902428e7bbcad10987aa3dac95acb9daef66a793e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 15267.0,
+      "last_trade_age_s": 5
+    },
+    "checked_ts": 1796734828,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 15500.0,
+        "kind": "market_cap",
+        "lag_s": 5,
+        "observed": {
+          "high": 15940.97060328085,
+          "low": 14135.186629182219
+        },
+        "quote": "MC: $15.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796734625,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124120"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 3155.0,
+          "first_pool_at": "2026-12-01T18:34:42Z",
+          "mint": "HdHFEGzL9eQTZjCg5dZf5t8iV2UdqojjF5xxyaHWxAiH"
+        },
+        {
+          "fdv_usd": 3079.0,
+          "first_pool_at": "2026-12-01T18:34:55Z",
+          "mint": "HSsQjski4uHm7Re75bLX7YHfcZeCKK9rNNseKD72hukV"
+        },
+        {
+          "fdv_usd": 2654.0,
+          "first_pool_at": "2026-12-01T10:55:25Z",
+          "mint": "9W8ma2AB8p9RfcHJ7qKyHhcErxErT4kCMo2cPs7gpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796734828,
+      "slot": 479000822,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796734827,
+        "path": "/onchain/networks/solana/tokens/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796734827,
+        "path": "/onchain/networks/solana/tokens/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump/info"
+      },
+      {
+        "fetched_ts": 1796734828,
+        "path": "/onchain/networks/solana/tokens/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796734828,
+        "path": "/onchain/networks/solana/tokens/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump/ohlcv/minute?aggregate=1&before_timestamp=1796734625&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796734828,
+        "path": "/onchain/networks/solana/tokens/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump/ohlcv/hour?aggregate=1&before_timestamp=1796734625&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796734828,
+        "path": "/onchain/search/pools?query=CATMAS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "fcdae425c75d022fad5cd086012fe6ac102ef0c8f6967176f46b0db924d1cd4f",
+    "token": {
+      "mint": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump",
+      "name": "catmas",
+      "supply": 1000000000.0,
+      "symbol": "CATMAS",
+      "top_pool": "FC8azWRQvREnShMibYAKFjNLFgSuDPBe2sc836FaJnDE"
+    },
+    "v": 1
+  }
+}

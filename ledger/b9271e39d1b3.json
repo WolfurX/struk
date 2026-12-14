@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b9271e39d1b3562ad158686b53252bf9499b90bdd16e7d9faca62334fae49955",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3yrFkfmnPejR7jGar1WnVeqhAioTT6HvXfUYnL8iAvEt7t2sRXSSMzdR4JiqVDdznsuCAh18x3M1RfvXV2aCqXyM",
+    "slot": 480657331
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.1,
+      "checked_ts": 1797093381,
+      "fdv_usd": 1736.0,
+      "last_trade_ts": 1797093060
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.5,
+      "checked_ts": 1797175935,
+      "fdv_usd": 1225.0,
+      "last_trade_ts": 1797169620
+    }
+  ],
+  "hash": "b9271e39d1b3562ad158686b53252bf9499b90bdd16e7d9faca62334fae49955",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 35339.0,
+      "last_trade_age_s": 15
+    },
+    "checked_ts": 1797089664,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 33200.0,
+        "kind": "market_cap",
+        "lag_s": 15,
+        "observed": {
+          "high": 39295.57415189657,
+          "low": 15394.380582098143
+        },
+        "quote": "MC: $33.2k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 23.7,
+        "kind": "top10_pct",
+        "lag_s": 189,
+        "observed": null,
+        "quote": "Top 10: 23.7%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 189,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797089475,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89819"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 23836.0,
+          "first_pool_at": "2026-12-12T15:29:27Z",
+          "mint": "HTSadrCPqTobrTgo3h9AGq1avLAdC97m92hD2L57r666"
+        },
+        {
+          "fdv_usd": 20122.0,
+          "first_pool_at": "2026-12-12T15:27:04Z",
+          "mint": "3ZU23mbvZf4Bks8mZfgJPecrZGrgoaydSvq6oxCvNRMr"
+        },
+        {
+          "fdv_usd": 20057.0,
+          "first_pool_at": "2026-12-12T15:27:44Z",
+          "mint": "8GCK5aksReFjia1fz48WLsgUpbKGFHzt1Rz5JL4RKvCR"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797089664,
+      "slot": 480657322,
+      "supply": 961453381.23553
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797089663,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797089663,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/info"
+      },
+      {
+        "fetched_ts": 1797089664,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797089664,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/ohlcv/minute?aggregate=1&before_timestamp=1797089475&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797089664,
+        "path": "/onchain/networks/solana/tokens/5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL/ohlcv/hour?aggregate=1&before_timestamp=1797089475&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797089664,
+        "path": "/onchain/search/pools?query=Robloxrot&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "88edc8b09e0eb32053b355e5f626d766db1451180478c7555b59b0e8b3d1a54c",
+    "token": {
+      "mint": "5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL",
+      "name": "Robloxrot",
+      "supply": 1000000000.0,
+      "symbol": "Robloxrot",
+      "top_pool": "Cy9WysHnP7dCZQJsqy9MDENcJ2RQMEHp7BafwvWKarLD"
+    },
+    "v": 1
+  }
+}

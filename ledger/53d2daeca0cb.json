@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:53d2daeca0cbcf97de8b37080441f2fa01c322083ad2b1b3521d7eb3a8ba9352",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3rUPWPRrtvUTJU2pgZDMabdUQUc6wtzJtiyw65SxndXxX4nSFycDMXA8HEBaceTpZ5XieNNWTnwsaBfEqs6gZGuK",
+    "slot": 479104907
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -88.4,
+      "checked_ts": 1796760761,
+      "fdv_usd": 125045.0,
+      "last_trade_ts": 1796760600
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.1,
+      "checked_ts": 1796843571,
+      "fdv_usd": 73995.0,
+      "last_trade_ts": 1796843040
+    }
+  ],
+  "hash": "53d2daeca0cbcf97de8b37080441f2fa01c322083ad2b1b3521d7eb3a8ba9352",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1074277.0,
+      "last_trade_age_s": 2
+    },
+    "checked_ts": 1796757061,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 917400.0,
+        "kind": "market_cap",
+        "lag_s": 2,
+        "observed": {
+          "high": 1710383.5206107395,
+          "low": 227868.0150446995
+        },
+        "quote": "MC: 297.8k to 917.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796757002,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193829"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 37272.0,
+          "first_pool_at": "2026-12-08T19:10:19Z",
+          "mint": "AQqurosj2P3bBMSyRopMFe3AhmCX4KUZ7yzuUuFux2Y4"
+        },
+        {
+          "fdv_usd": 34090.0,
+          "first_pool_at": "2026-12-08T19:09:30Z",
+          "mint": "H3UCaXLPYdirpnSwouMMDFCJWg8ztpsKtXqy5sSQciV5"
+        },
+        {
+          "fdv_usd": 15441.0,
+          "first_pool_at": "2026-12-08T19:09:18Z",
+          "mint": "6MvXRkqDdHd5PNrAvrsQjvfnzHFgJ8w65N6sBgzccSx4"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 9,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796757061,
+      "slot": 479104901,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796757060,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796757060,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/info"
+      },
+      {
+        "fetched_ts": 1796757060,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796757060,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/ohlcv/minute?aggregate=1&before_timestamp=1796757002&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796757061,
+        "path": "/onchain/networks/solana/tokens/GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS/ohlcv/hour?aggregate=1&before_timestamp=1796757002&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796757061,
+        "path": "/onchain/search/pools?query=SMOOTH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0da9307d0ddb45cce62fa08f33fbffc3caf487935964a0f1d611400890a73aac",
+    "token": {
+      "mint": "GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS",
+      "name": "Smooth Brain Capital",
+      "supply": 1000000000.0,
+      "symbol": "SMOOTH",
+      "top_pool": "Cd6V71iJnG98cNjjt2MG51u1r6Js823S8786X26B8tRU"
+    },
+    "v": 1
+  }
+}

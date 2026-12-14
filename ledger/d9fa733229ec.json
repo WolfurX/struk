@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d9fa733229ec03f2a77d81a2129c00fbdbd7e188b24bb0208a7f99a41dd3ccc6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "y88Sgf2ybTWiiWnVMUKCVQHfHGiBbx85Q27GMkbs1Mf4zQfLBYUNfhwbgpVy97Wz9duCs8sPud68ADtdWE95VRp",
+    "slot": 481245486
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.5,
+      "checked_ts": 1797219646,
+      "fdv_usd": 8338.0,
+      "last_trade_ts": 1797219420
+    }
+  ],
+  "hash": "d9fa733229ec03f2a77d81a2129c00fbdbd7e188b24bb0208a7f99a41dd3ccc6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 185862.0,
+      "last_trade_age_s": 49
+    },
+    "checked_ts": 1797215944,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 168100.0,
+        "kind": "market_cap",
+        "lag_s": 49,
+        "observed": {
+          "high": 201964.80867512175,
+          "low": 101616.1255454177
+        },
+        "quote": "MC: 36.8k to 168.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797215869,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194621"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 93928.0,
+          "first_pool_at": "2026-12-14T02:06:18Z",
+          "mint": "t9Kcq8SkX5Zj1Cimx5YvPLfGq44GiopKuqr7hixHaBz"
+        },
+        {
+          "fdv_usd": 81852.0,
+          "first_pool_at": "2026-12-14T02:35:36Z",
+          "mint": "7atYsvTQoqmmsHZ4kNWGYcggVgT3LzVYekyGjKqti2vB"
+        },
+        {
+          "fdv_usd": 63976.0,
+          "first_pool_at": "2026-12-14T02:36:04Z",
+          "mint": "7J12sEN1vLvBZiF75fLJVrBCGXhU7GJzZWKLWaHgBcwz"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797215944,
+      "slot": 481245475,
+      "supply": 973932531.308709
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797215944,
+        "path": "/onchain/networks/solana/tokens/3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797215944,
+        "path": "/onchain/networks/solana/tokens/3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump/info"
+      },
+      {
+        "fetched_ts": 1797215944,
+        "path": "/onchain/networks/solana/tokens/3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797215944,
+        "path": "/onchain/networks/solana/tokens/3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump/ohlcv/minute?aggregate=1&before_timestamp=1797215869&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797215944,
+        "path": "/onchain/networks/solana/tokens/3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump/ohlcv/hour?aggregate=1&before_timestamp=1797215869&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797215945,
+        "path": "/onchain/search/pools?query=vVAULT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4e07b5a5b9865bb61e52af9d3cc9031924db2c87fc7f1891d3b24547340e8d39",
+    "token": {
+      "mint": "3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump",
+      "name": "Vector Vault",
+      "supply": 999999999.999999,
+      "symbol": "vVAULT",
+      "top_pool": "CDKSGTu83kGyyiiG2HhtYYJv1R1H7NzaFQ9bRdRpnoY4"
+    },
+    "v": 1
+  }
+}

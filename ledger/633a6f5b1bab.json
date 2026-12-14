@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:633a6f5b1bab79819b1c6ae4ef2e3481b6d3fd57b2d2a5faac09b0c5e5747e29",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "38VhoCs1AVX4QDpckojDn3tDRGzdZZMhsuSoS4dpn97JXq3wq1oAEXK63MXh3EAcpabvBXDHtU7dZ59z394eTvwH",
+    "slot": 479332218
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -73.0,
+      "checked_ts": 1796809278,
+      "fdv_usd": 14815.0,
+      "last_trade_ts": 1796809020
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.9,
+      "checked_ts": 1796891926,
+      "fdv_usd": 3367.0,
+      "last_trade_ts": 1796891640
+    }
+  ],
+  "hash": "633a6f5b1bab79819b1c6ae4ef2e3481b6d3fd57b2d2a5faac09b0c5e5747e29",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 54820.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1796805591,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 50800.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 75522.19702471675,
+          "low": 51227.78886222503
+        },
+        "quote": "MC: $50.8k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 27.7,
+        "kind": "top10_pct",
+        "lag_s": 123,
+        "observed": {
+          "high": 26.974700000000002,
+          "low": 26.974700000000002
+        },
+        "quote": "Top 10: 27.7%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 123,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796805468,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89545"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 96284.0,
+          "first_pool_at": "2026-12-09T07:40:28Z",
+          "mint": "AKoLiRsHEgA1y8d7N4rf8FPrULKSSWjFhc9UhhvzLWWW"
+        },
+        {
+          "fdv_usd": 24818.0,
+          "first_pool_at": "2026-12-09T07:35:22Z",
+          "mint": "Caa2oQMGBpFX7vP6xtcMF4e1p3EuThUpTKNcgG6wH999"
+        },
+        {
+          "fdv_usd": 4778.0,
+          "first_pool_at": "2026-12-06T10:22:08Z",
+          "mint": "EASEisWFAPFZqC8KCjbZpcUCGryFTLBNG94MwLmPpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796805591,
+      "slot": 479332197,
+      "supply": 963421575.104409
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796805591,
+        "path": "/onchain/networks/solana/tokens/2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796805591,
+        "path": "/onchain/networks/solana/tokens/2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump/info"
+      },
+      {
+        "fetched_ts": 1796805591,
+        "path": "/onchain/networks/solana/tokens/2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796805591,
+        "path": "/onchain/networks/solana/tokens/2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump/ohlcv/minute?aggregate=1&before_timestamp=1796805468&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796805591,
+        "path": "/onchain/networks/solana/tokens/2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump/ohlcv/hour?aggregate=1&before_timestamp=1796805468&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796805594,
+        "path": "/onchain/search/pools?query=W%26amp%3BK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "46176e8130331570a027430faf4640d9dcf42e1cc8c1610a05defd79554317b2",
+    "token": {
+      "mint": "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump",
+      "name": "Wikie &amp; Keijo",
+      "supply": 999999999.999997,
+      "symbol": "W&amp;K",
+      "top_pool": "Bet8seeQt55JMVH2pvfjzbU8VKiMK6N2byevgDf4G7ua"
+    },
+    "v": 1
+  }
+}

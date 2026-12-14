@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3e6250f7aa1f55541e919e7ab5a7398851cfcdbbbe8ae295b6e9dfc9f5006441",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4YNr5e3ugMBKvA7KkpshTQsgeBkn5dMap68WeVGfyw3LdEtxP8h16LWmocK8XgTk6qUSVVhqNJpNuwRSpavVtdc",
+    "slot": 479291719
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.9,
+      "checked_ts": 1796800658,
+      "fdv_usd": 51445.0,
+      "last_trade_ts": 1796800320
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -54.7,
+      "checked_ts": 1796883608,
+      "fdv_usd": 23078.0,
+      "last_trade_ts": 1796883180
+    }
+  ],
+  "hash": "3e6250f7aa1f55541e919e7ab5a7398851cfcdbbbe8ae295b6e9dfc9f5006441",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 50961.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796796957,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 51400.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 63679.20344691812,
+          "low": 50850.91891177584
+        },
+        "quote": "MC: $51.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 28.7,
+        "kind": "top10_pct",
+        "lag_s": 48,
+        "observed": {
+          "high": 28.668999999999997,
+          "low": 28.668999999999997
+        },
+        "quote": "Top 10: 28.7%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 48,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796796909,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89538"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 5059.0,
+          "first_pool_at": "2026-12-04T21:45:41Z",
+          "mint": "9x8FopSPVXaYZAxsh3Zc2DhBvm9gYQPfgHyxvjjcETCH"
+        },
+        {
+          "fdv_usd": 4280.0,
+          "first_pool_at": "2026-10-07T17:32:44Z",
+          "mint": "6B1NyoTmp2hs5FAR4qeFCVxYMVkjiDq5oFFyKu2Gygc"
+        },
+        {
+          "fdv_usd": 4260.0,
+          "first_pool_at": "2026-12-08T19:04:28Z",
+          "mint": "FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796796957,
+      "slot": 479291713,
+      "supply": 950018063.019879
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796796956,
+        "path": "/onchain/networks/solana/tokens/BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796796956,
+        "path": "/onchain/networks/solana/tokens/BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T/info"
+      },
+      {
+        "fetched_ts": 1796796957,
+        "path": "/onchain/networks/solana/tokens/BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796796957,
+        "path": "/onchain/networks/solana/tokens/BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T/ohlcv/minute?aggregate=1&before_timestamp=1796796909&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796796957,
+        "path": "/onchain/networks/solana/tokens/BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T/ohlcv/hour?aggregate=1&before_timestamp=1796796909&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796796957,
+        "path": "/onchain/search/pools?query=SHRINCS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d194b513a58367ed5a6a39c60998916ffd9b67448f1c703859239ff549c1e20e",
+    "token": {
+      "mint": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+      "name": "SHRINCS",
+      "supply": 950038982.659591,
+      "symbol": "SHRINCS",
+      "top_pool": "7m1NxFzi92UgNb2hMdxq2RQDe8Nf9rnvakoYCVwh67R5"
+    },
+    "v": 1
+  }
+}

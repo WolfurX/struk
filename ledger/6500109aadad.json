@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:6500109aadadf548052050e4f810e0140585130d86ac46b2adf43a17527c72ae",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "35bQJjijcBzx9tmVb6zjHY2x54EhKZRLgou9szR5zq2JUEA9qmAs6ZbkCNu4QWtLmNoyK2ZJTjETE58jKc45UdNX",
+    "slot": 478884056
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -20.0,
+      "checked_ts": 1796713585,
+      "fdv_usd": 845155.0,
+      "last_trade_ts": 1796713380
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.8,
+      "checked_ts": 1796796340,
+      "fdv_usd": 1637.0,
+      "last_trade_ts": 1796793960
+    }
+  ],
+  "hash": "6500109aadadf548052050e4f810e0140585130d86ac46b2adf43a17527c72ae",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1057042.0,
+      "last_trade_age_s": 25
+    },
+    "checked_ts": 1796709901,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1140823.26,
+        "kind": "market_cap",
+        "lag_s": 25,
+        "observed": {
+          "high": 1221404.7806779246,
+          "low": 541593.032029718
+        },
+        "quote": "Now Marketcap: $94,492.22 To $1,140,823.26",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796709805,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116046"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 6673892.0,
+          "first_pool_at": "2025-05-12T07:59:32Z",
+          "mint": "M1M6sdffCs3ozzhpRveweRCWdZhxth4mvVujPtYEC3h"
+        },
+        {
+          "fdv_usd": 61454.0,
+          "first_pool_at": "2026-12-08T05:59:32Z",
+          "mint": "5xgFv1nEE5PKebhsbdvNn65TkCYTi8Hagyk9JKZ8m1wT"
+        },
+        {
+          "fdv_usd": 24319.0,
+          "first_pool_at": "2026-12-07T20:03:50Z",
+          "mint": "C74JM6Q46xaM2WZL5YxqTmZ6hbssWM7vfSfcz4xBDK41"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796709901,
+      "slot": 478884051,
+      "supply": 992358860.255061
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796709900,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796709900,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/info"
+      },
+      {
+        "fetched_ts": 1796709901,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796709901,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/ohlcv/minute?aggregate=1&before_timestamp=1796709805&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796709901,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/ohlcv/hour?aggregate=1&before_timestamp=1796709805&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796709901,
+        "path": "/onchain/search/pools?query=MIM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "34801aaecd9e69f375a97e343d66a5a543611f5fd0f643ec85001c2e01df3b71",
+    "token": {
+      "mint": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+      "name": "Memes Into Money",
+      "supply": 992358860.255061,
+      "symbol": "MIM",
+      "top_pool": "2zxdJf35pxRRHWANdaV7qbi6xFpsw8cuN86oQzXFrKK8"
+    },
+    "v": 1
+  }
+}

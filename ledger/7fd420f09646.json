@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7fd420f096466aa6c1170386149d24c835deb793b9bea17c97af5d76809e2640",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "KQpFv9FCdLUR6ZM78o55uByKRFY6DYAKKN5g2fZXGqae9UWSZUoTmVF3urZmPZnLPVu9mGXFxkcBBquSLhGDbKP",
+    "slot": 479524876
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 51.5,
+      "checked_ts": 1796849526,
+      "fdv_usd": 43216.0,
+      "last_trade_ts": 1796846580
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.0,
+      "checked_ts": 1796932395,
+      "fdv_usd": 1151.0,
+      "last_trade_ts": 1796857380
+    }
+  ],
+  "hash": "7fd420f096466aa6c1170386149d24c835deb793b9bea17c97af5d76809e2640",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 28534.0,
+      "last_trade_age_s": 67
+    },
+    "checked_ts": 1796846407,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28000.0,
+        "kind": "market_cap",
+        "lag_s": 67,
+        "observed": {
+          "high": 28708.78424628258,
+          "low": 25419.437827561138
+        },
+        "quote": "MC: $28.0k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 61.0,
+        "kind": "top10_pct",
+        "lag_s": 540,
+        "observed": {
+          "high": 0.1689,
+          "low": 0.1689
+        },
+        "quote": "Top 10: 61.0%",
+        "verdict": "far_off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 540,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796845867,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89587"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 1766.0,
+          "first_pool_at": "2026-12-09T14:52:40Z",
+          "mint": "9acY4FZg36ktPcw1Y6mqbSzC6LDEXVAgxdtEMNQ3pump"
+        },
+        {
+          "fdv_usd": 1765.0,
+          "first_pool_at": "2026-12-09T15:02:32Z",
+          "mint": "9WLh2Ht28cvgcAgYXETbU7qb2y3tQSkjCbuEtZ3Bpump"
+        },
+        {
+          "fdv_usd": 1765.0,
+          "first_pool_at": "2026-12-09T15:03:37Z",
+          "mint": "BKw2ySJ9FV4USZ7tHG3NJ5KrQ2yEbYt3fsxk5Mr2pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796846407,
+      "slot": 479523154,
+      "supply": 991210005.325236
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796846406,
+        "path": "/onchain/networks/solana/tokens/CnPVupygvH789N19HLQ8a2Gci9M1p4L64Fm4AHGapump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796846406,
+        "path": "/onchain/networks/solana/tokens/CnPVupygvH789N19HLQ8a2Gci9M1p4L64Fm4AHGapump/info"
+      },
+      {
+        "fetched_ts": 1796846406,
+        "path": "/onchain/networks/solana/tokens/CnPVupygvH789N19HLQ8a2Gci9M1p4L64Fm4AHGapump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796846407,
+        "path": "/onchain/networks/solana/tokens/CnPVupygvH789N19HLQ8a2Gci9M1p4L64Fm4AHGapump/ohlcv/minute?aggregate=1&before_timestamp=1796845867&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796846407,
+        "path": "/onchain/networks/solana/tokens/CnPVupygvH789N19HLQ8a2Gci9M1p4L64Fm4AHGapump/ohlcv/hour?aggregate=1&before_timestamp=1796845867&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796846408,
+        "path": "/onchain/search/pools?query=Jackson&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "743bc5299912358e595a4a8ccb7c4fed62dbdb4493425ae8636109c777ee3324",
+    "token": {
+      "mint": "CnPVupygvH789N19HLQ8a2Gci9M1p4L64Fm4AHGapump",
+      "name": "Jackson's Red Jacket",
+      "supply": 1000000000.0,
+      "symbol": "Jackson",
+      "top_pool": "A4wV7iVw3V4GyXA4vyCsSuVVuSqwwiHZkD6Bew21NPgh"
+    },
+    "v": 1
+  }
+}

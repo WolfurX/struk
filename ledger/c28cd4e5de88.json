@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c28cd4e5de886b42cd87d6a7912e77d0063d7ee868765c1f762531d894b5dc5c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "BDe7ysUASUXnQykXarKpBzsk4UySntCfECaBjz8CVV38g5jWoeuR4s63zRe5ErnRhoBonVQT7zVjyNRq84JzNit",
+    "slot": 480086833
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -59.5,
+      "checked_ts": 1796970716,
+      "fdv_usd": 66553.0,
+      "last_trade_ts": 1796970420
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.2,
+      "checked_ts": 1797053299,
+      "fdv_usd": 1236.0,
+      "last_trade_ts": 1796986920
+    }
+  ],
+  "hash": "c28cd4e5de886b42cd87d6a7912e77d0063d7ee868765c1f762531d894b5dc5c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 164229.0,
+      "last_trade_age_s": 25
+    },
+    "checked_ts": 1796967325,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 201800.0,
+        "kind": "market_cap",
+        "lag_s": 25,
+        "observed": {
+          "high": 210481.24679639115,
+          "low": 73503.95827781697
+        },
+        "quote": "MC: 52.6k to 201.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796966845,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194179"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 35648.0,
+          "first_pool_at": "2026-12-11T05:08:07Z",
+          "mint": "HhA4Vs4QWow5FBMVgUdMeu6q6c1qk2jNGXGDZja6XAAA"
+        },
+        {
+          "fdv_usd": 7165.0,
+          "first_pool_at": "2026-12-11T01:35:29Z",
+          "mint": "BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump"
+        },
+        {
+          "fdv_usd": 3100.0,
+          "first_pool_at": "2026-12-11T04:53:20Z",
+          "mint": "22fZV422wSBhM5YzEiNibvdTw3wwU4WMwjn5krDUpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796967325,
+      "slot": 480086829,
+      "supply": 953930003.566645
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796967324,
+        "path": "/onchain/networks/solana/tokens/Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796967324,
+        "path": "/onchain/networks/solana/tokens/Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump/info"
+      },
+      {
+        "fetched_ts": 1796967324,
+        "path": "/onchain/networks/solana/tokens/Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796967325,
+        "path": "/onchain/networks/solana/tokens/Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump/ohlcv/minute?aggregate=1&before_timestamp=1796966845&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796967325,
+        "path": "/onchain/networks/solana/tokens/Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump/ohlcv/hour?aggregate=1&before_timestamp=1796966845&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796967325,
+        "path": "/onchain/search/pools?query=memecoins&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e8ad67f2edebe1c80993a0d5628b59ebedaeed6c50096349cd9775039291a45b",
+    "token": {
+      "mint": "Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump",
+      "name": "i hope memecoins come back",
+      "supply": 958422884.140531,
+      "symbol": "memecoins",
+      "top_pool": "FcXCt2n8ZZshsfUPEkXYQaPt2KxWPQ1wamRrunuDXTVw"
+    },
+    "v": 1
+  }
+}

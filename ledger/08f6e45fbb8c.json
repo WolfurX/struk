@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:08f6e45fbb8c612efa4c840f06323b87143b5c13c31cc2e6dab3e2b031668f84",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3DGPVosYkwjVWhSXa9nZCFaV7n6uPPc21kjSGjU7exsDFxLzdpv4vmA55jsjfqjM3x3wGzW96RuBpHZwcsmkAbWQ",
+    "slot": 480032135
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -83.8,
+      "checked_ts": 1796959292,
+      "fdv_usd": 6078.0,
+      "last_trade_ts": 1796959020
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -94.0,
+      "checked_ts": 1797041896,
+      "fdv_usd": 2254.0,
+      "last_trade_ts": 1797035400
+    }
+  ],
+  "hash": "08f6e45fbb8c612efa4c840f06323b87143b5c13c31cc2e6dab3e2b031668f84",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37574.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1796955595,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37093.0,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 38470.142666980246,
+          "low": 26934.850790400727
+        },
+        "quote": "MC $37,093",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 596.0,
+        "kind": "holders",
+        "lag_s": 124,
+        "observed": null,
+        "quote": "Holders: 596",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796955471,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107928"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 124367.0,
+          "first_pool_at": "2026-12-10T20:24:59Z",
+          "mint": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump"
+        },
+        {
+          "fdv_usd": 41543.0,
+          "first_pool_at": "2026-12-10T17:51:29Z",
+          "mint": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH"
+        },
+        {
+          "fdv_usd": 13093.0,
+          "first_pool_at": "2026-09-15T09:21:48Z",
+          "mint": "2QAGoVDz4wVeGTYzgn9jGsTUMeDbn7HZMa7WkGWEpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796955595,
+      "slot": 480032130,
+      "supply": 959236768.674315
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796955595,
+        "path": "/onchain/networks/solana/tokens/Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796955595,
+        "path": "/onchain/networks/solana/tokens/Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump/info"
+      },
+      {
+        "fetched_ts": 1796955595,
+        "path": "/onchain/networks/solana/tokens/Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796955595,
+        "path": "/onchain/networks/solana/tokens/Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump/ohlcv/minute?aggregate=1&before_timestamp=1796955471&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796955595,
+        "path": "/onchain/networks/solana/tokens/Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump/ohlcv/hour?aggregate=1&before_timestamp=1796955471&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796955596,
+        "path": "/onchain/search/pools?query=ABTC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b462b3c41ec6bea6b2ead5fc0c034c0fb220cfa6b28f14a3fddcaa2a1792a95d",
+    "token": {
+      "mint": "Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump",
+      "name": "Anime Bitcoin",
+      "supply": 1000000000.0,
+      "symbol": "ABTC",
+      "top_pool": "368avKpS624BJCZQvrbQeTqRKmjLdsT6o4CKq84xBZGo"
+    },
+    "v": 1
+  }
+}

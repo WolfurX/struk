@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:193b73e4f22c8329202f0d8805552e23f4cc09c0ecd278dff230f6bb43e222de",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4hb48UAT9ZUb1e56g5eaEVKSkLM94m4En1L2uLNXCJpuL85n29Prt6Xw7Map9DKPQAcHkDyGdaDW2ozFFxnDFzvj",
+    "slot": 479813141
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.4,
+      "checked_ts": 1796912310,
+      "fdv_usd": 1172.0,
+      "last_trade_ts": 1796912100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.5,
+      "checked_ts": 1796995076,
+      "fdv_usd": 1119.0,
+      "last_trade_ts": 1796965200
+    }
+  ],
+  "hash": "193b73e4f22c8329202f0d8805552e23f4cc09c0ecd278dff230f6bb43e222de",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 74821.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1796908614,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 74600.0,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 85864.23400900216,
+          "low": 54807.22942849136
+        },
+        "quote": "MC: 37.2k to 74.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796908541,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194078"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1691.0,
+          "first_pool_at": "2026-12-10T12:42:22Z",
+          "mint": "XDAgNiYLddc5No1PxtFDahN6jqrDKRH5hv89q4Wpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796908614,
+      "slot": 479813136,
+      "supply": 971158444.081987
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796908614,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796908614,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/info"
+      },
+      {
+        "fetched_ts": 1796908614,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796908614,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/ohlcv/minute?aggregate=1&before_timestamp=1796908541&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796908614,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/ohlcv/hour?aggregate=1&before_timestamp=1796908541&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796908615,
+        "path": "/onchain/search/pools?query=FREEGRINCH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ec4f70c8a2ad42330e7fedc99fb9bd4e0d84dab6e7cea5aee1e6f115eebb155b",
+    "token": {
+      "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+      "name": "Free the Grinch",
+      "supply": 993562777.179161,
+      "symbol": "FREEGRINCH",
+      "top_pool": "7Uxijcer4o4cibxwPEfh56f1YKVS4tf2QpJa9JiQse7r"
+    },
+    "v": 1
+  }
+}

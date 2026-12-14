@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9be7d7c0a31d572596f26fe9cfd2d186c3bae15981f7e59f9911ff8376c3ef8c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2UNFWNjv3cabLYRsJzRBJfnGT8tHjoPZNKXRPR3TJg9wVwXa68fCAXdocV3yYYwC7gfsY3yZvthJjMKHdmzfsHc8",
+    "slot": 479281674
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.7,
+      "checked_ts": 1796798512,
+      "fdv_usd": 1134.0,
+      "last_trade_ts": 1796796420
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.6,
+      "checked_ts": 1796881150,
+      "fdv_usd": 1148.0,
+      "last_trade_ts": 1796810460
+    }
+  ],
+  "hash": "9be7d7c0a31d572596f26fe9cfd2d186c3bae15981f7e59f9911ff8376c3ef8c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 84604.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1796794806,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 117400.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 122545.29116182962,
+          "low": 43879.39406686741
+        },
+        "quote": "MC: 30.4k to 117.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796794699,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193911"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1666.0,
+          "first_pool_at": "2026-12-09T05:13:17Z",
+          "mint": "Gf98CbS4d4sP6FfXPWvvBZSeb2CZrVQiYtCzbuZpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796794806,
+      "slot": 479281670,
+      "supply": 964615599.376589
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796794804,
+        "path": "/onchain/networks/solana/tokens/LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796794804,
+        "path": "/onchain/networks/solana/tokens/LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump/info"
+      },
+      {
+        "fetched_ts": 1796794805,
+        "path": "/onchain/networks/solana/tokens/LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796794805,
+        "path": "/onchain/networks/solana/tokens/LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump/ohlcv/minute?aggregate=1&before_timestamp=1796794699&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796794806,
+        "path": "/onchain/networks/solana/tokens/LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump/ohlcv/hour?aggregate=1&before_timestamp=1796794699&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796794806,
+        "path": "/onchain/search/pools?query=SNACKNARC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f81aa68a6f82f657f9ee93d9d8335ec07d285f298c8d5e38707feaa180b470ef",
+    "token": {
+      "mint": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
+      "name": "Snack Narc",
+      "supply": 983381742.075369,
+      "symbol": "SNACKNARC",
+      "top_pool": "94PNuxKtofrdZkHZYtCY4tXdXQk7EVNVEBZtjrJuPzvy"
+    },
+    "v": 1
+  }
+}

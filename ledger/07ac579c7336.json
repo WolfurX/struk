@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:07ac579c7336f2926bbf3a73a32edcaa9accf61b0cb4633ec9df60bc946f8e9f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4rpVobxdp8U2aQp2ahorTDkkHLpSKNmeCLpfm9vyBiJGsRKCR6WgjPBKMNDi5cwvoNGkm2baT1cpAwTFMxGFrsFo",
+    "slot": 478557061
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.8,
+      "checked_ts": 1796643542,
+      "fdv_usd": 1256.0,
+      "last_trade_ts": 1796642640
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.0,
+      "checked_ts": 1796726520,
+      "fdv_usd": 1114.0,
+      "last_trade_ts": 1796724120
+    }
+  ],
+  "hash": "07ac579c7336f2926bbf3a73a32edcaa9accf61b0cb4633ec9df60bc946f8e9f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 108634.0,
+      "last_trade_age_s": 1
+    },
+    "checked_ts": 1796640163,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 121655.52,
+        "kind": "market_cap",
+        "lag_s": 1,
+        "observed": {
+          "high": 135677.12629833948,
+          "low": 31838.586190098173
+        },
+        "quote": "Now Marketcap: $42,311.08 To $121,655.52",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796639881,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115954"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 25173.0,
+          "first_pool_at": "2026-12-07T10:41:23Z",
+          "mint": "2US4nbqb7bPgwFV9MeoXvmznDiBXEB8zRvBG6FvGC999"
+        },
+        {
+          "fdv_usd": 6524.0,
+          "first_pool_at": "2026-12-07T10:37:39Z",
+          "mint": "PN5KvAYynbAHAK8AnWWuH3o8wERHvTRci5ZN5tmdZfq"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796640163,
+      "slot": 478557054,
+      "supply": 985089249.762028
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796640162,
+        "path": "/onchain/networks/solana/tokens/Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796640162,
+        "path": "/onchain/networks/solana/tokens/Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump/info"
+      },
+      {
+        "fetched_ts": 1796640162,
+        "path": "/onchain/networks/solana/tokens/Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796640162,
+        "path": "/onchain/networks/solana/tokens/Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump/ohlcv/minute?aggregate=1&before_timestamp=1796639881&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796640163,
+        "path": "/onchain/networks/solana/tokens/Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump/ohlcv/hour?aggregate=1&before_timestamp=1796639881&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796640163,
+        "path": "/onchain/search/pools?query=DECIDED&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f975aa89b1966dacbfc66fc58a1aa3ffc90969000c5ef7d6ab93b3999d594f4b",
+    "token": {
+      "mint": "Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump",
+      "name": "Just Decided",
+      "supply": 1000000000.0,
+      "symbol": "DECIDED",
+      "top_pool": "5Aavgr5RTzD84PxyJQSZYM92wiAgxbyzsqqMnNccfwNu"
+    },
+    "v": 1
+  }
+}

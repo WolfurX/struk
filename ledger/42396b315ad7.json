@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:42396b315ad76ade33a01f0fc76e542197953c061fc8ce233a45abf64119d1a0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5ssXJgNRwYbwHdBzQym8rqexAgdNWSYE5qDhcnX7fcApNNNA3HBgQscUarS1K5ZhSCS6VNmwqjTU2s8ip9xR4UG2",
+    "slot": 480170221
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -22.3,
+      "checked_ts": 1796988913,
+      "fdv_usd": 8403.0,
+      "last_trade_ts": 1796987820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -78.7,
+      "checked_ts": 1797071787,
+      "fdv_usd": 2308.0,
+      "last_trade_ts": 1797059160
+    }
+  ],
+  "hash": "42396b315ad76ade33a01f0fc76e542197953c061fc8ce233a45abf64119d1a0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10818.0,
+      "last_trade_age_s": 589
+    },
+    "checked_ts": 1796985211,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17200.0,
+        "kind": "market_cap",
+        "lag_s": 589,
+        "observed": {
+          "high": 10818.213806594184,
+          "low": 7091.515112431811
+        },
+        "quote": "MC: $17.2k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796985109,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125636"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 48056.0,
+          "first_pool_at": "2026-12-11T10:24:09Z",
+          "mint": "DXkgDD6wnKcc6ZGUp92eYGsr5NGF9LhyYLRksRayA2oY"
+        },
+        {
+          "fdv_usd": 2097.0,
+          "first_pool_at": "2026-12-11T10:21:47Z",
+          "mint": "BZDzULMYBd35WjQUwvSnu14pBMvpQcd9vjK38QUdpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796985211,
+      "slot": 480170212,
+      "supply": 959684297.051842
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796985210,
+        "path": "/onchain/networks/solana/tokens/7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796985210,
+        "path": "/onchain/networks/solana/tokens/7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump/info"
+      },
+      {
+        "fetched_ts": 1796985210,
+        "path": "/onchain/networks/solana/tokens/7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796985211,
+        "path": "/onchain/networks/solana/tokens/7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump/ohlcv/minute?aggregate=1&before_timestamp=1796985109&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796985211,
+        "path": "/onchain/networks/solana/tokens/7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump/ohlcv/hour?aggregate=1&before_timestamp=1796985109&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796985211,
+        "path": "/onchain/search/pools?query=DJUNG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "de57e4558cdef145749ada14de2847b29b4312af7885761857603cbff3400e8c",
+    "token": {
+      "mint": "7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump",
+      "name": "DJUNGELSKOG",
+      "supply": 1000000000.0,
+      "symbol": "DJUNG",
+      "top_pool": "eook9inF1xoLVtFLxHuqENhp1RsCeEoxsuKKRZm6aBJ"
+    },
+    "v": 1
+  }
+}

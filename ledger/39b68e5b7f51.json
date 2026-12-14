@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:39b68e5b7f517ca2986b7711ae4b5099782974973d8274721763fa2ee9456273",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3rhgY1GbfXogm14hUBijCfhnt9Tudoa9QZXUDuKxKMfyD5wfdLY6PaeTBvyZ1zPy4jvwm2Xj6PWY45kjg4ew8WvK",
+    "slot": 480948194
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 110.1,
+      "checked_ts": 1797155784,
+      "fdv_usd": 77601.0,
+      "last_trade_ts": 1797155580
+    }
+  ],
+  "hash": "39b68e5b7f517ca2986b7711ae4b5099782974973d8274721763fa2ee9456273",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 36929.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1797152087,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 32900.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 39273.11791148865,
+          "low": 22386.53471261213
+        },
+        "quote": "MC: $32.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797152003,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126616"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 80506.0,
+          "first_pool_at": "2026-12-13T08:50:44Z",
+          "mint": "2UVr6eYhwgVsyVrNeAmFNhqwnXq3wrnuL4DMrkmTmWZo"
+        },
+        {
+          "fdv_usd": 66006.0,
+          "first_pool_at": "2026-12-13T08:49:24Z",
+          "mint": "Cn7VUA99MxthCFNYuPLbGqLJL88AGr1ojbLNcZVjzqZq"
+        },
+        {
+          "fdv_usd": 20708.0,
+          "first_pool_at": "2026-12-13T08:50:18Z",
+          "mint": "Fa8r3iSsSKxebYbEp9FCztc6K7SNm2QFe9YPBpC4urZv"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797152087,
+      "slot": 480948188,
+      "supply": 983908901.36619
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797152087,
+        "path": "/onchain/networks/solana/tokens/FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797152087,
+        "path": "/onchain/networks/solana/tokens/FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9/info"
+      },
+      {
+        "fetched_ts": 1797152087,
+        "path": "/onchain/networks/solana/tokens/FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797152087,
+        "path": "/onchain/networks/solana/tokens/FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9/ohlcv/minute?aggregate=1&before_timestamp=1797152003&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797152087,
+        "path": "/onchain/networks/solana/tokens/FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9/ohlcv/hour?aggregate=1&before_timestamp=1797152003&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797152087,
+        "path": "/onchain/search/pools?query=Linda&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "795a1caee68773796af3c935963aae224307d5d31e2afd5125a037f059fdb384",
+    "token": {
+      "mint": "FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9",
+      "name": "Justice For Linda Mattox",
+      "supply": 999994191.048458,
+      "symbol": "Linda",
+      "top_pool": "7zZ2oqN5g2iw5561tywBtNaT8WbNzVvkzZduW2dDNQ9g"
+    },
+    "v": 1
+  }
+}

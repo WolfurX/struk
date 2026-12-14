@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7e66894e91f660f94e000a6ecf51a4b37fda4ece9331252fa96b0ee050a9d35e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5yPpzoikgSD3Pn9jVv3vjQ75TjB2X1krrC6GJKVBnJLYrdraw6thxaZDyeCk2Nc6mwzipMenDxAQoAmRSBpXYKBg",
+    "slot": 478525123
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -70.7,
+      "checked_ts": 1796637089,
+      "fdv_usd": 4218.0,
+      "last_trade_ts": 1796636820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -87.5,
+      "checked_ts": 1796719737,
+      "fdv_usd": 1792.0,
+      "last_trade_ts": 1796719500
+    }
+  ],
+  "hash": "7e66894e91f660f94e000a6ecf51a4b37fda4ece9331252fa96b0ee050a9d35e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14383.0,
+      "last_trade_age_s": 44
+    },
+    "checked_ts": 1796633379,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14600.0,
+        "kind": "market_cap",
+        "lag_s": 44,
+        "observed": {
+          "high": 18140.984596590326,
+          "low": 12178.258228099932
+        },
+        "quote": "MC: $14.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796633264,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123709"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 20418.0,
+          "first_pool_at": "2026-09-01T20:16:13Z",
+          "mint": "bykrhkExmjWco2mFxKGX3XPmPVaZB9JJp9MkRe8pump"
+        },
+        {
+          "fdv_usd": 18339.0,
+          "first_pool_at": "2026-12-07T08:20:25Z",
+          "mint": "5sUVCm3FqDPovvnba8dELCoM7KcYinznL8rb1pYjfCMZ"
+        },
+        {
+          "fdv_usd": 11904.0,
+          "first_pool_at": "2026-12-07T08:26:08Z",
+          "mint": "7uLsBiyPLZxdBoKDphsLHZ21YDQRfyz816ayee5JwBBK"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796633379,
+      "slot": 478525117,
+      "supply": 999999999.999
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796633379,
+        "path": "/onchain/networks/solana/tokens/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796633379,
+        "path": "/onchain/networks/solana/tokens/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump/info"
+      },
+      {
+        "fetched_ts": 1796633379,
+        "path": "/onchain/networks/solana/tokens/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796633379,
+        "path": "/onchain/networks/solana/tokens/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump/ohlcv/minute?aggregate=1&before_timestamp=1796633264&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796633379,
+        "path": "/onchain/networks/solana/tokens/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump/ohlcv/hour?aggregate=1&before_timestamp=1796633264&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796633380,
+        "path": "/onchain/search/pools?query=Shrek&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "361deacfe2ccd34e35c60fc9b9e8e0c9a6ea941526584bb0a6e702bd0954e945",
+    "token": {
+      "mint": "CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump",
+      "name": "1995 Shrek",
+      "supply": 1000000000.0,
+      "symbol": "Shrek",
+      "top_pool": "HLti1r9ZTEhMex9CVqttxcvc7B14NKSGdEMv5XvowtQj"
+    },
+    "v": 1
+  }
+}

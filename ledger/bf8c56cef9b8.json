@@ -1,0 +1,97 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:bf8c56cef9b88dd7451881ec4e4b47e95902f22cc03f39ca08ef73e13d7750fe",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2vE37b69oqPjoQd6Q5AHLLnXJb4Q9GdDrkDsUHyL7pSXDFsGZ65cRiAGCJqaLZErxGBf9qSEPvwudLeaceFp2uU6",
+    "slot": 479771512
+  },
+  "followups": [],
+  "hash": "bf8c56cef9b88dd7451881ec4e4b47e95902f22cc03f39ca08ef73e13d7750fe",
+  "receipt": {
+    "at_post": null,
+    "checked_ts": 1796899688,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 16000.0,
+        "kind": "market_cap",
+        "lag_s": null,
+        "observed": null,
+        "quote": "MC: $16k",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796899169,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125050"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 36397.0,
+          "first_pool_at": "2026-12-10T10:47:16Z",
+          "mint": "FuEr25qG9EHsf39sCe3Ykv1SghqM1xw62HnC6pn9ZPfn"
+        },
+        {
+          "fdv_usd": 32655.0,
+          "first_pool_at": "2026-12-10T10:41:06Z",
+          "mint": "45SNpiukw7wu64pAh9i27SGFw5wLFeVsqScEvFdVb999"
+        },
+        {
+          "fdv_usd": 29928.0,
+          "first_pool_at": "2026-12-10T10:43:01Z",
+          "mint": "6e9rpAaAtUHBDHGg7tdDuJ1Nm6E2QZChDbkB36EN8yZN"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796899688,
+      "slot": 479771507,
+      "supply": 949700569.558109
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796899688,
+        "path": "/onchain/networks/solana/tokens/CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796899688,
+        "path": "/onchain/networks/solana/tokens/CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump/info"
+      },
+      {
+        "fetched_ts": 1796899688,
+        "path": "/onchain/networks/solana/tokens/CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796899688,
+        "path": "/onchain/networks/solana/tokens/CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump/ohlcv/minute?aggregate=1&before_timestamp=1796899169&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796899688,
+        "path": "/onchain/networks/solana/tokens/CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump/ohlcv/hour?aggregate=1&before_timestamp=1796899169&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796899688,
+        "path": "/onchain/search/pools?query=moots&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "369cc1090cd42904828a8ef1c95e79f2dd7c7f6f83bc1ddb7c7f98df30472a82",
+    "token": {
+      "mint": "CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump",
+      "name": "moots chat",
+      "supply": 993533801.316202,
+      "symbol": "moots",
+      "top_pool": "AASeQrhwZeGtbovJeyohMSa51iwJAFYkqtvrW2pH68GW"
+    },
+    "v": 1
+  }
+}

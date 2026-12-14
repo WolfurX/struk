@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:dc15868ac5815759d4a0e8aefc9ba62ebe87e21b9b976e2256e0ad1bbcdc23b9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4E7EWd2Mjgyypr7FxiuQmQ6NSaZo8MxW8QhuyxdGR5yeZYeGHjZueeca2PNXc78rHsdeCoVr1t8JuMEpsqjNcQjy",
+    "slot": 480322481
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -0.5,
+      "checked_ts": 1797021450,
+      "fdv_usd": 164239022.0,
+      "last_trade_ts": 1797021240
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 0.5,
+      "checked_ts": 1797104191,
+      "fdv_usd": 165754531.0,
+      "last_trade_ts": 1797104040
+    }
+  ],
+  "hash": "dc15868ac5815759d4a0e8aefc9ba62ebe87e21b9b976e2256e0ad1bbcdc23b9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 164996329.0,
+      "last_trade_age_s": 86
+    },
+    "checked_ts": 1797017728,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 900000000.0,
+        "kind": "market_cap",
+        "lag_s": 86,
+        "observed": {
+          "high": 165152083.62496525,
+          "low": 164917457.73804927
+        },
+        "quote": "900M MC",
+        "verdict": "far_off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 2,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "mint revoked",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "",
+      "posted_ts": 1797017726,
+      "source": "pasted",
+      "url": ""
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 3273532.0,
+          "first_pool_at": "2026-03-13T11:43:15Z",
+          "mint": "BonkUg9t46HnxF4erZzmnB4Ae6oEcDS4V66zqUoUhwWY"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 5,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1797017728,
+      "slot": 480321630,
+      "supply": 87994253797964.31
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797017727,
+        "path": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797017728,
+        "path": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info"
+      },
+      {
+        "fetched_ts": 1797017728,
+        "path": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797017728,
+        "path": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/ohlcv/minute?aggregate=1&before_timestamp=1797017726&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797017728,
+        "path": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/ohlcv/hour?aggregate=1&before_timestamp=1797017726&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797017729,
+        "path": "/onchain/search/pools?query=Bonk&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bb764c12ab0d41f22cd19501ed6cca2576b1f1a44eb70cbe794d6c300ec45ad0",
+    "token": {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk",
+      "supply": 87994253797964.3,
+      "symbol": "Bonk",
+      "top_pool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9"
+    },
+    "v": 1
+  }
+}

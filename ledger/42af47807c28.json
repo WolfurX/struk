@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:42af47807c282c0ba40b12253bd70539395d6ab2d00c658ed0434474e09023c6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "24i5N3pnPGbjncdPZjgd8UyDXLFtE8u24TyeDRDAgJwonk7LXsj2sJ8vSugoMkEAffsvkh65sNQbtYUCceVy7wjz",
+    "slot": 481035908
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -47.4,
+      "checked_ts": 1797174695,
+      "fdv_usd": 18585.0,
+      "last_trade_ts": 1797174420
+    }
+  ],
+  "hash": "42af47807c282c0ba40b12253bd70539395d6ab2d00c658ed0434474e09023c6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 35325.0,
+      "last_trade_age_s": 59
+    },
+    "checked_ts": 1797170922,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 25700.0,
+        "kind": "market_cap",
+        "lag_s": 59,
+        "observed": {
+          "high": 38554.04760998014,
+          "low": 20229.910530706456
+        },
+        "quote": "MC: $25.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797170879,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126681"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 1819.0,
+          "first_pool_at": "2026-12-12T20:33:50Z",
+          "mint": "4vaKMYLdZ9AUmSLx9gBhnpWioEKa65Wo13JqZ8Q3pump"
+        },
+        {
+          "fdv_usd": 1676.0,
+          "first_pool_at": "2026-12-13T10:34:19Z",
+          "mint": "xDQdxeFz76tDcNZZMUypfVYxQruHcTLzehZ4mBdpump"
+        },
+        {
+          "fdv_usd": 1666.0,
+          "first_pool_at": "2026-12-13T07:15:49Z",
+          "mint": "DU3m2RKKKrN2GRuLNYoWo6WpcttMZrXg67DAj8Sopump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797170922,
+      "slot": 481035897,
+      "supply": 964035046.134959
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797170922,
+        "path": "/onchain/networks/solana/tokens/4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797170922,
+        "path": "/onchain/networks/solana/tokens/4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump/info"
+      },
+      {
+        "fetched_ts": 1797170922,
+        "path": "/onchain/networks/solana/tokens/4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797170922,
+        "path": "/onchain/networks/solana/tokens/4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump/ohlcv/minute?aggregate=1&before_timestamp=1797170879&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797170922,
+        "path": "/onchain/networks/solana/tokens/4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump/ohlcv/hour?aggregate=1&before_timestamp=1797170879&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797170923,
+        "path": "/onchain/search/pools?query=DUG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f6d5a78fce09afa35e3a6df51af6ed7285a53a1ecebd5316e8ca69af06c87190",
+    "token": {
+      "mint": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
+      "name": "Dug The Dugong",
+      "supply": 1000000000.0,
+      "symbol": "DUG",
+      "top_pool": "7kmivvZTe6MXbGqWH15tLseBPWjR9VQm4wqrR8mcQcaS"
+    },
+    "v": 1
+  }
+}

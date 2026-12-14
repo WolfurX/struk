@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b022d6c37a6c4f22728076860f3910757d74848f38eddad029496a89d26e4d7b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4eRR7a9ntau6bq25pVKgq5RWDfA5a2VEgzVAzQ11KyMaZhMoFNCjEUitMVoRWDRNu88dhhS9Xyeehrb39AcnWJhc",
+    "slot": 479384166
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.5,
+      "checked_ts": 1796820375,
+      "fdv_usd": 1143.0,
+      "last_trade_ts": 1796817660
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.5,
+      "checked_ts": 1796903074,
+      "fdv_usd": 1170.0,
+      "last_trade_ts": 1796822580
+    }
+  ],
+  "hash": "b022d6c37a6c4f22728076860f3910757d74848f38eddad029496a89d26e4d7b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 46310.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1796816676,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 43900.0,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 50600.070271659715,
+          "low": 25739.95043374972
+        },
+        "quote": "MC: $43.9k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 27.5,
+        "kind": "top10_pct",
+        "lag_s": 192,
+        "observed": null,
+        "quote": "Top 10: 27.5%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 192,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796816484,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89555"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 212790.0,
+          "first_pool_at": "2026-12-09T11:23:19Z",
+          "mint": "DaynDctSXEaZ8SuBDUWcVqiFdQ62rBYzrAx2xPrMFUgK"
+        },
+        {
+          "fdv_usd": 50121.0,
+          "first_pool_at": "2024-03-04T05:04:02Z",
+          "mint": "HJ39rRZ6ys22KdB3USxDgNsL7RKiQmsC3yL8AS3Suuku"
+        },
+        {
+          "fdv_usd": 37287.0,
+          "first_pool_at": "2026-12-09T11:27:41Z",
+          "mint": "HhDB7W3th2B9TsWbMjUhP21JxyJPu67VoRJ6Bh3TuAAA"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796816676,
+      "slot": 479384159,
+      "supply": 958251171.758898
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796816675,
+        "path": "/onchain/networks/solana/tokens/7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796816676,
+        "path": "/onchain/networks/solana/tokens/7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump/info"
+      },
+      {
+        "fetched_ts": 1796816676,
+        "path": "/onchain/networks/solana/tokens/7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796816676,
+        "path": "/onchain/networks/solana/tokens/7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump/ohlcv/minute?aggregate=1&before_timestamp=1796816484&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796816676,
+        "path": "/onchain/networks/solana/tokens/7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump/ohlcv/hour?aggregate=1&before_timestamp=1796816484&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796816676,
+        "path": "/onchain/search/pools?query=UPDOG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a73dfbaa440809b8afa70fe6a213a0e50db5c29698ed9939735215de063c3113",
+    "token": {
+      "mint": "7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump",
+      "name": "updog",
+      "supply": 960836607.72321,
+      "symbol": "UPDOG",
+      "top_pool": "5966FMrjWnUQ4N3UAhHuzvmgkvNjZQYjoyhYeD1QfJ7M"
+    },
+    "v": 1
+  }
+}

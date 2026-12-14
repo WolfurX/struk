@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:06ce79a30ecbe2b9f18f7d98a7fce6d09a2a941bcab4b0c7adc84f7e75ec584a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "28dTa7NQkKvcVAxZgaun9TtB46LgkPXhgFu48jHpm1yrBpYJyrse6Zk9DV4L8MxLZ5k9h6YmKz3S1uSa4bghWJFN",
+    "slot": 481007127
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.3,
+      "checked_ts": 1797168455,
+      "fdv_usd": 107213.0,
+      "last_trade_ts": 1797168180
+    }
+  ],
+  "hash": "06ce79a30ecbe2b9f18f7d98a7fce6d09a2a941bcab4b0c7adc84f7e75ec584a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 112066.0,
+      "last_trade_age_s": 38
+    },
+    "checked_ts": 1797164740,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 140219.56,
+        "kind": "market_cap",
+        "lag_s": 38,
+        "observed": {
+          "high": 144661.28201648177,
+          "low": 69589.84534576179
+        },
+        "quote": "Now Marketcap: $68,167.46 To $140,219.56",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797164618,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116476"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 137802.0,
+          "first_pool_at": "2026-12-13T01:56:17Z",
+          "mint": "GFg7NubW7i9JjF4CnXNGPh58GWRotXQiH373t5awD3Ae"
+        },
+        {
+          "fdv_usd": 62823.0,
+          "first_pool_at": "2026-12-13T01:52:24Z",
+          "mint": "HigZ9WjgTPY5AHNJ27tojbMeHhukedVcmC9mT7KDHnud"
+        },
+        {
+          "fdv_usd": 9418.0,
+          "first_pool_at": "2026-12-13T01:56:34Z",
+          "mint": "35tsRNWHqBmmKhHCh7aAwoVTux2rZQkKym922eSTpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797164740,
+      "slot": 481007116,
+      "supply": 985925144.084413
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797164739,
+        "path": "/onchain/networks/solana/tokens/Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797164739,
+        "path": "/onchain/networks/solana/tokens/Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump/info"
+      },
+      {
+        "fetched_ts": 1797164740,
+        "path": "/onchain/networks/solana/tokens/Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797164740,
+        "path": "/onchain/networks/solana/tokens/Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump/ohlcv/minute?aggregate=1&before_timestamp=1797164618&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797164740,
+        "path": "/onchain/networks/solana/tokens/Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump/ohlcv/hour?aggregate=1&before_timestamp=1797164618&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797164740,
+        "path": "/onchain/search/pools?query=JEWDOLPH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "316b3165303d149ddf8809f0293fcba341e2dda1ad1c4f61fdd3706df3d17d02",
+    "token": {
+      "mint": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump",
+      "name": "Jewdolph the Red-Nosed Nigdeer",
+      "supply": 985925272.311227,
+      "symbol": "JEWDOLPH",
+      "top_pool": "Hyc4ALxd8SuT2fvAYzRW4SpMi9azXtWqXjgV9LU3NAQL"
+    },
+    "v": 1
+  }
+}

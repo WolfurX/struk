@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:dd98eecc3725f7c8758af534b553fc65b8ad60a924703a094fc82430911d39a8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "344bbmZSiJVN6gfDRUUGt6g7xnJ18MtvZ8CAcwtuk8d9fBH4tZD4s82Qi2ikwUj4Cdb7SDbA2adUdGvMjV3XJFi3",
+    "slot": 480450156
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -30.7,
+      "checked_ts": 1797048680,
+      "fdv_usd": 387049.0,
+      "last_trade_ts": 1797048540
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.8,
+      "checked_ts": 1797131425,
+      "fdv_usd": 1093.0,
+      "last_trade_ts": 1797100680
+    }
+  ],
+  "hash": "dd98eecc3725f7c8758af534b553fc65b8ad60a924703a094fc82430911d39a8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 558893.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1797045282,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 574800.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 571689.56197165,
+          "low": 471831.02514657006
+        },
+        "quote": "MC: 116.1k to 574.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797044987,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194304"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 289.0,
+          "first_pool_at": "2026-12-12T01:32:02Z",
+          "mint": "FzCG3m9sQCxK2r9tjU1XmLDxv5EWRUWquWe7RAGdveUm"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797045282,
+      "slot": 480450149,
+      "supply": 990530828.354489
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797045281,
+        "path": "/onchain/networks/solana/tokens/GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797045281,
+        "path": "/onchain/networks/solana/tokens/GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump/info"
+      },
+      {
+        "fetched_ts": 1797045281,
+        "path": "/onchain/networks/solana/tokens/GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797045281,
+        "path": "/onchain/networks/solana/tokens/GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump/ohlcv/minute?aggregate=1&before_timestamp=1797044987&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797045282,
+        "path": "/onchain/networks/solana/tokens/GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump/ohlcv/hour?aggregate=1&before_timestamp=1797044987&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797045282,
+        "path": "/onchain/search/pools?query=Calypsius&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cc7de695f9314ccac7773e1ad8ee1cb14f32678bf2cd9ddcc188e90a4d6c5b1d",
+    "token": {
+      "mint": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump",
+      "name": "Calypsius Maximus",
+      "supply": 991031481.710468,
+      "symbol": "Calypsius",
+      "top_pool": "Gzjz3nwVaGAJ913vwrGRNmGn8zaDL3bq26rBLb6mNH75"
+    },
+    "v": 1
+  }
+}

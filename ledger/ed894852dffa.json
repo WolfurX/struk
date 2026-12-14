@@ -1,0 +1,103 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ed894852dffae00082b05fad8912360e46a4fd846c1683141a1d73d8c1dcd958",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5Po1CggGTBsSSwwjZ7dCXDotGU2KAE7RQVS3h7fikeGtKwdXJhRPxUuwGb63LYavxvp65mv2Pn9epWcpJTSAQezY",
+    "slot": 481304383
+  },
+  "followups": [],
+  "hash": "ed894852dffae00082b05fad8912360e46a4fd846c1683141a1d73d8c1dcd958",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 31479.0,
+      "last_trade_age_s": 49
+    },
+    "checked_ts": 1797228586,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31744.8,
+        "kind": "market_cap",
+        "lag_s": 49,
+        "observed": {
+          "high": 36305.51384648191,
+          "low": 17297.200334217257
+        },
+        "quote": "Market Cap: $31,744.80",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1797228529,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/116094"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 157689.0,
+          "first_pool_at": "2026-12-14T04:53:08Z",
+          "mint": "7oqUEUEjYeTqTF4JY4KNsmavfq52s1NGoRdswuXSuUJN"
+        },
+        {
+          "fdv_usd": 79991.0,
+          "first_pool_at": "2026-12-14T06:07:21Z",
+          "mint": "AZDNJpSQnAhE5VyRfCBqywdw51b52ZwGAr7GEiXn9s8w"
+        },
+        {
+          "fdv_usd": 21503.0,
+          "first_pool_at": "2026-12-14T04:21:23Z",
+          "mint": "EPeP4ew7noj8JHSbB7CvXuLGQTJ88s2nFYSGx29iES4s"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797228586,
+      "slot": 481304373,
+      "supply": 983410530.27518
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797228585,
+        "path": "/onchain/networks/solana/tokens/Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797228585,
+        "path": "/onchain/networks/solana/tokens/Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia/info"
+      },
+      {
+        "fetched_ts": 1797228585,
+        "path": "/onchain/networks/solana/tokens/Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797228585,
+        "path": "/onchain/networks/solana/tokens/Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia/ohlcv/minute?aggregate=1&before_timestamp=1797228529&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797228586,
+        "path": "/onchain/networks/solana/tokens/Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia/ohlcv/hour?aggregate=1&before_timestamp=1797228529&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797228586,
+        "path": "/onchain/search/pools?query=INSCRIBE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "960ef7172dcd864fc6d9c33903a1e02e2ba962bd776b169b12ac1c90bd3b6139",
+    "token": {
+      "mint": "Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia",
+      "name": "Inscribe.codes",
+      "supply": 1000000000.0,
+      "symbol": "INSCRIBE",
+      "top_pool": "9SHBNMMBdvhALW7z8rctS1gErbHbfH38f6kRuqV6NZie"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7e1ff05d6f23570a598a1d41a9ed608eca0121616d6910a16c726a24a18945bc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "47Amuwpd3tbVXPHh5gYrWCjD2fgnBW5ScFCvSAADeo4SqmtQh7fyUvvSFUk7pnLT56YNrrXdhbzVKBAfJz8ZcZgT",
+    "slot": 479239830
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.7,
+      "checked_ts": 1796789576,
+      "fdv_usd": 1845.0,
+      "last_trade_ts": 1796789280
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.5,
+      "checked_ts": 1796872226,
+      "fdv_usd": 1411.0,
+      "last_trade_ts": 1796871060
+    }
+  ],
+  "hash": "7e1ff05d6f23570a598a1d41a9ed608eca0121616d6910a16c726a24a18945bc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 55905.0,
+      "last_trade_age_s": 26
+    },
+    "checked_ts": 1796785885,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 56515.0,
+        "kind": "market_cap",
+        "lag_s": 26,
+        "observed": {
+          "high": 66512.59578614484,
+          "low": 34636.61244855212
+        },
+        "quote": "MC $56,515",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2393.0,
+        "kind": "holders",
+        "lag_s": 179,
+        "observed": null,
+        "quote": "Holders: 2,393",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796785706,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107564"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796785885,
+      "slot": 479239824,
+      "supply": 962211195.954616
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796785884,
+        "path": "/onchain/networks/solana/tokens/FnJRaSApgEC5JQVLGyAkS3ddsg5s9TnYBDhZPhc7pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796785885,
+        "path": "/onchain/networks/solana/tokens/FnJRaSApgEC5JQVLGyAkS3ddsg5s9TnYBDhZPhc7pump/info"
+      },
+      {
+        "fetched_ts": 1796785885,
+        "path": "/onchain/networks/solana/tokens/FnJRaSApgEC5JQVLGyAkS3ddsg5s9TnYBDhZPhc7pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796785885,
+        "path": "/onchain/networks/solana/tokens/FnJRaSApgEC5JQVLGyAkS3ddsg5s9TnYBDhZPhc7pump/ohlcv/minute?aggregate=1&before_timestamp=1796785706&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796785885,
+        "path": "/onchain/networks/solana/tokens/FnJRaSApgEC5JQVLGyAkS3ddsg5s9TnYBDhZPhc7pump/ohlcv/hour?aggregate=1&before_timestamp=1796785706&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796785885,
+        "path": "/onchain/search/pools?query=Delfiance&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "37b853fb86ee0be280aa8acea31621b2a61ab9d5176c73071bcb1b0232b4788d",
+    "token": {
+      "mint": "FnJRaSApgEC5JQVLGyAkS3ddsg5s9TnYBDhZPhc7pump",
+      "name": "Delfiance",
+      "supply": 981753830.32226,
+      "symbol": "Delfiance",
+      "top_pool": "JCmS3sS25ZxRTACbisDdLAmrLRBhDNGLygsVTJESDZii"
+    },
+    "v": 1
+  }
+}

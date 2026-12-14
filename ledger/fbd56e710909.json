@@ -1,0 +1,109 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:fbd56e710909306e0c9ce78758b424c32f6dafc50abd4134028892b73537bbda",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2sUuGDPb2pBxf5VW8b9WmQha3XK7oDxUtTPKLGeNoFAukP3mHXxCugw6EF4gGz7dPLG4somMRXGdr4igNxT25Uzh",
+    "slot": 478434132
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.9,
+      "checked_ts": 1796617381,
+      "fdv_usd": 1313.0,
+      "last_trade_ts": 1796616840
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.1,
+      "checked_ts": 1796700348,
+      "fdv_usd": 1197.0,
+      "last_trade_ts": 1796668260
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -98.2,
+      "checked_ts": 1797218717,
+      "fdv_usd": 1137.0,
+      "last_trade_ts": 1797112140
+    }
+  ],
+  "hash": "fbd56e710909306e0c9ce78758b424c32f6dafc50abd4134028892b73537bbda",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 63096.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796613997,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 61400.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 64341.73898738338,
+          "low": 59695.639628596415
+        },
+        "quote": "MC: 30.2k to 61.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796613716,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193569"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796613997,
+      "slot": 478434123,
+      "supply": 962546341.512274
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796613996,
+        "path": "/onchain/networks/solana/tokens/2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796613996,
+        "path": "/onchain/networks/solana/tokens/2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump/info"
+      },
+      {
+        "fetched_ts": 1796613996,
+        "path": "/onchain/networks/solana/tokens/2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796613996,
+        "path": "/onchain/networks/solana/tokens/2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump/ohlcv/minute?aggregate=1&before_timestamp=1796613716&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796613997,
+        "path": "/onchain/networks/solana/tokens/2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump/ohlcv/hour?aggregate=1&before_timestamp=1796613716&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796613997,
+        "path": "/onchain/search/pools?query=DIMBULL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6a06fc88441b35ff19c1f96558bcd73d0b1c7622dfa8913c356a06b48a44fc35",
+    "token": {
+      "mint": "2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump",
+      "name": "Bull Dimmer",
+      "supply": 1000000000.0,
+      "symbol": "DIMBULL",
+      "top_pool": "AUhGVqatyNnNaDEDLdnF2r4BpFntsuysxFeyXGeAcxfn"
+    },
+    "v": 1
+  }
+}

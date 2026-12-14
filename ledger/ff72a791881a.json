@@ -1,0 +1,137 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ff72a791881af0304231226fff1a7e3fea8adcdcce2a56ecbf6c5f9e7be000a8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4RvbRzE5BTW1SghUaT5zB8VtJzKSbjrHAaS1gwWRKm3hVSxKdPDPH5WjfTJsCGhWH8ugedL31nM8GRVA7Pk7xsjV",
+    "slot": 478480353
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 24.7,
+      "checked_ts": 1796627227,
+      "fdv_usd": 78045.0,
+      "last_trade_ts": 1796627100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 190.9,
+      "checked_ts": 1796710210,
+      "fdv_usd": 182129.0,
+      "last_trade_ts": 1796709840
+    },
+    {
+      "after_s": 604800,
+      "change_pct": 1130.6,
+      "checked_ts": 1797228587,
+      "fdv_usd": 770440.0,
+      "last_trade_ts": 1797228180
+    }
+  ],
+  "hash": "ff72a791881af0304231226fff1a7e3fea8adcdcce2a56ecbf6c5f9e7be000a8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 62606.0,
+      "last_trade_age_s": 50
+    },
+    "checked_ts": 1796623847,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 60722.0,
+        "kind": "market_cap",
+        "lag_s": 50,
+        "observed": {
+          "high": 63257.808092783154,
+          "low": 55224.20891989606
+        },
+        "quote": "MC $60,722",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1642.0,
+        "kind": "holders",
+        "lag_s": 237,
+        "observed": {
+          "high": 376.0,
+          "low": 376.0
+        },
+        "quote": "Holders: 1,642",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796623610,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107255"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 4999782.0,
+          "first_pool_at": "2026-12-07T00:45:46Z",
+          "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
+        },
+        {
+          "fdv_usd": 772846.0,
+          "first_pool_at": "2026-12-06T19:47:59Z",
+          "mint": "3meQenA5BRt6qXzCUw5w7VxsMbpauPHpmPsnxtcyVsC6"
+        },
+        {
+          "fdv_usd": 304819.0,
+          "first_pool_at": "2026-12-06T19:53:45Z",
+          "mint": "FJSU9d213jwAB3KiEMP8sSQFPKcXkJ5ixBEp3LFDDo1r"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796623847,
+      "slot": 478480344,
+      "supply": 922583628.526004
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796623846,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796623846,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/info"
+      },
+      {
+        "fetched_ts": 1796623846,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796623847,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/ohlcv/minute?aggregate=1&before_timestamp=1796623610&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796623847,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/ohlcv/hour?aggregate=1&before_timestamp=1796623610&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796623847,
+        "path": "/onchain/search/pools?query=LAURA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "df112baf6b7c20aa2b7f8223c03ac6b0a7696f28ddc7ac81e9d51337c5730d6e",
+    "token": {
+      "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+      "name": "Laura Sats",
+      "supply": 1000000000.0,
+      "symbol": "LAURA",
+      "top_pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b4f613cf95125c556e65de593b03353111a66571d527e5c6ec0dd5cbc2ce9aa5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2yEpMgRc5wiEDnvZhwCbntqrioASMXziUBBAaWrKKg5tyVPyA9kY9rU7vPBhfp7Mf31ERRy2StCWYoURJQGc7ezp",
+    "slot": 480053715
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -49.3,
+      "checked_ts": 1796963940,
+      "fdv_usd": 53758.0,
+      "last_trade_ts": 1796963760
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -58.6,
+      "checked_ts": 1797046834,
+      "fdv_usd": 43914.0,
+      "last_trade_ts": 1797046560
+    }
+  ],
+  "hash": "b4f613cf95125c556e65de593b03353111a66571d527e5c6ec0dd5cbc2ce9aa5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 106129.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1796960217,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 87895.3,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 107126.36476493778,
+          "low": 47489.10660798921
+        },
+        "quote": "Marketcap: $40,433.97 To $87,895.30",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796960201,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116278"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 36216.0,
+          "first_pool_at": "2026-12-11T03:18:02Z",
+          "mint": "6t2oFQZPjcHXSmcvVVkuGBEjr3fpgVEn8PwmkzmvQmem"
+        },
+        {
+          "fdv_usd": 11508.0,
+          "first_pool_at": "2024-10-04T20:57:06Z",
+          "mint": "6WNva7iLjTvxSfXPSmbjceW5Yc41LUH4SJNqKom5pump"
+        },
+        {
+          "fdv_usd": 5131.0,
+          "first_pool_at": "2026-12-07T23:05:47Z",
+          "mint": "Br1HN59WhJDwdC9rhWCNz7ZCPqcmTSYSKT6J9Hjx6hew"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796960217,
+      "slot": 480053709,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796960217,
+        "path": "/onchain/networks/solana/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796960217,
+        "path": "/onchain/networks/solana/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh/info"
+      },
+      {
+        "fetched_ts": 1796960217,
+        "path": "/onchain/networks/solana/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796960217,
+        "path": "/onchain/networks/solana/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh/ohlcv/minute?aggregate=1&before_timestamp=1796960201&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796960217,
+        "path": "/onchain/networks/solana/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh/ohlcv/hour?aggregate=1&before_timestamp=1796960201&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796960217,
+        "path": "/onchain/search/pools?query=Sasha&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c47e9ead697aadf9c0a43894a404835ea523a720e3b094382da919a1552023c8",
+    "token": {
+      "mint": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
+      "name": "Crypto Kitty",
+      "supply": 1000000000.0,
+      "symbol": "Sasha",
+      "top_pool": "G67dAK3LEyoXJriw57XHX7TczQ4SLvte5q8wE3aWYK4v"
+    },
+    "v": 1
+  }
+}

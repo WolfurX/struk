@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:47a3806ce31736f2fc3a7b399340294d6eeca4f5526f81da3c77f4243ebadb30",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3hUUxmFoxkZadbyfKcSg7LqYtjBjrVAXL3NVCBt3fQVg3omMZQ9Tbeq7tQYBVBv3SccQUZmXMRE37Stw4Hk2dJaa",
+    "slot": 478914243
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -76.1,
+      "checked_ts": 1796720045,
+      "fdv_usd": 4044.0,
+      "last_trade_ts": 1796719800
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -86.6,
+      "checked_ts": 1796802814,
+      "fdv_usd": 2269.0,
+      "last_trade_ts": 1796800080
+    }
+  ],
+  "hash": "47a3806ce31736f2fc3a7b399340294d6eeca4f5526f81da3c77f4243ebadb30",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16926.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1796716354,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12600.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 16925.91426832921,
+          "low": 4940.473423117194
+        },
+        "quote": "MC: $12.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796716219,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124060"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 24931.0,
+          "first_pool_at": "2026-12-08T07:49:43Z",
+          "mint": "GW2zBymKTon1XyERyJ3r4zCXbauh9f6R4ET2eymYvfLL"
+        },
+        {
+          "fdv_usd": 8292.0,
+          "first_pool_at": "2026-12-08T07:51:27Z",
+          "mint": "3443RWhmU3qKosvAN14URaYJ6yuurAaGDEhsAatXB4q2"
+        },
+        {
+          "fdv_usd": 7461.0,
+          "first_pool_at": "2026-12-08T07:50:44Z",
+          "mint": "DuiriSvSEz8RjF6VjivfjC83Xv5iRSUASox8GtiXTUmw"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796716354,
+      "slot": 478914237,
+      "supply": 999999999.999
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796716354,
+        "path": "/onchain/networks/solana/tokens/7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796716354,
+        "path": "/onchain/networks/solana/tokens/7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx/info"
+      },
+      {
+        "fetched_ts": 1796716354,
+        "path": "/onchain/networks/solana/tokens/7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796716354,
+        "path": "/onchain/networks/solana/tokens/7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx/ohlcv/minute?aggregate=1&before_timestamp=1796716219&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796716354,
+        "path": "/onchain/networks/solana/tokens/7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx/ohlcv/hour?aggregate=1&before_timestamp=1796716219&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796716354,
+        "path": "/onchain/search/pools?query=Jennily&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "879de86631577a182178c8747bd7c2a2de248c7ea7b112d02830d64c8b639f74",
+    "token": {
+      "mint": "7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx",
+      "name": "Justice for Jennily Srang",
+      "supply": 999999999.999,
+      "symbol": "Jennily",
+      "top_pool": "6go1TMrs8b6qUDPdHEUtG4z7h5W5CGqfEPNrM9pueKon"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:07ec123605ea0cbc833adb56347560aabcdb5117e617c6cd6f07d06df13c0f7e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "a8FLGwiXHge8MiLi4RpV5XbX4cmez3eJPLYWmXzM7Hqis3L27KBpSPdutaY917Qe4CpTtNKHmQuVD2LLXGwDpSc",
+    "slot": 480454516
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -31.9,
+      "checked_ts": 1797049915,
+      "fdv_usd": 50910.0,
+      "last_trade_ts": 1797049740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.5,
+      "checked_ts": 1797132663,
+      "fdv_usd": 1108.0,
+      "last_trade_ts": 1797074400
+    }
+  ],
+  "hash": "07ec123605ea0cbc833adb56347560aabcdb5117e617c6cd6f07d06df13c0f7e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 74776.0,
+      "last_trade_age_s": 49
+    },
+    "checked_ts": 1797046216,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 70887.0,
+        "kind": "market_cap",
+        "lag_s": 49,
+        "observed": {
+          "high": 74976.23844508441,
+          "low": 58108.14904377916
+        },
+        "quote": "MC $70,887",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 940.0,
+        "kind": "holders",
+        "lag_s": 27,
+        "observed": {
+          "high": 718.0,
+          "low": 718.0
+        },
+        "quote": "Holders: 940",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797046189,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108118"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 349311.0,
+          "first_pool_at": "2026-12-11T21:34:24Z",
+          "mint": "Au6iWDCdKRm7kTZMxe1oam1fwBXpsQG47jskk7vT16d8"
+        },
+        {
+          "fdv_usd": 2665.0,
+          "first_pool_at": "2026-12-11T22:07:07Z",
+          "mint": "2nn6NFWbs7ay2qNG85o3E6bwG4a7i2jRXKZPUXeWpump"
+        },
+        {
+          "fdv_usd": 1655.0,
+          "first_pool_at": "2026-12-11T22:06:07Z",
+          "mint": "3jYwQCb65YstQSKRwW8L69Akges1dDfzmTHPhSLXpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797046216,
+      "slot": 480454509,
+      "supply": 970504561.241787
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797046216,
+        "path": "/onchain/networks/solana/tokens/HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797046216,
+        "path": "/onchain/networks/solana/tokens/HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump/info"
+      },
+      {
+        "fetched_ts": 1797046216,
+        "path": "/onchain/networks/solana/tokens/HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797046216,
+        "path": "/onchain/networks/solana/tokens/HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump/ohlcv/minute?aggregate=1&before_timestamp=1797046189&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797046216,
+        "path": "/onchain/networks/solana/tokens/HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump/ohlcv/hour?aggregate=1&before_timestamp=1797046189&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797046216,
+        "path": "/onchain/search/pools?query=CHIP%20LOCK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "215b0c4f86a1c7feb4798c73350db6e2adaa73356638fe38449ad662f632fab4",
+    "token": {
+      "mint": "HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump",
+      "name": "Nvidia Chip Lock",
+      "supply": 1000000000.0,
+      "symbol": "CHIP LOCK",
+      "top_pool": "GJvNNfgX1Ym5ZDkUjb9VwqaWvoCVfwbtHbhmZkk4LJC8"
+    },
+    "v": 1
+  }
+}

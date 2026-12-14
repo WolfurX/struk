@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:111e54a40fb45f15d10e0d7ed2d02180d0f54c4ec83e039039680f6ce8b11f86",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "Sb7xhVrMu5mFqMzR1ZSv1fPrSoSAK634JKks1Kthxds5ycCvjACHHLaXzTYmiH7VfeeGJ7ZBQLfXBFgiJRKuFJy",
+    "slot": 479463774
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -88.9,
+      "checked_ts": 1796837075,
+      "fdv_usd": 1999.0,
+      "last_trade_ts": 1796836980
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -90.1,
+      "checked_ts": 1796920035,
+      "fdv_usd": 1779.0,
+      "last_trade_ts": 1796913720
+    }
+  ],
+  "hash": "111e54a40fb45f15d10e0d7ed2d02180d0f54c4ec83e039039680f6ce8b11f86",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 18004.0,
+      "last_trade_age_s": 2
+    },
+    "checked_ts": 1796833683,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13000.0,
+        "kind": "market_cap",
+        "lag_s": 2,
+        "observed": {
+          "high": 19150.478729377253,
+          "low": 2093.991610296677
+        },
+        "quote": "MC: $13k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796833442,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124673"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 39991010.0,
+          "first_pool_at": "2025-01-07T11:27:12Z",
+          "mint": "SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES"
+        },
+        {
+          "fdv_usd": 58339.0,
+          "first_pool_at": "2026-12-09T16:21:22Z",
+          "mint": "526HP12TXvt9VitWh75FZAVC5SKMtvDyBwGeUywDBAkM"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796833683,
+      "slot": 479463768,
+      "supply": 999999320.94084
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796833682,
+        "path": "/onchain/networks/solana/tokens/Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796833682,
+        "path": "/onchain/networks/solana/tokens/Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL/info"
+      },
+      {
+        "fetched_ts": 1796833682,
+        "path": "/onchain/networks/solana/tokens/Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796833682,
+        "path": "/onchain/networks/solana/tokens/Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL/ohlcv/minute?aggregate=1&before_timestamp=1796833442&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796833683,
+        "path": "/onchain/networks/solana/tokens/Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL/ohlcv/hour?aggregate=1&before_timestamp=1796833442&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796833683,
+        "path": "/onchain/search/pools?query=Sonic&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "37c4a630400d9fa83bae01349144fdf7e92dbdd289359d10b68832e4866b6660",
+    "token": {
+      "mint": "Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL",
+      "name": "Sonic The Hedgehog",
+      "supply": 999999320.94084,
+      "symbol": "Sonic",
+      "top_pool": "9mqaymVTe4PTzn8HiowsaAddXGTnyy3s4iUUDoPLkkLD"
+    },
+    "v": 1
+  }
+}

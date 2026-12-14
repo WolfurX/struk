@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:413b8fa1622a1dae40edf8cc3ebafbecc02d94c142008ccdfbd2c0cd5c50ce0d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "LktFuBoxAsmy5yR39i1Eerv8V65WZptRZBWGBshMHKhNjiwN2nvnfHSpJnAbhiBzCG37X9FUm8v7tupviKsccC8",
+    "slot": 480150063
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -0.4,
+      "checked_ts": 1796984594,
+      "fdv_usd": 28717.0,
+      "last_trade_ts": 1796984340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.3,
+      "checked_ts": 1797067471,
+      "fdv_usd": 1078.0,
+      "last_trade_ts": 1797041220
+    }
+  ],
+  "hash": "413b8fa1622a1dae40edf8cc3ebafbecc02d94c142008ccdfbd2c0cd5c50ce0d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 28837.0,
+      "last_trade_age_s": 0
+    },
+    "checked_ts": 1796980889,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28900.0,
+        "kind": "market_cap",
+        "lag_s": 0,
+        "observed": {
+          "high": 29226.816931586047,
+          "low": 25605.129471481152
+        },
+        "quote": "MC: $28.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796980860,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125622"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796980889,
+      "slot": 480150053,
+      "supply": 964420913.248061
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796980888,
+        "path": "/onchain/networks/solana/tokens/BpNUUDiaN8nWyLjkdsHD5xTXEpcewYuno4NQxz56pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796980889,
+        "path": "/onchain/networks/solana/tokens/BpNUUDiaN8nWyLjkdsHD5xTXEpcewYuno4NQxz56pump/info"
+      },
+      {
+        "fetched_ts": 1796980889,
+        "path": "/onchain/networks/solana/tokens/BpNUUDiaN8nWyLjkdsHD5xTXEpcewYuno4NQxz56pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796980889,
+        "path": "/onchain/networks/solana/tokens/BpNUUDiaN8nWyLjkdsHD5xTXEpcewYuno4NQxz56pump/ohlcv/minute?aggregate=1&before_timestamp=1796980860&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796980889,
+        "path": "/onchain/networks/solana/tokens/BpNUUDiaN8nWyLjkdsHD5xTXEpcewYuno4NQxz56pump/ohlcv/hour?aggregate=1&before_timestamp=1796980860&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796980889,
+        "path": "/onchain/search/pools?query=CARDCUDDLE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2ac483a767c69c234f907bb9e161b243c8c3fe35adb236ad2430384b83c0cd2f",
+    "token": {
+      "mint": "BpNUUDiaN8nWyLjkdsHD5xTXEpcewYuno4NQxz56pump",
+      "name": "Cardboard Cuddle",
+      "supply": 966608405.036425,
+      "symbol": "CARDCUDDLE",
+      "top_pool": "4QMjUQ79h8cgLKRwyA2eZKYbUDBPKzENJ4cLeEDHxEpc"
+    },
+    "v": 1
+  }
+}

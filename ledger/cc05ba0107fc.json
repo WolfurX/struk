@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:cc05ba0107fcd1de8feb83ccd0cee7f925bd7db9b2da66ed2c885dabd5c93aa9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2xVGWishBxonFxMJZKNrrXGeDQoBYZTqXWnoYsXK4MgmCtrH34zDSbMgUZqfTrgLYdZZWJBJbsD4ejr9oo7dGbZp",
+    "slot": 480824609
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -54.1,
+      "checked_ts": 1797128960,
+      "fdv_usd": 4514.0,
+      "last_trade_ts": 1797128760
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -65.9,
+      "checked_ts": 1797211931,
+      "fdv_usd": 3360.0,
+      "last_trade_ts": 1797208680
+    }
+  ],
+  "hash": "cc05ba0107fcd1de8feb83ccd0cee7f925bd7db9b2da66ed2c885dabd5c93aa9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 9845.0,
+      "last_trade_age_s": 37
+    },
+    "checked_ts": 1797125571,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13300.0,
+        "kind": "market_cap",
+        "lag_s": 37,
+        "observed": {
+          "high": 15957.031039800615,
+          "low": 2074.4407730967214
+        },
+        "quote": "MC: $13.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797125317,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126488"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 117724.0,
+          "first_pool_at": "2024-11-08T00:23:29Z",
+          "mint": "CfgmB9iTWABdYh3CHQQDUGtWy18rMNAEEqyp4GrJpump"
+        },
+        {
+          "fdv_usd": 110651.0,
+          "first_pool_at": "2026-12-13T01:25:44Z",
+          "mint": "4SHppwojKcHJZp32o5BzoJdTif4sqvPL5RT5NTrYPZV2"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797125571,
+      "slot": 480824599,
+      "supply": 999999999.999999
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797125571,
+        "path": "/onchain/networks/solana/tokens/HVVfh13gJdPWswCyMeY8kxHarVMJMojLDV8symrppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797125571,
+        "path": "/onchain/networks/solana/tokens/HVVfh13gJdPWswCyMeY8kxHarVMJMojLDV8symrppump/info"
+      },
+      {
+        "fetched_ts": 1797125571,
+        "path": "/onchain/networks/solana/tokens/HVVfh13gJdPWswCyMeY8kxHarVMJMojLDV8symrppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797125571,
+        "path": "/onchain/networks/solana/tokens/HVVfh13gJdPWswCyMeY8kxHarVMJMojLDV8symrppump/ohlcv/minute?aggregate=1&before_timestamp=1797125317&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797125571,
+        "path": "/onchain/networks/solana/tokens/HVVfh13gJdPWswCyMeY8kxHarVMJMojLDV8symrppump/ohlcv/hour?aggregate=1&before_timestamp=1797125317&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797125572,
+        "path": "/onchain/search/pools?query=ASS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "df31c845e3f1f70e1e547cf95a9c3b1b4d3547988c94b347ee835988207f4cdf",
+    "token": {
+      "mint": "HVVfh13gJdPWswCyMeY8kxHarVMJMojLDV8symrppump",
+      "name": "Artificial Super Sanity",
+      "supply": 999999999.999999,
+      "symbol": "ASS",
+      "top_pool": "5aKqo14mYLVaZWup6WgysZ7ZNXhQmGSqm6gWe3AjKsHy"
+    },
+    "v": 1
+  }
+}

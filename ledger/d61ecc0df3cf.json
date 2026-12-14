@@ -1,0 +1,115 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d61ecc0df3cff75fbe97f3632a1d8dc0d4c83d0cc4a45477a14d342745dc9be7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3UQRPVQhJ2kdkxGmf7FdDaRaRs48k5KiHbpv3dsvmC5UUjxLAXwMQwUGqR5u77XNkuiK59FmyumsGAEeVSQGKtxD",
+    "slot": 478478903
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 6.0,
+      "checked_ts": 1796627226,
+      "fdv_usd": 134243.0,
+      "last_trade_ts": 1796627040
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.1,
+      "checked_ts": 1796709902,
+      "fdv_usd": 2457.0,
+      "last_trade_ts": 1796705700
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -98.6,
+      "checked_ts": 1797228586,
+      "fdv_usd": 1758.0,
+      "last_trade_ts": 1797189960
+    }
+  ],
+  "hash": "d61ecc0df3cff75fbe97f3632a1d8dc0d4c83d0cc4a45477a14d342745dc9be7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 126641.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1796623538,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 134300.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 142374.24558482497,
+          "low": 79953.2734744615
+        },
+        "quote": "MC: 40k to 134.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796623488,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193582"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 2768.0,
+          "first_pool_at": "2026-12-07T03:35:00Z",
+          "mint": "6KfyUDYmu7UGBKT3WtT4d9VPKPXrtaa6vriyFo9ouc7J"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796623538,
+      "slot": 478478897,
+      "supply": 962819115.303464
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796623538,
+        "path": "/onchain/networks/solana/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796623538,
+        "path": "/onchain/networks/solana/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump/info"
+      },
+      {
+        "fetched_ts": 1796623538,
+        "path": "/onchain/networks/solana/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796623538,
+        "path": "/onchain/networks/solana/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump/ohlcv/minute?aggregate=1&before_timestamp=1796623488&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796623538,
+        "path": "/onchain/networks/solana/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump/ohlcv/hour?aggregate=1&before_timestamp=1796623488&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796623538,
+        "path": "/onchain/search/pools?query=TERELAC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e726cef355d1e052dde6f73ee89cc7009c58169fdeaebf2907566b076e3675a0",
+    "token": {
+      "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+      "name": "TERELAC",
+      "supply": 1000000000.0,
+      "symbol": "TERELAC",
+      "top_pool": "AWJegG1YP3doSymDNsTWfXj8pRwWCuzU2eFTobzzWHsz"
+    },
+    "v": 1
+  }
+}

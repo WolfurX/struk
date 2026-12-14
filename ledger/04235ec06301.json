@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:04235ec06301b1ace83ee688b195f533983b0c9f030b12970278db7c3183fc23",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3qHNP7WvKputP2SWryDfJ7TH1fnqwi1AAuNSXiw6CWhv5sSrow5ZNbx5Htj8LLf9vuzHMi5hHnUen2PGgaasPwaB",
+    "slot": 479807350
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.9,
+      "checked_ts": 1796911077,
+      "fdv_usd": 1168.0,
+      "last_trade_ts": 1796910840
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.0,
+      "checked_ts": 1796993843,
+      "fdv_usd": 1119.0,
+      "last_trade_ts": 1796965200
+    }
+  ],
+  "hash": "04235ec06301b1ace83ee688b195f533983b0c9f030b12970278db7c3183fc23",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37822.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1796907374,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 31300.0,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 43746.07431279174,
+          "low": 26701.23196408688
+        },
+        "quote": "MC: $31.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796907341,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125086"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1691.0,
+          "first_pool_at": "2026-12-10T12:42:22Z",
+          "mint": "XDAgNiYLddc5No1PxtFDahN6jqrDKRH5hv89q4Wpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796907374,
+      "slot": 479807345,
+      "supply": 971158444.081987
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796907373,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796907373,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/info"
+      },
+      {
+        "fetched_ts": 1796907373,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796907374,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/ohlcv/minute?aggregate=1&before_timestamp=1796907341&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796907374,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/ohlcv/hour?aggregate=1&before_timestamp=1796907341&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796907374,
+        "path": "/onchain/search/pools?query=FREEGRINCH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "59ba605ada6ef00b0938943660854dcc6ef2ad56021393160ea5a7d7ed1eb531",
+    "token": {
+      "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+      "name": "Free the Grinch",
+      "supply": 993562777.179161,
+      "symbol": "FREEGRINCH",
+      "top_pool": "7Uxijcer4o4cibxwPEfh56f1YKVS4tf2QpJa9JiQse7r"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0a8410a2303c00d5084084d97177eef8a08dc90998673360502fb58708748c5b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5zY7p7Jn5g3HGCJzM2YSzMZTnwrUtPHATVy4EVvXUDhhucvetF3WCPaWRakwaMyCXHRrNKkyhudsDic1aKLRyHRr",
+    "slot": 480327652
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -82.6,
+      "checked_ts": 1797022359,
+      "fdv_usd": 8407.0,
+      "last_trade_ts": 1797022260
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.4,
+      "checked_ts": 1797105114,
+      "fdv_usd": 3206.0,
+      "last_trade_ts": 1797104160
+    }
+  ],
+  "hash": "0a8410a2303c00d5084084d97177eef8a08dc90998673360502fb58708748c5b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 48366.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1797019016,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41800.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 58295.308249196,
+          "low": 38606.15337996345
+        },
+        "quote": "MC: $41.8k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 18.3,
+        "kind": "top10_pct",
+        "lag_s": 338,
+        "observed": null,
+        "quote": "Top 10: 18.3%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 338,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797018678,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89753"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 3176.0,
+          "first_pool_at": "2026-12-11T17:38:07Z",
+          "mint": "En4zAj75XtxfZwFpqWs7krHZhpHE7EfNU66A2iCnWD9E"
+        },
+        {
+          "fdv_usd": 2573.0,
+          "first_pool_at": "2026-12-11T19:49:30Z",
+          "mint": "28iTjhp9tCQoqEGuJJdhgbdVhafKR4pnxgDHqqurpump"
+        },
+        {
+          "fdv_usd": 1103.0,
+          "first_pool_at": "2025-05-15T15:38:31Z",
+          "mint": "EQinbfBnQqNMA68gtmKm7L2TS3fyvgyBmLt9CBb9pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797019016,
+      "slot": 480327645,
+      "supply": 957547291.732015
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797019015,
+        "path": "/onchain/networks/solana/tokens/6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797019015,
+        "path": "/onchain/networks/solana/tokens/6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump/info"
+      },
+      {
+        "fetched_ts": 1797019016,
+        "path": "/onchain/networks/solana/tokens/6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797019016,
+        "path": "/onchain/networks/solana/tokens/6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump/ohlcv/minute?aggregate=1&before_timestamp=1797018678&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797019016,
+        "path": "/onchain/networks/solana/tokens/6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump/ohlcv/hour?aggregate=1&before_timestamp=1797018678&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797019017,
+        "path": "/onchain/search/pools?query=KINKO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "15801b6cc0006e5ec754c58d9e7173102d4ce0a600bd2f737b3473ba2c0c4f88",
+    "token": {
+      "mint": "6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump",
+      "name": "Kinko",
+      "supply": 1000000000.0,
+      "symbol": "KINKO",
+      "top_pool": "H8T2KS1EmNS5HUgPgqyjo4Fi3HQcWBdXpgF9xVWpiCGY"
+    },
+    "v": 1
+  }
+}

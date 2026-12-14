@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c39333c0dca50ddf55c502cee5291a8060b21baa9f91bdea9b159a3b971c537d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "46MCkZRXsXWPQriS7aVTT7pnGFpGYaRyjRyx3bZCF9uLG3tUG8Zi3dfAbVVvqJvN7QsjMNRPayLCF1pJJWzS8jEh",
+    "slot": 480458854
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -3.9,
+      "checked_ts": 1797050224,
+      "fdv_usd": 158536.0,
+      "last_trade_ts": 1797050100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -67.7,
+      "checked_ts": 1797132973,
+      "fdv_usd": 53186.0,
+      "last_trade_ts": 1797132900
+    }
+  ],
+  "hash": "c39333c0dca50ddf55c502cee5291a8060b21baa9f91bdea9b159a3b971c537d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 164915.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1797047142,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 154000.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 164939.85821114972,
+          "low": 104718.45183970203
+        },
+        "quote": "MC Now: $154k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797046518,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89775"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 63882303002.0,
+          "first_pool_at": "2026-12-11T07:17:19Z",
+          "mint": "ENwZsHzvd3LVvaLwbBuDqc1x5Nz2bhZkf7piUTLYvwcc"
+        },
+        {
+          "fdv_usd": 57846.0,
+          "first_pool_at": "2026-12-11T13:35:06Z",
+          "mint": "FXZbBvVvT6kEKUMap3iLDQoVLCQFL7HAWaabJnztCN1"
+        },
+        {
+          "fdv_usd": 44726.0,
+          "first_pool_at": "2026-12-11T06:10:16Z",
+          "mint": "7Jw3kJcn5J4gBi8fpXvKj8rUGvN8Vc2u2KSRyyuCpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1797047142,
+      "slot": 480458850,
+      "supply": 983802987.891918
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797047142,
+        "path": "/onchain/networks/solana/tokens/HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797047142,
+        "path": "/onchain/networks/solana/tokens/HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB/info"
+      },
+      {
+        "fetched_ts": 1797047142,
+        "path": "/onchain/networks/solana/tokens/HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797047142,
+        "path": "/onchain/networks/solana/tokens/HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB/ohlcv/minute?aggregate=1&before_timestamp=1797046518&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797047142,
+        "path": "/onchain/networks/solana/tokens/HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB/ohlcv/hour?aggregate=1&before_timestamp=1797046518&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797047143,
+        "path": "/onchain/search/pools?query=MERKLE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b4b71a7c40a152aff4d5871b38ef9b725b5a1b6e618f593e263a32426b3be8bf",
+    "token": {
+      "mint": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB",
+      "name": "Merkle",
+      "supply": 992019665.95341,
+      "symbol": "MERKLE",
+      "top_pool": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+    },
+    "v": 1
+  }
+}

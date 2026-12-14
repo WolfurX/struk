@@ -1,0 +1,130 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1743c550b53430ecb3df32829712549025347e2f67745d8bafe4370e1d1cc42c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2WUwQtZ3Ajsto7q7wUaMXRbw4tKVkxuhR223tpCWXKjarrLpgQKnRzQyZmFLvrQ2s8EvNqjWcvirnisFt7H2p3Qe",
+    "slot": 478935851
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.1,
+      "checked_ts": 1796724658,
+      "fdv_usd": 1160.0,
+      "last_trade_ts": 1796724360
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.1,
+      "checked_ts": 1796807440,
+      "fdv_usd": 1145.0,
+      "last_trade_ts": 1796778240
+    }
+  ],
+  "hash": "1743c550b53430ecb3df32829712549025347e2f67745d8bafe4370e1d1cc42c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 39476.0,
+      "last_trade_age_s": 37
+    },
+    "checked_ts": 1796720971,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37609.0,
+        "kind": "market_cap",
+        "lag_s": 37,
+        "observed": {
+          "high": 39483.755937949434,
+          "low": 28637.879399144997
+        },
+        "quote": "MC $37,609",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1211.0,
+        "kind": "holders",
+        "lag_s": 54,
+        "observed": {
+          "high": 1108.0,
+          "low": 1108.0
+        },
+        "quote": "Holders: 1,211",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796720917,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107442"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 362388.0,
+          "first_pool_at": "2026-12-03T01:07:50Z",
+          "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump"
+        },
+        {
+          "fdv_usd": 315871.0,
+          "first_pool_at": "2026-12-08T07:31:53Z",
+          "mint": "B4YJy3QiF46dos2928771xfAAXvv4MPreqszsmM7VUut"
+        },
+        {
+          "fdv_usd": 114383.0,
+          "first_pool_at": "2026-12-08T09:04:57Z",
+          "mint": "DE59Nuowi4EvsDExokvJ97FEvyiGydrkk5tbFR7EFaoD"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796720971,
+      "slot": 478935844,
+      "supply": 964510514.013176
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796720971,
+        "path": "/onchain/networks/solana/tokens/GVvQPgoNe2Vh5X5fnwJGF5pkSP9QueeKL6BtCfnhpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796720971,
+        "path": "/onchain/networks/solana/tokens/GVvQPgoNe2Vh5X5fnwJGF5pkSP9QueeKL6BtCfnhpump/info"
+      },
+      {
+        "fetched_ts": 1796720971,
+        "path": "/onchain/networks/solana/tokens/GVvQPgoNe2Vh5X5fnwJGF5pkSP9QueeKL6BtCfnhpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796720971,
+        "path": "/onchain/networks/solana/tokens/GVvQPgoNe2Vh5X5fnwJGF5pkSP9QueeKL6BtCfnhpump/ohlcv/minute?aggregate=1&before_timestamp=1796720917&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796720971,
+        "path": "/onchain/networks/solana/tokens/GVvQPgoNe2Vh5X5fnwJGF5pkSP9QueeKL6BtCfnhpump/ohlcv/hour?aggregate=1&before_timestamp=1796720917&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796720971,
+        "path": "/onchain/search/pools?query=LIANG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "61de673a2137bc4baf3ac3fcabc764e3596f49f93ce5728235da88619848b325",
+    "token": {
+      "mint": "GVvQPgoNe2Vh5X5fnwJGF5pkSP9QueeKL6BtCfnhpump",
+      "name": "Justice for Liang Jie Cai",
+      "supply": 1000000000.0,
+      "symbol": "LIANG",
+      "top_pool": "4oGoxYXa9bbpfgo4FZVgCHvweV5YyXrqNyq5b9DhJKmz"
+    },
+    "v": 1
+  }
+}

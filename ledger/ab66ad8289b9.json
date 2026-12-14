@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ab66ad8289b91bb201e02c47ab33847af86e63bd91fb3f59ed36f82a358b73d5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "uhJfkcbMTo9bQ9VKNGXWg2bVfrxxebREyRru9vQyk7rkKedpfoWNBqSsGvaGdoaYrVpVKbtqfJsQj1V1LC2Xt7a",
+    "slot": 479826065
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.1,
+      "checked_ts": 1796915083,
+      "fdv_usd": 10610.0,
+      "last_trade_ts": 1796914920
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -88.5,
+      "checked_ts": 1796997849,
+      "fdv_usd": 1217.0,
+      "last_trade_ts": 1796994840
+    }
+  ],
+  "hash": "ab66ad8289b91bb201e02c47ab33847af86e63bd91fb3f59ed36f82a358b73d5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10596.0,
+      "last_trade_age_s": 10
+    },
+    "checked_ts": 1796911383,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 8330.0,
+        "kind": "market_cap",
+        "lag_s": 10,
+        "observed": {
+          "high": 13027.109632618887,
+          "low": 7710.212052938899
+        },
+        "quote": "MC: $8.33k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 25.7,
+        "kind": "top10_pct",
+        "lag_s": 53,
+        "observed": null,
+        "quote": "Top 10: 25.7%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 53,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796911330,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89658"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 127984.0,
+          "first_pool_at": "2026-12-10T13:52:29Z",
+          "mint": "3Fkn9yNyg6St6H954mG1qRPh38zK5Ba7a21od8qoSpG7"
+        },
+        {
+          "fdv_usd": 49851.0,
+          "first_pool_at": "2026-10-24T14:34:20Z",
+          "mint": "3X2xbBx6ShSVkhP2RoHGZbrQWZpxx5mdjG2PaAXzpump"
+        },
+        {
+          "fdv_usd": 25404.0,
+          "first_pool_at": "2024-01-08T04:42:31Z",
+          "mint": "4Ztn3YvDaiYNiA5kyfkojHpMe7Z6ysPMAdB6bTj8dpQA"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796911383,
+      "slot": 479826058,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796911383,
+        "path": "/onchain/networks/solana/tokens/7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796911383,
+        "path": "/onchain/networks/solana/tokens/7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump/info"
+      },
+      {
+        "fetched_ts": 1796911383,
+        "path": "/onchain/networks/solana/tokens/7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796911383,
+        "path": "/onchain/networks/solana/tokens/7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump/ohlcv/minute?aggregate=1&before_timestamp=1796911330&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796911383,
+        "path": "/onchain/networks/solana/tokens/7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump/ohlcv/hour?aggregate=1&before_timestamp=1796911330&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796911384,
+        "path": "/onchain/search/pools?query=Jeff&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3e51bfc6dedc7ee70230b4a806d3f8d396f2d128573cd27908d4b8422d996740",
+    "token": {
+      "mint": "7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump",
+      "name": "Jeff",
+      "supply": 1000000000.0,
+      "symbol": "Jeff",
+      "top_pool": "7gioHE8RiWMyLaBJj5s3AKkK48o7U4YWQTDuPbVwZMCu"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3481b8ce17c3c8a4ebb0989a9f1e75b3eec75d921d9a66c03a49210b50735c41",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3gRuvLhyHxK9bK1sKiK1y5wzEPumw5zC3umCUqtcQhegTVsSREC3AJmuAaCCZVLqVWWtsrS3AqSASQTZ25XLUjV",
+    "slot": 480851843
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 508.4,
+      "checked_ts": 1797135125,
+      "fdv_usd": 764938.0,
+      "last_trade_ts": 1797134880
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.9,
+      "checked_ts": 1797217790,
+      "fdv_usd": 1379.0,
+      "last_trade_ts": 1797198000
+    }
+  ],
+  "hash": "3481b8ce17c3c8a4ebb0989a9f1e75b3eec75d921d9a66c03a49210b50735c41",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 125737.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1797131424,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 127000.0,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 128234.7700050088,
+          "low": 87116.20332262956
+        },
+        "quote": "MC: 61.5k to 127k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797131291,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194487"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 3145.0,
+          "first_pool_at": "2026-12-13T02:14:39Z",
+          "mint": "BhcU63a7aABqATpuJGH1rzUCmfbem6HCvqSSQvFPSG4w"
+        },
+        {
+          "fdv_usd": 3092.0,
+          "first_pool_at": "2026-12-13T02:29:42Z",
+          "mint": "CaR2X2xEZMt8be1SdFad6J2NhhUiuLDFf3tUudBymiQG"
+        },
+        {
+          "fdv_usd": 1664.0,
+          "first_pool_at": "2026-12-13T02:14:36Z",
+          "mint": "5JQHwe5e9rB35Qp62nb4L6188FFD3udTcc9EKCkipump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797131425,
+      "slot": 480851834,
+      "supply": 957803428.778887
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797131424,
+        "path": "/onchain/networks/solana/tokens/AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797131424,
+        "path": "/onchain/networks/solana/tokens/AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump/info"
+      },
+      {
+        "fetched_ts": 1797131424,
+        "path": "/onchain/networks/solana/tokens/AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797131424,
+        "path": "/onchain/networks/solana/tokens/AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump/ohlcv/minute?aggregate=1&before_timestamp=1797131291&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797131424,
+        "path": "/onchain/networks/solana/tokens/AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump/ohlcv/hour?aggregate=1&before_timestamp=1797131291&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797131425,
+        "path": "/onchain/search/pools?query=CHEWNALD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "350970009ddb88d42aac95111034633f99c1ae6daa2be334274c8265b8b71802",
+    "token": {
+      "mint": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump",
+      "name": "Chewnald Trump",
+      "supply": 981609471.55538,
+      "symbol": "CHEWNALD",
+      "top_pool": "DmhRsckYUpQquG3aES6g3d1Mjkq9Jzy8XMx4YxWsAZjH"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f580845c6e91bd05d72d29dd3c66dd173c23f958db21967573a0f072a543f7e4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "56o28fDn6mjnSNcP4UvWrxLaraFkmju6kZuCwMwFCxcW3h37EhDvu2SJz9Dt4zhw2Dx18tg37YobwhvFctVWtxbL",
+    "slot": 479929793
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -64.0,
+      "checked_ts": 1796936976,
+      "fdv_usd": 23126.0,
+      "last_trade_ts": 1796936880
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -87.4,
+      "checked_ts": 1797019930,
+      "fdv_usd": 8087.0,
+      "last_trade_ts": 1797019680
+    }
+  ],
+  "hash": "f580845c6e91bd05d72d29dd3c66dd173c23f958db21967573a0f072a543f7e4",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 64244.0,
+      "last_trade_age_s": 33
+    },
+    "checked_ts": 1796933624,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 65335.37,
+        "kind": "market_cap",
+        "lag_s": 33,
+        "observed": {
+          "high": 85852.21722818827,
+          "low": 15256.142930057447
+        },
+        "quote": "Market Cap: $65,335.37",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796933313,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115745"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 28654.0,
+          "first_pool_at": "2026-08-12T19:30:21Z",
+          "mint": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump"
+        },
+        {
+          "fdv_usd": 20991.0,
+          "first_pool_at": "2026-12-10T20:12:34Z",
+          "mint": "3aXbUQbw6aE2FsUPPu9DPiMwdL14EBnSzuRu5Fk6pump"
+        },
+        {
+          "fdv_usd": 3604.0,
+          "first_pool_at": "2026-12-10T20:12:24Z",
+          "mint": "Hz2BGjPMTPn86WLiSRAyDsireot1W1bxo2VrLA5wpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796933624,
+      "slot": 479929786,
+      "supply": 947729083.543187
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796933624,
+        "path": "/onchain/networks/solana/tokens/9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796933624,
+        "path": "/onchain/networks/solana/tokens/9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump/info"
+      },
+      {
+        "fetched_ts": 1796933624,
+        "path": "/onchain/networks/solana/tokens/9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796933624,
+        "path": "/onchain/networks/solana/tokens/9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump/ohlcv/minute?aggregate=1&before_timestamp=1796933313&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796933624,
+        "path": "/onchain/networks/solana/tokens/9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump/ohlcv/hour?aggregate=1&before_timestamp=1796933313&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796933625,
+        "path": "/onchain/search/pools?query=CALLOOOR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ecf04c354ec7ba3aa3431bd1f327ff627adc5bdfd9460c4d5a1367a295b537cf",
+    "token": {
+      "mint": "9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump",
+      "name": "The Callooor",
+      "supply": 998978080.82251,
+      "symbol": "CALLOOOR",
+      "top_pool": "DSRJwVSDAGNEyXNgaBP9BUsuN8wS3QCqBj72PZv7bszt"
+    },
+    "v": 1
+  }
+}

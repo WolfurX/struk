@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2a0fe2e02d7fbd3ecb7e1e87456c592937f096a43d02025e7e389051313fadf8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "Rxbj9o75HuGd2BMaTTyUE1vhL5zeTZU5gHWwXxPhdHgPxAtEvzW9KP5xbdEDxkifhdAtL9JFLKbMDQzSWxHNWVt",
+    "slot": 479226857
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 15.9,
+      "checked_ts": 1796786807,
+      "fdv_usd": 59107.0,
+      "last_trade_ts": 1796786580
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 44.9,
+      "checked_ts": 1796869755,
+      "fdv_usd": 73890.0,
+      "last_trade_ts": 1796869380
+    }
+  ],
+  "hash": "2a0fe2e02d7fbd3ecb7e1e87456c592937f096a43d02025e7e389051313fadf8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 50996.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796783116,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 51000.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 53333.01539725372,
+          "low": 46158.90476394284
+        },
+        "quote": "MC: $51.0k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 23.8,
+        "kind": "top10_pct",
+        "lag_s": 29,
+        "observed": {
+          "high": 23.5219,
+          "low": 23.5219
+        },
+        "quote": "Top 10: 23.8%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 29,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796783087,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89528"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 28593.0,
+          "first_pool_at": "2026-12-08T00:49:30Z",
+          "mint": "2Fi8Eat38PSU8KpBBfqvber4TpygE8NhxKi2ejdf4WQr"
+        },
+        {
+          "fdv_usd": 25513.0,
+          "first_pool_at": "2026-09-17T04:45:43Z",
+          "mint": "GCjgZ2X4XmSrLX7SVuiAVkA3c1ptXdtWiVQN4u1P9GeR"
+        },
+        {
+          "fdv_usd": 23734.0,
+          "first_pool_at": "2026-12-08T00:50:16Z",
+          "mint": "FpgshNM1BSHeGoXcQgjfs1kVYc4tHGSXkopKjDufWkpL"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796783116,
+      "slot": 479226851,
+      "supply": 946808080.848944
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796783115,
+        "path": "/onchain/networks/solana/tokens/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796783115,
+        "path": "/onchain/networks/solana/tokens/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump/info"
+      },
+      {
+        "fetched_ts": 1796783115,
+        "path": "/onchain/networks/solana/tokens/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796783116,
+        "path": "/onchain/networks/solana/tokens/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump/ohlcv/minute?aggregate=1&before_timestamp=1796783087&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796783116,
+        "path": "/onchain/networks/solana/tokens/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump/ohlcv/hour?aggregate=1&before_timestamp=1796783087&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796783116,
+        "path": "/onchain/search/pools?query=GNOME&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0055602a458f5dc74b1e1d73ad3aeed36080c4e963ef7179947200288fd4dbc7",
+    "token": {
+      "mint": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
+      "name": "Gnome Floyd",
+      "supply": 946808080.848944,
+      "symbol": "GNOME",
+      "top_pool": "HuM4eQgN4x5fanyJXtgZR9kmj3NL7gbLPdEm1wadA5Sq"
+    },
+    "v": 1
+  }
+}

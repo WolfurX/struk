@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:24aa7ff0dc561004932c562da92d0c51458a570267616f690174b0939fa561bd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "9xX9fU2AxXK2Woy3T4fy3czSbpKnSHUcAjX5GvAZL7Yws6pzZRu3k2VysJkbk1tdw8Gsmk8uFB5R5PKEey6UmRX",
+    "slot": 481012888
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -5.4,
+      "checked_ts": 1797169380,
+      "fdv_usd": 730251.0,
+      "last_trade_ts": 1797169260
+    }
+  ],
+  "hash": "24aa7ff0dc561004932c562da92d0c51458a570267616f690174b0939fa561bd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 771717.0,
+      "last_trade_age_s": 36
+    },
+    "checked_ts": 1797165980,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 775000.0,
+        "kind": "market_cap",
+        "lag_s": 36,
+        "observed": {
+          "high": 793848.3661999837,
+          "low": 754994.3740696793
+        },
+        "quote": "MC Now: $775k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797165696,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89883"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 166234762.0,
+          "first_pool_at": "2026-12-12T17:51:45Z",
+          "mint": "2uNYdNc4RhALZCEEbUpbUSVTEL8vuaNhqAWjQdi6jzM7"
+        },
+        {
+          "fdv_usd": 3144.0,
+          "first_pool_at": "2026-12-07T19:19:34Z",
+          "mint": "8A4NxA4rhyj9CQz8E32eNWjRKaLKbjGWtHfwHA7hLV9B"
+        },
+        {
+          "fdv_usd": 3092.0,
+          "first_pool_at": "2026-12-12T15:52:09Z",
+          "mint": "HrtTeCewkFsa3V4fKd1Tv93tPhvZNbmGtzE2jkDtETCH"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797165980,
+      "slot": 481012879,
+      "supply": 957553156.356482
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797165979,
+        "path": "/onchain/networks/solana/tokens/7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797165979,
+        "path": "/onchain/networks/solana/tokens/7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5/info"
+      },
+      {
+        "fetched_ts": 1797165979,
+        "path": "/onchain/networks/solana/tokens/7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797165979,
+        "path": "/onchain/networks/solana/tokens/7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5/ohlcv/minute?aggregate=1&before_timestamp=1797165696&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797165980,
+        "path": "/onchain/networks/solana/tokens/7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5/ohlcv/hour?aggregate=1&before_timestamp=1797165696&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797165980,
+        "path": "/onchain/search/pools?query=PARK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "03f72befc73fd637cb3538732be6a10e576800587a72901019ca87f5cdfd9607",
+    "token": {
+      "mint": "7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5",
+      "name": "STONKS PARK",
+      "supply": 957553156.356482,
+      "symbol": "PARK",
+      "top_pool": "2rF43Wd7uk6ojiD9CAWHv1E1hfsuFBmFe2tgQsiGFkW1"
+    },
+    "v": 1
+  }
+}

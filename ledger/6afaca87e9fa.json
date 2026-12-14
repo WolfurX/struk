@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:6afaca87e9fadb46c8084ec0c0a467a2a467af11e7b47e966728b25abdc9a7d3",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4A6nEmQaCG83dCKhNpA6UutoMzJnAXZXc18WdWUzBWsKMDfF6uQxzGGfGsb7hhycnmoLT2Ubk3anUEhCXeoi7UMy",
+    "slot": 480415660
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.4,
+      "checked_ts": 1797041587,
+      "fdv_usd": 1169.0,
+      "last_trade_ts": 1797040560
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.4,
+      "checked_ts": 1797124335,
+      "fdv_usd": 1164.0,
+      "last_trade_ts": 1797101580
+    }
+  ],
+  "hash": "6afaca87e9fadb46c8084ec0c0a467a2a467af11e7b47e966728b25abdc9a7d3",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 188814.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1797037887,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 174000.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 190477.05170562753,
+          "low": 129164.24929880038
+        },
+        "quote": "MC Now: $174k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797037848,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89767"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 1642.0,
+          "first_pool_at": "2026-12-11T23:02:44Z",
+          "mint": "28SSmxhoG43hNQAXMsjpDiCCBS9n1hvgDS7iwej4pump"
+        },
+        {
+          "fdv_usd": 1640.0,
+          "first_pool_at": "2026-12-11T23:07:17Z",
+          "mint": "Hnj285Y1z93jeZxWNGXEqX4R5uokdkKid51iD1Mypump"
+        },
+        {
+          "fdv_usd": 1632.0,
+          "first_pool_at": "2026-12-11T23:06:29Z",
+          "mint": "5DqQ1ZW4P4WK1VBmUaRcRZxYEoGu1uDxrUMfMkEZpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797037887,
+      "slot": 480415653,
+      "supply": 964303575.312571
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797037886,
+        "path": "/onchain/networks/solana/tokens/EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797037886,
+        "path": "/onchain/networks/solana/tokens/EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump/info"
+      },
+      {
+        "fetched_ts": 1797037887,
+        "path": "/onchain/networks/solana/tokens/EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797037887,
+        "path": "/onchain/networks/solana/tokens/EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump/ohlcv/minute?aggregate=1&before_timestamp=1797037848&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797037887,
+        "path": "/onchain/networks/solana/tokens/EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump/ohlcv/hour?aggregate=1&before_timestamp=1797037848&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797037887,
+        "path": "/onchain/search/pools?query=DevilGates&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "dc1daab2f01270264430a0cdca3057e124cecfc78b5d4eeebe301c436619b71d",
+    "token": {
+      "mint": "EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump",
+      "name": "The Gates Paradox",
+      "supply": 1000000000.0,
+      "symbol": "DevilGates",
+      "top_pool": "9FRR3QfopjjzNP2LckRhpj7hEqVcp64uyd2SAxey3tNS"
+    },
+    "v": 1
+  }
+}

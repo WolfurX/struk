@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3880c706356f2a45fca312220b1ed5975688b7b2d577bbed37f0d6954e87963b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5QcevWcsq2ostNBbv4XHzCKPiHWDTXx1uxNiFennUgwVHrEoWpym1SBBpU3kGJF74vgRMoYcMoCmkQe2camHAjY",
+    "slot": 479743928
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 47.7,
+      "checked_ts": 1796897216,
+      "fdv_usd": 192870.0,
+      "last_trade_ts": 1796897100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.0,
+      "checked_ts": 1796979962,
+      "fdv_usd": 1245.0,
+      "last_trade_ts": 1796943120
+    }
+  ],
+  "hash": "3880c706356f2a45fca312220b1ed5975688b7b2d577bbed37f0d6954e87963b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 130542.0,
+      "last_trade_age_s": 20
+    },
+    "checked_ts": 1796893772,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 173400.0,
+        "kind": "market_cap",
+        "lag_s": 20,
+        "observed": {
+          "high": 172030.96326966153,
+          "low": 35752.96115946272
+        },
+        "quote": "MC: 44.9k to 173.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796893520,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194052"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 24720.0,
+          "first_pool_at": "2026-12-10T05:51:23Z",
+          "mint": "CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump"
+        },
+        {
+          "fdv_usd": 18107.0,
+          "first_pool_at": "2026-12-10T05:52:06Z",
+          "mint": "CNk7L6iGmhqVsTwxYFixkcBRoBCNRKZG7TGDmUsJtbHU"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796893772,
+      "slot": 479743922,
+      "supply": 973616701.246246
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796893772,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796893772,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/info"
+      },
+      {
+        "fetched_ts": 1796893772,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796893772,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/ohlcv/minute?aggregate=1&before_timestamp=1796893520&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796893772,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/ohlcv/hour?aggregate=1&before_timestamp=1796893520&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796893773,
+        "path": "/onchain/search/pools?query=%D7%9E%D7%9C%D7%97%D7%9E%D7%94&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b2dcf60b537649a8c993428ffe3362bbbaa5da87ced42e22e4a6caa10a7d16a8",
+    "token": {
+      "mint": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump",
+      "name": "Israeli Civil War",
+      "supply": 973616701.246246,
+      "symbol": "מלחמה",
+      "top_pool": "CHwimt2gjT3Dt3tcb7AHuDxdEBUuVyfvTrnZC3dhcdt6"
+    },
+    "v": 1
+  }
+}

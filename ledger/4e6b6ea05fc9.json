@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4e6b6ea05fc96c510ec1dc9df40ebda82c99c155574b8315f3b3e47772147871",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5frfMDcgrTFWWtvJAF1Fvzi9rodo2Kc2pEqUnRDMWmUKksWnoGT7PPVpwcSiSjt9wDgsuywozEHjr7oATnXimPaE",
+    "slot": 479466644
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -24.1,
+      "checked_ts": 1796838003,
+      "fdv_usd": 66810.0,
+      "last_trade_ts": 1796837700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1796920653,
+      "fdv_usd": 2744.0,
+      "last_trade_ts": 1796920500
+    }
+  ],
+  "hash": "4e6b6ea05fc96c510ec1dc9df40ebda82c99c155574b8315f3b3e47772147871",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 88002.0,
+      "last_trade_age_s": 38
+    },
+    "checked_ts": 1796834300,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 88798.52,
+        "kind": "market_cap",
+        "lag_s": 38,
+        "observed": {
+          "high": 123733.89929347874,
+          "low": 20883.466882088323
+        },
+        "quote": "Market Cap: $88,798.52",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796834138,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115605"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 125497.0,
+          "first_pool_at": "2026-12-09T16:34:33Z",
+          "mint": "5AB6oErX91smGR49a5eELSKeNz9yvh5NsSmQymiNxVEh"
+        },
+        {
+          "fdv_usd": 118337.0,
+          "first_pool_at": "2026-12-09T16:34:51Z",
+          "mint": "2fpxyM34hQqhZ3viyPt88fpTc7w4TMtu69KqddcdQ3mb"
+        },
+        {
+          "fdv_usd": 93429.0,
+          "first_pool_at": "2026-12-09T16:33:17Z",
+          "mint": "4hZKMyMqMGPnpz3sKtYiTvn3QrHkBzu2K1dqWsSV44Ui"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796834300,
+      "slot": 479466638,
+      "supply": 985320107.383833
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796834299,
+        "path": "/onchain/networks/solana/tokens/Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796834299,
+        "path": "/onchain/networks/solana/tokens/Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31/info"
+      },
+      {
+        "fetched_ts": 1796834299,
+        "path": "/onchain/networks/solana/tokens/Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796834300,
+        "path": "/onchain/networks/solana/tokens/Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31/ohlcv/minute?aggregate=1&before_timestamp=1796834138&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796834300,
+        "path": "/onchain/networks/solana/tokens/Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31/ohlcv/hour?aggregate=1&before_timestamp=1796834138&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796834300,
+        "path": "/onchain/search/pools?query=Patchup&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0bc66f374e032a01f14901dcb9274b4f4caf04271b6fed645f9ff9ae741d0c69",
+    "token": {
+      "mint": "Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31",
+      "name": "Dr. Patchup",
+      "supply": 985320107.383833,
+      "symbol": "Patchup",
+      "top_pool": "BNBgy66UfCdsL2PYTtJVKWbdvR8eJdyYpCUTVy4E5Sgm"
+    },
+    "v": 1
+  }
+}

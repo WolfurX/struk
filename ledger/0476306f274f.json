@@ -1,0 +1,130 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0476306f274fa8df20f714404c2fd6f2a7c80ca61c28f2ea39e4862d84e4a869",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4Gt6S9HGuQXLtmFmvoHUYxL6pxiQMguVtKtsB1UHaYf9Lu8pXhSMtnDH5CWfCzbwHdgVUg5Fd86Nt8dM2SEgdUrn",
+    "slot": 478542588
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.1,
+      "checked_ts": 1796640471,
+      "fdv_usd": 1237.0,
+      "last_trade_ts": 1796639820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.3,
+      "checked_ts": 1796723434,
+      "fdv_usd": 1140.0,
+      "last_trade_ts": 1796718960
+    }
+  ],
+  "hash": "0476306f274fa8df20f714404c2fd6f2a7c80ca61c28f2ea39e4862d84e4a869",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42684.0,
+      "last_trade_age_s": 6
+    },
+    "checked_ts": 1796637089,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 40054.0,
+        "kind": "market_cap",
+        "lag_s": 6,
+        "observed": {
+          "high": 43551.77678137875,
+          "low": 32091.405141944073
+        },
+        "quote": "MC $40,054",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1243.0,
+        "kind": "holders",
+        "lag_s": 263,
+        "observed": {
+          "high": 1096.0,
+          "low": 1096.0
+        },
+        "quote": "Holders: 1,243",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796636826,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107292"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 1747102.0,
+          "first_pool_at": "2024-05-01T17:00:17Z",
+          "mint": "FQddEUoqKPnAsc4UTkAdAUV3LnCXoZEJMazguC1N11kC"
+        },
+        {
+          "fdv_usd": 108405.0,
+          "first_pool_at": "2026-12-04T05:32:38Z",
+          "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump"
+        },
+        {
+          "fdv_usd": 51631.0,
+          "first_pool_at": "2023-12-02T18:10:07Z",
+          "mint": "2c8TQe4TUf2doRXd3yQ1XEn7zhT1vWw1y41SXz6G4j7S"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796637089,
+      "slot": 478542583,
+      "supply": 964045266.794498
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796637088,
+        "path": "/onchain/networks/solana/tokens/DedEx6xpc2uLwJ1tw97i4g3BP2NVfzqFUucavh6wpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796637088,
+        "path": "/onchain/networks/solana/tokens/DedEx6xpc2uLwJ1tw97i4g3BP2NVfzqFUucavh6wpump/info"
+      },
+      {
+        "fetched_ts": 1796637088,
+        "path": "/onchain/networks/solana/tokens/DedEx6xpc2uLwJ1tw97i4g3BP2NVfzqFUucavh6wpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796637088,
+        "path": "/onchain/networks/solana/tokens/DedEx6xpc2uLwJ1tw97i4g3BP2NVfzqFUucavh6wpump/ohlcv/minute?aggregate=1&before_timestamp=1796636826&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796637089,
+        "path": "/onchain/networks/solana/tokens/DedEx6xpc2uLwJ1tw97i4g3BP2NVfzqFUucavh6wpump/ohlcv/hour?aggregate=1&before_timestamp=1796636826&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796637089,
+        "path": "/onchain/search/pools?query=Jesus&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8afdd851fea9fb27bf23d1e548da46a66e224d853215f7abba74994760c1487b",
+    "token": {
+      "mint": "DedEx6xpc2uLwJ1tw97i4g3BP2NVfzqFUucavh6wpump",
+      "name": "So Did Jesus",
+      "supply": 983632569.80335,
+      "symbol": "Jesus",
+      "top_pool": "2aFWuy7TagUtcm8Mj4jx4sh3rCoQgEBpep9v9dcPzGcy"
+    },
+    "v": 1
+  }
+}

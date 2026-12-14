@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:917ffbfd9ea94a96b9a53a72f7a099f400025353048e86d4750f20b982e0ddad",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3GuXyUTq7M5hhpjYYo9kfSoMirqtCizd2f3LfPMVMKCXacLnJQheF8B5ASA36hBmi6YopwFeRuvVPnaxqp6nLz71",
+    "slot": 479494072
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.0,
+      "checked_ts": 1796843880,
+      "fdv_usd": 1202.0,
+      "last_trade_ts": 1796842740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.1,
+      "checked_ts": 1796926822,
+      "fdv_usd": 1154.0,
+      "last_trade_ts": 1796922540
+    }
+  ],
+  "hash": "917ffbfd9ea94a96b9a53a72f7a099f400025353048e86d4750f20b982e0ddad",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 60516.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796840172,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 59600.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 92988.27607021829,
+          "low": 53371.4808405867
+        },
+        "quote": "MC: $59.6k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 3.3,
+        "kind": "top10_pct",
+        "lag_s": 16,
+        "observed": null,
+        "quote": "Top 10: 3.3%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 16,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796840156,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89580"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 619188.0,
+          "first_pool_at": "2026-12-09T17:55:30Z",
+          "mint": "FBpifT6tuB3JvSK6FiBxBcHktMZDqNEGhbzxjvCxrnUN"
+        },
+        {
+          "fdv_usd": 122071.0,
+          "first_pool_at": "2026-12-09T17:52:06Z",
+          "mint": "8mGae56qEpPVWEVRhJ9Rf46z6HiLo2E62BNHgCTBNBrG"
+        },
+        {
+          "fdv_usd": 61388.0,
+          "first_pool_at": "2026-12-02T16:57:03Z",
+          "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796840172,
+      "slot": 479494064,
+      "supply": 983502069.584661
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796840171,
+        "path": "/onchain/networks/solana/tokens/BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796840172,
+        "path": "/onchain/networks/solana/tokens/BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump/info"
+      },
+      {
+        "fetched_ts": 1796840172,
+        "path": "/onchain/networks/solana/tokens/BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796840172,
+        "path": "/onchain/networks/solana/tokens/BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump/ohlcv/minute?aggregate=1&before_timestamp=1796840156&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796840172,
+        "path": "/onchain/networks/solana/tokens/BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump/ohlcv/hour?aggregate=1&before_timestamp=1796840156&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796840172,
+        "path": "/onchain/search/pools?query=SadCat&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "144974a843c9c8bdea9be1a69401cde71c2b0c66c52f7b0d375c74c62ed4edb2",
+    "token": {
+      "mint": "BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump",
+      "name": "Sad Cat",
+      "supply": 984153585.00596,
+      "symbol": "SadCat",
+      "top_pool": "Gzadcv24vhPEb2NNaT4iS4S1cKwnEi8hAdR1SKuXLger"
+    },
+    "v": 1
+  }
+}

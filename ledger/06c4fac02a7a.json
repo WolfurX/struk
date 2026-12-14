@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:06c4fac02a7ae03f6a50d6ac1d22d36ced6a084294e6ba97ad05600e4b35d886",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "24APHMF75mSbdnzA1qdi1PZcQG48kKYtenHozPuiYmnfDSuFYTHBAnZ9jQ3KVKYHtWwjdxqmY2bkZJ5upLcyMxM9",
+    "slot": 479368253
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -17.1,
+      "checked_ts": 1796816676,
+      "fdv_usd": 195393.0,
+      "last_trade_ts": 1796816460
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -51.7,
+      "checked_ts": 1796899380,
+      "fdv_usd": 113745.0,
+      "last_trade_ts": 1796899260
+    }
+  ],
+  "hash": "06c4fac02a7ae03f6a50d6ac1d22d36ced6a084294e6ba97ad05600e4b35d886",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 235718.0,
+      "last_trade_age_s": 50
+    },
+    "checked_ts": 1796813281,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 239169.7,
+        "kind": "market_cap",
+        "lag_s": 50,
+        "observed": {
+          "high": 261599.40481679072,
+          "low": 174549.5299136136
+        },
+        "quote": "Now Marketcap: $40,004.48 To $239,169.70",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796812910,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116141"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 45292.0,
+          "first_pool_at": "2026-12-09T09:19:54Z",
+          "mint": "C3JeRxHATgaQohSYc5rU8oUbacSt7v61Fg75SykBKZdX"
+        },
+        {
+          "fdv_usd": 24617.0,
+          "first_pool_at": "2026-12-09T09:01:08Z",
+          "mint": "DfftZCC8ydKcCQjMUZCcnpUiQbYEMfpSabdMJaqNRuyR"
+        },
+        {
+          "fdv_usd": 16330.0,
+          "first_pool_at": "2026-12-09T09:56:37Z",
+          "mint": "3MRZeMCbgjyZgoJCvMjQE8uwUuW3ANCqQLouZBc9imoz"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796813281,
+      "slot": 479368247,
+      "supply": 950223572.096677
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796813280,
+        "path": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796813280,
+        "path": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/info"
+      },
+      {
+        "fetched_ts": 1796813280,
+        "path": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796813280,
+        "path": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/ohlcv/minute?aggregate=1&before_timestamp=1796812910&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796813281,
+        "path": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/ohlcv/hour?aggregate=1&before_timestamp=1796812910&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796813281,
+        "path": "/onchain/search/pools?query=LDR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "14fe973b8138f045d21ce5225b463b2eff8d2e8c7b1a853ff1e5357bf243ef13",
+    "token": {
+      "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "name": "Lean Directory",
+      "supply": 950223619.229147,
+      "symbol": "LDR",
+      "top_pool": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ"
+    },
+    "v": 1
+  }
+}

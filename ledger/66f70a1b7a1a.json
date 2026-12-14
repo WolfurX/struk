@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:66f70a1b7a1ac5c8da32cf548c02e8d7ccce7eaba7ac320bba1ba907b6941907",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3Kw8uhrKTwmasHcTUVWZAGQvLzTB41rZZMSD3deXqc1X18n76WJ7Die8oAswy1iR14myRbsfZRszrJCG97aRTR5G",
+    "slot": 480017820
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -1.1,
+      "checked_ts": 1796955906,
+      "fdv_usd": 28790.0,
+      "last_trade_ts": 1796955600
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 86.0,
+      "checked_ts": 1797038814,
+      "fdv_usd": 54129.0,
+      "last_trade_ts": 1796974140
+    }
+  ],
+  "hash": "66f70a1b7a1ac5c8da32cf548c02e8d7ccce7eaba7ac320bba1ba907b6941907",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 29106.0,
+      "last_trade_age_s": 57
+    },
+    "checked_ts": 1796952523,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28600.0,
+        "kind": "market_cap",
+        "lag_s": 57,
+        "observed": {
+          "high": 29230.791659536684,
+          "low": 25790.86053798163
+        },
+        "quote": "MC: $28.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796952237,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125444"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796952523,
+      "slot": 480017812,
+      "supply": 964163028.207169
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796952522,
+        "path": "/onchain/networks/solana/tokens/JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796952522,
+        "path": "/onchain/networks/solana/tokens/JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump/info"
+      },
+      {
+        "fetched_ts": 1796952523,
+        "path": "/onchain/networks/solana/tokens/JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796952523,
+        "path": "/onchain/networks/solana/tokens/JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump/ohlcv/minute?aggregate=1&before_timestamp=1796952237&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796952523,
+        "path": "/onchain/networks/solana/tokens/JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump/ohlcv/hour?aggregate=1&before_timestamp=1796952237&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796952523,
+        "path": "/onchain/search/pools?query=GIGLPRESS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "267a4697fa2913107db5895d3e1bf38988e6f5de9cdd2b4c57feaaa007d10a40",
+    "token": {
+      "mint": "JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump",
+      "name": "Giggle Press",
+      "supply": 964163028.207169,
+      "symbol": "GIGLPRESS",
+      "top_pool": "9FeYHV4FEXT9S46YCQSoD5EipAJtEcbsJ4cSdhSuHayT"
+    },
+    "v": 1
+  }
+}

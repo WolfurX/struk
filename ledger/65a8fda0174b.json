@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:65a8fda0174bd2f447cf0b0ad53c504489af159a4f6f56bc1cb471b0ba5ce57c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3m4c4PK7aTkNiwqyUF7386E7e4aPt93V5La7hWWzpFLUFVwLDANjXVcTtgnMC1EtfBtryzzg71WVEomE5ZQyxxpm",
+    "slot": 481062103
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -87.5,
+      "checked_ts": 1797180267,
+      "fdv_usd": 3511.0,
+      "last_trade_ts": 1797180060
+    }
+  ],
+  "hash": "65a8fda0174bd2f447cf0b0ad53c504489af159a4f6f56bc1cb471b0ba5ce57c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 28094.0,
+      "last_trade_age_s": 45
+    },
+    "checked_ts": 1797176559,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 34854.6,
+        "kind": "market_cap",
+        "lag_s": 45,
+        "observed": {
+          "high": 36289.28816264412,
+          "low": 16328.824087199282
+        },
+        "quote": "Market Cap: $34,854.60",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1797176505,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/116051"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 61386.0,
+          "first_pool_at": "2026-12-13T15:41:19Z",
+          "mint": "9W34wYE5Er99acCEKgoMEQUPwmPUp3gWMG9gRapfpkKQ"
+        },
+        {
+          "fdv_usd": 20035.0,
+          "first_pool_at": "2026-12-13T15:39:37Z",
+          "mint": "9ThgK5aB4nAAzg3Vtho5AvXV4VqqCgtrLyfyX191ZxCP"
+        },
+        {
+          "fdv_usd": 16065.0,
+          "first_pool_at": "2026-12-13T15:39:43Z",
+          "mint": "CLtojdzkcPZxaZ2kQJmT9ZpwrW6Vc3tKv68TF6YZHpTY"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797176559,
+      "slot": 481062095,
+      "supply": 972606458.438722
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797176558,
+        "path": "/onchain/networks/solana/tokens/3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797176559,
+        "path": "/onchain/networks/solana/tokens/3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump/info"
+      },
+      {
+        "fetched_ts": 1797176559,
+        "path": "/onchain/networks/solana/tokens/3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797176559,
+        "path": "/onchain/networks/solana/tokens/3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump/ohlcv/minute?aggregate=1&before_timestamp=1797176505&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797176559,
+        "path": "/onchain/networks/solana/tokens/3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump/ohlcv/hour?aggregate=1&before_timestamp=1797176505&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797176559,
+        "path": "/onchain/search/pools?query=JEMO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "5105d749432080db00fbf18ebe7b296d656ac450245ec083b2fe56bf50995474",
+    "token": {
+      "mint": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+      "name": "jemo",
+      "supply": 1000000000.0,
+      "symbol": "JEMO",
+      "top_pool": "6Doh4KDxVUrLTDG61ZJoQbEDssk96jk3n9L9R5p29HS8"
+    },
+    "v": 1
+  }
+}

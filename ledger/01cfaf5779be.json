@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:01cfaf5779beef0d80d4fb86a50a7e789108a069632ec2ef0a3230ec04ed3da9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3g2VbpFxvwfpjcLFc3UnCvPtL6Sss6axttiV9m8sxpVATdHy2khvRPjekPyJGpZUezDpQSMmkg6PL339Yy4sQpdd",
+    "slot": 481128466
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 69.6,
+      "checked_ts": 1797194521,
+      "fdv_usd": 58246.0,
+      "last_trade_ts": 1797194280
+    }
+  ],
+  "hash": "01cfaf5779beef0d80d4fb86a50a7e789108a069632ec2ef0a3230ec04ed3da9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 34334.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1797190821,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 46800.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 47994.459430715855,
+          "low": 18573.46480803898
+        },
+        "quote": "MC: $46.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797190714,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126777"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 32197.0,
+          "first_pool_at": "2026-12-13T18:52:05Z",
+          "mint": "HP4WhMXRB7PgVZx17omxzcry8hgBbsib3FFxpDQ7po33"
+        },
+        {
+          "fdv_usd": 3090.0,
+          "first_pool_at": "2026-12-13T18:52:59Z",
+          "mint": "2yMh1ya6dXsjcgpcb1VPECbxCHLLeVEb3YxS2V8spump"
+        },
+        {
+          "fdv_usd": 1902.0,
+          "first_pool_at": "2026-12-10T18:42:29Z",
+          "mint": "7CYHcwoZqF34fad7ajMSeCarwcaUZH1q3TxZUxpApump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797190821,
+      "slot": 481128456,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797190820,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797190820,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/info"
+      },
+      {
+        "fetched_ts": 1797190820,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797190821,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/ohlcv/minute?aggregate=1&before_timestamp=1797190714&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797190821,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/ohlcv/hour?aggregate=1&before_timestamp=1797190714&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797190821,
+        "path": "/onchain/search/pools?query=ROBLOXPAD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8e13e6ba37a7aaa1a2a7532cdd493091be0ecece9623f867519eb021635f3a8f",
+    "token": {
+      "mint": "7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump",
+      "name": "Roblox Pad",
+      "supply": 1000000000.0,
+      "symbol": "ROBLOXPAD",
+      "top_pool": "HwzGr7q1VcrmPwwEpPGUFFJms7XyJHCSrabfM8tVfn4e"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:bbca53375f637bcd8a2f48cf19075c7516212cb8157259a91a8b087d4521bf9c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5gAYgCQQBcysXMnrh7anjg4e7MCqe4kuSUc3BDXB4DmzwJWokAVvv3SWKtEXDr9onhPRdeoAd2T3sjggNxpfSbZV",
+    "slot": 480425754
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.6,
+      "checked_ts": 1797043749,
+      "fdv_usd": 1254.0,
+      "last_trade_ts": 1797042780
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1797126500,
+      "fdv_usd": 1153.0,
+      "last_trade_ts": 1797120660
+    }
+  ],
+  "hash": "bbca53375f637bcd8a2f48cf19075c7516212cb8157259a91a8b087d4521bf9c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 36637.0,
+      "last_trade_age_s": 5
+    },
+    "checked_ts": 1797040052,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41311.0,
+        "kind": "market_cap",
+        "lag_s": 5,
+        "observed": {
+          "high": 49034.999035546556,
+          "low": 19631.914769848132
+        },
+        "quote": "MC $41,311",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1094.0,
+        "kind": "holders",
+        "lag_s": 27,
+        "observed": null,
+        "quote": "Holders: 1,094",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797040025,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108106"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 124649.0,
+          "first_pool_at": "2026-12-12T01:41:16Z",
+          "mint": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL"
+        },
+        {
+          "fdv_usd": 43417.0,
+          "first_pool_at": "2026-12-12T01:41:40Z",
+          "mint": "9pxZPscjjGLTc8BKNXV8zWnuTjvjT2j4ACVHYkTWLbEa"
+        },
+        {
+          "fdv_usd": 43019.0,
+          "first_pool_at": "2026-12-12T01:47:09Z",
+          "mint": "J6RFSPx2QnXF6MkeLi5mVmtujpiorJQns4sSVG5iiPj6"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797040052,
+      "slot": 480425742,
+      "supply": 968856067.99377
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797040051,
+        "path": "/onchain/networks/solana/tokens/BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797040052,
+        "path": "/onchain/networks/solana/tokens/BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump/info"
+      },
+      {
+        "fetched_ts": 1797040052,
+        "path": "/onchain/networks/solana/tokens/BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797040052,
+        "path": "/onchain/networks/solana/tokens/BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump/ohlcv/minute?aggregate=1&before_timestamp=1797040025&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797040052,
+        "path": "/onchain/networks/solana/tokens/BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump/ohlcv/hour?aggregate=1&before_timestamp=1797040025&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797040053,
+        "path": "/onchain/search/pools?query=KEEGAN&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "60fdce4e160514b570b0509c56857171fbe528c33b52b64ee2432d1de569e3a0",
+    "token": {
+      "mint": "BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump",
+      "name": "Keegan's Wish Frog",
+      "supply": 981406944.614073,
+      "symbol": "KEEGAN",
+      "top_pool": "2QFGBJgHDhvhTsmgGqnaBmqhxr79y3CxWmkBhAYyZRSe"
+    },
+    "v": 1
+  }
+}

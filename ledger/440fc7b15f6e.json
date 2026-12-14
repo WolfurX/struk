@@ -1,0 +1,92 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:440fc7b15f6e6b53d093a0537b5ac57e0da7a52ca6665f52c8cf611c9ed23bd4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2zah5QuYwF4aZnBgvsR91UDsfwof4XF737NFL5fQxP3ww5NR5RKzTTbpVc2fnLP5jPhgC6BvzcGzsa1KRJsFEbSh",
+    "slot": 479339430
+  },
+  "followups": [],
+  "hash": "440fc7b15f6e6b53d093a0537b5ac57e0da7a52ca6665f52c8cf611c9ed23bd4",
+  "receipt": {
+    "at_post": null,
+    "checked_ts": 1796807131,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 17500.0,
+        "kind": "market_cap",
+        "lag_s": null,
+        "observed": null,
+        "quote": "MC: $17.5k",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796806913,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124564"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 15994.0,
+          "first_pool_at": "2026-12-09T09:03:44Z",
+          "mint": "DK2QfhV8v8Jwv7B6fGUx6kUGhDPTgYj8TbhMGj11Fkip"
+        },
+        {
+          "fdv_usd": 1716.0,
+          "first_pool_at": "2026-12-09T08:55:32Z",
+          "mint": "nnoFLLSBbbPABZscvUJLPcuAPmRW8RuYjUPFoTPpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796807131,
+      "slot": 479339425,
+      "supply": 982107795.431856
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796807130,
+        "path": "/onchain/networks/solana/tokens/f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796807130,
+        "path": "/onchain/networks/solana/tokens/f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump/info"
+      },
+      {
+        "fetched_ts": 1796807130,
+        "path": "/onchain/networks/solana/tokens/f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796807131,
+        "path": "/onchain/networks/solana/tokens/f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump/ohlcv/minute?aggregate=1&before_timestamp=1796806913&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796807131,
+        "path": "/onchain/networks/solana/tokens/f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump/ohlcv/hour?aggregate=1&before_timestamp=1796806913&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796807131,
+        "path": "/onchain/search/pools?query=MIRACLETIP&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "45114dc48676d68bd831c090d3cdd484397f550132595ad899247cee872be6fd",
+    "token": {
+      "mint": "f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump",
+      "name": "Miracle Tip",
+      "supply": 997830952.488533,
+      "symbol": "MIRACLETIP",
+      "top_pool": "Hd8HxCnkmUFQxuGAvTund3BPM9HhnELnMo8eTCR5gdAA"
+    },
+    "v": 1
+  }
+}

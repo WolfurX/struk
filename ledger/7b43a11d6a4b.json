@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7b43a11d6a4b66298077f9aaad11aa4735814d943e922cb378c0cd52a6f66a64",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2sU8h9zvn8oyJkWEPanwzBoFcHr8PHoCPYmSz3ukdede1MZEghbuuXUmCJP8ToSa5Yfj46uRzv9LcBFodT6tdZmU",
+    "slot": 479071656
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -37.3,
+      "checked_ts": 1796753350,
+      "fdv_usd": 19308.0,
+      "last_trade_ts": 1796753280
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -7.2,
+      "checked_ts": 1796836144,
+      "fdv_usd": 28597.0,
+      "last_trade_ts": 1796835840
+    }
+  ],
+  "hash": "7b43a11d6a4b66298077f9aaad11aa4735814d943e922cb378c0cd52a6f66a64",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 30809.0,
+      "last_trade_age_s": 13
+    },
+    "checked_ts": 1796749958,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 38415.07,
+        "kind": "market_cap",
+        "lag_s": 13,
+        "observed": {
+          "high": 39306.38164939078,
+          "low": 17889.057545247222
+        },
+        "quote": "Market Cap: $38,415.07",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796749693,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115478"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 23874.0,
+          "first_pool_at": "2026-12-08T17:10:39Z",
+          "mint": "3ZMqApd1vD3uByMzBsw3Wtcxr3NoLMTCpzxWArWqTFFk"
+        },
+        {
+          "fdv_usd": 7847.0,
+          "first_pool_at": "2026-12-08T17:09:21Z",
+          "mint": "7XAhrbkTLMctLmszLy4pbho74qKDrP7KQqApt2AWsxTL"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796749958,
+      "slot": 479071650,
+      "supply": 967064607.517078
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796749957,
+        "path": "/onchain/networks/solana/tokens/Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796749957,
+        "path": "/onchain/networks/solana/tokens/Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump/info"
+      },
+      {
+        "fetched_ts": 1796749957,
+        "path": "/onchain/networks/solana/tokens/Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796749957,
+        "path": "/onchain/networks/solana/tokens/Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump/ohlcv/minute?aggregate=1&before_timestamp=1796749693&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796749958,
+        "path": "/onchain/networks/solana/tokens/Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump/ohlcv/hour?aggregate=1&before_timestamp=1796749693&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796749958,
+        "path": "/onchain/search/pools?query=SHIPORDIE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "49090f13486475346f00e7f0856d6f6ea775175a8dfd830ea7a5d7944c8f584a",
+    "token": {
+      "mint": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
+      "name": "SHIPORDIE",
+      "supply": 974663258.227364,
+      "symbol": "SHIPORDIE",
+      "top_pool": "FTNHUCVmRkSGZR7Embw1eyR3EANSSBh4Z3qTiS2XT7z2"
+    },
+    "v": 1
+  }
+}

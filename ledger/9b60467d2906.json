@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9b60467d290687dff5e4d7cb0b04a67edd465d49578e538fe74e545d155473f0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "tE2RfRHfD9JV9orbfHFD4eXpAk971XBdZZudyzttAJafR9ZBV8dE4TrEK552kdQngbQ6zZo9FC8dUVqhe6gdPRN",
+    "slot": 478465908
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.5,
+      "checked_ts": 1796623848,
+      "fdv_usd": 1220.0,
+      "last_trade_ts": 1796623620
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.5,
+      "checked_ts": 1796706532,
+      "fdv_usd": 1255.0,
+      "last_trade_ts": 1796703900
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -99.6,
+      "checked_ts": 1797225195,
+      "fdv_usd": 1163.0,
+      "last_trade_ts": 1796967780
+    }
+  ],
+  "hash": "9b60467d290687dff5e4d7cb0b04a67edd465d49578e538fe74e545d155473f0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 270425.0,
+      "last_trade_age_s": 44
+    },
+    "checked_ts": 1796620765,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 247800.0,
+        "kind": "market_cap",
+        "lag_s": 44,
+        "observed": {
+          "high": 270424.8598915806,
+          "low": 155558.12714659932
+        },
+        "quote": "MC: 56.4k to 247.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796620124,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193574"
+    },
+    "same_symbol": {
+      "count": 6,
+      "largest": [
+        {
+          "fdv_usd": 42100.0,
+          "first_pool_at": "2026-12-07T04:37:35Z",
+          "mint": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump"
+        },
+        {
+          "fdv_usd": 2013.0,
+          "first_pool_at": "2026-12-07T03:37:29Z",
+          "mint": "55W2q5uXYybGuCVJkWRarFBGi6k6qHeiZGaWF1a9pump"
+        },
+        {
+          "fdv_usd": 1744.0,
+          "first_pool_at": "2026-12-07T03:33:16Z",
+          "mint": "5CsG4xJzHYraKhmkUS6XRzGirecKn9soN2ZwWShUpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796620765,
+      "slot": 478465904,
+      "supply": 963509268.212095
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796620764,
+        "path": "/onchain/networks/solana/tokens/7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796620764,
+        "path": "/onchain/networks/solana/tokens/7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump/info"
+      },
+      {
+        "fetched_ts": 1796620765,
+        "path": "/onchain/networks/solana/tokens/7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796620765,
+        "path": "/onchain/networks/solana/tokens/7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump/ohlcv/minute?aggregate=1&before_timestamp=1796620124&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796620765,
+        "path": "/onchain/networks/solana/tokens/7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump/ohlcv/hour?aggregate=1&before_timestamp=1796620124&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796620765,
+        "path": "/onchain/search/pools?query=FISHBILL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1c475f5015cc6e09a332bb68dbd2067230481fea9a59a400fe2543a4a254543c",
+    "token": {
+      "mint": "7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump",
+      "name": "Fishy Bill",
+      "supply": 992040273.734918,
+      "symbol": "FISHBILL",
+      "top_pool": "94gAxRQu65qCkhQbQqKLUM2JkTXtHrjR42VZr4L79dLj"
+    },
+    "v": 1
+  }
+}

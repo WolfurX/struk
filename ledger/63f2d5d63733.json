@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:63f2d5d6373393a33033cb271bc03d0b726e52c660aae131df15a196ed520d8d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2MArp9qJvq7GLAJTYGxcqf4V3n7ydEvUcmpcjYCGewCddviVir6qs68zFo6PWt1qkHXQuq3Mau1hHFBgj2Gd4moK",
+    "slot": 480285112
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -93.6,
+      "checked_ts": 1797013591,
+      "fdv_usd": 1148.0,
+      "last_trade_ts": 1797013200
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.8,
+      "checked_ts": 1797096159,
+      "fdv_usd": 1120.0,
+      "last_trade_ts": 1797090600
+    }
+  ],
+  "hash": "63f2d5d6373393a33033cb271bc03d0b726e52c660aae131df15a196ed520d8d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 18044.0,
+      "last_trade_age_s": 10
+    },
+    "checked_ts": 1797009881,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 15400.0,
+        "kind": "market_cap",
+        "lag_s": 10,
+        "observed": {
+          "high": 20975.396160143337,
+          "low": 1601.340681867436
+        },
+        "quote": "MC: $15.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797009730,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125763"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797009881,
+      "slot": 480285106,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797009881,
+        "path": "/onchain/networks/solana/tokens/c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797009881,
+        "path": "/onchain/networks/solana/tokens/c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump/info"
+      },
+      {
+        "fetched_ts": 1797009881,
+        "path": "/onchain/networks/solana/tokens/c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797009881,
+        "path": "/onchain/networks/solana/tokens/c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump/ohlcv/minute?aggregate=1&before_timestamp=1797009730&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797009881,
+        "path": "/onchain/networks/solana/tokens/c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump/ohlcv/hour?aggregate=1&before_timestamp=1797009730&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797009881,
+        "path": "/onchain/search/pools?query=IMTHEMESS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f646469e1c3b9a9863d10e08759378c2392321d17495bfb9a3a68952b99ba661",
+    "token": {
+      "mint": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+      "name": "I'm the Mess",
+      "supply": 1000000000.0,
+      "symbol": "IMTHEMESS",
+      "top_pool": "FnBF7yXqEeHY5KDb2h1KczXAYnJ7Xsj6QxA5HL46ti4U"
+    },
+    "v": 1
+  }
+}

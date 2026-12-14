@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:db552b2fb83918f9f0daa7c14f1b4c2886ad6d250495d88717c27dd0c045f68f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ZjYbN5n8YvsQZsUTrUMhuRa6bWV113m8Dy26uo2axKwq6BWCQxC4uhDEi9QPFpgew3qd6bbY5B4agXRStDH6Yms",
+    "slot": 481096685
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 81.5,
+      "checked_ts": 1797187422,
+      "fdv_usd": 601813.0,
+      "last_trade_ts": 1797187380
+    }
+  ],
+  "hash": "db552b2fb83918f9f0daa7c14f1b4c2886ad6d250495d88717c27dd0c045f68f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 331489.0,
+      "last_trade_age_s": 13
+    },
+    "checked_ts": 1797183994,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 407000.0,
+        "kind": "market_cap",
+        "lag_s": 13,
+        "observed": {
+          "high": 475542.8642776756,
+          "low": 215557.29826713091
+        },
+        "quote": "MC Now: $407k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797183793,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89904"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 230399555.0,
+          "first_pool_at": "2026-12-13T16:56:57Z",
+          "mint": "BEJDBbXZZG4VrFFdyy7hGDqN6PgLnju5Ma4LY9Ab8K9"
+        },
+        {
+          "fdv_usd": 54872.0,
+          "first_pool_at": "2026-12-13T17:27:13Z",
+          "mint": "8Zh9hudrH31NyBRftgf6MVrbhnBYo6GM4SWuqdvDVPRz"
+        },
+        {
+          "fdv_usd": 41617.0,
+          "first_pool_at": "2026-12-13T17:42:50Z",
+          "mint": "GH7Huswjr5mcG6eDVswpkk5csQ6pSLqsNfzd2FNa4okh"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797183994,
+      "slot": 481096676,
+      "supply": 939972506.832972
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797183993,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797183994,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/info"
+      },
+      {
+        "fetched_ts": 1797183994,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797183994,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/ohlcv/minute?aggregate=1&before_timestamp=1797183793&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797183994,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/ohlcv/hour?aggregate=1&before_timestamp=1797183793&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797183994,
+        "path": "/onchain/search/pools?query=ORDILINK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cff266ca15b73eac7b851f14a5f5d3161541dc81f745631132f4e6459dd581ad",
+    "token": {
+      "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+      "name": "OrdiLink",
+      "supply": 982415920.1035,
+      "symbol": "ORDILINK",
+      "top_pool": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW"
+    },
+    "v": 1
+  }
+}

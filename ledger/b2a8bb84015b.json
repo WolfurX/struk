@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b2a8bb84015b05a37d31f75e017deb53dffe2bb53add99f5e549ae03e159186e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4tLMufhLRkQntM3831LncMv4zKKRBHFheeYqmbC4VrvgyW6fUtAe2y3rFSRu6fUkNZN3XsuyWbQhRBeqb5QFztCq",
+    "slot": 478574366
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.7,
+      "checked_ts": 1796646939,
+      "fdv_usd": 1206.0,
+      "last_trade_ts": 1796646300
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1796729905,
+      "fdv_usd": 1160.0,
+      "last_trade_ts": 1796729460
+    }
+  ],
+  "hash": "b2a8bb84015b05a37d31f75e017deb53dffe2bb53add99f5e549ae03e159186e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 36828.0,
+      "last_trade_age_s": 55
+    },
+    "checked_ts": 1796643850,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 36365.0,
+        "kind": "market_cap",
+        "lag_s": 55,
+        "observed": {
+          "high": 41744.86306195754,
+          "low": 34280.374639201174
+        },
+        "quote": "MC $36,365",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1971.0,
+        "kind": "holders",
+        "lag_s": 555,
+        "observed": {
+          "high": 1468.0,
+          "low": 1468.0
+        },
+        "quote": "Holders: 1,971",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796643295,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107302"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 4058929.0,
+          "first_pool_at": "2026-11-05T17:27:39Z",
+          "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796643850,
+      "slot": 478574359,
+      "supply": 960848115.624566
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796643849,
+        "path": "/onchain/networks/solana/tokens/9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796643850,
+        "path": "/onchain/networks/solana/tokens/9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump/info"
+      },
+      {
+        "fetched_ts": 1796643850,
+        "path": "/onchain/networks/solana/tokens/9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796643850,
+        "path": "/onchain/networks/solana/tokens/9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump/ohlcv/minute?aggregate=1&before_timestamp=1796643295&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796643850,
+        "path": "/onchain/networks/solana/tokens/9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump/ohlcv/hour?aggregate=1&before_timestamp=1796643295&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796643851,
+        "path": "/onchain/search/pools?query=SpaceX&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7b431e883d90bff03fedcbeb496ea27950641c67d4cd056779bd3fce9166481d",
+    "token": {
+      "mint": "9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump",
+      "name": "SpaceX",
+      "supply": 1000000000.0,
+      "symbol": "SpaceX",
+      "top_pool": "EKR1iMFwhE3dafQKVSbe28Ud2kCuPP9yarKZSFcigU3L"
+    },
+    "v": 1
+  }
+}

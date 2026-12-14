@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5fd0ffed73a4b263f6699dc68eb35d1e998bb2d69449d49e229dc075abc372d9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "79V62vWiLPhmVXSb3bhwN5uiMi1frouKGmetQtpfY1zfPwEWp5Y5GjXnkPsQmnx1pdUGDWnBvbFVZyD2VPibnRg",
+    "slot": 481254076
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 378.1,
+      "checked_ts": 1797221495,
+      "fdv_usd": 369206.0,
+      "last_trade_ts": 1797221280
+    }
+  ],
+  "hash": "5fd0ffed73a4b263f6699dc68eb35d1e998bb2d69449d49e229dc075abc372d9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 77220.0,
+      "last_trade_age_s": 52
+    },
+    "checked_ts": 1797217789,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 63500.0,
+        "kind": "market_cap",
+        "lag_s": 52,
+        "observed": {
+          "high": 84722.64507107604,
+          "low": 17710.53592278913
+        },
+        "quote": "MC: $63.5k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 11.2,
+        "kind": "top10_pct",
+        "lag_s": 57,
+        "observed": {
+          "high": 21.616100000000003,
+          "low": 21.616100000000003
+        },
+        "quote": "Top 10: 11.2%",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 57,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797217732,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89938"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 54991.0,
+          "first_pool_at": "2026-12-14T03:09:15Z",
+          "mint": "BnnHo4iCx6bT9kid3B5jfNyk7BYFun6G4Wr7M26s192q"
+        },
+        {
+          "fdv_usd": 20222.0,
+          "first_pool_at": "2026-12-14T03:07:06Z",
+          "mint": "36mkkDDiyveQJvYP7iimx5ZEqDY3UDG5VgNDWEybDp3X"
+        },
+        {
+          "fdv_usd": 11016.0,
+          "first_pool_at": "2026-12-14T03:07:25Z",
+          "mint": "Gx6hA3Vq2ZZG27mvxgaQjvVbtM5fJAoW4ngUGB8DZArq"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797217789,
+      "slot": 481254065,
+      "supply": 987476797.472275
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797217788,
+        "path": "/onchain/networks/solana/tokens/9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797217789,
+        "path": "/onchain/networks/solana/tokens/9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump/info"
+      },
+      {
+        "fetched_ts": 1797217789,
+        "path": "/onchain/networks/solana/tokens/9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797217789,
+        "path": "/onchain/networks/solana/tokens/9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump/ohlcv/minute?aggregate=1&before_timestamp=1797217732&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797217789,
+        "path": "/onchain/networks/solana/tokens/9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump/ohlcv/hour?aggregate=1&before_timestamp=1797217732&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797217789,
+        "path": "/onchain/search/pools?query=WEIGHTS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7fb1741b07f275b372cc57a9097a4624c2c70ab07e5ff9509378d59d25c78c34",
+    "token": {
+      "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
+      "name": "weights.sol",
+      "supply": 1000000000.0,
+      "symbol": "WEIGHTS",
+      "top_pool": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs"
+    },
+    "v": 1
+  }
+}

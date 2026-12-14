@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f77fae41c602f24aa734dfa3da72308a22f374f44f9454f33113921e5769e57f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "p6Fwponpz3YQHVJa3bZPKdrSNvU1yQzWDq3vwKJvedEkf25GVxmPxdLhK34fAzHHQ8KyAmyGB4odUG3esZu9cCT",
+    "slot": 481074986
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.9,
+      "checked_ts": 1797183063,
+      "fdv_usd": 1137.0,
+      "last_trade_ts": 1797181500
+    }
+  ],
+  "hash": "f77fae41c602f24aa734dfa3da72308a22f374f44f9454f33113921e5769e57f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 106804.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1797179334,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 108200.0,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 112108.76649167416,
+          "low": 80391.5478828452
+        },
+        "quote": "MC: 34.8k to 108.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797179321,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194562"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 880098.0,
+          "first_pool_at": "2024-03-24T07:14:00Z",
+          "mint": "91m4U9c1Te7A9iTWGojyxdVtd3SnaDEfXHKATPVL8nJU"
+        },
+        {
+          "fdv_usd": 27129.0,
+          "first_pool_at": "2026-12-13T16:08:36Z",
+          "mint": "BCgBmpGQy4GkNh2CqFfc1Vt8TDzxVYXotLQPPF5ffYaQ"
+        },
+        {
+          "fdv_usd": 19015.0,
+          "first_pool_at": "2026-12-13T16:08:02Z",
+          "mint": "GdyJ1NwZEvwZNcv554LpaEnquVxqBkaBmzfrCvVd4TAr"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797179334,
+      "slot": 481074979,
+      "supply": 968492595.426626
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797179333,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797179333,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/info"
+      },
+      {
+        "fetched_ts": 1797179333,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797179333,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/ohlcv/minute?aggregate=1&before_timestamp=1797179321&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797179334,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/ohlcv/hour?aggregate=1&before_timestamp=1797179321&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797179334,
+        "path": "/onchain/search/pools?query=IPT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "dc58528e590397a76133a622604517b3b749ffcd144a02f173d5fc03dcc3efc6",
+    "token": {
+      "mint": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+      "name": "Infinite Pirate Token",
+      "supply": 979998525.418594,
+      "symbol": "IPT",
+      "top_pool": "87ywYLsHbnDXex3eR3XjCPpQVn9aeKYQFmoexDpe8A59"
+    },
+    "v": 1
+  }
+}

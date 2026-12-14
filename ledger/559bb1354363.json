@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:559bb13543637af8e63ad3ce61a45cf449b6a2f09b1f533482155631b7587d73",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4sb9r4pty7YRkKWqDMYdtKpW6GEjzjMau3vZnb9GcsXinVyHcbopBKGTG7j1vW2nQHsReLRFwtsRRQHQaWggUMQz",
+    "slot": 479896653
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -53.9,
+      "checked_ts": 1796930230,
+      "fdv_usd": 20732.0,
+      "last_trade_ts": 1796930040
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -12.8,
+      "checked_ts": 1797012974,
+      "fdv_usd": 39217.0,
+      "last_trade_ts": 1797012840
+    }
+  ],
+  "hash": "559bb13543637af8e63ad3ce61a45cf449b6a2f09b1f533482155631b7587d73",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44980.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1796926511,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 32600.0,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 44980.371890976676,
+          "low": 28715.207366691975
+        },
+        "quote": "MC: $32.6k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 25.1,
+        "kind": "top10_pct",
+        "lag_s": 44,
+        "observed": null,
+        "quote": "Top 10: 25.1%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 44,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796926467,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89668"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 12419.0,
+          "first_pool_at": "2026-12-07T18:39:30Z",
+          "mint": "HyidCUWEDz6KJEjeGWkFXdny3YBEGjcY4FssKbaiETCH"
+        },
+        {
+          "fdv_usd": 12043.0,
+          "first_pool_at": "2026-09-15T09:21:48Z",
+          "mint": "2QAGoVDz4wVeGTYzgn9jGsTUMeDbn7HZMa7WkGWEpump"
+        },
+        {
+          "fdv_usd": 10998.0,
+          "first_pool_at": "2026-09-06T23:24:04Z",
+          "mint": "CEzvF3uFKNKPgCJ9xkgUGk758jjstiUhbkFxaXLFpVF4"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796926511,
+      "slot": 479896647,
+      "supply": 996829527.639424
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796926511,
+        "path": "/onchain/networks/solana/tokens/Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796926511,
+        "path": "/onchain/networks/solana/tokens/Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH/info"
+      },
+      {
+        "fetched_ts": 1796926511,
+        "path": "/onchain/networks/solana/tokens/Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796926511,
+        "path": "/onchain/networks/solana/tokens/Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH/ohlcv/minute?aggregate=1&before_timestamp=1796926467&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796926511,
+        "path": "/onchain/networks/solana/tokens/Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH/ohlcv/hour?aggregate=1&before_timestamp=1796926467&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796926512,
+        "path": "/onchain/search/pools?query=ABTC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "9818389b737191a92a4e876f22e1fb4a7add90a655b756887e6159671a85ce42",
+    "token": {
+      "mint": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+      "name": "Anime Bitcoin",
+      "supply": 1000000000.0,
+      "symbol": "ABTC",
+      "top_pool": "9XzAZHTTtTYpKi7nvAZah7XG6gju4ixEr69NnNAm9h1c"
+    },
+    "v": 1
+  }
+}

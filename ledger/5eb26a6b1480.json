@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5eb26a6b1480cf2153419e14273283e1d26d6ed485c5b94533fb8339bd2079cf",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2Azr12vWeUZfrz7b4HabUx5Hj7fNdg2P1qruhYZotGX2PutT2TsTG1Ea6QHi5jvhRBw81DudrasLgBFrgePG5hUv",
+    "slot": 478477465
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -25.5,
+      "checked_ts": 1796626918,
+      "fdv_usd": 656180.0,
+      "last_trade_ts": 1796626740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.8,
+      "checked_ts": 1796709595,
+      "fdv_usd": 1333.0,
+      "last_trade_ts": 1796708340
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -99.9,
+      "checked_ts": 1797227970,
+      "fdv_usd": 1208.0,
+      "last_trade_ts": 1797206040
+    }
+  ],
+  "hash": "5eb26a6b1480cf2153419e14273283e1d26d6ed485c5b94533fb8339bd2079cf",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 880469.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1796623229,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1100000.0,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 1364613.801126248,
+          "low": 743728.160447672
+        },
+        "quote": "MC: 179.7k to 1.1m",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796623151,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193581"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 64256777.0,
+          "first_pool_at": "2026-12-02T15:38:01Z",
+          "mint": "FeAQaPgYiaAHnHbuSfGqVFF8eao5hTgwjXdzmSfbMTw3"
+        },
+        {
+          "fdv_usd": 246767.0,
+          "first_pool_at": "2026-11-08T03:47:55Z",
+          "mint": "FT6bnAW3LrEeDVAJtvWJSPK6XNJ4M4RRiApV4fbar6ea"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796623229,
+      "slot": 478477458,
+      "supply": 994317296.233593
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796623228,
+        "path": "/onchain/networks/solana/tokens/6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796623229,
+        "path": "/onchain/networks/solana/tokens/6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump/info"
+      },
+      {
+        "fetched_ts": 1796623229,
+        "path": "/onchain/networks/solana/tokens/6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796623229,
+        "path": "/onchain/networks/solana/tokens/6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump/ohlcv/minute?aggregate=1&before_timestamp=1796623151&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796623229,
+        "path": "/onchain/networks/solana/tokens/6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump/ohlcv/hour?aggregate=1&before_timestamp=1796623151&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796623230,
+        "path": "/onchain/search/pools?query=MEME&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0b0198de205e6d907f7025da59c45e0025a507b6faaad872ffb05ae247859be7",
+    "token": {
+      "mint": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+      "name": "A Meme Coin",
+      "supply": 994317296.233593,
+      "symbol": "MEME",
+      "top_pool": "jHANpdyXRVPzZ8VX7PYWJk2ACNBhYerPhSv2SuqWfe2"
+    },
+    "v": 1
+  }
+}

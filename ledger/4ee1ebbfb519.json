@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4ee1ebbfb5196c20a953157b584b989632b7c2dc331c1dffa6ba849ca9c1814f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2nYrwJuMCEK6Y9ubignghVhS7SnWWrQzWHgah8W11CjbSsvVRhEghGEdoXEDAyj1WTLWQ4oW98JcTip3VBZ7Hh9v",
+    "slot": 480134247
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -87.4,
+      "checked_ts": 1796980890,
+      "fdv_usd": 87951.0,
+      "last_trade_ts": 1796980740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.8,
+      "checked_ts": 1797063772,
+      "fdv_usd": 1210.0,
+      "last_trade_ts": 1797035400
+    }
+  ],
+  "hash": "4ee1ebbfb5196c20a953157b584b989632b7c2dc331c1dffa6ba849ca9c1814f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 697974.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1796977495,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 677728.48,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 1025045.2769107227,
+          "low": 91303.00381170101
+        },
+        "quote": "Now Marketcap: $92,404.53 To $677,728.48",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796977167,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116292"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 3141.0,
+          "first_pool_at": "2026-12-10T20:28:03Z",
+          "mint": "4QpS1XRD4oaM1JAjMgr5AuyNCPURmchkQMz2RCkrETCH"
+        },
+        {
+          "fdv_usd": 3091.0,
+          "first_pool_at": "2026-12-11T01:56:14Z",
+          "mint": "2VBNMSgYZQ3oq1wWTdkHTY1soBiebnzunH6AxrLsmLEt"
+        },
+        {
+          "fdv_usd": 1740.0,
+          "first_pool_at": "2026-12-10T21:45:16Z",
+          "mint": "J86mkofZgBnvgKkc1TSXu6J182zjqEX2gwTupdkJpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796977495,
+      "slot": 480134238,
+      "supply": 992484206.555272
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796977494,
+        "path": "/onchain/networks/solana/tokens/3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796977494,
+        "path": "/onchain/networks/solana/tokens/3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump/info"
+      },
+      {
+        "fetched_ts": 1796977494,
+        "path": "/onchain/networks/solana/tokens/3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796977494,
+        "path": "/onchain/networks/solana/tokens/3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump/ohlcv/minute?aggregate=1&before_timestamp=1796977167&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796977495,
+        "path": "/onchain/networks/solana/tokens/3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump/ohlcv/hour?aggregate=1&before_timestamp=1796977167&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796977495,
+        "path": "/onchain/search/pools?query=QWOJAK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "292aa0d3d61a05b0d01f11c48169428554f443d076a937fbf83ce2c7ddf5518d",
+    "token": {
+      "mint": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
+      "name": "Quantum Wojak",
+      "supply": 992943936.831043,
+      "symbol": "QWOJAK",
+      "top_pool": "Ak4kGMJ9qi8vSU6q19oa9dx4tpuMdsuEjTxKCZ79ixNo"
+    },
+    "v": 1
+  }
+}

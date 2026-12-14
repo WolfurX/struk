@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:bc4506bda083bfcdf0c582973d03d2760df7894425dcf3100d1411a70c9c8791",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4M34ZBeE7V7PwjqGwbhx2ZaeNFXYimLA5ZhKyeLTHz84oQuTJiZSpX7yt7bcubbMRmZpEkbUq8VfX7MKSHrPQSLU",
+    "slot": 479697883
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -56.7,
+      "checked_ts": 1796887618,
+      "fdv_usd": 10180.0,
+      "last_trade_ts": 1796887440
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -89.3,
+      "checked_ts": 1796970407,
+      "fdv_usd": 2506.0,
+      "last_trade_ts": 1796964420
+    }
+  ],
+  "hash": "bc4506bda083bfcdf0c582973d03d2760df7894425dcf3100d1411a70c9c8791",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 23522.0,
+      "last_trade_age_s": 1
+    },
+    "checked_ts": 1796883916,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19900.0,
+        "kind": "market_cap",
+        "lag_s": 1,
+        "observed": {
+          "high": 25041.5307116894,
+          "low": 8109.785068177302
+        },
+        "quote": "MC: $19.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796883841,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124984"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 18107.0,
+          "first_pool_at": "2026-12-10T05:52:06Z",
+          "mint": "CNk7L6iGmhqVsTwxYFixkcBRoBCNRKZG7TGDmUsJtbHU"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796883916,
+      "slot": 479697876,
+      "supply": 988890912.223639
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796883916,
+        "path": "/onchain/networks/solana/tokens/CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796883916,
+        "path": "/onchain/networks/solana/tokens/CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump/info"
+      },
+      {
+        "fetched_ts": 1796883916,
+        "path": "/onchain/networks/solana/tokens/CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796883916,
+        "path": "/onchain/networks/solana/tokens/CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump/ohlcv/minute?aggregate=1&before_timestamp=1796883841&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796883916,
+        "path": "/onchain/networks/solana/tokens/CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump/ohlcv/hour?aggregate=1&before_timestamp=1796883841&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796883916,
+        "path": "/onchain/search/pools?query=%D7%9E%D7%9C%D7%97%D7%9E%D7%94&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "203ab122cfe76a0d82a73dbeb6ba8528e1bf06a61e6f88490288cf072661ff48",
+    "token": {
+      "mint": "CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump",
+      "name": "Israeli Civil War",
+      "supply": 1000000000.0,
+      "symbol": "מלחמה",
+      "top_pool": "8NHWDowdYBHtKvy3gioJmzc81VMxSr9FbKUVdYpG73aQ"
+    },
+    "v": 1
+  }
+}

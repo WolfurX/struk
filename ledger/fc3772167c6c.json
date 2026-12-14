@@ -1,0 +1,120 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:fc3772167c6c22e3dc9e35d0dbbceee021726aeb7b2d495ad11203ffe6aa3811",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "66si2gkWEtyyzCc3wo44pEgNiXhdzU7H5GrYxXpaw8Rs1DEjMnJaqmNbuEbygbHpTUpD8LyiaxBpXzDGzHRfuqB7",
+    "slot": 480939498
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.2,
+      "checked_ts": 1797153622,
+      "fdv_usd": 1086.0,
+      "last_trade_ts": 1797152760
+    }
+  ],
+  "hash": "fc3772167c6c22e3dc9e35d0dbbceee021726aeb7b2d495ad11203ffe6aa3811",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38185.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1797150223,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 36221.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 38191.975397872666,
+          "low": 29074.096979163933
+        },
+        "quote": "MC $36,221",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1372.0,
+        "kind": "holders",
+        "lag_s": 320,
+        "observed": null,
+        "quote": "Holders: 1,372",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797149903,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108351"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 880841803.0,
+          "first_pool_at": "2026-12-13T02:24:37Z",
+          "mint": "5b2YSCXZ7BqygGysF2JgwTqSQybbfWFtaujotVu61698"
+        },
+        {
+          "fdv_usd": 185571.0,
+          "first_pool_at": "2026-12-13T01:56:53Z",
+          "mint": "GMEK1HCHPEzqNQBtoMuN2BPhgLoVLDXHwtMgXJcLP7wt"
+        },
+        {
+          "fdv_usd": 4649.0,
+          "first_pool_at": "2026-12-13T08:06:47Z",
+          "mint": "Ar29HwN1isEoTfhbhDMjEiPgSHP9cuC9vodcPxeTpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797150224,
+      "slot": 480939489,
+      "supply": 965980175.274226
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797150223,
+        "path": "/onchain/networks/solana/tokens/6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797150223,
+        "path": "/onchain/networks/solana/tokens/6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump/info"
+      },
+      {
+        "fetched_ts": 1797150223,
+        "path": "/onchain/networks/solana/tokens/6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797150223,
+        "path": "/onchain/networks/solana/tokens/6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump/ohlcv/minute?aggregate=1&before_timestamp=1797149903&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797150223,
+        "path": "/onchain/networks/solana/tokens/6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump/ohlcv/hour?aggregate=1&before_timestamp=1797149903&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797150224,
+        "path": "/onchain/search/pools?query=Anticipate&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a2b505047361712cdd550158df966214a2a726ee23c271ce16942f50834f35a3",
+    "token": {
+      "mint": "6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump",
+      "name": "Anticipate",
+      "supply": 990022523.701937,
+      "symbol": "Anticipate",
+      "top_pool": "HNVw4mdXNEPE14jUcYtu8Sqhc98ByfYSQtZA6sAFTM8s"
+    },
+    "v": 1
+  }
+}

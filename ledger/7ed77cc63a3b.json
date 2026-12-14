@@ -1,0 +1,117 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7ed77cc63a3bf831527142d7aec543ce72dcb8903efaf4320ef8b14372e7fc8e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2eJffBSq7gnsvgr4v3eo86RS1KY9acu5SqmMLBBhny4YVqpccHcbxhixvq9NtzMEVQZRapJf9AdyJNAQyZoqx8jw",
+    "slot": 479805916
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.1,
+      "checked_ts": 1796910774,
+      "fdv_usd": 1171.0,
+      "last_trade_ts": 1796910120
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.3,
+      "checked_ts": 1796993540,
+      "fdv_usd": 1119.0,
+      "last_trade_ts": 1796965200
+    }
+  ],
+  "hash": "7ed77cc63a3bf831527142d7aec543ce72dcb8903efaf4320ef8b14372e7fc8e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 40746.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1796907065,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 36939.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 54968.488365109566,
+          "low": 34020.84601631882
+        },
+        "quote": "MC $36,939",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 351.0,
+        "kind": "holders",
+        "lag_s": 91,
+        "observed": null,
+        "quote": "Holders: 351",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796906974,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107806"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1693.0,
+          "first_pool_at": "2026-12-10T12:42:22Z",
+          "mint": "XDAgNiYLddc5No1PxtFDahN6jqrDKRH5hv89q4Wpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796907065,
+      "slot": 479805911,
+      "supply": 988374883.298523
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796907064,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796907064,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/info"
+      },
+      {
+        "fetched_ts": 1796907064,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796907065,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/ohlcv/minute?aggregate=1&before_timestamp=1796906974&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796907065,
+        "path": "/onchain/networks/solana/tokens/mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump/ohlcv/hour?aggregate=1&before_timestamp=1796906974&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796907065,
+        "path": "/onchain/search/pools?query=FREEGRINCH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "eacf4d2f4200185ce6bbe8b1ef85107c308926817b7125f984afe50e7a4b28cb",
+    "token": {
+      "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+      "name": "Free the Grinch",
+      "supply": 993562777.179161,
+      "symbol": "FREEGRINCH",
+      "top_pool": "7Uxijcer4o4cibxwPEfh56f1YKVS4tf2QpJa9JiQse7r"
+    },
+    "v": 1
+  }
+}

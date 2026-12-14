@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:61226b62b3089863828a22d4b877e64ee9b5186a178c645f2f494a60c4de5ed0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4T9wxtmerduGrwuEDqCouozaCPSWeQEK5Y1R7oS8E6MGWhWfFm5H51ZQhHAfvNfvDu43RBgBPDYLBm7pHuy36LeS",
+    "slot": 478785963
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -76.0,
+      "checked_ts": 1796692344,
+      "fdv_usd": 37243.0,
+      "last_trade_ts": 1796692320
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.1,
+      "checked_ts": 1796775420,
+      "fdv_usd": 2884.0,
+      "last_trade_ts": 1796774580
+    }
+  ],
+  "hash": "61226b62b3089863828a22d4b877e64ee9b5186a178c645f2f494a60c4de5ed0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 154960.0,
+      "last_trade_age_s": 21
+    },
+    "checked_ts": 1796688962,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 159500.0,
+        "kind": "market_cap",
+        "lag_s": 21,
+        "observed": {
+          "high": 178443.13408343142,
+          "low": 108611.7822321634
+        },
+        "quote": "MC: 32.5k to 159.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796688741,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193725"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 655123.0,
+          "first_pool_at": "2026-12-08T00:03:55Z",
+          "mint": "AamQWfwB2QtbiHSmU8WvVdrPB7mHt9dzVFYeZJxGAoWY"
+        },
+        {
+          "fdv_usd": 228820.0,
+          "first_pool_at": "2026-12-08T00:06:58Z",
+          "mint": "CjLE8VbVwXBtgSgva4aFXjBPdGPC1hMfKDXR83Qx8tZm"
+        },
+        {
+          "fdv_usd": 160597.0,
+          "first_pool_at": "2026-12-07T23:42:10Z",
+          "mint": "DcsaqFZtph55Q4zXV4ESrUxj8THuaWHg18N6fiAEswcL"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796688962,
+      "slot": 478785956,
+      "supply": 962500740.591833
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796688961,
+        "path": "/onchain/networks/solana/tokens/56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796688962,
+        "path": "/onchain/networks/solana/tokens/56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ/info"
+      },
+      {
+        "fetched_ts": 1796688962,
+        "path": "/onchain/networks/solana/tokens/56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796688962,
+        "path": "/onchain/networks/solana/tokens/56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ/ohlcv/minute?aggregate=1&before_timestamp=1796688741&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796688962,
+        "path": "/onchain/networks/solana/tokens/56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ/ohlcv/hour?aggregate=1&before_timestamp=1796688741&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796688963,
+        "path": "/onchain/search/pools?query=ARS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2c3c639fbb88256597684ac98092000ecd8714b3c71d218b59dd9a5d8f36851c",
+    "token": {
+      "mint": "56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ",
+      "name": "Argentine Peso",
+      "supply": 965494892.021211,
+      "symbol": "ARS",
+      "top_pool": "8xKZsHJUf2JDCAURQeBe6iBHkvKmnFQFjGcLBjoCCace"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:41387cd92eba5ea3d12e6f738ec34dba43bcd85054d0a9331307c306a6485217",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5phcHCWMLXoSMLm81syGpVw4T788Q6xAAWzxQAcW1pcGcrFcKwe5z3TE7sJ5kLghac3fkfa4C2rJtVMtN1sjWGY1",
+    "slot": 480442988
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -93.4,
+      "checked_ts": 1797047451,
+      "fdv_usd": 1406.0,
+      "last_trade_ts": 1797046980
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -94.3,
+      "checked_ts": 1797130195,
+      "fdv_usd": 1203.0,
+      "last_trade_ts": 1797128340
+    }
+  ],
+  "hash": "41387cd92eba5ea3d12e6f738ec34dba43bcd85054d0a9331307c306a6485217",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 21212.0,
+      "last_trade_age_s": 98
+    },
+    "checked_ts": 1797043748,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 40975.52,
+        "kind": "market_cap",
+        "lag_s": 98,
+        "observed": {
+          "high": 22915.630711628437,
+          "low": 2249.613816064258
+        },
+        "quote": "Market Cap: $40,975.52",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1797043718,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115900"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 755914793.0,
+          "first_pool_at": "2025-01-18T00:17:38Z",
+          "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+        },
+        {
+          "fdv_usd": 1861.0,
+          "first_pool_at": "2026-12-11T21:09:21Z",
+          "mint": "5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797043748,
+      "slot": 480442980,
+      "supply": 988545574.420038
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797043748,
+        "path": "/onchain/networks/solana/tokens/X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797043748,
+        "path": "/onchain/networks/solana/tokens/X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump/info"
+      },
+      {
+        "fetched_ts": 1797043748,
+        "path": "/onchain/networks/solana/tokens/X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797043748,
+        "path": "/onchain/networks/solana/tokens/X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump/ohlcv/minute?aggregate=1&before_timestamp=1797043718&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797043748,
+        "path": "/onchain/networks/solana/tokens/X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump/ohlcv/hour?aggregate=1&before_timestamp=1797043718&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797043749,
+        "path": "/onchain/search/pools?query=TRUMP&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ee541e04ff5af757914b72816de75c509f487afc78da043b77cef1553faa77d8",
+    "token": {
+      "mint": "X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump",
+      "name": "Trump Coin",
+      "supply": 1000000000.0,
+      "symbol": "TRUMP",
+      "top_pool": "8Y2j65hJnf1jo8HyFYjB8MsJgjvDR4VjJBB7CrYkSHe3"
+    },
+    "v": 1
+  }
+}

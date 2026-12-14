@@ -1,0 +1,149 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:949866a6e9a565aeb2c82df7cf2b752fc419aa3a7749183dcbeb78005e2718b9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3B26TVDdBTKtv1qVY8gGs4kbGBJAagGWdLvKh4BR2rCeLmDEGLnu5nkmHC4mcYnqQUFsTv13Qzr95ZfkwpFPHtVi",
+    "slot": 478424066
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 26.7,
+      "checked_ts": 1796615543,
+      "fdv_usd": 32505.0,
+      "last_trade_ts": 1796615340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -82.2,
+      "checked_ts": 1796698192,
+      "fdv_usd": 4581.0,
+      "last_trade_ts": 1796698080
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -87.7,
+      "checked_ts": 1797216870,
+      "fdv_usd": 3146.0,
+      "last_trade_ts": 1797213720
+    }
+  ],
+  "hash": "949866a6e9a565aeb2c82df7cf2b752fc419aa3a7749183dcbeb78005e2718b9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 25665.0,
+      "last_trade_age_s": 146
+    },
+    "checked_ts": 1796611841,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 32900.0,
+        "kind": "market_cap",
+        "lag_s": 146,
+        "observed": {
+          "high": 25665.104704328445,
+          "low": 6580.698409475892
+        },
+        "quote": "MC: $32.9k",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 24.0,
+        "kind": "top10_pct",
+        "lag_s": 75,
+        "observed": {
+          "high": 69.62329999999999,
+          "low": 69.62329999999999
+        },
+        "quote": "Top 10: 24.0%",
+        "verdict": "far_off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 75,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796611766,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89390"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 10786.0,
+          "first_pool_at": "2024-12-08T21:44:12Z",
+          "mint": "DL9sLSN488yMbots3wsbzHZ3UpKSkM42kr1y13CPpump"
+        },
+        {
+          "fdv_usd": 3778.0,
+          "first_pool_at": "2026-12-07T02:19:15Z",
+          "mint": "GdtEYC3YunZVAxXDcozDzcvGC3UsWAcaBP8Vh18W4JA6"
+        },
+        {
+          "fdv_usd": 2292.0,
+          "first_pool_at": "2026-09-28T00:24:35Z",
+          "mint": "E4vwseNWpkBxzNxyv3msVLCzYHU5SXrj1QWXEycypump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796611841,
+      "slot": 478424058,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796611840,
+        "path": "/onchain/networks/solana/tokens/9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796611840,
+        "path": "/onchain/networks/solana/tokens/9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz/info"
+      },
+      {
+        "fetched_ts": 1796611840,
+        "path": "/onchain/networks/solana/tokens/9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796611841,
+        "path": "/onchain/networks/solana/tokens/9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz/ohlcv/minute?aggregate=1&before_timestamp=1796611766&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796611841,
+        "path": "/onchain/networks/solana/tokens/9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz/ohlcv/hour?aggregate=1&before_timestamp=1796611766&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796611841,
+        "path": "/onchain/search/pools?query=BOB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1f07c318edc779a3bf202991d2d8a88dfbd8b4adfdfbcf4c559d985dd76641b2",
+    "token": {
+      "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz",
+      "name": "Bitcoin Bob",
+      "supply": 1000000000.0,
+      "symbol": "BOB",
+      "top_pool": "35CbYQ4JNS7YQnhwjveQ71eTrZB8qgrhGiKo6X6ErV4p"
+    },
+    "v": 1
+  }
+}

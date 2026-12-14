@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e06112ecc28751c52dea965688eb11cafef8cd93f89282933b4fa3d4feadb121",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "r5WoRLDEvwajoUuN7S5NQwyyeAQT9KT6hp6SqRjmY1aBmZjWGMVAAHS1KYNHa7PnVLT9uX662tPcR4CbUhjcJyQ",
+    "slot": 479221082
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -26.1,
+      "checked_ts": 1796785578,
+      "fdv_usd": 19667.0,
+      "last_trade_ts": 1796785200
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -85.7,
+      "checked_ts": 1796868211,
+      "fdv_usd": 3794.0,
+      "last_trade_ts": 1796859000
+    }
+  ],
+  "hash": "e06112ecc28751c52dea965688eb11cafef8cd93f89282933b4fa3d4feadb121",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 26609.0,
+      "last_trade_age_s": 4
+    },
+    "checked_ts": 1796781880,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 30600.0,
+        "kind": "market_cap",
+        "lag_s": 4,
+        "observed": {
+          "high": 34182.68003985349,
+          "low": 8179.739173917192
+        },
+        "quote": "MC: $30.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796781724,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124462"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796781880,
+      "slot": 479221077,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796781880,
+        "path": "/onchain/networks/solana/tokens/57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796781880,
+        "path": "/onchain/networks/solana/tokens/57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK/info"
+      },
+      {
+        "fetched_ts": 1796781880,
+        "path": "/onchain/networks/solana/tokens/57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796781880,
+        "path": "/onchain/networks/solana/tokens/57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK/ohlcv/minute?aggregate=1&before_timestamp=1796781724&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796781880,
+        "path": "/onchain/networks/solana/tokens/57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK/ohlcv/hour?aggregate=1&before_timestamp=1796781724&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796781880,
+        "path": "/onchain/search/pools?query=GIRO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "88f8db6f18279b01831d5d986f2d7c65a0652e2e5e3de2099a1fba046d92ea66",
+    "token": {
+      "mint": "57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK",
+      "name": "Giro",
+      "supply": 1000000000.0,
+      "symbol": "GIRO",
+      "top_pool": "9UsqbKgNuy6ScYXNZHaHJyPLKo6ekGspuiX3HhSQ9qbx"
+    },
+    "v": 1
+  }
+}

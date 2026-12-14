@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4b6aee5d63dce7e8b6db0b3603c9c18c94e61409e6dc156d7a71c1a5882d164a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3k3HdvjA7prifDVvcRUpBNNyzss1ESjcwccAL3CuHVMNy4ykCdBKSYeMy6vKEa4Lzafe5nQ73TYeFBpXH1YyfcwA",
+    "slot": 478503408
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.5,
+      "checked_ts": 1796632451,
+      "fdv_usd": 1384.0,
+      "last_trade_ts": 1796632260
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.5,
+      "checked_ts": 1796715122,
+      "fdv_usd": 1321.0,
+      "last_trade_ts": 1796697240
+    }
+  ],
+  "hash": "4b6aee5d63dce7e8b6db0b3603c9c18c94e61409e6dc156d7a71c1a5882d164a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 277174.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796628764,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 101000.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 483018.9954474504,
+          "low": 45878.37040623576
+        },
+        "quote": "MC: $101k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 23.2,
+        "kind": "top10_pct",
+        "lag_s": 87,
+        "observed": {
+          "high": 20.353599999999997,
+          "low": 20.353599999999997
+        },
+        "quote": "Top 10: 23.2%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 87,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796628677,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89398"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 14785.0,
+          "first_pool_at": "2026-12-06T07:19:20Z",
+          "mint": "6mUZNN3beaTpguGfxq84kibemQfoXu7v3T5yCuLdpump"
+        },
+        {
+          "fdv_usd": 3110.0,
+          "first_pool_at": "2026-12-06T22:47:09Z",
+          "mint": "62R3cvpEYkZPMTRWtAWKobeAEvan62Q2AdP1ToMSpump"
+        },
+        {
+          "fdv_usd": 3033.0,
+          "first_pool_at": "2026-12-06T22:36:51Z",
+          "mint": "82t16EoXtb5JDDiTYofJMLN15ftonZUnn82KgCFLpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796628764,
+      "slot": 478503402,
+      "supply": 995433934.781491
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796628764,
+        "path": "/onchain/networks/solana/tokens/3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796628764,
+        "path": "/onchain/networks/solana/tokens/3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump/info"
+      },
+      {
+        "fetched_ts": 1796628764,
+        "path": "/onchain/networks/solana/tokens/3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796628764,
+        "path": "/onchain/networks/solana/tokens/3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump/ohlcv/minute?aggregate=1&before_timestamp=1796628677&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796628764,
+        "path": "/onchain/networks/solana/tokens/3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump/ohlcv/hour?aggregate=1&before_timestamp=1796628677&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796628765,
+        "path": "/onchain/search/pools?query=BI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ec8fcf2f084b1767b6f8ffbbd99554ea445e1a40d8ac8af68811095ced67aa37",
+    "token": {
+      "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+      "name": "Bitcoin Inu",
+      "supply": 995871211.677962,
+      "symbol": "BI",
+      "top_pool": "ACHrP7JAbGVXo31eD8LdNpemFL7cEhT8iCUmojXZ8oKV"
+    },
+    "v": 1
+  }
+}

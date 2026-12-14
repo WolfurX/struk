@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f12cbede5bc5b079775e3ec008d6de2c75f75cd61e1a752f82406086fb03d6c6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "WdtUWRKVY6aNWWWEgXkfTRPbgqPwXcajdJtWBmqWegwvoxDku9FzReot8B7qL3rQpU4vPi99GWoipyQ74BZTuMW",
+    "slot": 480586913
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -9.6,
+      "checked_ts": 1797077630,
+      "fdv_usd": 636352.0,
+      "last_trade_ts": 1797077280
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 13.0,
+      "checked_ts": 1797160405,
+      "fdv_usd": 795448.0,
+      "last_trade_ts": 1797160140
+    }
+  ],
+  "hash": "f12cbede5bc5b079775e3ec008d6de2c75f75cd61e1a752f82406086fb03d6c6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 703988.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1797074556,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 723000.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 751527.2631060987,
+          "low": 630409.2933252631
+        },
+        "quote": "MC Now: $723k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797073796,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89805"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 26620.0,
+          "first_pool_at": "2026-12-07T01:32:04Z",
+          "mint": "9DjpJ9uAmxBf4mEjFcqZfp5EvJrgMg497adDuNo2VhUS"
+        },
+        {
+          "fdv_usd": 18692.0,
+          "first_pool_at": "2026-11-06T17:49:07Z",
+          "mint": "FugyvQb7hrg71eL8iWu6cpZvg9HyJBXN761dzxNFpump"
+        },
+        {
+          "fdv_usd": 5019.0,
+          "first_pool_at": "2026-12-06T19:46:03Z",
+          "mint": "BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797074556,
+      "slot": 480586907,
+      "supply": 922573921.782754
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797074555,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797074555,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/info"
+      },
+      {
+        "fetched_ts": 1797074555,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797074556,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/ohlcv/minute?aggregate=1&before_timestamp=1797073796&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797074556,
+        "path": "/onchain/networks/solana/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH/ohlcv/hour?aggregate=1&before_timestamp=1797073796&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797074556,
+        "path": "/onchain/search/pools?query=LAURA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "deb35453a5a68d39564044d9ec2c56610e6b15e0b63f5ec33bcb341c8b03993c",
+    "token": {
+      "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+      "name": "Laura Sats",
+      "supply": 922573921.842951,
+      "symbol": "LAURA",
+      "top_pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+    },
+    "v": 1
+  }
+}

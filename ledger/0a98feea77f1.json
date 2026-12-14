@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0a98feea77f18ef3f2a179cf0fb4162892a5b9355982ff168405c26dc223d73b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4UNQsyRq2XmiJMK3h3wG55UpERy5YbVjkud6GRae8n1C8SmBLE4q1ZBYsUpokUzhz74mxnfBeNJafBGTX4poxGUy",
+    "slot": 479206687
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -92.6,
+      "checked_ts": 1796782497,
+      "fdv_usd": 3468.0,
+      "last_trade_ts": 1796782260
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.0,
+      "checked_ts": 1796865135,
+      "fdv_usd": 1410.0,
+      "last_trade_ts": 1796862120
+    }
+  ],
+  "hash": "0a98feea77f18ef3f2a179cf0fb4162892a5b9355982ff168405c26dc223d73b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 46630.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1796778806,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 68200.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 73914.20197694858,
+          "low": 17795.498238215485
+        },
+        "quote": "MC: 32k to 68.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796778679,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193880"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 123071.0,
+          "first_pool_at": "2026-11-16T23:04:33Z",
+          "mint": "3Yq3ucTYekHXz9KS6qWsfygBh18sTjDaGMvMv5pkpump"
+        },
+        {
+          "fdv_usd": 101093.0,
+          "first_pool_at": "2026-12-09T01:03:47Z",
+          "mint": "2QtKH45cVjeMNAnLATTnw4R89L9nP68MdhDeTxaQZPgN"
+        },
+        {
+          "fdv_usd": 61448.0,
+          "first_pool_at": "2026-12-09T01:10:33Z",
+          "mint": "BHjdzuv19nQ6NBdD44J68A64CTBToP4n2RddVQJEpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796778806,
+      "slot": 479206682,
+      "supply": 966938172.456619
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796778806,
+        "path": "/onchain/networks/solana/tokens/78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796778806,
+        "path": "/onchain/networks/solana/tokens/78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump/info"
+      },
+      {
+        "fetched_ts": 1796778806,
+        "path": "/onchain/networks/solana/tokens/78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796778806,
+        "path": "/onchain/networks/solana/tokens/78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump/ohlcv/minute?aggregate=1&before_timestamp=1796778679&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796778806,
+        "path": "/onchain/networks/solana/tokens/78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump/ohlcv/hour?aggregate=1&before_timestamp=1796778679&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796778806,
+        "path": "/onchain/search/pools?query=CLAVICULAR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ecc3a89a0ce3adde9c0f598788c918a1b161e38c5d1970a215e88104bdc7dcb5",
+    "token": {
+      "mint": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+      "name": "Clavicular Coin",
+      "supply": 985569093.237796,
+      "symbol": "CLAVICULAR",
+      "top_pool": "6WB1sqytMyZfA9YL4dpb2KJ28YCF7wRHvGCMdFXNjvTA"
+    },
+    "v": 1
+  }
+}

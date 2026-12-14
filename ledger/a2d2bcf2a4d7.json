@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a2d2bcf2a4d711b633376f5fd3960c7c47f0c723221a1b95adca8cd46e333e05",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5LiXZNtMzwVP9wGBiB8XWA7bFv84BaPcF1t6Sde6CfFjdwXL3it4rXHuVxuMqqnZtE5WxaQ6UCeqjJoDZG1De7ko",
+    "slot": 480690502
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -63.4,
+      "checked_ts": 1797100481,
+      "fdv_usd": 7592.0,
+      "last_trade_ts": 1797100140
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.6,
+      "checked_ts": 1797183064,
+      "fdv_usd": 1323.0,
+      "last_trade_ts": 1797182940
+    }
+  ],
+  "hash": "a2d2bcf2a4d711b633376f5fd3960c7c47f0c723221a1b95adca8cd46e333e05",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 20770.0,
+      "last_trade_age_s": 42
+    },
+    "checked_ts": 1797096777,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 21000.0,
+        "kind": "market_cap",
+        "lag_s": 42,
+        "observed": {
+          "high": 21163.50970868347,
+          "low": 9675.288490830091
+        },
+        "quote": "MC: $21.0k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 28.6,
+        "kind": "top10_pct",
+        "lag_s": 135,
+        "observed": null,
+        "quote": "Top 10: 28.6%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 135,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797096642,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89822"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 2712.0,
+          "first_pool_at": "2026-12-12T16:10:40Z",
+          "mint": "Cf8zLb6URZv95SdFr1sxVdJddytnqLmBsUsNWwx7pump"
+        },
+        {
+          "fdv_usd": 2559.0,
+          "first_pool_at": "2026-12-12T16:39:09Z",
+          "mint": "6S9ooPuYGhn5qKtxCV4YD7ZLWbmNZ4Tw7bGL9dr1pump"
+        },
+        {
+          "fdv_usd": 1889.0,
+          "first_pool_at": "2026-12-12T15:57:12Z",
+          "mint": "EN89MC1pZxXAJjBsJRG3Ri3aHyUFfMShDdXsRaz8paid"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797096777,
+      "slot": 480690494,
+      "supply": 997574673.113407
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797096777,
+        "path": "/onchain/networks/solana/tokens/BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797096777,
+        "path": "/onchain/networks/solana/tokens/BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ/info"
+      },
+      {
+        "fetched_ts": 1797096777,
+        "path": "/onchain/networks/solana/tokens/BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797096777,
+        "path": "/onchain/networks/solana/tokens/BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ/ohlcv/minute?aggregate=1&before_timestamp=1797096642&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797096777,
+        "path": "/onchain/networks/solana/tokens/BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ/ohlcv/hour?aggregate=1&before_timestamp=1797096642&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797096777,
+        "path": "/onchain/search/pools?query=HALF&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8beba6538b1395c968d5e5ca5ad1cd4f16a6422935cb0c15c05a06d227d8d2a0",
+    "token": {
+      "mint": "BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ",
+      "name": "Half &amp; Half",
+      "supply": 999999999.999998,
+      "symbol": "HALF",
+      "top_pool": "HoxayMo8KdjoZrtT5Db1eckFitpBsf4nS9YqiyeX44U4"
+    },
+    "v": 1
+  }
+}

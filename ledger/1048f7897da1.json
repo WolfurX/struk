@@ -1,0 +1,134 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1048f7897da187403b03686ee977ed38f1c7f3f8dcb75b073f039f763ae75b48",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "N6nw75ERWsHMTLAntkJDtySifkbaJuJqAknFSzQgv5dqdrALzyoKGFexk1dsZnuowFcceRTNiihao9gfLjv9xto",
+    "slot": 478437040
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.8,
+      "checked_ts": 1796618304,
+      "fdv_usd": 1326.0,
+      "last_trade_ts": 1796617980
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.8,
+      "checked_ts": 1796700989,
+      "fdv_usd": 1326.0,
+      "last_trade_ts": 1796617980
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -97.0,
+      "checked_ts": 1797219645,
+      "fdv_usd": 1221.0,
+      "last_trade_ts": 1796891520
+    }
+  ],
+  "hash": "1048f7897da187403b03686ee977ed38f1c7f3f8dcb75b073f039f763ae75b48",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 41358.0,
+      "last_trade_age_s": 52
+    },
+    "checked_ts": 1796614618,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41327.0,
+        "kind": "market_cap",
+        "lag_s": 52,
+        "observed": {
+          "high": 42042.830892678285,
+          "low": 27040.509375711743
+        },
+        "quote": "MC $41,327",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2769.0,
+        "kind": "holders",
+        "lag_s": 66,
+        "observed": null,
+        "quote": "Holders: 2,769",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796614552,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107234"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 182761108.0,
+          "first_pool_at": "2026-01-21T14:23:07Z",
+          "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+        },
+        {
+          "fdv_usd": 11169480.0,
+          "first_pool_at": "2026-11-30T06:01:12Z",
+          "mint": "CoQsVXH5koYTM9jFP42iZhtUiYxFe7eK9uAgazPLc4Bo"
+        },
+        {
+          "fdv_usd": 140982.0,
+          "first_pool_at": "2024-07-13T22:59:16Z",
+          "mint": "KMnDBXcPXoz6oMJW5XG4tXdwSWpmWEP2RQM1Uujpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796614618,
+      "slot": 478437031,
+      "supply": 962480748.715858
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796614617,
+        "path": "/onchain/networks/solana/tokens/BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796614617,
+        "path": "/onchain/networks/solana/tokens/BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump/info"
+      },
+      {
+        "fetched_ts": 1796614617,
+        "path": "/onchain/networks/solana/tokens/BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796614617,
+        "path": "/onchain/networks/solana/tokens/BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump/ohlcv/minute?aggregate=1&before_timestamp=1796614552&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796614618,
+        "path": "/onchain/networks/solana/tokens/BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump/ohlcv/hour?aggregate=1&before_timestamp=1796614552&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796614619,
+        "path": "/onchain/search/pools?query=FIGHT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ddc9a947454763eb5ca9da90fa543ea01ec62bbab500a3bb8897540505d9044d",
+    "token": {
+      "mint": "BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump",
+      "name": "FIGHT",
+      "supply": 1000000000.0,
+      "symbol": "FIGHT",
+      "top_pool": "EzxFoUgj2H9jysNrvMMgEsJHjvgKR4pXG7NisAsFSGje"
+    },
+    "v": 1
+  }
+}

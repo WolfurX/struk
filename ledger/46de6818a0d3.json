@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:46de6818a0d32767d245a432f9a1de8f5e639ff85781aa0cd6a6caad837eaf64",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3M1QsWwKPhBhmQiSgqKPpN6AhqonA5Q8dFn5UebhtWqWux7ZekzbmR8e7sgm4388RQuM68PvXmV6Gr9uMDtyCpna",
+    "slot": 479926916
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -87.5,
+      "checked_ts": 1796936673,
+      "fdv_usd": 2451.0,
+      "last_trade_ts": 1796936520
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -90.7,
+      "checked_ts": 1797019626,
+      "fdv_usd": 1827.0,
+      "last_trade_ts": 1797018300
+    }
+  ],
+  "hash": "46de6818a0d32767d245a432f9a1de8f5e639ff85781aa0cd6a6caad837eaf64",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 19552.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1796933006,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 15100.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 21875.090040389667,
+          "low": 7219.737333173745
+        },
+        "quote": "MC: $15.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796932937,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125286"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796933006,
+      "slot": 479926910,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796933006,
+        "path": "/onchain/networks/solana/tokens/8kPgimavDAUcNqTAiHorh9eFwefw3qiNrabyHDP9pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796933006,
+        "path": "/onchain/networks/solana/tokens/8kPgimavDAUcNqTAiHorh9eFwefw3qiNrabyHDP9pump/info"
+      },
+      {
+        "fetched_ts": 1796933006,
+        "path": "/onchain/networks/solana/tokens/8kPgimavDAUcNqTAiHorh9eFwefw3qiNrabyHDP9pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796933006,
+        "path": "/onchain/networks/solana/tokens/8kPgimavDAUcNqTAiHorh9eFwefw3qiNrabyHDP9pump/ohlcv/minute?aggregate=1&before_timestamp=1796932937&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796933006,
+        "path": "/onchain/networks/solana/tokens/8kPgimavDAUcNqTAiHorh9eFwefw3qiNrabyHDP9pump/ohlcv/hour?aggregate=1&before_timestamp=1796932937&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796933007,
+        "path": "/onchain/search/pools?query=din&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e3f1c359b0dbdbbdb64dca7f2b098b1bd843618b38678a09b361a32c5933a43f",
+    "token": {
+      "mint": "8kPgimavDAUcNqTAiHorh9eFwefw3qiNrabyHDP9pump",
+      "name": "dev in jail",
+      "supply": 1000000000.0,
+      "symbol": "din",
+      "top_pool": "35JGp2nRc8MnzxobGe6oQFtr6keiCcBekJTYjUcqr7An"
+    },
+    "v": 1
+  }
+}

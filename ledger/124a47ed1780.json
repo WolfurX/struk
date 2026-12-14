@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:124a47ed17803712c421a7330fb3ac867030e928bafdf5f0b65d03fd3d1e8073",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5gpx7t86MAhDiHjzQXxfrEPseyyG4yFDg94eBUBtMpJSg2R5iMkHh6K8AqM6NjqiXpgy1HZxEYdrGiP7EBFrtGEk",
+    "slot": 480686168
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -44.8,
+      "checked_ts": 1797099554,
+      "fdv_usd": 39591.0,
+      "last_trade_ts": 1797099300
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -72.0,
+      "checked_ts": 1797182131,
+      "fdv_usd": 20031.0,
+      "last_trade_ts": 1797181980
+    }
+  ],
+  "hash": "124a47ed17803712c421a7330fb3ac867030e928bafdf5f0b65d03fd3d1e8073",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 71659.0,
+      "last_trade_age_s": 21
+    },
+    "checked_ts": 1797095849,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 71600.0,
+        "kind": "market_cap",
+        "lag_s": 21,
+        "observed": {
+          "high": 85993.8656007316,
+          "low": 43824.62468786898
+        },
+        "quote": "MC: 32.4k to 71.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797095721,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194383"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 17478.0,
+          "first_pool_at": "2026-12-12T16:20:01Z",
+          "mint": "36hBBh2xAU2KD5RF1NhfZ24htDJ9WcRF5eh1S7JSYCon"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797095849,
+      "slot": 480686160,
+      "supply": 953973219.02766
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797095849,
+        "path": "/onchain/networks/solana/tokens/HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797095849,
+        "path": "/onchain/networks/solana/tokens/HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k/info"
+      },
+      {
+        "fetched_ts": 1797095849,
+        "path": "/onchain/networks/solana/tokens/HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797095849,
+        "path": "/onchain/networks/solana/tokens/HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k/ohlcv/minute?aggregate=1&before_timestamp=1797095721&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797095849,
+        "path": "/onchain/networks/solana/tokens/HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k/ohlcv/hour?aggregate=1&before_timestamp=1797095721&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797095849,
+        "path": "/onchain/search/pools?query=PERPS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "78ef09bb72c040293836f565a9a103ad4f971ffda9ba5783aae1455aa82337d3",
+    "token": {
+      "mint": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k",
+      "name": "Perpsfun",
+      "supply": 1000000000.0,
+      "symbol": "PERPS",
+      "top_pool": "77KmstUpcE3399fG2nLrjKwReUqnuPVCwCU4jitGu21v"
+    },
+    "v": 1
+  }
+}

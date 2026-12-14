@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2e9bfc2854724b964c7f3bbfc4057aa304d578a48a06f8735c4242375d621de3",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2ZcCtzCJbZGBSU7mfXhnBh5fAtFYfkskrWypcPPTajWNFGoJHvwEjhrgs83fi6HKWagakbXEYNX1Y4yM6Sqp1ViW",
+    "slot": 479726666
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -6.2,
+      "checked_ts": 1796893773,
+      "fdv_usd": 174933.0,
+      "last_trade_ts": 1796893440
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.3,
+      "checked_ts": 1796976568,
+      "fdv_usd": 1319.0,
+      "last_trade_ts": 1796949360
+    }
+  ],
+  "hash": "2e9bfc2854724b964c7f3bbfc4057aa304d578a48a06f8735c4242375d621de3",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 186399.0,
+      "last_trade_age_s": 42
+    },
+    "checked_ts": 1796890079,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 180729.06,
+        "kind": "market_cap",
+        "lag_s": 42,
+        "observed": {
+          "high": 189500.12313563007,
+          "low": 163254.5199430754
+        },
+        "quote": "Now Marketcap: $40,752.51 To $180,729.06",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796889882,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116196"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796890079,
+      "slot": 479726660,
+      "supply": 959160700.345054
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796890078,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796890078,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/info"
+      },
+      {
+        "fetched_ts": 1796890078,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796890078,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/ohlcv/minute?aggregate=1&before_timestamp=1796889882&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796890079,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/ohlcv/hour?aggregate=1&before_timestamp=1796889882&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796890079,
+        "path": "/onchain/search/pools?query=PURRBED&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7b6f4d5636cb04fd8778e0c6b5b6c79b01ba865000a9c19cc1f8ac9deb6a882d",
+    "token": {
+      "mint": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+      "name": "Purr Mattress",
+      "supply": 996032702.456617,
+      "symbol": "PURRBED",
+      "top_pool": "FJTReLgoQtCQCa1t5gmVzWM2dwM2Aqgdw87mSBFRPpHN"
+    },
+    "v": 1
+  }
+}

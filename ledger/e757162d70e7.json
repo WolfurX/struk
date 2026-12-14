@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e757162d70e7a67dced643d27a550d9ecaa149bbd4ee879cfb7996e12b277ddc",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "eEAmurfmdtrWHzer6tY5NMnXPqTkueFPVPvnyhFJRAUAvQxbHJHqTc9uDZBj2fLCSs9KZM5cXNQpQdsFrs77dYT",
+    "slot": 480966859
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -68.2,
+      "checked_ts": 1797159789,
+      "fdv_usd": 10073.0,
+      "last_trade_ts": 1797159360
+    }
+  ],
+  "hash": "e757162d70e7a67dced643d27a550d9ecaa149bbd4ee879cfb7996e12b277ddc",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 31722.0,
+      "last_trade_age_s": 55
+    },
+    "checked_ts": 1797156094,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 33600.0,
+        "kind": "market_cap",
+        "lag_s": 55,
+        "observed": {
+          "high": 34763.31132716752,
+          "low": 23097.21496079263
+        },
+        "quote": "MC: $33.6k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 29.8,
+        "kind": "top10_pct",
+        "lag_s": 99,
+        "observed": {
+          "high": 29.7727,
+          "low": 29.7727
+        },
+        "quote": "Top 10: 29.8%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 99,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797155995,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89874"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 19546022601.0,
+          "first_pool_at": "2026-08-01T20:09:39Z",
+          "mint": "8ZPRaMvkePt1sByW1p11CX6WNpmPWyXBg5CVPL2KxV3p"
+        },
+        {
+          "fdv_usd": 17929745659.0,
+          "first_pool_at": "2026-08-01T20:06:04Z",
+          "mint": "CWLVZFyTfXvvVYR1eBu1gzzkVUAd7C5gzmysnZHQT8K9"
+        },
+        {
+          "fdv_usd": 17606022167.0,
+          "first_pool_at": "2026-08-01T20:05:26Z",
+          "mint": "G4LCowekxZNSD6YeGV6RX2uD9pZ87zLUvft12NMqyZhH"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797156094,
+      "slot": 480966851,
+      "supply": 963089649.088592
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797156093,
+        "path": "/onchain/networks/solana/tokens/HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797156093,
+        "path": "/onchain/networks/solana/tokens/HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump/info"
+      },
+      {
+        "fetched_ts": 1797156093,
+        "path": "/onchain/networks/solana/tokens/HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797156093,
+        "path": "/onchain/networks/solana/tokens/HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump/ohlcv/minute?aggregate=1&before_timestamp=1797155995&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797156094,
+        "path": "/onchain/networks/solana/tokens/HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump/ohlcv/hour?aggregate=1&before_timestamp=1797155995&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797156094,
+        "path": "/onchain/search/pools?query=Beaver&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8ee5739d36d4753f3cef1d9d4937874e4222cf2fab043abe730e7a61c39d2472",
+    "token": {
+      "mint": "HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump",
+      "name": "The Accomplished Beaver",
+      "supply": 1000000000.0,
+      "symbol": "Beaver",
+      "top_pool": "3otsMzmWwQnjgTk1cfKEHMeDLCVH91QfTwS48uMsE89L"
+    },
+    "v": 1
+  }
+}

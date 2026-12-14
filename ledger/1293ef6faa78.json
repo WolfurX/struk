@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1293ef6faa78a57d6dff7efbca4c0683f754db187a8d76acd04f19f45393bd5c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2jBBh8CcVVRPb8C5KJKWYSJYWt8qGezrXtoMtrawDjniyCMWD2mAxgsxX76xERCdmH1x3cSywh8FKKnukAebuuWA",
+    "slot": 478549805
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 50.0,
+      "checked_ts": 1796642312,
+      "fdv_usd": 26886.0,
+      "last_trade_ts": 1796640480
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 117.2,
+      "checked_ts": 1796724962,
+      "fdv_usd": 38927.0,
+      "last_trade_ts": 1796638920
+    }
+  ],
+  "hash": "1293ef6faa78a57d6dff7efbca4c0683f754db187a8d76acd04f19f45393bd5c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 17923.0,
+      "last_trade_age_s": 7
+    },
+    "checked_ts": 1796638622,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12200.0,
+        "kind": "market_cap",
+        "lag_s": 7,
+        "observed": {
+          "high": 19949.1311559734,
+          "low": 6475.269180693177
+        },
+        "quote": "MC: $12.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796638507,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123723"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 1653095157.0,
+          "first_pool_at": "2026-09-27T05:52:04Z",
+          "mint": "F6KkTuEQN8XX9ZwdmZBkB96WvDg8YGrNNzLRXqpLJTd6"
+        },
+        {
+          "fdv_usd": 1377579455.0,
+          "first_pool_at": "2026-05-25T09:26:19Z",
+          "mint": "9SWXdXDVPCXnKty7XmzzaQoPGSKFtZSeKt45EkhtCYSR"
+        },
+        {
+          "fdv_usd": 973052106.0,
+          "first_pool_at": "2026-07-04T04:49:48Z",
+          "mint": "CRRBSyLXExdADErrbm8sPnJe8nFeqY5P4gZA9Py8tdyJ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796638622,
+      "slot": 478549799,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796638622,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796638622,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/info"
+      },
+      {
+        "fetched_ts": 1796638622,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796638622,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/ohlcv/minute?aggregate=1&before_timestamp=1796638507&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796638622,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/ohlcv/hour?aggregate=1&before_timestamp=1796638507&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796638622,
+        "path": "/onchain/search/pools?query=ZEC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "89ed6cc8e62c06e7df1849189c8a5cd8565e1fe324a3b624bc9196dcca06a1b7",
+    "token": {
+      "mint": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+      "name": "Zesty Estrogenic Coin",
+      "supply": 1000000000.0,
+      "symbol": "ZEC",
+      "top_pool": "FQvy69QWrGYUjuu5tAmUN2j8Hpf6JiMAetMpJC9Td15m"
+    },
+    "v": 1
+  }
+}

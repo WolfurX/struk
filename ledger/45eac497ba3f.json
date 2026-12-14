@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:45eac497ba3f3383377ca3bca8077c0ec3de4b70805e304e0dd6b8a1a53359be",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "48yWXGV26erR74KrcqFTgmrJQbmzEySoFzhkVdJxbD7dzhNaKeKPtTnxDLbA96rc2H1cy4qMT96BmqXJy2VNbZ5y",
+    "slot": 480935172
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -74.5,
+      "checked_ts": 1797153011,
+      "fdv_usd": 1731.0,
+      "last_trade_ts": 1797152700
+    }
+  ],
+  "hash": "45eac497ba3f3383377ca3bca8077c0ec3de4b70805e304e0dd6b8a1a53359be",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 6783.0,
+      "last_trade_age_s": 53
+    },
+    "checked_ts": 1797149297,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12300.0,
+        "kind": "market_cap",
+        "lag_s": 53,
+        "observed": {
+          "high": 13947.42314712443,
+          "low": 2446.583019192576
+        },
+        "quote": "MC: $12.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797149273,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126605"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 51845.0,
+          "first_pool_at": "2026-12-13T08:06:36Z",
+          "mint": "BWpzNFVuBiwRWVLwKV8WwK3WRZwHpR2K7gkBheF1RABw"
+        },
+        {
+          "fdv_usd": 16587.0,
+          "first_pool_at": "2026-12-13T08:07:35Z",
+          "mint": "3gFVea9FGbbwPxxqoeKmDGKdFg5wKzkb5ZD57ySVkgLs"
+        },
+        {
+          "fdv_usd": 10510.0,
+          "first_pool_at": "2026-12-13T08:03:54Z",
+          "mint": "9Snp4MiofEq7pK5bN8fQPC8LgzR6mgFZaV35qoToDksw"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797149297,
+      "slot": 480935163,
+      "supply": 999999999.999999
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797149296,
+        "path": "/onchain/networks/solana/tokens/Cm8Q7CEvL6n5k5GaTwLhzv9AccU6zebtC8EvxvAMpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797149296,
+        "path": "/onchain/networks/solana/tokens/Cm8Q7CEvL6n5k5GaTwLhzv9AccU6zebtC8EvxvAMpump/info"
+      },
+      {
+        "fetched_ts": 1797149296,
+        "path": "/onchain/networks/solana/tokens/Cm8Q7CEvL6n5k5GaTwLhzv9AccU6zebtC8EvxvAMpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797149297,
+        "path": "/onchain/networks/solana/tokens/Cm8Q7CEvL6n5k5GaTwLhzv9AccU6zebtC8EvxvAMpump/ohlcv/minute?aggregate=1&before_timestamp=1797149273&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797149297,
+        "path": "/onchain/networks/solana/tokens/Cm8Q7CEvL6n5k5GaTwLhzv9AccU6zebtC8EvxvAMpump/ohlcv/hour?aggregate=1&before_timestamp=1797149273&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797149297,
+        "path": "/onchain/search/pools?query=BUNK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d10dffb1366aef09ec816dd57e2b2c045a54d5f35ed0450ea7a9a1a18fc890f6",
+    "token": {
+      "mint": "Cm8Q7CEvL6n5k5GaTwLhzv9AccU6zebtC8EvxvAMpump",
+      "name": "Bunkercoin",
+      "supply": 1000000000.0,
+      "symbol": "BUNK",
+      "top_pool": "HC7U5c6B2BaGnkE3xjvCz2LKTNajYMoSLQqKBLsBrbke"
+    },
+    "v": 1
+  }
+}

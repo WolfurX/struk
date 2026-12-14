@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2758424fca1a4477e3999599600a920fa9b66e2bc92f0d7fdc1da635f95c394e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5zc69WuV2cgw3M63DFJn8fgaeqd7pKtEb1TT4q13Z8iggDvpSf9uxjwTeriuwpK1G8q7gvAuk6FqMYJZXji3CzmL",
+    "slot": 480536597
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.2,
+      "checked_ts": 1797067472,
+      "fdv_usd": 1258.0,
+      "last_trade_ts": 1797067260
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.3,
+      "checked_ts": 1797150224,
+      "fdv_usd": 1212.0,
+      "last_trade_ts": 1797140340
+    }
+  ],
+  "hash": "2758424fca1a4477e3999599600a920fa9b66e2bc92f0d7fdc1da635f95c394e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44154.0,
+      "last_trade_age_s": 55
+    },
+    "checked_ts": 1797063771,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 45700.0,
+        "kind": "market_cap",
+        "lag_s": 55,
+        "observed": {
+          "high": 80332.01058441366,
+          "low": 24999.343354286706
+        },
+        "quote": "MC: $45.7k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 12.7,
+        "kind": "top10_pct",
+        "lag_s": 56,
+        "observed": {
+          "high": 9.8464,
+          "low": 9.8464
+        },
+        "quote": "Top 10: 12.7%",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 56,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797063715,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89794"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 1650.0,
+          "first_pool_at": "2026-12-12T06:14:15Z",
+          "mint": "9Hec26cJnkYNaeNfibQWat3RVH1PeWLekggsmJJvpump"
+        },
+        {
+          "fdv_usd": 1648.0,
+          "first_pool_at": "2026-12-12T05:12:43Z",
+          "mint": "6eVEgoKMAtEziMpmvoHwZVW4DZxWntZopyH5Mia5pump"
+        },
+        {
+          "fdv_usd": 1645.0,
+          "first_pool_at": "2026-12-12T05:13:51Z",
+          "mint": "8rXKsb8sNS24twg9BmjPNjVgUhWjuJmBA25Giatapump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797063771,
+      "slot": 480536589,
+      "supply": 957975557.709278
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797063771,
+        "path": "/onchain/networks/solana/tokens/ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797063771,
+        "path": "/onchain/networks/solana/tokens/ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump/info"
+      },
+      {
+        "fetched_ts": 1797063771,
+        "path": "/onchain/networks/solana/tokens/ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797063771,
+        "path": "/onchain/networks/solana/tokens/ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump/ohlcv/minute?aggregate=1&before_timestamp=1797063715&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797063771,
+        "path": "/onchain/networks/solana/tokens/ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump/ohlcv/hour?aggregate=1&before_timestamp=1797063715&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797063771,
+        "path": "/onchain/search/pools?query=MOMMALIEN&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4a749c7a03249bf64f6dc5f83b0d3747813e4354b62c7ad3bd345bac20546b47",
+    "token": {
+      "mint": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+      "name": "MOMMALIEN",
+      "supply": 972543317.77114,
+      "symbol": "MOMMALIEN",
+      "top_pool": "53aQC6kcTqqPgzD3ycmFddEHokCW7XtUbmJvtMx9MgCp"
+    },
+    "v": 1
+  }
+}

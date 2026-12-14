@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b3a01f7a728875a54a104240ff3b3b171e2f8f25ada331db7b458dee833ae1a5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3RQNpFgrupxtkEcA53uD5s46qxLAEHBkyVHHVA5KqLi6Yo2bWwwpp6LkStjtdWjHpBEcEbGhxoPZUMMkW616zAu3",
+    "slot": 480703414
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 69.5,
+      "checked_ts": 1797103263,
+      "fdv_usd": 78848.0,
+      "last_trade_ts": 1797103020
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -19.8,
+      "checked_ts": 1797186178,
+      "fdv_usd": 37311.0,
+      "last_trade_ts": 1797185820
+    }
+  ],
+  "hash": "b3a01f7a728875a54a104240ff3b3b171e2f8f25ada331db7b458dee833ae1a5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 46511.0,
+      "last_trade_age_s": 51
+    },
+    "checked_ts": 1797099553,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 50725.02,
+        "kind": "market_cap",
+        "lag_s": 51,
+        "observed": {
+          "high": 69375.18739713643,
+          "low": 19372.02165673778
+        },
+        "quote": "Market Cap: $50,725.02",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1797099471,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115973"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 108682.0,
+          "first_pool_at": "2026-12-12T18:13:53Z",
+          "mint": "FTAqFybWYknXF8SPcN65Y4aV36f4TcBphUvBkWF8xB7p"
+        },
+        {
+          "fdv_usd": 85721.0,
+          "first_pool_at": "2026-12-12T18:11:11Z",
+          "mint": "9MpPx51g1RwCFNfGiaFob9gACcvw9XcmkQ9Rio7QgYxr"
+        },
+        {
+          "fdv_usd": 65405.0,
+          "first_pool_at": "2026-12-12T18:10:45Z",
+          "mint": "5qR9G6oFcLUPHdseSa8XjrciizGq3mZxJ1bKeBHUfCkk"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797099553,
+      "slot": 480703406,
+      "supply": 969662797.044553
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797099552,
+        "path": "/onchain/networks/solana/tokens/8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797099552,
+        "path": "/onchain/networks/solana/tokens/8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs/info"
+      },
+      {
+        "fetched_ts": 1797099552,
+        "path": "/onchain/networks/solana/tokens/8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797099553,
+        "path": "/onchain/networks/solana/tokens/8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs/ohlcv/minute?aggregate=1&before_timestamp=1797099471&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797099553,
+        "path": "/onchain/networks/solana/tokens/8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs/ohlcv/hour?aggregate=1&before_timestamp=1797099471&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797099553,
+        "path": "/onchain/search/pools?query=Krillion&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0fae4f31392a263d73d1e0b3fdb40598b6128820da1245f53b010ab7d2d75322",
+    "token": {
+      "mint": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
+      "name": "One In A Krillion",
+      "supply": 992098752.475678,
+      "symbol": "Krillion",
+      "top_pool": "2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:94aaacca6260611fd826baaf0ca321727bb602ad32b98172e3d3161354f50631",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4emNEh6MNRiaUwXF9VNkSZfaNJtUxBUunx7DgbDEB45hfWWKem7uZvmjhtJ9jVbqJrx9mCLUZjWkFzGhXf5gHcUJ",
+    "slot": 479795910
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -44.3,
+      "checked_ts": 1796908615,
+      "fdv_usd": 14609.0,
+      "last_trade_ts": 1796908440
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -94.0,
+      "checked_ts": 1796991381,
+      "fdv_usd": 1569.0,
+      "last_trade_ts": 1796990160
+    }
+  ],
+  "hash": "94aaacca6260611fd826baaf0ca321727bb602ad32b98172e3d3161354f50631",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 26221.0,
+      "last_trade_age_s": 10
+    },
+    "checked_ts": 1796904923,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 35100.0,
+        "kind": "market_cap",
+        "lag_s": 10,
+        "observed": {
+          "high": 37723.75351091736,
+          "low": 17350.909740597515
+        },
+        "quote": "MC: $35.1k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 23.1,
+        "kind": "top10_pct",
+        "lag_s": 73,
+        "observed": null,
+        "quote": "Top 10: 23.1%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 73,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796904850,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89653"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 157074.0,
+          "first_pool_at": "2026-12-10T12:11:53Z",
+          "mint": "5Pt2ATbvftMCZPK6PZtbEwoJ5y4zftMdVDWhkK5DoNhA"
+        },
+        {
+          "fdv_usd": 125688.0,
+          "first_pool_at": "2026-12-10T12:08:56Z",
+          "mint": "AWKsu6bMNeh6fCcMvpSUag8ZV2foZ3eh5HmoefckLfTR"
+        },
+        {
+          "fdv_usd": 90291.0,
+          "first_pool_at": "2026-12-10T12:08:48Z",
+          "mint": "2ERmofEQxztkrCVY44vkr6hraicFNt6MPn2RQ1GQ2Ev5"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796904923,
+      "slot": 479795903,
+      "supply": 956518208.012362
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796904922,
+        "path": "/onchain/networks/solana/tokens/EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796904922,
+        "path": "/onchain/networks/solana/tokens/EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump/info"
+      },
+      {
+        "fetched_ts": 1796904923,
+        "path": "/onchain/networks/solana/tokens/EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796904923,
+        "path": "/onchain/networks/solana/tokens/EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump/ohlcv/minute?aggregate=1&before_timestamp=1796904850&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796904923,
+        "path": "/onchain/networks/solana/tokens/EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump/ohlcv/hour?aggregate=1&before_timestamp=1796904850&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796904923,
+        "path": "/onchain/search/pools?query=Snowball&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "094171e33f8c458284498303c9ec73060bd4e7ab1287babfbd2832754dbcf804",
+    "token": {
+      "mint": "EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump",
+      "name": "Snowball",
+      "supply": 999999999.999024,
+      "symbol": "Snowball",
+      "top_pool": "4xbSafhbh7zkaYsj32PJVkHFtvXHafA5aQuA7JcfLGjW"
+    },
+    "v": 1
+  }
+}

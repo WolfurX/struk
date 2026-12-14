@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:686c9b78efb144ae642858b49d73812f8b8c87060766b4394cd3ac8143bf6815",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5XnwTbeqEXhHFCKEdmccSSwQQ7Hcjcdeg7BBPxy9Vugi51AV1eJ7HhnnzniyreHUkrjaf7mK4fGvqqvkKf54edNy",
+    "slot": 478552719
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -30.9,
+      "checked_ts": 1796642926,
+      "fdv_usd": 26886.0,
+      "last_trade_ts": 1796640480
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 0.0,
+      "checked_ts": 1796725578,
+      "fdv_usd": 38927.0,
+      "last_trade_ts": 1796638920
+    }
+  ],
+  "hash": "686c9b78efb144ae642858b49d73812f8b8c87060766b4394cd3ac8143bf6815",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38927.0,
+      "last_trade_age_s": 157
+    },
+    "checked_ts": 1796639242,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 43279.28,
+        "kind": "market_cap",
+        "lag_s": 157,
+        "observed": {
+          "high": 38927.23334400857,
+          "low": 7974.655044235373
+        },
+        "quote": "Market Cap: $43,279.28",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796639077,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115332"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 1653095157.0,
+          "first_pool_at": "2026-09-27T05:52:04Z",
+          "mint": "F6KkTuEQN8XX9ZwdmZBkB96WvDg8YGrNNzLRXqpLJTd6"
+        },
+        {
+          "fdv_usd": 1377579455.0,
+          "first_pool_at": "2026-05-25T09:26:19Z",
+          "mint": "9SWXdXDVPCXnKty7XmzzaQoPGSKFtZSeKt45EkhtCYSR"
+        },
+        {
+          "fdv_usd": 973052106.0,
+          "first_pool_at": "2026-07-04T04:49:48Z",
+          "mint": "CRRBSyLXExdADErrbm8sPnJe8nFeqY5P4gZA9Py8tdyJ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796639242,
+      "slot": 478552713,
+      "supply": 962182609.225777
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796639242,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796639242,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/info"
+      },
+      {
+        "fetched_ts": 1796639242,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796639242,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/ohlcv/minute?aggregate=1&before_timestamp=1796639077&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796639242,
+        "path": "/onchain/networks/solana/tokens/6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump/ohlcv/hour?aggregate=1&before_timestamp=1796639077&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796639242,
+        "path": "/onchain/search/pools?query=ZEC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4bb2ce863f234aea2f20ac855649558433b8f8554b62438510ce85a5cee4bc7e",
+    "token": {
+      "mint": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+      "name": "Zesty Estrogenic Coin",
+      "supply": 1000000000.0,
+      "symbol": "ZEC",
+      "top_pool": "FQvy69QWrGYUjuu5tAmUN2j8Hpf6JiMAetMpJC9Td15m"
+    },
+    "v": 1
+  }
+}

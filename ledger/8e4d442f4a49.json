@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8e4d442f4a49c791c8d88979362903e1a87215196e7ea5bcf64afbed6b895ab7",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "F1NQoNwJaMJL5jrAyWeMPfTwRpsqsEbBgdWwQbvg7YR67JXJMcU2hdfnGieXeLUbBQ6x7hKsHtfFtBvZPWjEgUg",
+    "slot": 481079339
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -30.2,
+      "checked_ts": 1797183685,
+      "fdv_usd": 30382.0,
+      "last_trade_ts": 1797183480
+    }
+  ],
+  "hash": "8e4d442f4a49c791c8d88979362903e1a87215196e7ea5bcf64afbed6b895ab7",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 43524.0,
+      "last_trade_age_s": 58
+    },
+    "checked_ts": 1797180266,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 62500.0,
+        "kind": "market_cap",
+        "lag_s": 58,
+        "observed": {
+          "high": 99287.6327885739,
+          "low": 24109.701397610388
+        },
+        "quote": "MC: $62.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797179998,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126722"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 169826.0,
+          "first_pool_at": "2026-12-13T16:34:32Z",
+          "mint": "2Dx2wopLy9vzQSZGWQhWRQXZhu3Wsqx5nDSWUDyM7Apt"
+        },
+        {
+          "fdv_usd": 129803.0,
+          "first_pool_at": "2026-12-13T16:37:44Z",
+          "mint": "7DJeU4GLbXoWh4dfSZd7PX2Je2JFugCpbXh7iv1vuKpv"
+        },
+        {
+          "fdv_usd": 103826.0,
+          "first_pool_at": "2026-12-13T16:38:20Z",
+          "mint": "FVGi8VTmHeA24BnhPJ9pLnjFbV25ahDSAtMpfKgdveFm"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797180266,
+      "slot": 481079332,
+      "supply": 982203783.813013
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797180265,
+        "path": "/onchain/networks/solana/tokens/5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797180266,
+        "path": "/onchain/networks/solana/tokens/5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump/info"
+      },
+      {
+        "fetched_ts": 1797180266,
+        "path": "/onchain/networks/solana/tokens/5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797180266,
+        "path": "/onchain/networks/solana/tokens/5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump/ohlcv/minute?aggregate=1&before_timestamp=1797179998&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797180266,
+        "path": "/onchain/networks/solana/tokens/5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump/ohlcv/hour?aggregate=1&before_timestamp=1797179998&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797180266,
+        "path": "/onchain/search/pools?query=HUMANS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0573c361aeadea47e0dd27fa42bc3c547dccac941e6b65a4d9567b1eb8b1811e",
+    "token": {
+      "mint": "5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump",
+      "name": "Humans.Day",
+      "supply": 983735159.348352,
+      "symbol": "HUMANS",
+      "top_pool": "2ZPjnqhhfvh2eaeAUJh5xDYwPym5sfv8DHXmJyyTv8u2"
+    },
+    "v": 1
+  }
+}

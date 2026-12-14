@@ -1,0 +1,133 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d68e603f633cf7eca108b92d803fa6fc1eac9b086bcf9c4b1badd78dfbc1fef0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3AHFWTywFVVmKpqru27aW4bQhDWba7UTLFhX6qjtzLDVEcrHVNXcHsBQe6drQBpaWZm4fS21Rrsekp2szQmd3gnD",
+    "slot": 478474566
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -13.2,
+      "checked_ts": 1796626299,
+      "fdv_usd": 20075.0,
+      "last_trade_ts": 1796625960
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 29.8,
+      "checked_ts": 1796708979,
+      "fdv_usd": 30004.0,
+      "last_trade_ts": 1796708760
+    },
+    {
+      "after_s": 604800,
+      "change_pct": 11.3,
+      "checked_ts": 1797227360,
+      "fdv_usd": 25729.0,
+      "last_trade_ts": 1797226080
+    }
+  ],
+  "hash": "d68e603f633cf7eca108b92d803fa6fc1eac9b086bcf9c4b1badd78dfbc1fef0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 23119.0,
+      "last_trade_age_s": 119
+    },
+    "checked_ts": 1796622611,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 22400.0,
+        "kind": "market_cap",
+        "lag_s": 119,
+        "observed": {
+          "high": 26498.834666682644,
+          "low": 20733.155875118642
+        },
+        "quote": "MC: $22.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 26.7,
+        "kind": "top10_pct",
+        "lag_s": 192,
+        "observed": {
+          "high": 25.6077,
+          "low": 25.6077
+        },
+        "quote": "Top 10: 26.7%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 192,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796622419,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89396"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796622611,
+      "slot": 478474560,
+      "supply": 960462725.652609
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796622611,
+        "path": "/onchain/networks/solana/tokens/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796622611,
+        "path": "/onchain/networks/solana/tokens/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump/info"
+      },
+      {
+        "fetched_ts": 1796622611,
+        "path": "/onchain/networks/solana/tokens/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796622611,
+        "path": "/onchain/networks/solana/tokens/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump/ohlcv/minute?aggregate=1&before_timestamp=1796622419&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796622611,
+        "path": "/onchain/networks/solana/tokens/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump/ohlcv/hour?aggregate=1&before_timestamp=1796622419&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796622611,
+        "path": "/onchain/search/pools?query=LITBARB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8f3d62a2e895bf099b75e231bb5ec467d6952077065120da259952742fde4420",
+    "token": {
+      "mint": "CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump",
+      "name": "Lit Barbie",
+      "supply": 1000000000.0,
+      "symbol": "LITBARB",
+      "top_pool": "9xjuzLkxw2L4jaHqQVvCHr9JAfNoKj6Ys7N5XC5xQVyR"
+    },
+    "v": 1
+  }
+}

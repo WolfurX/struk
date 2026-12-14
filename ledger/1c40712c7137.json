@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1c40712c7137129c1165f6156df5e61071662af554b44906151b479bb6d10947",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "NJmaV2fbgiFoFCiUFhQCGEBDnUcuK4pdWsWa3uUCPPrTuG22rVicDCsrS29riSgd7aAGkSxWDhiNmJwBikPsqTK",
+    "slot": 479680620
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 1.5,
+      "checked_ts": 1796883608,
+      "fdv_usd": 14044.0,
+      "last_trade_ts": 1796882700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -16.1,
+      "checked_ts": 1796966400,
+      "fdv_usd": 11606.0,
+      "last_trade_ts": 1796966100
+    }
+  ],
+  "hash": "1c40712c7137129c1165f6156df5e61071662af554b44906151b479bb6d10947",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13834.0,
+      "last_trade_age_s": 15
+    },
+    "checked_ts": 1796880223,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13736.0,
+        "kind": "market_cap",
+        "lag_s": 15,
+        "observed": {
+          "high": 13834.404289667076,
+          "low": 10675.110214983342
+        },
+        "quote": "MC $13,736",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796879775,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107752"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796880223,
+      "slot": 479680613,
+      "supply": 953736378.58502
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796880223,
+        "path": "/onchain/networks/solana/tokens/DvNcJZTiSMD1RBCtZ2J31mh7s42CVCwrzGapv1Lypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796880223,
+        "path": "/onchain/networks/solana/tokens/DvNcJZTiSMD1RBCtZ2J31mh7s42CVCwrzGapv1Lypump/info"
+      },
+      {
+        "fetched_ts": 1796880223,
+        "path": "/onchain/networks/solana/tokens/DvNcJZTiSMD1RBCtZ2J31mh7s42CVCwrzGapv1Lypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796880223,
+        "path": "/onchain/networks/solana/tokens/DvNcJZTiSMD1RBCtZ2J31mh7s42CVCwrzGapv1Lypump/ohlcv/minute?aggregate=1&before_timestamp=1796879775&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796880223,
+        "path": "/onchain/networks/solana/tokens/DvNcJZTiSMD1RBCtZ2J31mh7s42CVCwrzGapv1Lypump/ohlcv/hour?aggregate=1&before_timestamp=1796879775&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796880224,
+        "path": "/onchain/search/pools?query=MICRO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b62263451dd5acf4256baa257421b4cfc7d7ef1a4ea1f99ce3a61d48344bc8c3",
+    "token": {
+      "mint": "DvNcJZTiSMD1RBCtZ2J31mh7s42CVCwrzGapv1Lypump",
+      "name": "Microcat",
+      "supply": 953736378.58502,
+      "symbol": "MICRO",
+      "top_pool": "mnnen34cBuJJ7Pvfdb2PN7WHgRvCMzcTej4bAgUiXob"
+    },
+    "v": 1
+  }
+}

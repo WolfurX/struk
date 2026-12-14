@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:108d5ea913e2d98bbf4b685d45c15f09e7fb3bdbbd3e8856b87591dd1ad308ad",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4SJ7CMExMmPSh6TRYtpbzE45RBfyYamTvitkXW9Tu5ms8eSayTXAWUpkzBs3P2arB2ortDyoJVGUeTLjUcJJfKWH",
+    "slot": 478575824
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -81.6,
+      "checked_ts": 1796647865,
+      "fdv_usd": 7102.0,
+      "last_trade_ts": 1796647680
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.4,
+      "checked_ts": 1796730523,
+      "fdv_usd": 1791.0,
+      "last_trade_ts": 1796725140
+    }
+  ],
+  "hash": "108d5ea913e2d98bbf4b685d45c15f09e7fb3bdbbd3e8856b87591dd1ad308ad",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38587.0,
+      "last_trade_age_s": 40
+    },
+    "checked_ts": 1796644159,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 35600.0,
+        "kind": "market_cap",
+        "lag_s": 40,
+        "observed": {
+          "high": 46872.5457995018,
+          "low": 20399.86309759552
+        },
+        "quote": "MC: $35.6k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 23.0,
+        "kind": "top10_pct",
+        "lag_s": 39,
+        "observed": null,
+        "quote": "Top 10: 23.0%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 39,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796644120,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89408"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 64317.0,
+          "first_pool_at": "2026-12-07T11:44:13Z",
+          "mint": "9DLzQaRb2bhL87k4FHE1VB4qjh4NEsXKn782kWSvocgM"
+        },
+        {
+          "fdv_usd": 1887.0,
+          "first_pool_at": "2026-12-07T11:35:06Z",
+          "mint": "5EiWq7ziymsQHHgkjbFrcNZfcCtYvJUaU5coZrHKpump"
+        },
+        {
+          "fdv_usd": 1860.0,
+          "first_pool_at": "2026-08-25T23:10:40Z",
+          "mint": "CrZbvSmX6NSzuhLKrP8J2QmY9G8briW14mYaVqXSvwaS"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796644159,
+      "slot": 478575818,
+      "supply": 966584328.000359
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796644158,
+        "path": "/onchain/networks/solana/tokens/5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796644158,
+        "path": "/onchain/networks/solana/tokens/5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump/info"
+      },
+      {
+        "fetched_ts": 1796644159,
+        "path": "/onchain/networks/solana/tokens/5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796644159,
+        "path": "/onchain/networks/solana/tokens/5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump/ohlcv/minute?aggregate=1&before_timestamp=1796644120&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796644159,
+        "path": "/onchain/networks/solana/tokens/5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump/ohlcv/hour?aggregate=1&before_timestamp=1796644120&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796644159,
+        "path": "/onchain/search/pools?query=Marcello&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "230f37426ba2bcf22b0cd3cc39b5e48da452f1248d8a9c23631fe76e6aa9495f",
+    "token": {
+      "mint": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+      "name": "The Artist",
+      "supply": 999999999.999,
+      "symbol": "Marcello",
+      "top_pool": "9bww2WZL9dUhZnSiBzNhi2UNYx5Ah8YrCjNGi82jwcfW"
+    },
+    "v": 1
+  }
+}

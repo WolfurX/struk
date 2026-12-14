@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b9d59b05d865569676d0f98dccb7501b77ff45fbdf70ce106223755a8124dcd5",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4ZSHnuzHhmaxDRYFLwdxhaB7egtbgnFEMD6VLmtLB9WTAy48QdTuGybCbT7w3xiF8hkaNoMqkHnYq4GnmXrkhWNe",
+    "slot": 481046235
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -93.7,
+      "checked_ts": 1797176869,
+      "fdv_usd": 1462.0,
+      "last_trade_ts": 1797176400
+    }
+  ],
+  "hash": "b9d59b05d865569676d0f98dccb7501b77ff45fbdf70ce106223755a8124dcd5",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 23322.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1797173142,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13500.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 23642.506991254493,
+          "low": 6380.427134465805
+        },
+        "quote": "MC: $13.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797173003,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126688"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 98804458018.0,
+          "first_pool_at": "2025-06-14T07:04:39Z",
+          "mint": "5yAKgpVoBHmi9BocPazVDHqzwPLoyoqKcjnsVjakPUMP"
+        },
+        {
+          "fdv_usd": 7597006.0,
+          "first_pool_at": "2025-06-14T09:12:04Z",
+          "mint": "64c2o9zfMBkfdFgMe3UCzo8YqtTCfWEKcgJFgmuDA5mP"
+        },
+        {
+          "fdv_usd": 69198.0,
+          "first_pool_at": "2025-06-14T14:28:26Z",
+          "mint": "UsZkowww5H5m1RwmT1jEXbTZtgyxZ1a2g15268TFLXb"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797173142,
+      "slot": 481046225,
+      "supply": 983867609.590428
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797173142,
+        "path": "/onchain/networks/solana/tokens/F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797173142,
+        "path": "/onchain/networks/solana/tokens/F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump/info"
+      },
+      {
+        "fetched_ts": 1797173142,
+        "path": "/onchain/networks/solana/tokens/F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797173142,
+        "path": "/onchain/networks/solana/tokens/F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump/ohlcv/minute?aggregate=1&before_timestamp=1797173003&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797173142,
+        "path": "/onchain/networks/solana/tokens/F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump/ohlcv/hour?aggregate=1&before_timestamp=1797173003&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797173143,
+        "path": "/onchain/search/pools?query=Borders&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4eb7c7678bfc002fea34c84b17ea56753ac901fbda2620b5a6a82a3833dd44a0",
+    "token": {
+      "mint": "F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump",
+      "name": "Borders",
+      "supply": 999999999.999999,
+      "symbol": "Borders",
+      "top_pool": "HSMuyvyAC9LkBamqz86Rja5zGNJN6JrYDntF2NcAdvyR"
+    },
+    "v": 1
+  }
+}

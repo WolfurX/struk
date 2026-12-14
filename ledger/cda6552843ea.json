@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:cda6552843eafb0e138d0d01a57f074f9502d036294d29c203fc8dda86dc4ed2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4vJ9XuB8upcJXcCc3ApMfrtDFHBQZMLF7u4g2zhsAmAakouMFuyExHzjQgJCZTcv9W1oNKuzXZ1Dwv9wBuHzgafV",
+    "slot": 479657633
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -87.5,
+      "checked_ts": 1796878990,
+      "fdv_usd": 25873.0,
+      "last_trade_ts": 1796878740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.3,
+      "checked_ts": 1796961784,
+      "fdv_usd": 5558.0,
+      "last_trade_ts": 1796961300
+    }
+  ],
+  "hash": "cda6552843eafb0e138d0d01a57f074f9502d036294d29c203fc8dda86dc4ed2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 207441.0,
+      "last_trade_age_s": 32
+    },
+    "checked_ts": 1796875298,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 220000.0,
+        "kind": "market_cap",
+        "lag_s": 32,
+        "observed": {
+          "high": 268132.9154970875,
+          "low": 152584.9870928704
+        },
+        "quote": "MC: $220k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 17.9,
+        "kind": "top10_pct",
+        "lag_s": 126,
+        "observed": null,
+        "quote": "Top 10: 17.9%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 126,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796875172,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89621"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 255570.0,
+          "first_pool_at": "2026-12-10T03:46:02Z",
+          "mint": "A495hn8xpBt2BNDzgQdseRQHwBTj4UsWXzC4o8yx2JuL"
+        },
+        {
+          "fdv_usd": 146639.0,
+          "first_pool_at": "2026-12-10T03:50:45Z",
+          "mint": "7NvcSjuFQyrNCWEwD6yFJUBNZgEqhfraD76VPjt72sh4"
+        },
+        {
+          "fdv_usd": 127395.0,
+          "first_pool_at": "2026-12-10T03:56:54Z",
+          "mint": "79LqCo6rKPNvJP7yzghazf8dLUkyvSRMJnr2itvDGYbp"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796875298,
+      "slot": 479657628,
+      "supply": 947444549.423057
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796875297,
+        "path": "/onchain/networks/solana/tokens/4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796875298,
+        "path": "/onchain/networks/solana/tokens/4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump/info"
+      },
+      {
+        "fetched_ts": 1796875298,
+        "path": "/onchain/networks/solana/tokens/4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796875298,
+        "path": "/onchain/networks/solana/tokens/4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump/ohlcv/minute?aggregate=1&before_timestamp=1796875172&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796875298,
+        "path": "/onchain/networks/solana/tokens/4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump/ohlcv/hour?aggregate=1&before_timestamp=1796875172&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796875298,
+        "path": "/onchain/search/pools?query=QOGE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "fcda20266ca9b570097bddfc584d53d6bac48fc0b8d03719d40568518d5d8f51",
+    "token": {
+      "mint": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
+      "name": "Quantum Doge",
+      "supply": 1000000000.0,
+      "symbol": "QOGE",
+      "top_pool": "AtVn6s9uciXpzCKyw5hgTBKS8djSmuNxDZT1LgjdrnRp"
+    },
+    "v": 1
+  }
+}

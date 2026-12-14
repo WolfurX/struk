@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:94786d100663d61328f6fc6ed124c5799f0105d4196f8c765951ede772f7769d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "57Nb53zVziFSF4Xo5g9Kp9ZGMDuts2dxZfmu9nVuMArEimcLeCDxmziPBtDA1feNjcJCC7JmoEExRJ5GYt8HxbP5",
+    "slot": 478655538
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -30.4,
+      "checked_ts": 1796664829,
+      "fdv_usd": 18799.0,
+      "last_trade_ts": 1796664660
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -70.1,
+      "checked_ts": 1796747494,
+      "fdv_usd": 8069.0,
+      "last_trade_ts": 1796747340
+    }
+  ],
+  "hash": "94786d100663d61328f6fc6ed124c5799f0105d4196f8c765951ede772f7769d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 27020.0,
+      "last_trade_age_s": 20
+    },
+    "checked_ts": 1796661134,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 25900.0,
+        "kind": "market_cap",
+        "lag_s": 20,
+        "observed": {
+          "high": 30710.485100548125,
+          "low": 25477.995783041082
+        },
+        "quote": "MC: $25.9k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 19.9,
+        "kind": "top10_pct",
+        "lag_s": 54,
+        "observed": {
+          "high": 18.691200000000002,
+          "low": 18.691200000000002
+        },
+        "quote": "Top 10: 19.9%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 54,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796661080,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89429"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 16687.0,
+          "first_pool_at": "2026-12-07T13:24:26Z",
+          "mint": "BwNhtGdfFL5WRPnxE1FunRgzxqKpG5fGcpvKgigSz5NY"
+        },
+        {
+          "fdv_usd": 4264.0,
+          "first_pool_at": "2026-12-07T09:27:48Z",
+          "mint": "BAtxejcuBjH3Vf7WvbwEFo7xiG7iAZXQd78smB6Ypump"
+        },
+        {
+          "fdv_usd": 1940.0,
+          "first_pool_at": "2026-07-11T01:40:35Z",
+          "mint": "BKUX4PPHji6JbcADaQ6r6ir3o3ZeugRgurwkRnN2MTaP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796661134,
+      "slot": 478655532,
+      "supply": 959171858.112552
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796661133,
+        "path": "/onchain/networks/solana/tokens/71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796661133,
+        "path": "/onchain/networks/solana/tokens/71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump/info"
+      },
+      {
+        "fetched_ts": 1796661133,
+        "path": "/onchain/networks/solana/tokens/71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796661134,
+        "path": "/onchain/networks/solana/tokens/71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump/ohlcv/minute?aggregate=1&before_timestamp=1796661080&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796661134,
+        "path": "/onchain/networks/solana/tokens/71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump/ohlcv/hour?aggregate=1&before_timestamp=1796661080&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796661134,
+        "path": "/onchain/search/pools?query=Smug&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "0779352442f36186a615f061ec63435d6289e160cf40421b641fad9e5d721cbf",
+    "token": {
+      "mint": "71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump",
+      "name": "Smug Cat",
+      "supply": 999999999.999,
+      "symbol": "Smug",
+      "top_pool": "9MMEuEoKTZCL3ivaRiTrztVHcUN6k8EFUXbSvzazZoQh"
+    },
+    "v": 1
+  }
+}

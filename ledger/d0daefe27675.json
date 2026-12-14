@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d0daefe27675141991f346d6a26bfb74f74a4250e17047c4313bedbdfff6230f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "WUeE3BTaV79p2L14AALfNsUQN1ofhoeGKHrhXudheqaKWKgTcHRXSovm8kowv4rf6gnGVWsAdJtFn6HDoY52Pox",
+    "slot": 480874842
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.5,
+      "checked_ts": 1797140052,
+      "fdv_usd": 1421.0,
+      "last_trade_ts": 1797139860
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.5,
+      "checked_ts": 1797222733,
+      "fdv_usd": 1281.0,
+      "last_trade_ts": 1797179160
+    }
+  ],
+  "hash": "d0daefe27675141991f346d6a26bfb74f74a4250e17047c4313bedbdfff6230f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 264355.0,
+      "last_trade_age_s": 54
+    },
+    "checked_ts": 1797136359,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 292522.03,
+        "kind": "market_cap",
+        "lag_s": 54,
+        "observed": {
+          "high": 365057.6087505394,
+          "low": 115779.19934072299
+        },
+        "quote": "Now Marketcap: $40,564.72 To $292,522.03",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797136314,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116452"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 5564.0,
+          "first_pool_at": "2026-12-13T03:02:51Z",
+          "mint": "5WKoW9Bheef6x2zzRA2PYoahvEPNNXozH2by6Hzcpump"
+        },
+        {
+          "fdv_usd": 1619.0,
+          "first_pool_at": "2026-12-13T03:08:39Z",
+          "mint": "8wrjR93R7WXokHEnwzhun6YPsZ3o4Jpj4H9skxiDpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797136359,
+      "slot": 480874835,
+      "supply": 962208991.498416
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797136359,
+        "path": "/onchain/networks/solana/tokens/DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797136359,
+        "path": "/onchain/networks/solana/tokens/DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump/info"
+      },
+      {
+        "fetched_ts": 1797136359,
+        "path": "/onchain/networks/solana/tokens/DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797136359,
+        "path": "/onchain/networks/solana/tokens/DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump/ohlcv/minute?aggregate=1&before_timestamp=1797136314&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797136359,
+        "path": "/onchain/networks/solana/tokens/DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump/ohlcv/hour?aggregate=1&before_timestamp=1797136314&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797136359,
+        "path": "/onchain/search/pools?query=Jo%C3%A3o&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "24735ec7edb10334bc56a2354c6cd78f68f75888a1f06a65f01e90690e6a9873",
+    "token": {
+      "mint": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+      "name": "Gooning Santa",
+      "supply": 972102274.596656,
+      "symbol": "João",
+      "top_pool": "7otjkmLQJEmRSYmhqyH7xoyuvUhyqoKUmL3TWwArPDXN"
+    },
+    "v": 1
+  }
+}

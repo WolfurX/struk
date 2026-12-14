@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:75d1575bcd2d6f840b9ed8433b85ef6b199df4b310ba02c59e790fb192bd4a32",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4TYnUBF2T5WesEqEnZzghZiVRfNnEhUQWhN4AL4AAuWXyX7uT2B41mQ6DJNXtW1USAjTD2ZwCjJTujH39vZpZbPG",
+    "slot": 479684937
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 47.3,
+      "checked_ts": 1796884842,
+      "fdv_usd": 96171.0,
+      "last_trade_ts": 1796884560
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.0,
+      "checked_ts": 1796967633,
+      "fdv_usd": 1319.0,
+      "last_trade_ts": 1796949360
+    }
+  ],
+  "hash": "75d1575bcd2d6f840b9ed8433b85ef6b199df4b310ba02c59e790fb192bd4a32",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 65278.0,
+      "last_trade_age_s": 57
+    },
+    "checked_ts": 1796881150,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 56300.0,
+        "kind": "market_cap",
+        "lag_s": 57,
+        "observed": {
+          "high": 67123.81099672016,
+          "low": 42761.02013860972
+        },
+        "quote": "MC: $56.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796881017,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124970"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796881150,
+      "slot": 479684932,
+      "supply": 959160700.345054
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796881149,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796881149,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/info"
+      },
+      {
+        "fetched_ts": 1796881149,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796881149,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/ohlcv/minute?aggregate=1&before_timestamp=1796881017&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796881150,
+        "path": "/onchain/networks/solana/tokens/9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump/ohlcv/hour?aggregate=1&before_timestamp=1796881017&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796881150,
+        "path": "/onchain/search/pools?query=PURRBED&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7a642b815e0f752280260512b5ff17395cea5e7f0ea5ec30d752de14b8b7f187",
+    "token": {
+      "mint": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+      "name": "Purr Mattress",
+      "supply": 996032702.456617,
+      "symbol": "PURRBED",
+      "top_pool": "FJTReLgoQtCQCa1t5gmVzWM2dwM2Aqgdw87mSBFRPpHN"
+    },
+    "v": 1
+  }
+}

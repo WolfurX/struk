@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f7333df66bef94df30bd361fab2ade67afe100399870365fe7d4a21a652e85c4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "9YzB4EXdcsuSHDp3xgC2eyCDdTnyaDjHnWmifejrMyJqMXbmqUoT89VbxVTpuCgFZRrbPtn1WUMBUNtdw6xR2zp",
+    "slot": 480962523
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.9,
+      "checked_ts": 1797158861,
+      "fdv_usd": 1592.0,
+      "last_trade_ts": 1797158520
+    }
+  ],
+  "hash": "f7333df66bef94df30bd361fab2ade67afe100399870365fe7d4a21a652e85c4",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 76810.0,
+      "last_trade_age_s": 13
+    },
+    "checked_ts": 1797155164,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 82051.98,
+        "kind": "market_cap",
+        "lag_s": 13,
+        "observed": {
+          "high": 89767.62495021267,
+          "low": 52825.375192457395
+        },
+        "quote": "Now Marketcap: $40,669.55 To $82,051.98",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797155053,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116475"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 108425639.0,
+          "first_pool_at": "2026-08-30T15:07:10Z",
+          "mint": "7JZNC41VkQHh55FQ7o5NyMHvi3sgyXEXwTH5X3pHxE14"
+        },
+        {
+          "fdv_usd": 93645803.0,
+          "first_pool_at": "2026-07-31T04:53:54Z",
+          "mint": "At8bi5YmjjGreHRGsgLEFZbZJRrjzLcw4p8c7czgNF42"
+        },
+        {
+          "fdv_usd": 342526.0,
+          "first_pool_at": "2026-09-19T03:22:06Z",
+          "mint": "uniHfuPhEQSrtpzXpJZDCSq53yaejKKpNhFUiKoHKHV"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797155164,
+      "slot": 480962515,
+      "supply": 965434858.916473
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797155163,
+        "path": "/onchain/networks/solana/tokens/79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797155163,
+        "path": "/onchain/networks/solana/tokens/79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump/info"
+      },
+      {
+        "fetched_ts": 1797155163,
+        "path": "/onchain/networks/solana/tokens/79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797155163,
+        "path": "/onchain/networks/solana/tokens/79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump/ohlcv/minute?aggregate=1&before_timestamp=1797155053&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797155164,
+        "path": "/onchain/networks/solana/tokens/79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump/ohlcv/hour?aggregate=1&before_timestamp=1797155053&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797155164,
+        "path": "/onchain/search/pools?query=Uni&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "69f86296c5ffa3198e1d11683470309c290495547c1e48fcccdc00f28da7008f",
+    "token": {
+      "mint": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump",
+      "name": "ウニちゃん",
+      "supply": 1000000000.0,
+      "symbol": "Uni",
+      "top_pool": "FDd2roBN6bei9YU1rUpSzVcdXsHB94SfgJAPBqdQmhuj"
+    },
+    "v": 1
+  }
+}

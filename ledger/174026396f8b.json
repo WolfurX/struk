@@ -1,0 +1,110 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:174026396f8baea5e0d84c9f390c7b4d88f5c8d235c9e5d5bf6899e14a0fde0d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3K5D8xiHNZNhX8Qw8sQkCCk7qHByvk9rGmrV9W1G69G5pPRL4pmvqTF5C8CD593J69F7bbNSpdFpH5XmymWo9wdA",
+    "slot": 481212396
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.1,
+      "checked_ts": 1797212550,
+      "fdv_usd": 1070.0,
+      "last_trade_ts": 1797211320
+    }
+  ],
+  "hash": "174026396f8baea5e0d84c9f390c7b4d88f5c8d235c9e5d5bf6899e14a0fde0d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37505.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1797208841,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 38450.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 42005.882003531646,
+          "low": 23693.380967467278
+        },
+        "quote": "MC $38,450",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 451.0,
+        "kind": "holders",
+        "lag_s": 153,
+        "observed": null,
+        "quote": "Holders: 451",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797208688,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108475"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 113300355.0,
+          "first_pool_at": "2023-11-20T20:10:04Z",
+          "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797208841,
+      "slot": 481212380,
+      "supply": 978482768.9804
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797208840,
+        "path": "/onchain/networks/solana/tokens/2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797208841,
+        "path": "/onchain/networks/solana/tokens/2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump/info"
+      },
+      {
+        "fetched_ts": 1797208841,
+        "path": "/onchain/networks/solana/tokens/2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797208841,
+        "path": "/onchain/networks/solana/tokens/2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump/ohlcv/minute?aggregate=1&before_timestamp=1797208688&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797208841,
+        "path": "/onchain/networks/solana/tokens/2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump/ohlcv/hour?aggregate=1&before_timestamp=1797208688&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797208842,
+        "path": "/onchain/search/pools?query=WIF&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7dd89ed807797fd5e62735fdfd6bfb9b288e6069659f725ae152c3f2ed21d74b",
+    "token": {
+      "mint": "2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump",
+      "name": "Wallahi Im Fucked",
+      "supply": 987426740.387832,
+      "symbol": "WIF",
+      "top_pool": "Bqv2EaHxPAESuWEjxumQV1AAGhAArtkBwadQBig5REMe"
+    },
+    "v": 1
+  }
+}

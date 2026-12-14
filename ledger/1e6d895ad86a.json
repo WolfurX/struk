@@ -1,0 +1,122 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1e6d895ad86aed85ebe5d8cc268568bc4abeec99e5c943d9f70e0668bbfedafe",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5MgCVTtSmTrDGYxuBG56webGU9cviDV5cQGMUURZqkXxvVzmaN78Auh3r9F2Gj5JCMT3HXvSD3NhJEeyQ1mYxXdg",
+    "slot": 480056581
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1796963940,
+      "fdv_usd": 42488.0,
+      "last_trade_ts": 1796960100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -50.3,
+      "checked_ts": 1797046834,
+      "fdv_usd": 21102.0,
+      "last_trade_ts": 1796981760
+    }
+  ],
+  "hash": "1e6d895ad86aed85ebe5d8cc268568bc4abeec99e5c943d9f70e0668bbfedafe",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42488.0,
+      "last_trade_age_s": 67
+    },
+    "checked_ts": 1796960834,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 46644.0,
+        "kind": "market_cap",
+        "lag_s": 67,
+        "observed": {
+          "high": 42487.81148087641,
+          "low": 33207.58115002834
+        },
+        "quote": "MC $46,644",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 54.0,
+        "kind": "holders",
+        "lag_s": 667,
+        "observed": null,
+        "quote": "Holders: 54",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796960167,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107939"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 3340.0,
+          "first_pool_at": "2024-05-12T20:10:57Z",
+          "mint": "sq2b3yztnjcdEcAo6mJxATrsNe9zPRccu9PGACUCCPH"
+        },
+        {
+          "fdv_usd": 2224.0,
+          "first_pool_at": "2026-12-07T09:42:43Z",
+          "mint": "3CZKoQAPV23vSk5fcqPZZnTj4NbaBnUHDqkWPpkjdczS"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796960834,
+      "slot": 480056575,
+      "supply": 910783.806179
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796960833,
+        "path": "/onchain/networks/solana/tokens/7J16VfDuCXWRsUy5USCmqsJEzfmG3ebXeQgUjhyJpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796960833,
+        "path": "/onchain/networks/solana/tokens/7J16VfDuCXWRsUy5USCmqsJEzfmG3ebXeQgUjhyJpump/info"
+      },
+      {
+        "fetched_ts": 1796960834,
+        "path": "/onchain/networks/solana/tokens/7J16VfDuCXWRsUy5USCmqsJEzfmG3ebXeQgUjhyJpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796960834,
+        "path": "/onchain/networks/solana/tokens/7J16VfDuCXWRsUy5USCmqsJEzfmG3ebXeQgUjhyJpump/ohlcv/minute?aggregate=1&before_timestamp=1796960167&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796960834,
+        "path": "/onchain/networks/solana/tokens/7J16VfDuCXWRsUy5USCmqsJEzfmG3ebXeQgUjhyJpump/ohlcv/hour?aggregate=1&before_timestamp=1796960167&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796960834,
+        "path": "/onchain/search/pools?query=CLOG&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3e6dc28ee00c2d0e7af243ff165eb691ee91511636d2fd6e0d9d8ac192999508",
+    "token": {
+      "mint": "7J16VfDuCXWRsUy5USCmqsJEzfmG3ebXeQgUjhyJpump",
+      "name": "BIRKENSTOCK GOBLIN",
+      "supply": 910783.806179,
+      "symbol": "CLOG",
+      "top_pool": "DnKabMvk8VVM4o2VMKRLBKiUBZ2uQfBYXqBUDTtvNspq"
+    },
+    "v": 1
+  }
+}

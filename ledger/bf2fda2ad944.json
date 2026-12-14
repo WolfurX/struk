@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:bf2fda2ad9445dce08dfacc7ea61f92c52b7128e3ebd8716b529f0f2b798013b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3AHFuN7xaajJW4pEHJSo7kStoYrxszW4sBka2sJuf7x2QWGW7ifJHu5ZSEFPkFwRne96sVFWdfYKX5MLEXxjUW4B",
+    "slot": 481020077
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -6.7,
+      "checked_ts": 1797171233,
+      "fdv_usd": 52912.0,
+      "last_trade_ts": 1797171000
+    }
+  ],
+  "hash": "bf2fda2ad9445dce08dfacc7ea61f92c52b7128e3ebd8716b529f0f2b798013b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 56706.0,
+      "last_trade_age_s": 40
+    },
+    "checked_ts": 1797167523,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 49500.0,
+        "kind": "market_cap",
+        "lag_s": 40,
+        "observed": {
+          "high": 66487.85278119145,
+          "low": 25451.90067027933
+        },
+        "quote": "MC: $49.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797167440,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126670"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 197311.0,
+          "first_pool_at": "2026-12-13T12:54:45Z",
+          "mint": "5UtnecCZodvZv2ZEyZsshusx4FkwyNGm6YzDCqjVectQ"
+        },
+        {
+          "fdv_usd": 48528.0,
+          "first_pool_at": "2026-12-13T13:06:57Z",
+          "mint": "4aq2dkmZQvui4fTk6m1oaLq2chW1HXs8V3kL7KtVWLhX"
+        },
+        {
+          "fdv_usd": 41186.0,
+          "first_pool_at": "2026-12-13T13:05:29Z",
+          "mint": "tFzGcdK2NPBWK8bkwawTUzkfbiMk4Y5Vau6u99LZnpX"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797167523,
+      "slot": 481020067,
+      "supply": 956945514.681276
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797167522,
+        "path": "/onchain/networks/solana/tokens/6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797167522,
+        "path": "/onchain/networks/solana/tokens/6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo/info"
+      },
+      {
+        "fetched_ts": 1797167522,
+        "path": "/onchain/networks/solana/tokens/6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797167523,
+        "path": "/onchain/networks/solana/tokens/6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo/ohlcv/minute?aggregate=1&before_timestamp=1797167440&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797167523,
+        "path": "/onchain/networks/solana/tokens/6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo/ohlcv/hour?aggregate=1&before_timestamp=1797167440&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797167523,
+        "path": "/onchain/search/pools?query=FUCKOFF&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8980580223b7c08d4278286f66baccadae17984ffb69d3ea6c67567f49fb27f2",
+    "token": {
+      "mint": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo",
+      "name": "fuckoff hq",
+      "supply": 999342686.080225,
+      "symbol": "FUCKOFF",
+      "top_pool": "DnzuQb5M8DPTQLqm8LVaoHEsJxPyNrh6Wco11WLUfyMq"
+    },
+    "v": 1
+  }
+}

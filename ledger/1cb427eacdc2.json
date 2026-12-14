@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1cb427eacdc21031ba4968f16d62225cdf44982bb1552480e0d23dc9293e9a37",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "48mQPyPN8smyaUZspnc92Q6hTMnre2xwkjPtkgWCaHsqCJRhjiEGmxqSV3YbTb8g6VNYcfPu5AgnJZz1mK8kDx9C",
+    "slot": 479491184
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -88.4,
+      "checked_ts": 1796842953,
+      "fdv_usd": 4982.0,
+      "last_trade_ts": 1796842800
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1796925890,
+      "fdv_usd": 1344.0,
+      "last_trade_ts": 1796925360
+    }
+  ],
+  "hash": "1cb427eacdc21031ba4968f16d62225cdf44982bb1552480e0d23dc9293e9a37",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42909.0,
+      "last_trade_age_s": 46
+    },
+    "checked_ts": 1796839555,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 30448.14,
+        "kind": "market_cap",
+        "lag_s": 46,
+        "observed": {
+          "high": 72765.95669910798,
+          "low": 17005.04301562601
+        },
+        "quote": "Market Cap: $30,448.14",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796839246,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115610"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 167701.0,
+          "first_pool_at": "2026-03-17T17:32:00Z",
+          "mint": "Bb4jR951QtVjeFAYFLBYXDSMKjbTDroCLPbFLdd7pump"
+        },
+        {
+          "fdv_usd": 74026.0,
+          "first_pool_at": "2026-12-09T18:03:26Z",
+          "mint": "AXeLpJo3LxmKsQvVkqGYyf9xFo2SCwz43ukRXp1TBjj1"
+        },
+        {
+          "fdv_usd": 62777.0,
+          "first_pool_at": "2026-12-09T18:01:04Z",
+          "mint": "6y8oDMjWhPtughjhkhH9v4HYUYtSCZK52crzUawsaHDg"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796839555,
+      "slot": 479491175,
+      "supply": 970840567.585741
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796839543,
+        "path": "/onchain/networks/solana/tokens/F3djjZqwjX3t9y5JMRdcjtqqzx1YK3NzxiFDw4zCt2Db?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796839544,
+        "path": "/onchain/networks/solana/tokens/F3djjZqwjX3t9y5JMRdcjtqqzx1YK3NzxiFDw4zCt2Db/info"
+      },
+      {
+        "fetched_ts": 1796839554,
+        "path": "/onchain/networks/solana/tokens/F3djjZqwjX3t9y5JMRdcjtqqzx1YK3NzxiFDw4zCt2Db/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796839554,
+        "path": "/onchain/networks/solana/tokens/F3djjZqwjX3t9y5JMRdcjtqqzx1YK3NzxiFDw4zCt2Db/ohlcv/minute?aggregate=1&before_timestamp=1796839246&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796839555,
+        "path": "/onchain/networks/solana/tokens/F3djjZqwjX3t9y5JMRdcjtqqzx1YK3NzxiFDw4zCt2Db/ohlcv/hour?aggregate=1&before_timestamp=1796839246&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796839555,
+        "path": "/onchain/search/pools?query=MemeCoin&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c8cc7d912fbef6f13b1fc1544c1a8311b8955102896fff57a23d298c0a221e07",
+    "token": {
+      "mint": "F3djjZqwjX3t9y5JMRdcjtqqzx1YK3NzxiFDw4zCt2Db",
+      "name": "MemeCoin Ltd",
+      "supply": 978681630.320809,
+      "symbol": "MemeCoin",
+      "top_pool": "9H2uL3x7rQQRQ8VqNbyg89ZKq2uo4Dx4J6bXGz1USvGu"
+    },
+    "v": 1
+  }
+}

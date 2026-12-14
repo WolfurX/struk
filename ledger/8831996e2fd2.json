@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8831996e2fd2fd259a5094c18845727bd28766066c2d74c3d7e82d12cb69d6ab",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3CU9vemfA6s4smB8k1HakxbLWyxkUmonPF6Fha2SiNLdvSBaYCXQxgb8mtchQ5qSdUXwjNoVtXCMMWtWPuCcyP1c",
+    "slot": 480808834
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 7.3,
+      "checked_ts": 1797125882,
+      "fdv_usd": 26682.0,
+      "last_trade_ts": 1797125700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -46.5,
+      "checked_ts": 1797208843,
+      "fdv_usd": 13304.0,
+      "last_trade_ts": 1797208380
+    }
+  ],
+  "hash": "8831996e2fd2fd259a5094c18845727bd28766066c2d74c3d7e82d12cb69d6ab",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 24878.0,
+      "last_trade_age_s": 59
+    },
+    "checked_ts": 1797122184,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 24900.0,
+        "kind": "market_cap",
+        "lag_s": 59,
+        "observed": {
+          "high": 31096.14290223806,
+          "low": 20222.1922414603
+        },
+        "quote": "MC: $24.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797122159,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126472"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 4034.0,
+          "first_pool_at": "2026-12-13T00:28:32Z",
+          "mint": "B3fy51wLoZhvxSK8XCFQS5RQtCAoX59PMc6krydFpump"
+        },
+        {
+          "fdv_usd": 1686.0,
+          "first_pool_at": "2026-12-13T00:28:11Z",
+          "mint": "FhRBQiLoRTN2tCooWEmTGQoTsnB38AbC6rPatiYnUt53"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797122184,
+      "slot": 480808826,
+      "supply": 956330933.034117
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797122184,
+        "path": "/onchain/networks/solana/tokens/G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797122184,
+        "path": "/onchain/networks/solana/tokens/G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump/info"
+      },
+      {
+        "fetched_ts": 1797122184,
+        "path": "/onchain/networks/solana/tokens/G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797122184,
+        "path": "/onchain/networks/solana/tokens/G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump/ohlcv/minute?aggregate=1&before_timestamp=1797122159&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797122184,
+        "path": "/onchain/networks/solana/tokens/G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump/ohlcv/hour?aggregate=1&before_timestamp=1797122159&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797122185,
+        "path": "/onchain/search/pools?query=Bankpocalypse&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "65761a10996de2afe0c7568c2ce247330cb0acdcf4b599fcce8046cb3ac4467e",
+    "token": {
+      "mint": "G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump",
+      "name": "Bankpocalypse",
+      "supply": 999999999.999999,
+      "symbol": "Bankpocalypse",
+      "top_pool": "7JB5HqvAUAtnSnAJLxAx64gZ3kb82ahEB1CqCy6B8Yxg"
+    },
+    "v": 1
+  }
+}

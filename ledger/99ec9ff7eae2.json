@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:99ec9ff7eae20d9620bd9f89f5ec99f7f17ea87a92790ff1f23b39c92a19ddb9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2VcZWRc7ZWgSE8yLcmgbPPpKKkUrg5mdDdXCWjqXwvFPJaZJYRS8ZUcSRpCpCC1APGZ7EiLj2jNJrs3AdjwY8zjy",
+    "slot": 479465207
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 336.2,
+      "checked_ts": 1796837386,
+      "fdv_usd": 273121.0,
+      "last_trade_ts": 1796837340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 746.4,
+      "checked_ts": 1796920345,
+      "fdv_usd": 529946.0,
+      "last_trade_ts": 1796920140
+    }
+  ],
+  "hash": "99ec9ff7eae20d9620bd9f89f5ec99f7f17ea87a92790ff1f23b39c92a19ddb9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 62613.0,
+      "last_trade_age_s": 39
+    },
+    "checked_ts": 1796833991,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 70392.0,
+        "kind": "market_cap",
+        "lag_s": 39,
+        "observed": {
+          "high": 78496.40883380522,
+          "low": 60441.80089189058
+        },
+        "quote": "MC $70,392",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 96.0,
+        "kind": "holders",
+        "lag_s": 212,
+        "observed": null,
+        "quote": "Holders: 96",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796833779,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107651"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796833991,
+      "slot": 479465201,
+      "supply": 984126984.954745
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796833990,
+        "path": "/onchain/networks/solana/tokens/UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796833991,
+        "path": "/onchain/networks/solana/tokens/UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump/info"
+      },
+      {
+        "fetched_ts": 1796833991,
+        "path": "/onchain/networks/solana/tokens/UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796833991,
+        "path": "/onchain/networks/solana/tokens/UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump/ohlcv/minute?aggregate=1&before_timestamp=1796833779&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796833991,
+        "path": "/onchain/networks/solana/tokens/UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump/ohlcv/hour?aggregate=1&before_timestamp=1796833779&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796833991,
+        "path": "/onchain/search/pools?query=FAKEBEAR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7930611f41d9b3cee6ee56ff23ad55ee0576bdd56f243d8a21cd02e9b8fb80d4",
+    "token": {
+      "mint": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+      "name": "FAKEBEAR",
+      "supply": 1000000000.0,
+      "symbol": "FAKEBEAR",
+      "top_pool": "FB3cs8LjUn4yf8rrNFv2MEGxx5zR8JEhvYbqokXRyuVK"
+    },
+    "v": 1
+  }
+}

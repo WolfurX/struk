@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a14e3a180c9523d739b7cfb48b0c1cfb8505e480a123055f2f6340a8bc7e4f55",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2QMLnvhSZxiaq9UjZNxmmP4RR7Gc87pXGn3Tdbr19GXR4EjTgraX74pK6AvnVS172ByTeUJ8F18uftbMKz9r39Kq",
+    "slot": 480861901
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 1.8,
+      "checked_ts": 1797136978,
+      "fdv_usd": 46537.0,
+      "last_trade_ts": 1797136920
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -39.7,
+      "checked_ts": 1797219955,
+      "fdv_usd": 27570.0,
+      "last_trade_ts": 1797219720
+    }
+  ],
+  "hash": "a14e3a180c9523d739b7cfb48b0c1cfb8505e480a123055f2f6340a8bc7e4f55",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 45730.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1797133590,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 45400.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 46948.086114296784,
+          "low": 45424.583753023326
+        },
+        "quote": "MC: $45.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2.9,
+        "kind": "top10_pct",
+        "lag_s": 261,
+        "observed": {
+          "high": 2.9186000000000005,
+          "low": 2.9186000000000005
+        },
+        "quote": "Top 10: 2.9%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 261,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797133329,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89856"
+    },
+    "same_symbol": {
+      "count": 6,
+      "largest": [
+        {
+          "fdv_usd": 2224.0,
+          "first_pool_at": "2026-12-07T14:05:01Z",
+          "mint": "6yh6B16VBiZawBqaERS5iaNy1vNqx5c5LyHSJ8Jupump"
+        },
+        {
+          "fdv_usd": 1721.0,
+          "first_pool_at": "2026-12-07T14:50:00Z",
+          "mint": "dpxPgK22p7McmgfGco4HdD4NDAJva8j4AimgWsSpump"
+        },
+        {
+          "fdv_usd": 1689.0,
+          "first_pool_at": "2026-12-07T14:00:47Z",
+          "mint": "pgasxg5cnvnap4uu37CC1pX2HpLjVKszLQhZEPxpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797133590,
+      "slot": 480861895,
+      "supply": 963543362.502054
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797133589,
+        "path": "/onchain/networks/solana/tokens/WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797133589,
+        "path": "/onchain/networks/solana/tokens/WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump/info"
+      },
+      {
+        "fetched_ts": 1797133590,
+        "path": "/onchain/networks/solana/tokens/WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797133590,
+        "path": "/onchain/networks/solana/tokens/WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump/ohlcv/minute?aggregate=1&before_timestamp=1797133329&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797133590,
+        "path": "/onchain/networks/solana/tokens/WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump/ohlcv/hour?aggregate=1&before_timestamp=1797133329&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797133590,
+        "path": "/onchain/search/pools?query=SITFU&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "bb534c3b53f7074fe5a35e9715d468a935ee9166a643abaa9bab01e686bc244e",
+    "token": {
+      "mint": "WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump",
+      "name": "Master Sit",
+      "supply": 963543362.502054,
+      "symbol": "SITFU",
+      "top_pool": "629zSuHyjGnLHNtSjPM8rKcHp6zZUe88ATEJ9FCYY41C"
+    },
+    "v": 1
+  }
+}

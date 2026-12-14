@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:365761f9054f069a4e9140cde48d0e981a585e0abf26c8a565a52cacf744945d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "a7vx8WjpidrZQM8X6bqbbegfW3jTt6H4gQcjAitBYpqnALAyqsghRdiEgUuvVRaXK2m666mABnbjuQnqrDDNe5Y",
+    "slot": 480648662
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.2,
+      "checked_ts": 1797091208,
+      "fdv_usd": 1181.0,
+      "last_trade_ts": 1797091140
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.4,
+      "checked_ts": 1797174074,
+      "fdv_usd": 1129.0,
+      "last_trade_ts": 1797149940
+    }
+  ],
+  "hash": "365761f9054f069a4e9140cde48d0e981a585e0abf26c8a565a52cacf744945d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 31328.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1797087804,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 34200.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 38145.90215380142,
+          "low": 26101.096654430774
+        },
+        "quote": "MC: $34.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797087574,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126218"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797087804,
+      "slot": 480648655,
+      "supply": 967531876.838416
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797087803,
+        "path": "/onchain/networks/solana/tokens/YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797087803,
+        "path": "/onchain/networks/solana/tokens/YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump/info"
+      },
+      {
+        "fetched_ts": 1797087803,
+        "path": "/onchain/networks/solana/tokens/YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797087803,
+        "path": "/onchain/networks/solana/tokens/YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump/ohlcv/minute?aggregate=1&before_timestamp=1797087574&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797087804,
+        "path": "/onchain/networks/solana/tokens/YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump/ohlcv/hour?aggregate=1&before_timestamp=1797087574&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797087804,
+        "path": "/onchain/search/pools?query=MOPWHEEL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f3ba8e7e851565a275fd3d043553ab37c09dd77a73880b51e6bb803b66e309cb",
+    "token": {
+      "mint": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
+      "name": "Mop Wheel Drive",
+      "supply": 1000000000.0,
+      "symbol": "MOPWHEEL",
+      "top_pool": "DiepeJGRCbLm9xjYT83KuLU8duC9y4MnXfaGMRdUPv66"
+    },
+    "v": 1
+  }
+}

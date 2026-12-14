@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c690e290f768b42c6604ffe769b8f076315f9916984f5d41e8f5e9a14520d0bd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "QLvy5yqCYx8VtcztUxsccat63ChvjbmiXN55DFzN9XgY4FKUezHv3jPuVePgkfYe2Qfvmxg1rcfvoU6rJGoH1ee",
+    "slot": 479502788
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -93.8,
+      "checked_ts": 1796845733,
+      "fdv_usd": 2041.0,
+      "last_trade_ts": 1796845440
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.2,
+      "checked_ts": 1796928375,
+      "fdv_usd": 1589.0,
+      "last_trade_ts": 1796925120
+    }
+  ],
+  "hash": "c690e290f768b42c6604ffe769b8f076315f9916984f5d41e8f5e9a14520d0bd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 33030.0,
+      "last_trade_age_s": 13
+    },
+    "checked_ts": 1796842034,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18500.0,
+        "kind": "market_cap",
+        "lag_s": 13,
+        "observed": {
+          "high": 40702.38568646214,
+          "low": 22124.69818807763
+        },
+        "quote": "MC: $18.5k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796841853,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124716"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 80573.0,
+          "first_pool_at": "2026-12-09T18:41:45Z",
+          "mint": "77s2whyS74xTYhKH3766ZrFbQsk5bgfRfvhSJrUT5Li3"
+        },
+        {
+          "fdv_usd": 77822.0,
+          "first_pool_at": "2026-12-09T13:34:10Z",
+          "mint": "95LPDW72mEHqhMbn9vu143VkMsYkLQ98vGBSvrQQimKA"
+        },
+        {
+          "fdv_usd": 61922.0,
+          "first_pool_at": "2026-12-09T18:44:09Z",
+          "mint": "6m5fKC7xakAtKe5tKb8LfVNRUuqNuzCW9Fy6GRKxFrMp"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796842034,
+      "slot": 479502780,
+      "supply": 979612294.022434
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796842034,
+        "path": "/onchain/networks/solana/tokens/J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796842034,
+        "path": "/onchain/networks/solana/tokens/J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC/info"
+      },
+      {
+        "fetched_ts": 1796842034,
+        "path": "/onchain/networks/solana/tokens/J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796842034,
+        "path": "/onchain/networks/solana/tokens/J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC/ohlcv/minute?aggregate=1&before_timestamp=1796841853&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796842034,
+        "path": "/onchain/networks/solana/tokens/J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC/ohlcv/hour?aggregate=1&before_timestamp=1796841853&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796842035,
+        "path": "/onchain/search/pools?query=WALRUSE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ec589787020ea885569765e4516c2bc1fe954e9ad69b5cb67851aefbb0089fb0",
+    "token": {
+      "mint": "J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC",
+      "name": "Walrusecoin",
+      "supply": 993628951.241598,
+      "symbol": "WALRUSE",
+      "top_pool": "7yEMvMugG3ucZKTR6SrLF3TV4KtBGX5wZefJDBNVURDw"
+    },
+    "v": 1
+  }
+}

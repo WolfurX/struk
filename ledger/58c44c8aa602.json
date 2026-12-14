@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:58c44c8aa6027263ef88b1d84863e45ffb9d9042d7f9709f9ef2f71946aa8805",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2jxbYHqDPU1EBsp3rvxCuunpsbMqEg8dVXj9YhPv1Jz8vQAMHdkc3P8dED5gUD58URgqStcHAffLZYa88JPNzTje",
+    "slot": 479886610
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 21.3,
+      "checked_ts": 1796928065,
+      "fdv_usd": 17698.0,
+      "last_trade_ts": 1796927880
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -53.4,
+      "checked_ts": 1797010809,
+      "fdv_usd": 6793.0,
+      "last_trade_ts": 1797010140
+    }
+  ],
+  "hash": "58c44c8aa6027263ef88b1d84863e45ffb9d9042d7f9709f9ef2f71946aa8805",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14585.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1796924355,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19900.0,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 21026.223390858755,
+          "low": 6880.04879598556
+        },
+        "quote": "MC: $19.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796924291,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125204"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796924355,
+      "slot": 479886604,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796924355,
+        "path": "/onchain/networks/solana/tokens/C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796924355,
+        "path": "/onchain/networks/solana/tokens/C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump/info"
+      },
+      {
+        "fetched_ts": 1796924355,
+        "path": "/onchain/networks/solana/tokens/C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796924355,
+        "path": "/onchain/networks/solana/tokens/C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump/ohlcv/minute?aggregate=1&before_timestamp=1796924291&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796924355,
+        "path": "/onchain/networks/solana/tokens/C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump/ohlcv/hour?aggregate=1&before_timestamp=1796924291&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796924356,
+        "path": "/onchain/search/pools?query=ALPHABET&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "237236b6f1505e26fd2d9ba16f1543a30c44cbdec72edc54bf09a34273bd3c10",
+    "token": {
+      "mint": "C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump",
+      "name": "Alphabet Coin",
+      "supply": 1000000000.0,
+      "symbol": "ALPHABET",
+      "top_pool": "GjD8s1PCGENY4c15EJccawtb6qv3oxrf8WywboFrVKtu"
+    },
+    "v": 1
+  }
+}

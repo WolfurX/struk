@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:6d7cf1469104f1948d7f012e601f35b06dee8e6e0f0e8f25399f11a33008bf5d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3Bibm7AfkFNV9vrRkcPFg9Sxx9DhxMzHgodgWPj5jzkgJSGPg55fHqTXViBbAwNftPpH4SDoki9SCcy6HNBSEsyw",
+    "slot": 479060105
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -94.4,
+      "checked_ts": 1796751195,
+      "fdv_usd": 1689.0,
+      "last_trade_ts": 1796750520
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.0,
+      "checked_ts": 1796833992,
+      "fdv_usd": 1507.0,
+      "last_trade_ts": 1796823180
+    }
+  ],
+  "hash": "6d7cf1469104f1948d7f012e601f35b06dee8e6e0f0e8f25399f11a33008bf5d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 30220.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1796747493,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28400.0,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 118892.21181323563,
+          "low": 23680.84771739381
+        },
+        "quote": "MC: $28.4k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 9.1,
+        "kind": "top10_pct",
+        "lag_s": 69,
+        "observed": {
+          "high": 16.992299999999997,
+          "low": 16.992299999999997
+        },
+        "quote": "Top 10: 9.1%",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 69,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796747424,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89483"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 6807070.0,
+          "first_pool_at": "2025-05-12T07:59:32Z",
+          "mint": "M1M6sdffCs3ozzhpRveweRCWdZhxth4mvVujPtYEC3h"
+        },
+        {
+          "fdv_usd": 55581.0,
+          "first_pool_at": "2026-10-13T17:04:32Z",
+          "mint": "46r3nAckeanGNMkG9StKwwhHye6qHS6LtwkkDg1SETCH"
+        },
+        {
+          "fdv_usd": 16175.0,
+          "first_pool_at": "2024-02-10T05:08:14Z",
+          "mint": "G33s1LiUADEBLzN5jL6ocSXqrT2wsUq9W6nZ8o4k1b4L"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796747493,
+      "slot": 479060099,
+      "supply": 992358849.129072
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796747493,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796747493,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/info"
+      },
+      {
+        "fetched_ts": 1796747493,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796747493,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/ohlcv/minute?aggregate=1&before_timestamp=1796747424&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796747493,
+        "path": "/onchain/networks/solana/tokens/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump/ohlcv/hour?aggregate=1&before_timestamp=1796747424&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796747494,
+        "path": "/onchain/search/pools?query=MIM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "885fb8dd533edaa2dffec2b0403ad1cd33d37f5ac1a238ab343019c3ddae68f8",
+    "token": {
+      "mint": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+      "name": "Memes Into Money",
+      "supply": 992358860.131065,
+      "symbol": "MIM",
+      "top_pool": "2zxdJf35pxRRHWANdaV7qbi6xFpsw8cuN86oQzXFrKK8"
+    },
+    "v": 1
+  }
+}

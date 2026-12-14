@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0b12d6255314503dd19211f567fcb6a7b58550ec088060ee49f286f873681f9c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4usoTStmAhKnEMj5F12dNNQR4wzh6cGaPuRkKQ9aQLZL8v92w6W4myZ6uLtK93s4Q9PsEwqS6odEFFvdA6SVigmD",
+    "slot": 481090916
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 140.5,
+      "checked_ts": 1797186489,
+      "fdv_usd": 462482.0,
+      "last_trade_ts": 1797186180
+    }
+  ],
+  "hash": "0b12d6255314503dd19211f567fcb6a7b58550ec088060ee49f286f873681f9c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 192333.0,
+      "last_trade_age_s": 49
+    },
+    "checked_ts": 1797182750,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 229000.0,
+        "kind": "market_cap",
+        "lag_s": 49,
+        "observed": {
+          "high": 264045.26275172323,
+          "low": 176668.36831663654
+        },
+        "quote": "MC: $229k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 20.3,
+        "kind": "top10_pct",
+        "lag_s": 121,
+        "observed": {
+          "high": 21.5274,
+          "low": 21.5274
+        },
+        "quote": "Top 10: 20.3%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 121,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797182629,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89903"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 230399555.0,
+          "first_pool_at": "2026-12-13T16:56:57Z",
+          "mint": "BEJDBbXZZG4VrFFdyy7hGDqN6PgLnju5Ma4LY9Ab8K9"
+        },
+        {
+          "fdv_usd": 11785.0,
+          "first_pool_at": "2026-12-13T17:24:49Z",
+          "mint": "B46qP5QLK64Jdi36xoTBKhQKoTRDwxhiLLP5FxnRrpKz"
+        },
+        {
+          "fdv_usd": 9121.0,
+          "first_pool_at": "2026-12-13T17:21:05Z",
+          "mint": "ausDcb6Z5vLNdenscktz2THARQeE4s8NaaCqZqMiE4C"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797182750,
+      "slot": 481090906,
+      "supply": 940356055.761614
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797182749,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797182750,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/info"
+      },
+      {
+        "fetched_ts": 1797182750,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797182750,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/ohlcv/minute?aggregate=1&before_timestamp=1797182629&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797182750,
+        "path": "/onchain/networks/solana/tokens/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH/ohlcv/hour?aggregate=1&before_timestamp=1797182629&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797182750,
+        "path": "/onchain/search/pools?query=ORDILINK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "36ca1455513f94989f2451c13473388a7c50d7c1a526cc096d35b2be48c61b39",
+    "token": {
+      "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+      "name": "OrdiLink",
+      "supply": 982415920.1035,
+      "symbol": "ORDILINK",
+      "top_pool": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e74a9bc2521089b6946478cf4225e9ae83b762ed1696c6368da6bc051334a79c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "gkFCH7HEApHEPCRqjMcsHoNaQYDkmYGe6Gb2ci9mGuQDQQwmMNmhtHjhxjFVXbyqtavTv7zZQ6wj4o9ATSJVvLp",
+    "slot": 478497650
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.9,
+      "checked_ts": 1796631227,
+      "fdv_usd": 1222.0,
+      "last_trade_ts": 1796630160
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.0,
+      "checked_ts": 1796713893,
+      "fdv_usd": 1182.0,
+      "last_trade_ts": 1796709060
+    }
+  ],
+  "hash": "e74a9bc2521089b6946478cf4225e9ae83b762ed1696c6368da6bc051334a79c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 39180.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796627534,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 36432.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 39279.67883635785,
+          "low": 31538.78172335555
+        },
+        "quote": "MC $36,432",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2313.0,
+        "kind": "holders",
+        "lag_s": 186,
+        "observed": {
+          "high": 12.0,
+          "low": 12.0
+        },
+        "quote": "Holders: 2,313",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796627348,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107265"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 30477.0,
+          "first_pool_at": "2026-12-07T00:08:18Z",
+          "mint": "E8HVRprRUCxZgFJxXtKCwWVtg8rwxNVh1efjCUDRFjxt"
+        },
+        {
+          "fdv_usd": 1717.0,
+          "first_pool_at": "2026-12-06T12:51:02Z",
+          "mint": "FVhqg7htszhQb5zvj2YstLQdPCM9kS4t4KLmUo2Cpump"
+        },
+        {
+          "fdv_usd": 1715.0,
+          "first_pool_at": "2026-12-06T14:06:29Z",
+          "mint": "4QDaPuRnBBBrscEdvyj9XQeXQ88qDM6GqNjauvDWpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796627534,
+      "slot": 478497645,
+      "supply": 961023509.356723
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796627534,
+        "path": "/onchain/networks/solana/tokens/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796627534,
+        "path": "/onchain/networks/solana/tokens/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump/info"
+      },
+      {
+        "fetched_ts": 1796627534,
+        "path": "/onchain/networks/solana/tokens/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796627534,
+        "path": "/onchain/networks/solana/tokens/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump/ohlcv/minute?aggregate=1&before_timestamp=1796627348&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796627534,
+        "path": "/onchain/networks/solana/tokens/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump/ohlcv/hour?aggregate=1&before_timestamp=1796627348&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796627535,
+        "path": "/onchain/search/pools?query=GTAVI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4fa08a29edd4d0722061710811f6ea7339290ed95051d62fa5a05f9602538a55",
+    "token": {
+      "mint": "CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump",
+      "name": "Official Grand Theft Auto VI",
+      "supply": 1000000000.0,
+      "symbol": "GTAVI",
+      "top_pool": "8kpvJcSuF8dRTiiMjHzmhsz7ppqJzH6KwTxKREDhgiS2"
+    },
+    "v": 1
+  }
+}

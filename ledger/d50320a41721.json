@@ -1,0 +1,114 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:d50320a4172144517806ed76ff0ff96a3fa1e5ccc396ba8aec553027b26277a6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "BW8h1YerAUJ48zrBygpmSvWRXHH5149GDje8sre2bwrNUsJwYZYPzAUpZ2H8uPuyFJsLb8Q7CZsDCQ88chyUHN7",
+    "slot": 480892046
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -94.7,
+      "checked_ts": 1797143746,
+      "fdv_usd": 1130.0,
+      "last_trade_ts": 1797143220
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -94.8,
+      "checked_ts": 1797226432,
+      "fdv_usd": 1113.0,
+      "last_trade_ts": 1797144840
+    }
+  ],
+  "hash": "d50320a4172144517806ed76ff0ff96a3fa1e5ccc396ba8aec553027b26277a6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 21388.0,
+      "last_trade_age_s": 610
+    },
+    "checked_ts": 1797140051,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 43659.0,
+        "kind": "market_cap",
+        "lag_s": 610,
+        "observed": {
+          "high": 23894.32991582081,
+          "low": 3305.862511811034
+        },
+        "quote": "MC $43,659",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2719.0,
+        "kind": "holders",
+        "lag_s": 61,
+        "observed": {
+          "high": 14.0,
+          "low": 14.0
+        },
+        "quote": "Holders: 2,719",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797139990,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108329"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797140051,
+      "slot": 480892037,
+      "supply": 968502653.730962
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797140050,
+        "path": "/onchain/networks/solana/tokens/3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797140050,
+        "path": "/onchain/networks/solana/tokens/3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump/info"
+      },
+      {
+        "fetched_ts": 1797140050,
+        "path": "/onchain/networks/solana/tokens/3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797140050,
+        "path": "/onchain/networks/solana/tokens/3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump/ohlcv/minute?aggregate=1&before_timestamp=1797139990&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797140051,
+        "path": "/onchain/networks/solana/tokens/3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump/ohlcv/hour?aggregate=1&before_timestamp=1797139990&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797140051,
+        "path": "/onchain/search/pools?query=Anthropic&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7ac3a083ecd5eeda85b6deacae98d996197c96aa1f3d1e22d7ff3ca7ba304735",
+    "token": {
+      "mint": "3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump",
+      "name": "Anthropic | Official Team",
+      "supply": 1000000000.0,
+      "symbol": "Anthropic",
+      "top_pool": "C2ZdBxfBJofNALBzizeebmEg5FRqyVi4neorCRGGcJWA"
+    },
+    "v": 1
+  }
+}

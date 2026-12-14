@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:be91b0515ddb1330b2761040e8d86282ffc269deb93663d7e9e1ededebe340df",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3L429wHKAy65JzS1u22QiMheKFccKZfszCNx13hpHdzK6XGy4BEQjeJfbnB26r4CkYPRX12eohTXgY3JKwTyT9Rj",
+    "slot": 481052023
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -47.4,
+      "checked_ts": 1797178099,
+      "fdv_usd": 75750.0,
+      "last_trade_ts": 1797177900
+    }
+  ],
+  "hash": "be91b0515ddb1330b2761040e8d86282ffc269deb93663d7e9e1ededebe340df",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 143907.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1797174385,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 158000.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 163962.9648560457,
+          "low": 138358.1789896924
+        },
+        "quote": "MC: $158k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 22.2,
+        "kind": "top10_pct",
+        "lag_s": 37,
+        "observed": {
+          "high": 22.331899999999997,
+          "low": 22.331899999999997
+        },
+        "quote": "Top 10: 22.2%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 37,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797174348,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89889"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 134613.0,
+          "first_pool_at": "2026-12-13T11:51:57Z",
+          "mint": "8GE3f6ywkvg9xzadoYowBfzs22PfyzxufscP1jCakujh"
+        },
+        {
+          "fdv_usd": 75101.0,
+          "first_pool_at": "2026-12-13T11:35:37Z",
+          "mint": "FYpvmqZnVeBkRMzasQZq8Jy58EwRFmhTCRAHQjXvWMwt"
+        },
+        {
+          "fdv_usd": 26610.0,
+          "first_pool_at": "2026-12-13T11:10:21Z",
+          "mint": "Gf5CNy4xh6p5RJ5Y819gc8UP3NnLjE3cTHDxk3T42xGe"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797174385,
+      "slot": 481052016,
+      "supply": 975968567.030943
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797174384,
+        "path": "/onchain/networks/solana/tokens/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797174384,
+        "path": "/onchain/networks/solana/tokens/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump/info"
+      },
+      {
+        "fetched_ts": 1797174384,
+        "path": "/onchain/networks/solana/tokens/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797174385,
+        "path": "/onchain/networks/solana/tokens/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump/ohlcv/minute?aggregate=1&before_timestamp=1797174348&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797174385,
+        "path": "/onchain/networks/solana/tokens/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump/ohlcv/hour?aggregate=1&before_timestamp=1797174348&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797174385,
+        "path": "/onchain/search/pools?query=BRUME&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "24013863aa43534ce053518cfbb3c759edefc6ea2fb1a9efa9d977b56a6c560a",
+    "token": {
+      "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+      "name": "Brume",
+      "supply": 992901502.358515,
+      "symbol": "BRUME",
+      "top_pool": "A98T6KbEJwYEdeQu9D5xr8nXraRRhR8PrivxSZiTssFm"
+    },
+    "v": 1
+  }
+}

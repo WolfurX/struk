@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0a3b1a00a0515e37c083d4ddca0e70730f6e7551ac8f0cea9c9cb5fd780a866e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "QBaki62EBSk1fpf4sMx5KuWRwfVAucbGpA4W7hiDjURN8jiQ2Mm9N8zTg4vVhpeTTwWmHSdEvBrCqmfEVDCTt1Y",
+    "slot": 481131340
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -43.5,
+      "checked_ts": 1797195129,
+      "fdv_usd": 15852.0,
+      "last_trade_ts": 1797194880
+    }
+  ],
+  "hash": "0a3b1a00a0515e37c083d4ddca0e70730f6e7551ac8f0cea9c9cb5fd780a866e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 28052.0,
+      "last_trade_age_s": 53
+    },
+    "checked_ts": 1797191439,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 25800.0,
+        "kind": "market_cap",
+        "lag_s": 53,
+        "observed": {
+          "high": 30206.51330245972,
+          "low": 20177.793478207175
+        },
+        "quote": "MC: $25.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797191333,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126779"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 254051259.0,
+          "first_pool_at": "2023-12-13T19:00:17Z",
+          "mint": "2sJ9NgcxK3L2LsBX4gRuxBfvHED9pxyczMTP6KmNyGrK"
+        },
+        {
+          "fdv_usd": 131778898.0,
+          "first_pool_at": "2023-11-15T00:10:03Z",
+          "mint": "2xwGGbFCZPJvtD5JUtLUFAmDxcYhUPczJqWBHZwhyD1f"
+        },
+        {
+          "fdv_usd": 322127.0,
+          "first_pool_at": "2024-06-29T05:58:23Z",
+          "mint": "APRjr47puAbLhEzDmAfUqzqERpNwqJo7KpfgBUwJdvv5"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797191439,
+      "slot": 481131330,
+      "supply": 964748954.198844
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797191439,
+        "path": "/onchain/networks/solana/tokens/EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797191439,
+        "path": "/onchain/networks/solana/tokens/EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump/info"
+      },
+      {
+        "fetched_ts": 1797191439,
+        "path": "/onchain/networks/solana/tokens/EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797191439,
+        "path": "/onchain/networks/solana/tokens/EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump/ohlcv/minute?aggregate=1&before_timestamp=1797191333&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797191439,
+        "path": "/onchain/networks/solana/tokens/EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump/ohlcv/hour?aggregate=1&before_timestamp=1797191333&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797191440,
+        "path": "/onchain/search/pools?query=Charizard&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e24cbde083e283c9e4eac06a75a61b97264b6bde6d707ad283107fd89d5fd442",
+    "token": {
+      "mint": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump",
+      "name": "Charizard Incident",
+      "supply": 1000000000.0,
+      "symbol": "Charizard",
+      "top_pool": "7JQTUVcfiiUqp2dFYRvYpUbLVFsrfAttmCM7RdcU34z9"
+    },
+    "v": 1
+  }
+}

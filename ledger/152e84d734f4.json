@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:152e84d734f4c2dfded9be588b3e074cadc449090d793015729942ee33c9316e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5qhNEBoSkEujSbr6wmejrRxksaU3WE3P5S5XN59eTnmHgM8UQ9TZTkGsrR85R6Fk4eGDCeoLz7KHEsynVg1QGc3g",
+    "slot": 481202304
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 17.7,
+      "checked_ts": 1797209769,
+      "fdv_usd": 60253.0,
+      "last_trade_ts": 1797209640
+    }
+  ],
+  "hash": "152e84d734f4c2dfded9be588b3e074cadc449090d793015729942ee33c9316e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 51171.0,
+      "last_trade_age_s": 54
+    },
+    "checked_ts": 1797206671,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 57470.0,
+        "kind": "market_cap",
+        "lag_s": 54,
+        "observed": {
+          "high": 80320.85385322795,
+          "low": 20242.575506802077
+        },
+        "quote": "MC $57,470",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1310.0,
+        "kind": "holders",
+        "lag_s": 577,
+        "observed": {
+          "high": 445.0,
+          "low": 445.0
+        },
+        "quote": "Holders: 1,310",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797206094,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108471"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 309429.0,
+          "first_pool_at": "2026-12-13T23:51:05Z",
+          "mint": "6E45ADUSpRabVgRarCF8udSciCQy8JnEfBPt4nBwApSG"
+        },
+        {
+          "fdv_usd": 23234.0,
+          "first_pool_at": "2026-12-13T23:56:06Z",
+          "mint": "82SWFJF7LrMiFUxP8cLCrhXhuSGkck5KiRVjG8NjNuBV"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797206671,
+      "slot": 481202288,
+      "supply": 940862069.106902
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797206671,
+        "path": "/onchain/networks/solana/tokens/56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797206671,
+        "path": "/onchain/networks/solana/tokens/56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump/info"
+      },
+      {
+        "fetched_ts": 1797206671,
+        "path": "/onchain/networks/solana/tokens/56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797206671,
+        "path": "/onchain/networks/solana/tokens/56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump/ohlcv/minute?aggregate=1&before_timestamp=1797206094&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797206671,
+        "path": "/onchain/networks/solana/tokens/56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump/ohlcv/hour?aggregate=1&before_timestamp=1797206094&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797206672,
+        "path": "/onchain/search/pools?query=WOT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7c868067a854824ffdb8ce5b0786922d596de62c518a2a6cb68d16d5184b3877",
+    "token": {
+      "mint": "56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump",
+      "name": "World Of Trenches",
+      "supply": 1000000000.0,
+      "symbol": "WOT",
+      "top_pool": "GqU5JApSBv5dZWJUNnyn5QNAh17H58zJHy41PFR53SKv"
+    },
+    "v": 1
+  }
+}

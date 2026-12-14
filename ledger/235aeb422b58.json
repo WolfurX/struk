@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:235aeb422b5818e3a014d3760a0f632108f5dac07915e5de588899b8a0d73f46",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "VfUzTeMcTKRSejGtKsji4e2FMUwmRX6uL3pfEbJDRa9kxL12Au8DQMqhzdqMpe6J5KRK6KZnpNTg8rwJvucZd7s",
+    "slot": 480538050
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 15.8,
+      "checked_ts": 1797067782,
+      "fdv_usd": 1562678.0,
+      "last_trade_ts": 1797067620
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -27.1,
+      "checked_ts": 1797150541,
+      "fdv_usd": 983322.0,
+      "last_trade_ts": 1797150420
+    }
+  ],
+  "hash": "235aeb422b5818e3a014d3760a0f632108f5dac07915e5de588899b8a0d73f46",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1349470.0,
+      "last_trade_age_s": 28
+    },
+    "checked_ts": 1797064081,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1370000.0,
+        "kind": "market_cap",
+        "lag_s": 28,
+        "observed": {
+          "high": 1379568.1587578277,
+          "low": 1273305.1523604833
+        },
+        "quote": "MC: $1.37M",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 14.4,
+        "kind": "top10_pct",
+        "lag_s": 33,
+        "observed": {
+          "high": 14.3526,
+          "low": 14.3526
+        },
+        "quote": "Top 10: 14.4%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 33,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797064048,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89796"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 1513531.0,
+          "first_pool_at": "2026-12-12T04:10:07Z",
+          "mint": "8NrULAturDEP6QMBwP74J2fHJYv24BYfP5Fzi6iJ5pCy"
+        },
+        {
+          "fdv_usd": 1456268.0,
+          "first_pool_at": "2026-12-11T22:38:37Z",
+          "mint": "Hva7LcDSUWRn15d5QtyJvyFUzKLkPjCMK472ZsgKr4Lu"
+        },
+        {
+          "fdv_usd": 65695.0,
+          "first_pool_at": "2026-12-11T20:39:44Z",
+          "mint": "8MJtoQ69Pj13fRqefxGoCM9uSsXmiivtyuNW2gNHrou"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797064081,
+      "slot": 480538043,
+      "supply": 983206489.519004
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797064080,
+        "path": "/onchain/networks/solana/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797064080,
+        "path": "/onchain/networks/solana/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump/info"
+      },
+      {
+        "fetched_ts": 1797064080,
+        "path": "/onchain/networks/solana/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797064080,
+        "path": "/onchain/networks/solana/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump/ohlcv/minute?aggregate=1&before_timestamp=1797064048&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797064081,
+        "path": "/onchain/networks/solana/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump/ohlcv/hour?aggregate=1&before_timestamp=1797064048&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797064081,
+        "path": "/onchain/search/pools?query=CALYPSO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f5832844bef1fffbd108d26358ded0fd67564047c6166e084eb486dd30350970",
+    "token": {
+      "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+      "name": "Claudeligula",
+      "supply": 987177992.97744,
+      "symbol": "CALYPSO",
+      "top_pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+    },
+    "v": 1
+  }
+}

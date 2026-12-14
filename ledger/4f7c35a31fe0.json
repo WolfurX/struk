@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4f7c35a31fe0b0d3bda2e38679172e211367639d41fd0b83aabe201f347cb4fb",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3rCYLiNQM5tUuecELceWe2iVtLMdhnQnojjvBULK6UEHgLYqTkhBnux33s1Ur7pSqREqyS9PV97Y9fofB586MXXn",
+    "slot": 481114087
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -2.8,
+      "checked_ts": 1797191440,
+      "fdv_usd": 282996.0,
+      "last_trade_ts": 1797191160
+    }
+  ],
+  "hash": "4f7c35a31fe0b0d3bda2e38679172e211367639d41fd0b83aabe201f347cb4fb",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 291148.0,
+      "last_trade_age_s": 111
+    },
+    "checked_ts": 1797187731,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 296400.0,
+        "kind": "market_cap",
+        "lag_s": 111,
+        "observed": {
+          "high": 302790.5013945647,
+          "low": 254167.9195604583
+        },
+        "quote": "MC: 92.7k to 296.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797187671,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194575"
+    },
+    "same_symbol": {
+      "count": 6,
+      "largest": [
+        {
+          "fdv_usd": 1676.0,
+          "first_pool_at": "2026-12-12T15:10:05Z",
+          "mint": "8ohCyDMvxAM5wDUdnxZ9Y32RGZA5fpKAsRnE4GBsWyf"
+        },
+        {
+          "fdv_usd": 1634.0,
+          "first_pool_at": "2026-12-12T15:13:15Z",
+          "mint": "5hNnCBrerVpp8cGSk71pg2o4cn2WhVEhHKXY3Fspump"
+        },
+        {
+          "fdv_usd": 1621.0,
+          "first_pool_at": "2026-12-12T15:09:22Z",
+          "mint": "YqN6wqhsyNkKiznzAVstoBpUr87oGBjaB7Xo2qQpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797187731,
+      "slot": 481114078,
+      "supply": 989290027.731068
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797187730,
+        "path": "/onchain/networks/solana/tokens/jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797187731,
+        "path": "/onchain/networks/solana/tokens/jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump/info"
+      },
+      {
+        "fetched_ts": 1797187731,
+        "path": "/onchain/networks/solana/tokens/jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797187731,
+        "path": "/onchain/networks/solana/tokens/jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump/ohlcv/minute?aggregate=1&before_timestamp=1797187671&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797187731,
+        "path": "/onchain/networks/solana/tokens/jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump/ohlcv/hour?aggregate=1&before_timestamp=1797187671&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797187731,
+        "path": "/onchain/search/pools?query=UNCLEMILO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e72dcf147700d3f6869b1b9f694852d869067a20340572aa5a4ba7cad2e5c47a",
+    "token": {
+      "mint": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+      "name": "Milo in Uncle Mode",
+      "supply": 989290027.731068,
+      "symbol": "UNCLEMILO",
+      "top_pool": "89zSMF6k8jjTw1HVqpdQ38SSDzFwTgQRuD7kJh9PkR4w"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5084cd4cedb5cc8781d20460f3e252932c3ac3eeeb60d7030c36b3e07052801b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4VwTW288ztRMNyT8DhD2dqQJWFMALi9Sutx3FKinsprStzvkaSj69oX3YPyDuFnwDD53riTNnUgvTkWA7D9fQHNH",
+    "slot": 479192270
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.9,
+      "checked_ts": 1796779424,
+      "fdv_usd": 1181.0,
+      "last_trade_ts": 1796778720
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1796862370,
+      "fdv_usd": 1199.0,
+      "last_trade_ts": 1796858220
+    }
+  ],
+  "hash": "5084cd4cedb5cc8781d20460f3e252932c3ac3eeeb60d7030c36b3e07052801b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38423.0,
+      "last_trade_age_s": 70
+    },
+    "checked_ts": 1796775728,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 38900.0,
+        "kind": "market_cap",
+        "lag_s": 70,
+        "observed": {
+          "high": 43384.816248103736,
+          "low": 26696.59708844791
+        },
+        "quote": "MC: $38.9k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 63.0,
+        "kind": "top10_pct",
+        "lag_s": 58,
+        "observed": {
+          "high": 73.4197,
+          "low": 73.4197
+        },
+        "quote": "Top 10: 63.0%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 58,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796775670,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89518"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 19793.0,
+          "first_pool_at": "2026-12-08T21:02:19Z",
+          "mint": "23ZtSdJXYWtYmahx6pQwUtfwdeiwtuBUYrRoZT2Epump"
+        },
+        {
+          "fdv_usd": 2136.0,
+          "first_pool_at": "2026-12-08T21:02:47Z",
+          "mint": "7AEKmvhm5XB8EWHE4wqHdzTAdFmDda8RoTF1thPApump"
+        },
+        {
+          "fdv_usd": 1678.0,
+          "first_pool_at": "2026-12-08T21:00:29Z",
+          "mint": "BgtsF33cSCecNDoGKRkknfyRbXVjFp1HrG4Ggdq4pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796775728,
+      "slot": 479192264,
+      "supply": 963075732.595609
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796775727,
+        "path": "/onchain/networks/solana/tokens/76FmRXrQFPXxnmiVMLsXhourKTPtj7cd8chXFb9pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796775727,
+        "path": "/onchain/networks/solana/tokens/76FmRXrQFPXxnmiVMLsXhourKTPtj7cd8chXFb9pump/info"
+      },
+      {
+        "fetched_ts": 1796775727,
+        "path": "/onchain/networks/solana/tokens/76FmRXrQFPXxnmiVMLsXhourKTPtj7cd8chXFb9pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796775728,
+        "path": "/onchain/networks/solana/tokens/76FmRXrQFPXxnmiVMLsXhourKTPtj7cd8chXFb9pump/ohlcv/minute?aggregate=1&before_timestamp=1796775670&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796775728,
+        "path": "/onchain/networks/solana/tokens/76FmRXrQFPXxnmiVMLsXhourKTPtj7cd8chXFb9pump/ohlcv/hour?aggregate=1&before_timestamp=1796775670&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796775728,
+        "path": "/onchain/search/pools?query=EPIC%20UBI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a8b8fb21fc18ae8d9bf1fa1c4eb7fae045ef4bd8b7e3070c141dbdbce72eceab",
+    "token": {
+      "mint": "76FmRXrQFPXxnmiVMLsXhourKTPtj7cd8chXFb9pump",
+      "name": "Epic Income",
+      "supply": 1000000000.0,
+      "symbol": "EPIC UBI",
+      "top_pool": "VdEjcHGAa7Lg5VVxh328GiV89pq5s2JBPAiZqPuKia5"
+    },
+    "v": 1
+  }
+}

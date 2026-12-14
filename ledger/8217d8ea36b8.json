@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8217d8ea36b81e66651c63bc2805eedf7b4274963220d2b411a30588f3a49fd6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5gu7yBXPTrUcKPDRWomP3e39ThKxLTvUYnF8k65ssoGtRPgab27kB1bC6DT5Enh6Jpv4yUS1fg46xPymaGKp5ZY",
+    "slot": 481222476
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -52.9,
+      "checked_ts": 1797214397,
+      "fdv_usd": 1697.0,
+      "last_trade_ts": 1797214140
+    }
+  ],
+  "hash": "8217d8ea36b81e66651c63bc2805eedf7b4274963220d2b411a30588f3a49fd6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 3603.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1797211003,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 19900.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 21831.15884616542,
+          "low": 3483.199416948795
+        },
+        "quote": "MC: $19.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797210738,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126903"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 213773.0,
+          "first_pool_at": "2026-12-14T00:55:07Z",
+          "mint": "FggkxVbtD298PzyfhGXD1MCuzRUr1NQetYjds7ZDcfrN"
+        },
+        {
+          "fdv_usd": 187615.0,
+          "first_pool_at": "2026-12-14T01:04:17Z",
+          "mint": "6qb5pdsvpeRUjyH328UnhmmvrVLitj72zPjdhgN59fDz"
+        },
+        {
+          "fdv_usd": 85005.0,
+          "first_pool_at": "2026-12-14T01:12:52Z",
+          "mint": "3we5DCP9Y2GoDhBKHTTXfSwRZCkJZsHcKe4hX64J1ZDB"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797211003,
+      "slot": 481222467,
+      "supply": 999999999.983452
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797211002,
+        "path": "/onchain/networks/solana/tokens/GyNu9snmc8t91iUSxXqgstnUXHpd6vjkAwNZnfu9onhG?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797211003,
+        "path": "/onchain/networks/solana/tokens/GyNu9snmc8t91iUSxXqgstnUXHpd6vjkAwNZnfu9onhG/info"
+      },
+      {
+        "fetched_ts": 1797211003,
+        "path": "/onchain/networks/solana/tokens/GyNu9snmc8t91iUSxXqgstnUXHpd6vjkAwNZnfu9onhG/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797211003,
+        "path": "/onchain/networks/solana/tokens/GyNu9snmc8t91iUSxXqgstnUXHpd6vjkAwNZnfu9onhG/ohlcv/minute?aggregate=1&before_timestamp=1797210738&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797211003,
+        "path": "/onchain/networks/solana/tokens/GyNu9snmc8t91iUSxXqgstnUXHpd6vjkAwNZnfu9onhG/ohlcv/hour?aggregate=1&before_timestamp=1797210738&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797211003,
+        "path": "/onchain/search/pools?query=ASTRA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "cdffdad533ea0e733b4765a570a5ec805367bfad0a05475ec0703f909fb92d52",
+    "token": {
+      "mint": "GyNu9snmc8t91iUSxXqgstnUXHpd6vjkAwNZnfu9onhG",
+      "name": "Astra Backrooms",
+      "supply": 1000000000.0,
+      "symbol": "ASTRA",
+      "top_pool": "rUDsxjHa5jbE4qkBkLuyrWhE83MxYnLqFGzWDRKiBQX"
+    },
+    "v": 1
+  }
+}

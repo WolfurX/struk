@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:75576e4174a56185a512700208591afd0661af331eeee78798bdf6837e0676a9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "37nAbhkLzSsxrZ56oy3FdDXNWYDBrifQ95QYjhcrjNzYtXmsR3fSmZiTvViPHDz6Zv8Mwa5kUG866mS3CNjt5WPj",
+    "slot": 479249941
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.9,
+      "checked_ts": 1796791732,
+      "fdv_usd": 1232.0,
+      "last_trade_ts": 1796791560
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.9,
+      "checked_ts": 1796874690,
+      "fdv_usd": 1278.0,
+      "last_trade_ts": 1796871240
+    }
+  ],
+  "hash": "75576e4174a56185a512700208591afd0661af331eeee78798bdf6837e0676a9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1383196.0,
+      "last_trade_age_s": 93
+    },
+    "checked_ts": 1796788038,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1300000.0,
+        "kind": "market_cap",
+        "lag_s": 93,
+        "observed": {
+          "high": 1383822.3477229655,
+          "low": 918813.0374108779
+        },
+        "quote": "MC Now: $1.3M",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796787993,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89531"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 18563259.0,
+          "first_pool_at": "2026-12-09T03:27:30Z",
+          "mint": "BGPTJdQahKko8157KXpc7CeXqQqEGzDUyzfidzkypump"
+        },
+        {
+          "fdv_usd": 387517.0,
+          "first_pool_at": "2026-12-09T03:28:58Z",
+          "mint": "HaUCby7CvqjPPyEn3Gsu4fPyYD6UoZDsBQ74JTDUUTUt"
+        },
+        {
+          "fdv_usd": 3888.0,
+          "first_pool_at": "2026-12-08T23:24:08Z",
+          "mint": "FoNw7w4GP5o4ANpN794tM79o7662xHWRLem9MZ4xg55n"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796788038,
+      "slot": 479249936,
+      "supply": 992429803.889831
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796788038,
+        "path": "/onchain/networks/solana/tokens/GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796788038,
+        "path": "/onchain/networks/solana/tokens/GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump/info"
+      },
+      {
+        "fetched_ts": 1796788038,
+        "path": "/onchain/networks/solana/tokens/GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796788038,
+        "path": "/onchain/networks/solana/tokens/GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump/ohlcv/minute?aggregate=1&before_timestamp=1796787993&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796788038,
+        "path": "/onchain/networks/solana/tokens/GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump/ohlcv/hour?aggregate=1&before_timestamp=1796787993&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796788038,
+        "path": "/onchain/search/pools?query=AMEP&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "7945ef8faecc354b8cbc55fa45d97962e3d6e1eb4abd2bb78e3f35b861328cd5",
+    "token": {
+      "mint": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+      "name": "The American Party",
+      "supply": 992695062.363978,
+      "symbol": "AMEP",
+      "top_pool": "EKAwacdxwkvsR3pHBgui6GDskaB9BxjRrYYNy5W3UT47"
+    },
+    "v": 1
+  }
+}

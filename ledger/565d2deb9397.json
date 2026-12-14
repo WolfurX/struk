@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:565d2deb9397db85c2dcc8bbe12d048abff0e9cde1a5c96afb4f0e3b896c351f",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "58LPxAVP9NRRcLbU5ytRWV9LxTBiq2yXYbVY8CWS1a84sWrZU3jV1ProVKmLjM2WZ98zxATg9QwJMw5PbxTkwL26",
+    "slot": 480168793
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.6,
+      "checked_ts": 1796988604,
+      "fdv_usd": 1160.0,
+      "last_trade_ts": 1796988240
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.7,
+      "checked_ts": 1797071171,
+      "fdv_usd": 1097.0,
+      "last_trade_ts": 1797021300
+    }
+  ],
+  "hash": "565d2deb9397db85c2dcc8bbe12d048abff0e9cde1a5c96afb4f0e3b896c351f",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 47704.0,
+      "last_trade_age_s": 7
+    },
+    "checked_ts": 1796984902,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 38200.0,
+        "kind": "market_cap",
+        "lag_s": 7,
+        "observed": {
+          "high": 47704.11466799068,
+          "low": 26179.882716974793
+        },
+        "quote": "MC: $38.2k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 5.7,
+        "kind": "top10_pct",
+        "lag_s": 195,
+        "observed": null,
+        "quote": "Top 10: 5.7%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 195,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796984707,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89719"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 5222623.0,
+          "first_pool_at": "2026-02-05T09:01:05Z",
+          "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+        },
+        {
+          "fdv_usd": 102825.0,
+          "first_pool_at": "2026-12-11T09:06:49Z",
+          "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"
+        },
+        {
+          "fdv_usd": 83718.0,
+          "first_pool_at": "2026-12-11T08:58:29Z",
+          "mint": "CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796984902,
+      "slot": 480168785,
+      "supply": 970000153.215303
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796984901,
+        "path": "/onchain/networks/solana/tokens/tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796984901,
+        "path": "/onchain/networks/solana/tokens/tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump/info"
+      },
+      {
+        "fetched_ts": 1796984901,
+        "path": "/onchain/networks/solana/tokens/tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796984902,
+        "path": "/onchain/networks/solana/tokens/tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump/ohlcv/minute?aggregate=1&before_timestamp=1796984707&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796984902,
+        "path": "/onchain/networks/solana/tokens/tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump/ohlcv/hour?aggregate=1&before_timestamp=1796984707&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796984902,
+        "path": "/onchain/search/pools?query=PUNCH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "5a69c95fd1cf91fca945db6896e20d9b9c28fa07c1bdd9f284a4e6048926c5bb",
+    "token": {
+      "mint": "tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump",
+      "name": "Punch",
+      "supply": 1000000000.0,
+      "symbol": "PUNCH",
+      "top_pool": "J753dQ8oMSVrYR3UwJbNEyqrAGLrA5UdvGupUyJpprPj"
+    },
+    "v": 1
+  }
+}

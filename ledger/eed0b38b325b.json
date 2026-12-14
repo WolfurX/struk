@@ -1,0 +1,110 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:eed0b38b325b91f6ece061a025845d8ab17ef4a2b5c9cba0df71dabcdc056bbf",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "Paq1CGJAVYXZZxvLR6mCruDBAuNKfTMNAhFP1PCViG6tuyvgPXTe3GMaYYwGZD5Chss3LF2QrLYMiTjWD43kGb4",
+    "slot": 479058662
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": null,
+      "checked_ts": 1796750885,
+      "fdv_usd": 0.0,
+      "last_trade_ts": 1796750700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": null,
+      "checked_ts": 1796833683,
+      "fdv_usd": 0.0,
+      "last_trade_ts": 1796833320
+    }
+  ],
+  "hash": "eed0b38b325b91f6ece061a025845d8ab17ef4a2b5c9cba0df71dabcdc056bbf",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 0.0,
+      "last_trade_age_s": 14
+    },
+    "checked_ts": 1796747183,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 106500.0,
+        "kind": "market_cap",
+        "lag_s": null,
+        "observed": null,
+        "quote": "MC: $106.5k",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796747114,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124180"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 328912.0,
+          "first_pool_at": "2026-12-08T16:11:12Z",
+          "mint": "Fzc1MMLqkDzJ5CTLbXB25T7K1SajgABrJScseCGGv6nV"
+        },
+        {
+          "fdv_usd": 12862.0,
+          "first_pool_at": "2026-12-08T16:14:13Z",
+          "mint": "Bf4onacox7tEpwNdcgyXd21JDg7f3aHhpo31BRFU2jtv"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+      "mint_authority": "FhBx1bQssZeABxJPwWdt2PjNw6QzySBKPJtJNXaAkGas",
+      "program": "token-2022",
+      "read_ts": 1796747183,
+      "slot": 479058656,
+      "supply": 119840.982393
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796747183,
+        "path": "/onchain/networks/solana/tokens/BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796747183,
+        "path": "/onchain/networks/solana/tokens/BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i/info"
+      },
+      {
+        "fetched_ts": 1796747183,
+        "path": "/onchain/networks/solana/tokens/BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796747183,
+        "path": "/onchain/networks/solana/tokens/BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i/ohlcv/minute?aggregate=1&before_timestamp=1796747114&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796747183,
+        "path": "/onchain/networks/solana/tokens/BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i/ohlcv/hour?aggregate=1&before_timestamp=1796747114&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796747184,
+        "path": "/onchain/search/pools?query=BXBL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "56e8f5dd304af1574a8007c4f4c96a8439ce857b6805235b6030baaebbac037f",
+    "token": {
+      "mint": "BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i",
+      "name": "BOXABL - Backpack Securities",
+      "supply": 0.0,
+      "symbol": "BXBL",
+      "top_pool": "CJKwQMckNgBTSuht5JhmkBxkVcTLbZiP67odeNdmEiza"
+    },
+    "v": 1
+  }
+}

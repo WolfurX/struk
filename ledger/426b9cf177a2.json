@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:426b9cf177a2373cddb405c64db2c45bba5dd117f803ee1bc8bae7c2f6b755c1",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "445KW7XvzaneXzSmxSWG6HEXjd2EUXREASdFWbeEkoJRwSSh29iUNf65KwkBaLfB6PBWFNuWgzGS1nBsAQTmjrwM",
+    "slot": 480709168
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.2,
+      "checked_ts": 1797104499,
+      "fdv_usd": 1130.0,
+      "last_trade_ts": 1797103740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.2,
+      "checked_ts": 1797187112,
+      "fdv_usd": 1087.0,
+      "last_trade_ts": 1797129840
+    }
+  ],
+  "hash": "426b9cf177a2373cddb405c64db2c45bba5dd117f803ee1bc8bae7c2f6b755c1",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 133876.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1797100790,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 141346.3,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 148714.63244816114,
+          "low": 89100.4279871007
+        },
+        "quote": "Now Marketcap: $43,576.59 To $141,346.30",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797100691,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116370"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 154385.0,
+          "first_pool_at": "2026-12-08T18:52:50Z",
+          "mint": "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA"
+        },
+        {
+          "fdv_usd": 24468.0,
+          "first_pool_at": "2026-12-08T21:37:03Z",
+          "mint": "BJjtpTp72bBHqmchbLjKNbLMuRzodWzJ3e3YWGrCc8zN"
+        },
+        {
+          "fdv_usd": 15401.0,
+          "first_pool_at": "2026-12-08T18:56:05Z",
+          "mint": "AmBERPBN3vRahbNrk9jxDFy6z7bfKewfuNhQMPRcgog1"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797100790,
+      "slot": 480709157,
+      "supply": 975854724.764334
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797100789,
+        "path": "/onchain/networks/solana/tokens/Lei2zikgTWLd65pWcnmr3oAq8J8MbUqxj5i2h8Ppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797100789,
+        "path": "/onchain/networks/solana/tokens/Lei2zikgTWLd65pWcnmr3oAq8J8MbUqxj5i2h8Ppump/info"
+      },
+      {
+        "fetched_ts": 1797100789,
+        "path": "/onchain/networks/solana/tokens/Lei2zikgTWLd65pWcnmr3oAq8J8MbUqxj5i2h8Ppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797100790,
+        "path": "/onchain/networks/solana/tokens/Lei2zikgTWLd65pWcnmr3oAq8J8MbUqxj5i2h8Ppump/ohlcv/minute?aggregate=1&before_timestamp=1797100691&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797100790,
+        "path": "/onchain/networks/solana/tokens/Lei2zikgTWLd65pWcnmr3oAq8J8MbUqxj5i2h8Ppump/ohlcv/hour?aggregate=1&before_timestamp=1797100691&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797100790,
+        "path": "/onchain/search/pools?query=401K9&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b05cdd061bc7f4decb4a94e2b0bb61b4af7aac2dadb457f00a52b72266d2b209",
+    "token": {
+      "mint": "Lei2zikgTWLd65pWcnmr3oAq8J8MbUqxj5i2h8Ppump",
+      "name": "Dog Invest",
+      "supply": 997344459.360106,
+      "symbol": "401K9",
+      "top_pool": "sGmxrThyLNeXvahcApUyREUtMUmrd65nkkYUtyFAycu"
+    },
+    "v": 1
+  }
+}

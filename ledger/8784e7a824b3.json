@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8784e7a824b3c51b65a07da9e1d4f5f6b86f73b3189cd69ce4377984721440b8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3tFopCTjDPbDXxdUt2EwastDv3fcdpBYauSoMY3EGuSw8w1wwtNgCVtK2EJjNPU4de3L1VkztEmQkqkPVTKu3fwk",
+    "slot": 480196141
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -46.8,
+      "checked_ts": 1796994459,
+      "fdv_usd": 12090.0,
+      "last_trade_ts": 1796994300
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.0,
+      "checked_ts": 1797077326,
+      "fdv_usd": 1589.0,
+      "last_trade_ts": 1797077100
+    }
+  ],
+  "hash": "8784e7a824b3c51b65a07da9e1d4f5f6b86f73b3189cd69ce4377984721440b8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 22739.0,
+      "last_trade_age_s": 437
+    },
+    "checked_ts": 1796990762,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 36864.0,
+        "kind": "market_cap",
+        "lag_s": 437,
+        "observed": {
+          "high": 22739.310873512015,
+          "low": 21464.925933665305
+        },
+        "quote": "MC $36,864",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 839.0,
+        "kind": "holders",
+        "lag_s": 45,
+        "observed": null,
+        "quote": "Holders: 839",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796990717,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108006"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 67401.0,
+          "first_pool_at": "2026-12-11T12:01:53Z",
+          "mint": "8GyoZuCzTbX8TA9MNhe8Bd9Eea8twEBygkiUcPNtjCzf"
+        },
+        {
+          "fdv_usd": 1737.0,
+          "first_pool_at": "2026-12-11T11:17:44Z",
+          "mint": "GqKbUuTsz97EThkQgtTD5yuQJWXi4iJWc5FFC6SYpump"
+        },
+        {
+          "fdv_usd": 1734.0,
+          "first_pool_at": "2026-12-11T09:39:22Z",
+          "mint": "2w83mcidpw4LWZzAwwAc1RHb61xTUwau4T1qbdCgpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796990762,
+      "slot": 480196135,
+      "supply": 961425492.272431
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796990762,
+        "path": "/onchain/networks/solana/tokens/KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796990762,
+        "path": "/onchain/networks/solana/tokens/KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump/info"
+      },
+      {
+        "fetched_ts": 1796990762,
+        "path": "/onchain/networks/solana/tokens/KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796990762,
+        "path": "/onchain/networks/solana/tokens/KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump/ohlcv/minute?aggregate=1&before_timestamp=1796990717&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796990762,
+        "path": "/onchain/networks/solana/tokens/KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump/ohlcv/hour?aggregate=1&before_timestamp=1796990717&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796990763,
+        "path": "/onchain/search/pools?query=PETA&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "981e67a45364e762bcfa2501ff45183d6795774d6497cf8fc27692794ad013ae",
+    "token": {
+      "mint": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump",
+      "name": "Protect Every Threatened Animal",
+      "supply": 1000000000.0,
+      "symbol": "PETA",
+      "top_pool": "CnPuNiasdi9raL8GfRmFet7cvhRrgLJvj3ehDiDrA3rZ"
+    },
+    "v": 1
+  }
+}

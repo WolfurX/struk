@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e20b079c9c696420af43044a56d377aa5d513b4b0723a73ee304f4b93b66577c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5osfh3BbJNf6RPJvXxSYSHwCZgAqdHdYgn269TfFDHXzUvrPo93HjiSF3Y6HefaED6dezMu47ds1CbEE6eaPbp78",
+    "slot": 480854731
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -92.4,
+      "checked_ts": 1797135743,
+      "fdv_usd": 3229.0,
+      "last_trade_ts": 1797135480
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.9,
+      "checked_ts": 1797218409,
+      "fdv_usd": 1342.0,
+      "last_trade_ts": 1797217980
+    }
+  ],
+  "hash": "e20b079c9c696420af43044a56d377aa5d513b4b0723a73ee304f4b93b66577c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42753.0,
+      "last_trade_age_s": 15
+    },
+    "checked_ts": 1797132043,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41900.0,
+        "kind": "market_cap",
+        "lag_s": 15,
+        "observed": {
+          "high": 51465.08842880232,
+          "low": 19851.345886205734
+        },
+        "quote": "MC: $41.9k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 19.0,
+        "kind": "top10_pct",
+        "lag_s": 148,
+        "observed": null,
+        "quote": "Top 10: 19.0%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 148,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797131895,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89853"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 55625.0,
+          "first_pool_at": "2026-12-13T03:18:00Z",
+          "mint": "G2kcBqiuRQ88u8javAWXs7jiJfTiUBdZJofjXtxpc1E1"
+        },
+        {
+          "fdv_usd": 55474.0,
+          "first_pool_at": "2026-12-13T03:18:49Z",
+          "mint": "CJNvDmM2ZCasVY77khXoDqyEz3PaHftpKhhGe8KQWD5S"
+        },
+        {
+          "fdv_usd": 37489.0,
+          "first_pool_at": "2026-12-13T03:14:45Z",
+          "mint": "8BpZSnibgfxYkgv3qdvi1hXAUz2g653eRDbRNrDKUiyp"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797132043,
+      "slot": 480854721,
+      "supply": 960031232.442149
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797132043,
+        "path": "/onchain/networks/solana/tokens/7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797132043,
+        "path": "/onchain/networks/solana/tokens/7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump/info"
+      },
+      {
+        "fetched_ts": 1797132043,
+        "path": "/onchain/networks/solana/tokens/7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797132043,
+        "path": "/onchain/networks/solana/tokens/7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump/ohlcv/minute?aggregate=1&before_timestamp=1797131895&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797132043,
+        "path": "/onchain/networks/solana/tokens/7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump/ohlcv/hour?aggregate=1&before_timestamp=1797131895&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797132043,
+        "path": "/onchain/search/pools?query=AMM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4838332d8f40a0952173ed174dd27d62d524f075456e1508d209ab27035563b4",
+    "token": {
+      "mint": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+      "name": "Autonomous Market Maker",
+      "supply": 981167039.188358,
+      "symbol": "AMM",
+      "top_pool": "39AbBukqQAt7y5RzipAWdCATf3f3VfFoTMMqyRWmeWep"
+    },
+    "v": 1
+  }
+}

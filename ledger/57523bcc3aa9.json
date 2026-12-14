@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:57523bcc3aa920a2bedbcf5a4f19a2dc0f62c9bd9eaac7a61bed163fa31b3888",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4hEEk8cHioNrqS3gLJchCRmJKoxDwtMCDFm4VeLesjdqq6tZjxCCWxgtZPxgyCKyUzW27Y2F8h9Afs3EcTGSHiuD",
+    "slot": 480979727
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -7.3,
+      "checked_ts": 1797162571,
+      "fdv_usd": 21619.0,
+      "last_trade_ts": 1797162180
+    }
+  ],
+  "hash": "57523bcc3aa920a2bedbcf5a4f19a2dc0f62c9bd9eaac7a61bed163fa31b3888",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 23311.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1797158860,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 27137.0,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 27355.47042142198,
+          "low": 22885.60659608236
+        },
+        "quote": "MC $27,137",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797158801,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108360"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 13190806736.0,
+          "first_pool_at": "2026-08-12T11:00:43Z",
+          "mint": "8DQdz8vJTiYbUZPqh4pE26pyduwcpWMYDn9BJ8jJSpUR"
+        },
+        {
+          "fdv_usd": 10020135729.0,
+          "first_pool_at": "2026-08-11T05:09:40Z",
+          "mint": "8LRA81schnM2eZ4YpshkqxNNxUiYJhRvHcKyRKfgWxoP"
+        },
+        {
+          "fdv_usd": 5877.0,
+          "first_pool_at": "2026-11-20T14:57:52Z",
+          "mint": "FMWYmSLD4eNQrvxrXWsTf7HEsNQYqSCqzPbdEUqNpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797158860,
+      "slot": 480979718,
+      "supply": 943104211.413234
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797158859,
+        "path": "/onchain/networks/solana/tokens/8g3cA4yMK4CaFMtMrk8Bip5V8HmYe8dagyUEYyajpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797158860,
+        "path": "/onchain/networks/solana/tokens/8g3cA4yMK4CaFMtMrk8Bip5V8HmYe8dagyUEYyajpump/info"
+      },
+      {
+        "fetched_ts": 1797158860,
+        "path": "/onchain/networks/solana/tokens/8g3cA4yMK4CaFMtMrk8Bip5V8HmYe8dagyUEYyajpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797158860,
+        "path": "/onchain/networks/solana/tokens/8g3cA4yMK4CaFMtMrk8Bip5V8HmYe8dagyUEYyajpump/ohlcv/minute?aggregate=1&before_timestamp=1797158801&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797158860,
+        "path": "/onchain/networks/solana/tokens/8g3cA4yMK4CaFMtMrk8Bip5V8HmYe8dagyUEYyajpump/ohlcv/hour?aggregate=1&before_timestamp=1797158801&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797158860,
+        "path": "/onchain/search/pools?query=RIEMANN&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b532428c2815195b5b6a02c727beabb4341dd4313fa03e0fed30907960a30aa7",
+    "token": {
+      "mint": "8g3cA4yMK4CaFMtMrk8Bip5V8HmYe8dagyUEYyajpump",
+      "name": "The Riemann Hypothesis",
+      "supply": 943104211.413484,
+      "symbol": "RIEMANN",
+      "top_pool": "Gva31NG6o7HLnmD3WnpozTJ5xchBGt9rHDBSFBkmTBoy"
+    },
+    "v": 1
+  }
+}

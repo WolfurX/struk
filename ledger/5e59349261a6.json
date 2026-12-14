@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5e59349261a6612c98fa73c92454e0865064995d30cd5868a8e00bba4b6d5b2e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5mVs1aMoB2kny2TaJS2bRw7JzZSUCEFXeAhtBz9DHkG6t6zxpEZTcaPCVkqx3uZRPKZULPF6WqHXrbLxaEqyEVbP",
+    "slot": 480231976
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -91.3,
+      "checked_ts": 1797001552,
+      "fdv_usd": 1579.0,
+      "last_trade_ts": 1797001260
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -91.1,
+      "checked_ts": 1797084413,
+      "fdv_usd": 1615.0,
+      "last_trade_ts": 1797042300
+    }
+  ],
+  "hash": "5e59349261a6612c98fa73c92454e0865064995d30cd5868a8e00bba4b6d5b2e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 18046.0,
+      "last_trade_age_s": 31
+    },
+    "checked_ts": 1796998466,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13700.0,
+        "kind": "market_cap",
+        "lag_s": 31,
+        "observed": {
+          "high": 19889.14483968957,
+          "low": 1605.6994034493928
+        },
+        "quote": "MC: $13.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796997811,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125686"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796998466,
+      "slot": 480231970,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796998465,
+        "path": "/onchain/networks/solana/tokens/vfe7kRPnK8xCaBCb84Vu7Gx2orLJmqmNx448FKYpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796998465,
+        "path": "/onchain/networks/solana/tokens/vfe7kRPnK8xCaBCb84Vu7Gx2orLJmqmNx448FKYpump/info"
+      },
+      {
+        "fetched_ts": 1796998465,
+        "path": "/onchain/networks/solana/tokens/vfe7kRPnK8xCaBCb84Vu7Gx2orLJmqmNx448FKYpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796998466,
+        "path": "/onchain/networks/solana/tokens/vfe7kRPnK8xCaBCb84Vu7Gx2orLJmqmNx448FKYpump/ohlcv/minute?aggregate=1&before_timestamp=1796997811&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796998466,
+        "path": "/onchain/networks/solana/tokens/vfe7kRPnK8xCaBCb84Vu7Gx2orLJmqmNx448FKYpump/ohlcv/hour?aggregate=1&before_timestamp=1796997811&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796998466,
+        "path": "/onchain/search/pools?query=UFCCAT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e63ee1f08f9505305df4eac222896b06c9d2f0d9d40dc8d9d83ff182c650df4b",
+    "token": {
+      "mint": "vfe7kRPnK8xCaBCb84Vu7Gx2orLJmqmNx448FKYpump",
+      "name": "UFC Cat",
+      "supply": 1000000000.0,
+      "symbol": "UFCCAT",
+      "top_pool": "QdQxrXBLw3nH7Z6FsGSFDktXPEFkKreiizVmTSRTJmM"
+    },
+    "v": 1
+  }
+}

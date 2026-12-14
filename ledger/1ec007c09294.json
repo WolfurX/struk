@@ -1,0 +1,114 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1ec007c09294a961540be8106e76adcc7c2525517421efb47dbb3bac67d9b183",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "NjQhmD4mvLNiTiqy9bUKSLq45MxvEiayUfAdPTg1nSPEWjsa7SdoNFdLPHeP3iSpUinESmXA7Tg6f54WCSewzZk",
+    "slot": 478681587
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.0,
+      "checked_ts": 1796670080,
+      "fdv_usd": 1507.0,
+      "last_trade_ts": 1796669880
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.5,
+      "checked_ts": 1796753039,
+      "fdv_usd": 1331.0,
+      "last_trade_ts": 1796742180
+    }
+  ],
+  "hash": "1ec007c09294a961540be8106e76adcc7c2525517421efb47dbb3bac67d9b183",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 37498.0,
+      "last_trade_age_s": 29
+    },
+    "checked_ts": 1796666681,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37278.0,
+        "kind": "market_cap",
+        "lag_s": 29,
+        "observed": {
+          "high": 58866.98279604081,
+          "low": 34671.886196307765
+        },
+        "quote": "MC $37,278",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 470.0,
+        "kind": "holders",
+        "lag_s": 312,
+        "observed": {
+          "high": 340.0,
+          "low": 340.0
+        },
+        "quote": "Holders: 470",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796666369,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107341"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796666681,
+      "slot": 478681583,
+      "supply": 967353253.733925
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796666680,
+        "path": "/onchain/networks/solana/tokens/7iLQrwAFDo6VAAA25Mu7RScetNhNCaYeXBPSgs2kpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796666680,
+        "path": "/onchain/networks/solana/tokens/7iLQrwAFDo6VAAA25Mu7RScetNhNCaYeXBPSgs2kpump/info"
+      },
+      {
+        "fetched_ts": 1796666680,
+        "path": "/onchain/networks/solana/tokens/7iLQrwAFDo6VAAA25Mu7RScetNhNCaYeXBPSgs2kpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796666680,
+        "path": "/onchain/networks/solana/tokens/7iLQrwAFDo6VAAA25Mu7RScetNhNCaYeXBPSgs2kpump/ohlcv/minute?aggregate=1&before_timestamp=1796666369&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796666681,
+        "path": "/onchain/networks/solana/tokens/7iLQrwAFDo6VAAA25Mu7RScetNhNCaYeXBPSgs2kpump/ohlcv/hour?aggregate=1&before_timestamp=1796666369&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796666681,
+        "path": "/onchain/search/pools?query=qrSOL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4d09bd327b30e3b5fa11acd23511c1d403f25f0ad98c094344f3e13171cca33f",
+    "token": {
+      "mint": "7iLQrwAFDo6VAAA25Mu7RScetNhNCaYeXBPSgs2kpump",
+      "name": "Quantum Resistant Solana",
+      "supply": 970314411.567744,
+      "symbol": "qrSOL",
+      "top_pool": "Ks2nLjLe5SqeMKk2waVwSbDtDANDoCW8oYxMjAb8D33"
+    },
+    "v": 1
+  }
+}

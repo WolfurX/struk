@@ -1,0 +1,97 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:040ac41e7b9f10425091cd13cd1af138d78b062388cb5f31fd49d7a8dec89ca3",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4QwJBV88BsERqeTDE742mXeLsbQByUPmW2B1AKensQBxRhczioQfo32p4t6LQbkHhm8JxJ7CdfP584ftQ3h1DqQw",
+    "slot": 478438482
+  },
+  "followups": [],
+  "hash": "040ac41e7b9f10425091cd13cd1af138d78b062388cb5f31fd49d7a8dec89ca3",
+  "receipt": {
+    "at_post": null,
+    "checked_ts": 1796614927,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 21400.0,
+        "kind": "market_cap",
+        "lag_s": null,
+        "observed": null,
+        "quote": "MC: $21.4k",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796614460,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123652"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 61248.0,
+          "first_pool_at": "2026-12-07T03:24:42Z",
+          "mint": "5HnYKhA7BX517BG8MWvAfCXmDYBJJqjx5fPgqvDsUUyK"
+        },
+        {
+          "fdv_usd": 11267.0,
+          "first_pool_at": "2026-12-07T02:52:38Z",
+          "mint": "EKYGY2XoqhiaskVUehzZdk4avXySPy3qPxZjzzHREGpk"
+        },
+        {
+          "fdv_usd": 8036.0,
+          "first_pool_at": "2026-12-07T03:36:53Z",
+          "mint": "Fd7dxt3hTG5xZbdv3cPgzuCKjCTayeZ2Sv1nMFqhG3un"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796614927,
+      "slot": 478438478,
+      "supply": 907084617.954518
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796614926,
+        "path": "/onchain/networks/solana/tokens/GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796614926,
+        "path": "/onchain/networks/solana/tokens/GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump/info"
+      },
+      {
+        "fetched_ts": 1796614927,
+        "path": "/onchain/networks/solana/tokens/GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796614927,
+        "path": "/onchain/networks/solana/tokens/GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump/ohlcv/minute?aggregate=1&before_timestamp=1796614460&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796614927,
+        "path": "/onchain/networks/solana/tokens/GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump/ohlcv/hour?aggregate=1&before_timestamp=1796614460&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796614927,
+        "path": "/onchain/search/pools?query=BIGSHARK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "380135dcbdb12d14cb1e7eb19b7838a4bb04f31df643a52717b6665221f0bff2",
+    "token": {
+      "mint": "GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump",
+      "name": "The Big Shark",
+      "supply": 1000000000.0,
+      "symbol": "BIGSHARK",
+      "top_pool": "4wyv43HjRYCqs7BmcEiM5VePmsgvnMvXfKjGFd6D9zfm"
+    },
+    "v": 1
+  }
+}

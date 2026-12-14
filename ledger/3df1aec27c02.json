@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:3df1aec27c02dcdbc664b577c05e0b8f6fdf4a4e7eae566dea5cf51f96bbb86e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3nTf5TPtyERQM4kgp2HRbibqRcLibqQfD81447oi243EKFUbwBnveN6rm7qBqh8Jb93YN7chsG5rq5bAMKgFcSi6",
+    "slot": 478577273
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 7.6,
+      "checked_ts": 1796648171,
+      "fdv_usd": 965373.0,
+      "last_trade_ts": 1796647980
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.9,
+      "checked_ts": 1796730828,
+      "fdv_usd": 1295.0,
+      "last_trade_ts": 1796723820
+    }
+  ],
+  "hash": "3df1aec27c02dcdbc664b577c05e0b8f6fdf4a4e7eae566dea5cf51f96bbb86e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 897506.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1796644467,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 857900.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 899039.2566940414,
+          "low": 678614.672987416
+        },
+        "quote": "MC: 122.9k to 857.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796644403,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193601"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796644467,
+      "slot": 478577268,
+      "supply": 989997985.709995
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796644467,
+        "path": "/onchain/networks/solana/tokens/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796644467,
+        "path": "/onchain/networks/solana/tokens/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump/info"
+      },
+      {
+        "fetched_ts": 1796644467,
+        "path": "/onchain/networks/solana/tokens/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796644467,
+        "path": "/onchain/networks/solana/tokens/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump/ohlcv/minute?aggregate=1&before_timestamp=1796644403&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796644467,
+        "path": "/onchain/networks/solana/tokens/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump/ohlcv/hour?aggregate=1&before_timestamp=1796644403&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796644468,
+        "path": "/onchain/search/pools?query=SCHROD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "69b4914610745c324356ee3fd3d3c710ce4828f1f98188f7897715c387f8d9d9",
+    "token": {
+      "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+      "name": "Schrodinger",
+      "supply": 990601184.854507,
+      "symbol": "SCHROD",
+      "top_pool": "JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf"
+    },
+    "v": 1
+  }
+}

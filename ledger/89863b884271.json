@@ -1,0 +1,87 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:89863b884271c8d598e93f86e771c5c6c1c8f23167b68da3809523ad70c2ecd6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2pdHyEwgeQqJnJvoE37W1oiCAkmuGCN2SVA9XnA63usSmAQHme6c1w4neZkfhmYLC5D83FCX97sq376FTCcnSg6S",
+    "slot": 481307288
+  },
+  "followups": [],
+  "hash": "89863b884271c8d598e93f86e771c5c6c1c8f23167b68da3809523ad70c2ecd6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 26489.0,
+      "last_trade_age_s": 17
+    },
+    "checked_ts": 1797229205,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 26400.0,
+        "kind": "market_cap",
+        "lag_s": 17,
+        "observed": {
+          "high": 30795.606257284526,
+          "low": 25455.73212115277
+        },
+        "quote": "MC: $26.4k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797229037,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/127026"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797229205,
+      "slot": 481307277,
+      "supply": 962628531.552472
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797229204,
+        "path": "/onchain/networks/solana/tokens/J2avNbVEjTKsTmbW6cmACGgYugWrh3Xq3yWRj6ibpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797229204,
+        "path": "/onchain/networks/solana/tokens/J2avNbVEjTKsTmbW6cmACGgYugWrh3Xq3yWRj6ibpump/info"
+      },
+      {
+        "fetched_ts": 1797229204,
+        "path": "/onchain/networks/solana/tokens/J2avNbVEjTKsTmbW6cmACGgYugWrh3Xq3yWRj6ibpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797229204,
+        "path": "/onchain/networks/solana/tokens/J2avNbVEjTKsTmbW6cmACGgYugWrh3Xq3yWRj6ibpump/ohlcv/minute?aggregate=1&before_timestamp=1797229037&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797229205,
+        "path": "/onchain/networks/solana/tokens/J2avNbVEjTKsTmbW6cmACGgYugWrh3Xq3yWRj6ibpump/ohlcv/hour?aggregate=1&before_timestamp=1797229037&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797229205,
+        "path": "/onchain/search/pools?query=BCATWALK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "225bc2768ca87043c0a3d010a3572475b4ce9df3314363167952b2497ac219fc",
+    "token": {
+      "mint": "J2avNbVEjTKsTmbW6cmACGgYugWrh3Xq3yWRj6ibpump",
+      "name": "Bitcoin Catwalk",
+      "supply": 965885911.765736,
+      "symbol": "BCATWALK",
+      "top_pool": "AdeGWi6nvg1qxssFvcxNNAN741LLKNKrcZJtKy7DSn3J"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:633a9bc4297d24091dfddbab4dd12e9c4083332f7d9f55dee43f2c86d6f1d0bd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5tuDwziKe6dayr2tPiFoWhcyLnQN3X6yFB9omLWTHUghcd72EBEKq1DdM77VJ76YHvap9Y5UkJuhhphmJxJbnJ3j",
+    "slot": 480621315
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -0.1,
+      "checked_ts": 1797085341,
+      "fdv_usd": 227791.0,
+      "last_trade_ts": 1797085200
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -1.0,
+      "checked_ts": 1797168145,
+      "fdv_usd": 225683.0,
+      "last_trade_ts": 1797167580
+    }
+  ],
+  "hash": "633a9bc4297d24091dfddbab4dd12e9c4083332f7d9f55dee43f2c86d6f1d0bd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 228014.0,
+      "last_trade_age_s": 27
+    },
+    "checked_ts": 1797081941,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 227378.0,
+        "kind": "market_cap",
+        "lag_s": 27,
+        "observed": {
+          "high": 228014.00462750555,
+          "low": 225712.68114775993
+        },
+        "quote": "MC $227,378",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797081627,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108190"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 211364546130.0,
+          "first_pool_at": "2026-06-17T18:58:54Z",
+          "mint": "6VSPYcDmUbDvmSEs5iVivNcCrfxyZQsm7LtNYv5bn9pa"
+        },
+        {
+          "fdv_usd": 6.0,
+          "first_pool_at": "2024-11-18T19:41:30Z",
+          "mint": "UeVX9nXtWPQ3UZP8FKk8trNjkRxP9su13wjPGy1Ht7f"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 9,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1797081941,
+      "slot": 480621306,
+      "supply": 999972259.5553113
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797081940,
+        "path": "/onchain/networks/solana/tokens/AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797081940,
+        "path": "/onchain/networks/solana/tokens/AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q/info"
+      },
+      {
+        "fetched_ts": 1797081940,
+        "path": "/onchain/networks/solana/tokens/AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797081941,
+        "path": "/onchain/networks/solana/tokens/AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q/ohlcv/minute?aggregate=1&before_timestamp=1797081627&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797081941,
+        "path": "/onchain/networks/solana/tokens/AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q/ohlcv/hour?aggregate=1&before_timestamp=1797081627&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797081941,
+        "path": "/onchain/search/pools?query=URKO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2ad63ad5d140d317289bd8038adcc9c9e1748a17eacf1d3d889724a9cfcbb4de",
+    "token": {
+      "mint": "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q",
+      "name": "URKOCOIN",
+      "supply": 999979796.737391,
+      "symbol": "URKO",
+      "top_pool": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7187260fe902e3706439b0b99317a926980adcb43a9a682d22d96c24bf9d9fef",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3GW2yLwwXewoUb7mLp5bwj9EtHC8HUqHAXTWxvv7i6QcWrDLqKVk2E27B4VeSxeyZ1pgmYmep5JfY1WQTJg3o5Gg",
+    "slot": 479889490
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -26.8,
+      "checked_ts": 1796928689,
+      "fdv_usd": 7506.0,
+      "last_trade_ts": 1796928480
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -67.8,
+      "checked_ts": 1797011428,
+      "fdv_usd": 3302.0,
+      "last_trade_ts": 1797008460
+    }
+  ],
+  "hash": "7187260fe902e3706439b0b99317a926980adcb43a9a682d22d96c24bf9d9fef",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10261.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796924975,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13000.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 15025.63076210956,
+          "low": 9162.688030674008
+        },
+        "quote": "MC: $13k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796924889,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125208"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 1138724.0,
+          "first_pool_at": "2025-01-31T17:01:23Z",
+          "mint": "Cx7ccJtWkQWZs3WYPv5trYLtE7oYN7xTs8gKRz5E8XtR"
+        },
+        {
+          "fdv_usd": 59082.0,
+          "first_pool_at": "2026-12-10T17:40:49Z",
+          "mint": "HGYb9gvZRDtc2j2JWrmRVuPmYoXjtDthaSzxfhwPbyno"
+        },
+        {
+          "fdv_usd": 21533.0,
+          "first_pool_at": "2025-06-19T23:14:06Z",
+          "mint": "HtrmuNs4nESVg5i8gHyufDpGN5HHKqPmFfbQV9yupump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796924975,
+      "slot": 479889482,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796924974,
+        "path": "/onchain/networks/solana/tokens/41AYYWjERzD84hVbkfsLnaixBU6KvfZAWaQGzhjLETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796924975,
+        "path": "/onchain/networks/solana/tokens/41AYYWjERzD84hVbkfsLnaixBU6KvfZAWaQGzhjLETCH/info"
+      },
+      {
+        "fetched_ts": 1796924975,
+        "path": "/onchain/networks/solana/tokens/41AYYWjERzD84hVbkfsLnaixBU6KvfZAWaQGzhjLETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796924975,
+        "path": "/onchain/networks/solana/tokens/41AYYWjERzD84hVbkfsLnaixBU6KvfZAWaQGzhjLETCH/ohlcv/minute?aggregate=1&before_timestamp=1796924889&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796924975,
+        "path": "/onchain/networks/solana/tokens/41AYYWjERzD84hVbkfsLnaixBU6KvfZAWaQGzhjLETCH/ohlcv/hour?aggregate=1&before_timestamp=1796924889&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796924976,
+        "path": "/onchain/search/pools?query=LOLCOIN&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "df764747b1bb9ad224002b3357149dd599c43b24e868a99c2011912385c94a9c",
+    "token": {
+      "mint": "41AYYWjERzD84hVbkfsLnaixBU6KvfZAWaQGzhjLETCH",
+      "name": "Worlds First Memecoin",
+      "supply": 1000000000.0,
+      "symbol": "LOLCOIN",
+      "top_pool": "7uHC3nCroTSjktqQQEyrn9rB4vUV2MeytYDdR82XZ6Va"
+    },
+    "v": 1
+  }
+}

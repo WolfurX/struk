@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ec69df12c2ca3998a7a4bdc1d30a43f79cbc9b4e336e9995b5e57af8c4f29e2c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5SBnRWMNchfxcmn7abAiodsqLs4iudg7reGHtFbD9ybcUUuS3Y9ASbdENHyF799YzCrUNEJxBLdiKkAV3qjvsWGh",
+    "slot": 478451449
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -72.0,
+      "checked_ts": 1796621376,
+      "fdv_usd": 2844.0,
+      "last_trade_ts": 1796621100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -68.8,
+      "checked_ts": 1796704084,
+      "fdv_usd": 3174.0,
+      "last_trade_ts": 1796702700
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -79.5,
+      "checked_ts": 1797222423,
+      "fdv_usd": 2081.0,
+      "last_trade_ts": 1797203100
+    }
+  ],
+  "hash": "ec69df12c2ca3998a7a4bdc1d30a43f79cbc9b4e336e9995b5e57af8c4f29e2c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10163.0,
+      "last_trade_age_s": 9
+    },
+    "checked_ts": 1796617686,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12200.0,
+        "kind": "market_cap",
+        "lag_s": 9,
+        "observed": {
+          "high": 13071.989809609406,
+          "low": 8778.893455209167
+        },
+        "quote": "MC: $12.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796617509,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123659"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 2756.0,
+          "first_pool_at": "2026-12-07T04:18:53Z",
+          "mint": "7TAdKQc8pca4ZyTe5nds8yMi4Pp3Mre1MNSEd1HqA8C9"
+        },
+        {
+          "fdv_usd": 2717.0,
+          "first_pool_at": "2026-12-07T00:57:22Z",
+          "mint": "BN1wCMKzpwsHrNvWvHeNVVhBJtwbj9tuCVdFtBCwMTgk"
+        },
+        {
+          "fdv_usd": 2059.0,
+          "first_pool_at": "2026-11-25T08:34:49Z",
+          "mint": "GGfuJ3SPmYXjyBS7MhvECjPtuMEArZ7qVEKG8c1Upump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796617686,
+      "slot": 478451442,
+      "supply": 999374260.850321
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796617686,
+        "path": "/onchain/networks/solana/tokens/AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796617686,
+        "path": "/onchain/networks/solana/tokens/AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump/info"
+      },
+      {
+        "fetched_ts": 1796617686,
+        "path": "/onchain/networks/solana/tokens/AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796617686,
+        "path": "/onchain/networks/solana/tokens/AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump/ohlcv/minute?aggregate=1&before_timestamp=1796617509&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796617686,
+        "path": "/onchain/networks/solana/tokens/AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump/ohlcv/hour?aggregate=1&before_timestamp=1796617509&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796617687,
+        "path": "/onchain/search/pools?query=PINKY&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6852af693b64fb5d5962e5c3c32790bfb3722c2eaa349b144a21fad49c12bac0",
+    "token": {
+      "mint": "AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump",
+      "name": "Pinky Galaxy",
+      "supply": 999374260.854588,
+      "symbol": "PINKY",
+      "top_pool": "BwXcxDinR654fSDydqamrXPYDb3hSBMuM4GzbpmwZ9oJ"
+    },
+    "v": 1
+  }
+}

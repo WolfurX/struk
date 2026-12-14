@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:00a28934b24dbf2f63ed5517ebd29dc26dd58b67495ea76380f11c4a0ee9061c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2SjdsxYjo84UXvp3qyJu2hXSvikjaS9Z6jKA2d5m3rJVPuhRQZfUBygmbhJvpETpUinpuDEgmyUfzsi2gshftRZF",
+    "slot": 479337992
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 1.1,
+      "checked_ts": 1796810195,
+      "fdv_usd": 1038647.0,
+      "last_trade_ts": 1796809920
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -80.6,
+      "checked_ts": 1796892852,
+      "fdv_usd": 199536.0,
+      "last_trade_ts": 1796892720
+    }
+  ],
+  "hash": "00a28934b24dbf2f63ed5517ebd29dc26dd58b67495ea76380f11c4a0ee9061c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1026963.0,
+      "last_trade_age_s": 47
+    },
+    "checked_ts": 1796806822,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1000000.0,
+        "kind": "market_cap",
+        "lag_s": 47,
+        "observed": {
+          "high": 1056558.126196625,
+          "low": 915506.2081527428
+        },
+        "quote": "MC: 115.7k to 1m",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796806367,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193933"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 738746.0,
+          "first_pool_at": "2026-12-08T19:58:01Z",
+          "mint": "Hp6yZ9hryHfyU23TxPzjUWv6bDgom94dW6sDh9kF7sWU"
+        },
+        {
+          "fdv_usd": 736794.0,
+          "first_pool_at": "2026-12-09T00:31:24Z",
+          "mint": "GU9i2BSgdwt2xgtWTBm6XzhW9SyMSxAZMXrDWHgo5Di4"
+        },
+        {
+          "fdv_usd": 221668.0,
+          "first_pool_at": "2026-12-09T00:30:24Z",
+          "mint": "9EqeCXno9dabwt4PA9rjfN5cs6NY1zB9ogGKPhZpUBzp"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796806822,
+      "slot": 479337987,
+      "supply": 990307535.242439
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796806822,
+        "path": "/onchain/networks/solana/tokens/9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796806822,
+        "path": "/onchain/networks/solana/tokens/9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump/info"
+      },
+      {
+        "fetched_ts": 1796806822,
+        "path": "/onchain/networks/solana/tokens/9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796806822,
+        "path": "/onchain/networks/solana/tokens/9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump/ohlcv/minute?aggregate=1&before_timestamp=1796806367&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796806822,
+        "path": "/onchain/networks/solana/tokens/9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump/ohlcv/hour?aggregate=1&before_timestamp=1796806367&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796806823,
+        "path": "/onchain/search/pools?query=UEI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d8b75fcb758a61435e9dabf6135dd1c4531d8b02b0fc74d32f378210f09ca7e2",
+    "token": {
+      "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+      "name": "Universal Epic Income",
+      "supply": 990307535.242439,
+      "symbol": "UEI",
+      "top_pool": "ChnkwCm9vQZwNJgaYV4eQM95rn3PFFEa26CCHq8i9o2T"
+    },
+    "v": 1
+  }
+}

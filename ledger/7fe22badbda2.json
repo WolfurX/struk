@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7fe22badbda2bd8c06141d94e565c90b1bb343b19db0646d356a6fa6008bc7ea",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5wLyZ8iQwevNoJb4mgLSTRA43cJCYkW8f7Hqb32XFApnocj4F5WajvLBrrVS5dEzBS3pxB9icZLBX5X1jfKD5NgZ",
+    "slot": 479674873
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 8.9,
+      "checked_ts": 1796882682,
+      "fdv_usd": 61450.0,
+      "last_trade_ts": 1796882280
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 8.4,
+      "checked_ts": 1796965475,
+      "fdv_usd": 61170.0,
+      "last_trade_ts": 1796965140
+    }
+  ],
+  "hash": "7fe22badbda2bd8c06141d94e565c90b1bb343b19db0646d356a6fa6008bc7ea",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 56428.0,
+      "last_trade_age_s": 54
+    },
+    "checked_ts": 1796878989,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 54000.0,
+        "kind": "market_cap",
+        "lag_s": 54,
+        "observed": {
+          "high": 60798.003526991364,
+          "low": 46896.38271149951
+        },
+        "quote": "MC: $54.0k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 26.5,
+        "kind": "top10_pct",
+        "lag_s": 195,
+        "observed": {
+          "high": 25.7442,
+          "low": 25.7442
+        },
+        "quote": "Top 10: 26.5%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 195,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796878794,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89623"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 26144.0,
+          "first_pool_at": "2026-12-09T17:47:15Z",
+          "mint": "6Arj8Rx24qm5jY1UtNmejwTgSBcCJJqDQz2rjq9msD6m"
+        },
+        {
+          "fdv_usd": 3493.0,
+          "first_pool_at": "2026-12-09T05:30:42Z",
+          "mint": "G8MSSaDqdLD1AvgVDBZ4Tme4L5N17oVHcZjGgkvYpump"
+        },
+        {
+          "fdv_usd": 3084.0,
+          "first_pool_at": "2026-12-09T05:35:49Z",
+          "mint": "ApJGvQTSZvRxoTfUd5L1cT3TVDxHjEBobp1N7eHbpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796878989,
+      "slot": 479674864,
+      "supply": 956892846.946263
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796878989,
+        "path": "/onchain/networks/solana/tokens/7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796878989,
+        "path": "/onchain/networks/solana/tokens/7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS/info"
+      },
+      {
+        "fetched_ts": 1796878989,
+        "path": "/onchain/networks/solana/tokens/7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796878989,
+        "path": "/onchain/networks/solana/tokens/7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS/ohlcv/minute?aggregate=1&before_timestamp=1796878794&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796878989,
+        "path": "/onchain/networks/solana/tokens/7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS/ohlcv/hour?aggregate=1&before_timestamp=1796878794&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796878990,
+        "path": "/onchain/search/pools?query=MADDENGIFS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "6d58974d0af328a82b1edc9249cd18259e60f8f3202f8d213ee219529a8c39a7",
+    "token": {
+      "mint": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+      "name": "Madden GIFs",
+      "supply": 1000000000.0,
+      "symbol": "MADDENGIFS",
+      "top_pool": "DBEgfhF9PNXSpgLQMoWCd59XnpevLFtFr8TtMH4gaVR3"
+    },
+    "v": 1
+  }
+}

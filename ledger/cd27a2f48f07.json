@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:cd27a2f48f071de433ce0ff493e021759b5279c78136f47594a0e0691a70146b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "65w3ANB13a9mGvjxmEP5QzL9Uem8LbU5exoAhikqsXVG13dzfmiVzPnt4nnHvkoGxcTQKgKzJcWCMQqVmJNYecmD",
+    "slot": 481089470
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -83.7,
+      "checked_ts": 1797185868,
+      "fdv_usd": 6323.0,
+      "last_trade_ts": 1797185820
+    }
+  ],
+  "hash": "cd27a2f48f071de433ce0ff493e021759b5279c78136f47594a0e0691a70146b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38716.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1797182440,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 41018.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 42198.15830390073,
+          "low": 32201.68020835514
+        },
+        "quote": "MC $41,018",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797182268,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108407"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 30041.0,
+          "first_pool_at": "2026-12-08T08:53:53Z",
+          "mint": "8qZj5c8G3qAZFXWPaUdXNPvqMJ46VrcGa7r2SzW5H8AT"
+        },
+        {
+          "fdv_usd": 22947.0,
+          "first_pool_at": "2026-12-07T18:31:42Z",
+          "mint": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw"
+        },
+        {
+          "fdv_usd": 9011.0,
+          "first_pool_at": "2026-12-13T16:21:24Z",
+          "mint": "3Yybi1KutDoEoKeJqRKnR1A3ReRb6xVQDLhAgaxspump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797182440,
+      "slot": 481089463,
+      "supply": 953581995.518223
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797182439,
+        "path": "/onchain/networks/solana/tokens/6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797182439,
+        "path": "/onchain/networks/solana/tokens/6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump/info"
+      },
+      {
+        "fetched_ts": 1797182440,
+        "path": "/onchain/networks/solana/tokens/6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797182440,
+        "path": "/onchain/networks/solana/tokens/6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump/ohlcv/minute?aggregate=1&before_timestamp=1797182268&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797182440,
+        "path": "/onchain/networks/solana/tokens/6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump/ohlcv/hour?aggregate=1&before_timestamp=1797182268&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797182440,
+        "path": "/onchain/search/pools?query=MiaoMiao&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "9887027be0536a1ffb1ecab7ad51edbde5e5be514530a3f68b749051b8ca7a7e",
+    "token": {
+      "mint": "6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump",
+      "name": "MiaoMiao Coin",
+      "supply": 1000000000.0,
+      "symbol": "MiaoMiao",
+      "top_pool": "6noNFyUdf7ftzqtK8G84CxRYqTJawe8knDRxMqcACB41"
+    },
+    "v": 1
+  }
+}

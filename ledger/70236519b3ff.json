@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:70236519b3ffe3473f98edc4c37e35fad5c4027c6da84dcb537ce1cbe061c6cb",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "C4TcYmPpp83A18jCRhBEja7FdbMB4Py2MNm5nxPKZSnCbzWmu8dbT1LUjJJ7Mom5dQSV1F9KHoq98LkmrxUygGH",
+    "slot": 481073543
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -99.0,
+      "checked_ts": 1797182751,
+      "fdv_usd": 1137.0,
+      "last_trade_ts": 1797181500
+    }
+  ],
+  "hash": "70236519b3ffe3473f98edc4c37e35fad5c4027c6da84dcb537ce1cbe061c6cb",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 108593.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1797179023,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 101218.07,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 108593.31859869864,
+          "low": 52201.91268178873
+        },
+        "quote": "Now Marketcap: $40,771.53 To $101,218.07",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797178938,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116492"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 880098.0,
+          "first_pool_at": "2024-03-24T07:14:00Z",
+          "mint": "91m4U9c1Te7A9iTWGojyxdVtd3SnaDEfXHKATPVL8nJU"
+        },
+        {
+          "fdv_usd": 19160.0,
+          "first_pool_at": "2026-12-13T16:08:36Z",
+          "mint": "BCgBmpGQy4GkNh2CqFfc1Vt8TDzxVYXotLQPPF5ffYaQ"
+        },
+        {
+          "fdv_usd": 19015.0,
+          "first_pool_at": "2026-12-13T16:08:02Z",
+          "mint": "GdyJ1NwZEvwZNcv554LpaEnquVxqBkaBmzfrCvVd4TAr"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797179023,
+      "slot": 481073533,
+      "supply": 968492595.426626
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797179022,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797179022,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/info"
+      },
+      {
+        "fetched_ts": 1797179022,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797179022,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/ohlcv/minute?aggregate=1&before_timestamp=1797178938&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797179023,
+        "path": "/onchain/networks/solana/tokens/nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump/ohlcv/hour?aggregate=1&before_timestamp=1797178938&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797179023,
+        "path": "/onchain/search/pools?query=IPT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "f614ebbc1ee8585e35866fab9da6e53c6f7ded40016cbe5b8901616b1310503d",
+    "token": {
+      "mint": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+      "name": "Infinite Pirate Token",
+      "supply": 979998525.418594,
+      "symbol": "IPT",
+      "top_pool": "87ywYLsHbnDXex3eR3XjCPpQVn9aeKYQFmoexDpe8A59"
+    },
+    "v": 1
+  }
+}

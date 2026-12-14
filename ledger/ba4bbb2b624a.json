@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ba4bbb2b624a8a551da531d43c0a7c09611c9ff5c9c5c1fa2a05b990bf1456ce",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "54XWiCg4QhZqsLpvjP3D7eXatUDS7FwNKpdDtt8X3ExDCeVrn1mhJ6id1VGbNFFRf71xfNWGNmXKdMXRZTiSdi9i",
+    "slot": 480684717
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -50.2,
+      "checked_ts": 1797099241,
+      "fdv_usd": 62556.0,
+      "last_trade_ts": 1797099060
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.1,
+      "checked_ts": 1797182131,
+      "fdv_usd": 1191.0,
+      "last_trade_ts": 1797176760
+    }
+  ],
+  "hash": "ba4bbb2b624a8a551da531d43c0a7c09611c9ff5c9c5c1fa2a05b990bf1456ce",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 125512.0,
+      "last_trade_age_s": 20
+    },
+    "checked_ts": 1797095540,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 153343.4,
+        "kind": "market_cap",
+        "lag_s": 20,
+        "observed": {
+          "high": 173315.68630901855,
+          "low": 70458.56728032451
+        },
+        "quote": "Now Marketcap: $40,489.61 To $153,343.40",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797095480,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116362"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 23887.0,
+          "first_pool_at": "2026-12-12T16:13:39Z",
+          "mint": "HmX1mGfD23uy1CgBTNauDCFt8kFbvuCyb4W3sbSWKttT"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797095540,
+      "slot": 480684710,
+      "supply": 955431670.142636
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797095539,
+        "path": "/onchain/networks/solana/tokens/WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797095539,
+        "path": "/onchain/networks/solana/tokens/WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump/info"
+      },
+      {
+        "fetched_ts": 1797095539,
+        "path": "/onchain/networks/solana/tokens/WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797095540,
+        "path": "/onchain/networks/solana/tokens/WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump/ohlcv/minute?aggregate=1&before_timestamp=1797095480&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797095540,
+        "path": "/onchain/networks/solana/tokens/WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump/ohlcv/hour?aggregate=1&before_timestamp=1797095480&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797095540,
+        "path": "/onchain/search/pools?query=SNIFFCAT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a3d06632f18065129921b1e3a527dec58711c681899c596b312cee46581b61ae",
+    "token": {
+      "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+      "name": "One Sniff Cat",
+      "supply": 992753067.694394,
+      "symbol": "SNIFFCAT",
+      "top_pool": "8zeu49eAHy5ipkr27GZkVeJcx1nbWqxEBS3sx3VjXh4M"
+    },
+    "v": 1
+  }
+}

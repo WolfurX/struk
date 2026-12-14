@@ -1,0 +1,103 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:a5b0d63da46accd6ee37cb6849586317f5fba57fcad8a283049d19051045add2",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2geohs7sWMaQSaN1jL6t5pcmvMjRwyrb6XSarGrsVymGCNkxPszqu15Fsc77QMUQyxwEzbZ1i8T5gr5EaNEQGFLP",
+    "slot": 481308721
+  },
+  "followups": [],
+  "hash": "a5b0d63da46accd6ee37cb6849586317f5fba57fcad8a283049d19051045add2",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 10474.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1797229514,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 18600.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 27733.384900649053,
+          "low": 9900.087645341797
+        },
+        "quote": "MC: $18.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797229399,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/127029"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 5397.0,
+          "first_pool_at": "2026-12-14T05:59:21Z",
+          "mint": "G8jvDBQjY5iKMeF4QaQ7JfcXnkaLbt178uup4rLvYjfZ"
+        },
+        {
+          "fdv_usd": 3380.0,
+          "first_pool_at": "2026-12-14T06:04:10Z",
+          "mint": "6nKWzi2KDH5uZ1L6tZruFnjDiWMrZrDjfXSuHnkUUzsZ"
+        },
+        {
+          "fdv_usd": 3260.0,
+          "first_pool_at": "2026-12-14T06:07:23Z",
+          "mint": "7w9MYiNBqXcMWFw4eusvW7CV3sdd4e48HA1GYgvk1jLg"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797229514,
+      "slot": 481308715,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797229514,
+        "path": "/onchain/networks/solana/tokens/ikdbz73G9sV9Bniq4J4prRANVBEMhejB2XEJt2k5vWT?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797229514,
+        "path": "/onchain/networks/solana/tokens/ikdbz73G9sV9Bniq4J4prRANVBEMhejB2XEJt2k5vWT/info"
+      },
+      {
+        "fetched_ts": 1797229514,
+        "path": "/onchain/networks/solana/tokens/ikdbz73G9sV9Bniq4J4prRANVBEMhejB2XEJt2k5vWT/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797229514,
+        "path": "/onchain/networks/solana/tokens/ikdbz73G9sV9Bniq4J4prRANVBEMhejB2XEJt2k5vWT/ohlcv/minute?aggregate=1&before_timestamp=1797229399&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797229514,
+        "path": "/onchain/networks/solana/tokens/ikdbz73G9sV9Bniq4J4prRANVBEMhejB2XEJt2k5vWT/ohlcv/hour?aggregate=1&before_timestamp=1797229399&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797229515,
+        "path": "/onchain/search/pools?query=WAVE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "12fe7fb66a9c79fd46109b634967aad4570995227d445f0f0dbfa5da5e5f8017",
+    "token": {
+      "mint": "ikdbz73G9sV9Bniq4J4prRANVBEMhejB2XEJt2k5vWT",
+      "name": "Tetsuo Wave",
+      "supply": 1000000000.0,
+      "symbol": "WAVE",
+      "top_pool": "4LWA9K4SvuRFyvrUX7bBzHz2bY4V8FShznYpRpYxBnJk"
+    },
+    "v": 1
+  }
+}

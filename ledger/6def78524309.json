@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:6def7852430960d80e12d77be9a84517097fd5a728e98e57671fd24d559b83bb",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4WGdNG36DavPxxpj3fxVRzC69G83g31QxJbvRoQpdbY1P8H6MXwEqkSMAWxMPPZjDbGxEsXh2vQ8CdHiDFGaXN2u",
+    "slot": 480203347
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.6,
+      "checked_ts": 1796995696,
+      "fdv_usd": 1225.0,
+      "last_trade_ts": 1796995560
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.6,
+      "checked_ts": 1797078551,
+      "fdv_usd": 1216.0,
+      "last_trade_ts": 1797034080
+    }
+  ],
+  "hash": "6def7852430960d80e12d77be9a84517097fd5a728e98e57671fd24d559b83bb",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 86474.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1796992308,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 82800.0,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 87167.21861527306,
+          "low": 73049.45806997507
+        },
+        "quote": "MC: $82.8k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 33.7,
+        "kind": "top10_pct",
+        "lag_s": 264,
+        "observed": null,
+        "quote": "Top 10: 33.7%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 264,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796992044,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89732"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 12105584.0,
+          "first_pool_at": "2026-12-11T04:54:00Z",
+          "mint": "64TeNZW3UakjA8a5cf6HY2TCJm1mDz98fV9RetQzmLYe"
+        },
+        {
+          "fdv_usd": 872077.0,
+          "first_pool_at": "2026-12-09T12:10:13Z",
+          "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"
+        },
+        {
+          "fdv_usd": 260616.0,
+          "first_pool_at": "2026-12-10T01:04:56Z",
+          "mint": "2aTfXgjbNCpmt39gpS7jvtjhu5oTjUDS8kZEbhkF1ox2"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796992308,
+      "slot": 480203342,
+      "supply": 961465733.981848
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796992307,
+        "path": "/onchain/networks/solana/tokens/3aoxwQ9C1Me76WmCeD4hWT6JgShMCT13PjsTJymHpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796992308,
+        "path": "/onchain/networks/solana/tokens/3aoxwQ9C1Me76WmCeD4hWT6JgShMCT13PjsTJymHpump/info"
+      },
+      {
+        "fetched_ts": 1796992308,
+        "path": "/onchain/networks/solana/tokens/3aoxwQ9C1Me76WmCeD4hWT6JgShMCT13PjsTJymHpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796992308,
+        "path": "/onchain/networks/solana/tokens/3aoxwQ9C1Me76WmCeD4hWT6JgShMCT13PjsTJymHpump/ohlcv/minute?aggregate=1&before_timestamp=1796992044&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796992308,
+        "path": "/onchain/networks/solana/tokens/3aoxwQ9C1Me76WmCeD4hWT6JgShMCT13PjsTJymHpump/ohlcv/hour?aggregate=1&before_timestamp=1796992044&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796992308,
+        "path": "/onchain/search/pools?query=TWO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "673394c0368052311e8aa08fd7e1d7b3b3471ab677424b550dda7cdf7dd3b7a2",
+    "token": {
+      "mint": "3aoxwQ9C1Me76WmCeD4hWT6JgShMCT13PjsTJymHpump",
+      "name": "TwoStrangers",
+      "supply": 987784646.114363,
+      "symbol": "TWO",
+      "top_pool": "79sJP6LjMLVxi5fheVkqui4gueVPDWxYocUv9K56dBi"
+    },
+    "v": 1
+  }
+}

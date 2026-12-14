@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2341164b9fffba637e2a4b8dbddd7d0a9f2d7de6acfee21cbdca677394722a09",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "SPwjJgbJJsmiTgbtrEPHKkHeSbPnfjpTNE7tHzDkjTCnipg1iNW4ZKcPBvxejwXgyLCRg5skAfrer3yc49FAewD",
+    "slot": 479781521
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -1.9,
+      "checked_ts": 1796905541,
+      "fdv_usd": 1126.0,
+      "last_trade_ts": 1796904900
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -6.4,
+      "checked_ts": 1796988295,
+      "fdv_usd": 1075.0,
+      "last_trade_ts": 1796958060
+    }
+  ],
+  "hash": "2341164b9fffba637e2a4b8dbddd7d0a9f2d7de6acfee21cbdca677394722a09",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1148.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1796901835,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 28200.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 40269.69019578741,
+          "low": 1142.1691259251854
+        },
+        "quote": "MC: $28.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796901788,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125062"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796901835,
+      "slot": 479781516,
+      "supply": 957281296.338561
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796901834,
+        "path": "/onchain/networks/solana/tokens/xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796901835,
+        "path": "/onchain/networks/solana/tokens/xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump/info"
+      },
+      {
+        "fetched_ts": 1796901835,
+        "path": "/onchain/networks/solana/tokens/xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796901835,
+        "path": "/onchain/networks/solana/tokens/xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump/ohlcv/minute?aggregate=1&before_timestamp=1796901788&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796901835,
+        "path": "/onchain/networks/solana/tokens/xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump/ohlcv/hour?aggregate=1&before_timestamp=1796901788&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796901835,
+        "path": "/onchain/search/pools?query=POS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2bfe27f00a96ecbab3f2563518031bebb727aa22520329061b637c2a49020b22",
+    "token": {
+      "mint": "xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump",
+      "name": "Point of System",
+      "supply": 972536760.029009,
+      "symbol": "POS",
+      "top_pool": "4K2Mh1vBJBUtzwwxdQVMhu8kPzJgN211sSMeQyCGVuKx"
+    },
+    "v": 1
+  }
+}

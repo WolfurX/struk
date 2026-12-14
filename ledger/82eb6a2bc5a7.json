@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:82eb6a2bc5a744a8cbf37f63964bea1641188fb9e5081059eb98a0cf4d48d6b8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "49P6CpfxR7Ge54zQqDzYHmU4Jdj64RxhdnHtPETqpoXpN4sWx6yT6D8spqgvmazSXdEQB31EwR8oU3b9feqAK35",
+    "slot": 479817483
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -91.8,
+      "checked_ts": 1796913235,
+      "fdv_usd": 1222.0,
+      "last_trade_ts": 1796912760
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -92.3,
+      "checked_ts": 1796996005,
+      "fdv_usd": 1147.0,
+      "last_trade_ts": 1796982780
+    }
+  ],
+  "hash": "82eb6a2bc5a744a8cbf37f63964bea1641188fb9e5081059eb98a0cf4d48d6b8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14826.0,
+      "last_trade_age_s": 59
+    },
+    "checked_ts": 1796909541,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13300.0,
+        "kind": "market_cap",
+        "lag_s": 59,
+        "observed": {
+          "high": 18308.09777118263,
+          "low": 3063.9949772803293
+        },
+        "quote": "MC: $13.3k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796909339,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125095"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 14682.0,
+          "first_pool_at": "2026-12-10T13:29:37Z",
+          "mint": "7Rgx1Vy855HdePJensMqXgcW42TEnAsX2M2ZZu7u4Bvg"
+        },
+        {
+          "fdv_usd": 5594.0,
+          "first_pool_at": "2025-01-27T12:25:57Z",
+          "mint": "3m6pfdrV2XHjP28eV8iV9vqxbPfKdB5X6TUCCNuiNUiR"
+        },
+        {
+          "fdv_usd": 3622.0,
+          "first_pool_at": "2025-01-27T12:22:37Z",
+          "mint": "ACbJJ3jSCw98TLCKi3NQiZwukAcm765B3yQtSCR3oPHn"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796909541,
+      "slot": 479817477,
+      "supply": 998822422.737846
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796909540,
+        "path": "/onchain/networks/solana/tokens/31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796909540,
+        "path": "/onchain/networks/solana/tokens/31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump/info"
+      },
+      {
+        "fetched_ts": 1796909541,
+        "path": "/onchain/networks/solana/tokens/31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796909541,
+        "path": "/onchain/networks/solana/tokens/31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump/ohlcv/minute?aggregate=1&before_timestamp=1796909339&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796909541,
+        "path": "/onchain/networks/solana/tokens/31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump/ohlcv/hour?aggregate=1&before_timestamp=1796909339&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796909541,
+        "path": "/onchain/search/pools?query=GARLIC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "1f4357d11fb48313a9b84d4a8e78c562f695608600cf5792e7d64a739acf1f1b",
+    "token": {
+      "mint": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+      "name": "Garlic Coin",
+      "supply": 999999999.999,
+      "symbol": "GARLIC",
+      "top_pool": "BkKbS8pdUnMxH28Cidt4dRztemesxitGPCiA6V2U3yC"
+    },
+    "v": 1
+  }
+}

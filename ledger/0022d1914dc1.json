@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0022d1914dc19a272a2266953859057af411c7fe23f5df0bd397b66350e2d6ae",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5vvtmXB43brCnfKDBQXrPz6buJKd55qZTbybKfBLx7t6i3hX4YtRa5bcWDV1xPAsFaYzWH5gipPL4sCEbPMtMDcT",
+    "slot": 479029824
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -9.5,
+      "checked_ts": 1796744401,
+      "fdv_usd": 268006.0,
+      "last_trade_ts": 1796744220
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 35.0,
+      "checked_ts": 1796827172,
+      "fdv_usd": 399959.0,
+      "last_trade_ts": 1796826900
+    }
+  ],
+  "hash": "0022d1914dc19a272a2266953859057af411c7fe23f5df0bd397b66350e2d6ae",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 296190.0,
+      "last_trade_age_s": 59
+    },
+    "checked_ts": 1796741007,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 294000.0,
+        "kind": "market_cap",
+        "lag_s": 59,
+        "observed": {
+          "high": 296189.87107178685,
+          "low": 276533.15254137124
+        },
+        "quote": "MC: $294k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 2.3,
+        "kind": "top10_pct",
+        "lag_s": 328,
+        "observed": {
+          "high": 2.2666,
+          "low": 2.2666
+        },
+        "quote": "Top 10: 2.3%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 328,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796740679,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89476"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 3216.0,
+          "first_pool_at": "2026-11-29T07:43:43Z",
+          "mint": "5PbzKgG574BpscSWEqcDWXanr1kr4v7qBMNTk8MX5Ren"
+        },
+        {
+          "fdv_usd": 2976.0,
+          "first_pool_at": "2026-12-06T16:38:21Z",
+          "mint": "79Pn7DAcrWffxeGzSWATgBenXxYDZxPEVCfQ25uCzuDb"
+        },
+        {
+          "fdv_usd": 2935.0,
+          "first_pool_at": "2026-12-06T07:36:37Z",
+          "mint": "9JAEGDhWvYzQQitcoHWdMxGuNTFDZaKQsBxV9qZ4A9pf"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796741007,
+      "slot": 479029816,
+      "supply": 956627875.327764
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796741007,
+        "path": "/onchain/networks/solana/tokens/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796741007,
+        "path": "/onchain/networks/solana/tokens/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump/info"
+      },
+      {
+        "fetched_ts": 1796741007,
+        "path": "/onchain/networks/solana/tokens/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796741007,
+        "path": "/onchain/networks/solana/tokens/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump/ohlcv/minute?aggregate=1&before_timestamp=1796740679&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796741007,
+        "path": "/onchain/networks/solana/tokens/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump/ohlcv/hour?aggregate=1&before_timestamp=1796740679&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796741008,
+        "path": "/onchain/search/pools?query=SLUSH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "883d81afa57fc09a712addb9a32917723bee541f41c58704d1c65730a757af38",
+    "token": {
+      "mint": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
+      "name": "Demon Gates",
+      "supply": 956627875.327764,
+      "symbol": "SLUSH",
+      "top_pool": "4mCPhHRr2d2ZpjEVd17k4SXJFMJ8GPfJ7MLNvjrAMLvt"
+    },
+    "v": 1
+  }
+}

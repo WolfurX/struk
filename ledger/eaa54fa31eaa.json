@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:eaa54fa31eaa896693ef74769931b27e280b1d247f2a1be273c153bb61b56d0c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2kyprJQHqNaWh9p1mpk4TQhNGZQ3aG5ywUNKbRP1thBQ4Qq81yezbZj8gfDd8N17gT2Jii6VZM2D6gaCALyYEhQ1",
+    "slot": 479492634
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.9,
+      "checked_ts": 1796843571,
+      "fdv_usd": 206869.0,
+      "last_trade_ts": 1796843400
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -20.5,
+      "checked_ts": 1796926512,
+      "fdv_usd": 172886.0,
+      "last_trade_ts": 1796926200
+    }
+  ],
+  "hash": "eaa54fa31eaa896693ef74769931b27e280b1d247f2a1be273c153bb61b56d0c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 217446.0,
+      "last_trade_age_s": 35
+    },
+    "checked_ts": 1796839864,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 219000.0,
+        "kind": "market_cap",
+        "lag_s": 35,
+        "observed": {
+          "high": 223682.0482304179,
+          "low": 214929.3570568155
+        },
+        "quote": "MC: $219k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 25.7,
+        "kind": "top10_pct",
+        "lag_s": 29,
+        "observed": {
+          "high": 25.684800000000003,
+          "low": 25.684800000000003
+        },
+        "quote": "Top 10: 25.7%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 29,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796839835,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89578"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 736756.0,
+          "first_pool_at": "2026-12-09T00:20:25Z",
+          "mint": "5d54iS9CMx89cUS2uzBMe9hBFEJwvHXfMGSx7BWZZv7D"
+        },
+        {
+          "fdv_usd": 734072.0,
+          "first_pool_at": "2026-12-09T01:47:52Z",
+          "mint": "Htv2sJxYie5nCNVW4UMrT8Y4qZUJCptRpPeSauZQMs9H"
+        },
+        {
+          "fdv_usd": 52837.0,
+          "first_pool_at": "2026-12-09T03:32:49Z",
+          "mint": "G7CFETSpYUfQVCZq1CW2NDNfhixdciVQSr7NK971rJqu"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796839864,
+      "slot": 479492629,
+      "supply": 972726771.79776
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796839863,
+        "path": "/onchain/networks/solana/tokens/ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796839863,
+        "path": "/onchain/networks/solana/tokens/ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump/info"
+      },
+      {
+        "fetched_ts": 1796839863,
+        "path": "/onchain/networks/solana/tokens/ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796839863,
+        "path": "/onchain/networks/solana/tokens/ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump/ohlcv/minute?aggregate=1&before_timestamp=1796839835&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796839864,
+        "path": "/onchain/networks/solana/tokens/ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump/ohlcv/hour?aggregate=1&before_timestamp=1796839835&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796839864,
+        "path": "/onchain/search/pools?query=Slingoor&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "52f413626180928a3a203cde7a3494182381c37728900bbfe9da6d4312ffe615",
+    "token": {
+      "mint": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+      "name": "The White Bull",
+      "supply": 972726773.89264,
+      "symbol": "Slingoor",
+      "top_pool": "8ymFvPheU5TEyd7bqsDFJQKGVMrZUv4WnHPeTTNTBaSn"
+    },
+    "v": 1
+  }
+}

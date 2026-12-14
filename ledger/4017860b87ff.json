@@ -1,0 +1,125 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4017860b87ffb347e46a05c3674d5d961df485d4dbad8ec851bab0518b3d02f0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3maRpvi64ayE8W2zAvaLsjbsPrEuBp7FZWEAGDDAq7bSdUzBMYv3peTcRywCGdyxPdBhcXU7s8XmvmShtCC759Sd",
+    "slot": 478432696
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.9,
+      "checked_ts": 1796617076,
+      "fdv_usd": 1233.0,
+      "last_trade_ts": 1796615940
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -8.4,
+      "checked_ts": 1796700039,
+      "fdv_usd": 1188.0,
+      "last_trade_ts": 1796679360
+    },
+    {
+      "after_s": 604800,
+      "change_pct": -11.4,
+      "checked_ts": 1797218408,
+      "fdv_usd": 1149.0,
+      "last_trade_ts": 1797137700
+    }
+  ],
+  "hash": "4017860b87ffb347e46a05c3674d5d961df485d4dbad8ec851bab0518b3d02f0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1297.0,
+      "last_trade_age_s": 10
+    },
+    "checked_ts": 1796613688,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 142200.0,
+        "kind": "market_cap",
+        "lag_s": 10,
+        "observed": {
+          "high": 147582.95169010235,
+          "low": 1275.488534614883
+        },
+        "quote": "MC: 43k to 142.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796613370,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193568"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 47916.0,
+          "first_pool_at": "2026-12-07T02:44:02Z",
+          "mint": "FmHVuY6wqkEa3DcLY8UEpA78wHweFKqW5UAmbdGBpxG2"
+        },
+        {
+          "fdv_usd": 8776.0,
+          "first_pool_at": "2026-12-02T12:45:19Z",
+          "mint": "CqnHg2Bo2oKrJpcXfFSVLqsvm8Ksn2FNEWTxU475pump"
+        },
+        {
+          "fdv_usd": 2122.0,
+          "first_pool_at": "2026-05-29T21:32:55Z",
+          "mint": "B17WGnTTqJVByjWogfWeo1jehqy7RjgxyBwqqYwhpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796613688,
+      "slot": 478432691,
+      "supply": 963262762.593652
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796613687,
+        "path": "/onchain/networks/solana/tokens/5HASzLr5gRm6TBWfiFqQK1cH5S4tzSs6ag7CdrHupump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796613688,
+        "path": "/onchain/networks/solana/tokens/5HASzLr5gRm6TBWfiFqQK1cH5S4tzSs6ag7CdrHupump/info"
+      },
+      {
+        "fetched_ts": 1796613688,
+        "path": "/onchain/networks/solana/tokens/5HASzLr5gRm6TBWfiFqQK1cH5S4tzSs6ag7CdrHupump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796613688,
+        "path": "/onchain/networks/solana/tokens/5HASzLr5gRm6TBWfiFqQK1cH5S4tzSs6ag7CdrHupump/ohlcv/minute?aggregate=1&before_timestamp=1796613370&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796613688,
+        "path": "/onchain/networks/solana/tokens/5HASzLr5gRm6TBWfiFqQK1cH5S4tzSs6ag7CdrHupump/ohlcv/hour?aggregate=1&before_timestamp=1796613370&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796613688,
+        "path": "/onchain/search/pools?query=UNMASK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "896fad7216453258842c84ff4b608148bac9b047faa9583ea0aec2a5df217d1d",
+    "token": {
+      "mint": "5HASzLr5gRm6TBWfiFqQK1cH5S4tzSs6ag7CdrHupump",
+      "name": "Elon Unmasks Bill Gates",
+      "supply": 1000000000.0,
+      "symbol": "UNMASK",
+      "top_pool": "E1d3BTjf8BQDV4ym1DsfdrZ24uxk1AjbVpGmqnGq5gJi"
+    },
+    "v": 1
+  }
+}

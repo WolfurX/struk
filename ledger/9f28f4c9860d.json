@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9f28f4c9860d85acb8c6a7c9f868cc6167f3da5f5f36bd6e15bf037b9b469714",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5gMDFFQFxTaZhqfojU4WTLpw6ZzqN8D2gDnA7dX6PmVVpURV1Azn368uisWknCvn7b95MPV9twaciy2AzwnmTvxu",
+    "slot": 478927180
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.4,
+      "checked_ts": 1796722517,
+      "fdv_usd": 1231.0,
+      "last_trade_ts": 1796721480
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.4,
+      "checked_ts": 1796805278,
+      "fdv_usd": 1202.0,
+      "last_trade_ts": 1796754780
+    }
+  ],
+  "hash": "9f28f4c9860d85acb8c6a7c9f868cc6167f3da5f5f36bd6e15bf037b9b469714",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 74871.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1796719118,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 84700.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 93238.02736905098,
+          "low": 47971.38702794002
+        },
+        "quote": "MC: 38k to 84.7k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796718798,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/193778"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 1101933706.0,
+          "first_pool_at": "2026-06-03T03:26:15Z",
+          "mint": "MpMB29LRmotKP7LHKcpcT6iWASJeJ6j6x91hob1nqsc"
+        },
+        {
+          "fdv_usd": 12729382.0,
+          "first_pool_at": "2026-12-08T06:39:27Z",
+          "mint": "8WCzaPbxBmHvqAee4966XS98SH7t6iu4LUiWAMNCpump"
+        },
+        {
+          "fdv_usd": 737760.0,
+          "first_pool_at": "2026-12-08T06:40:44Z",
+          "mint": "98Whz9G618yomEcTP6STcN1nTsFrfE738oaRyKYu9rsY"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796719118,
+      "slot": 478927173,
+      "supply": 961925219.46126
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796719117,
+        "path": "/onchain/networks/solana/tokens/C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796719117,
+        "path": "/onchain/networks/solana/tokens/C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump/info"
+      },
+      {
+        "fetched_ts": 1796719118,
+        "path": "/onchain/networks/solana/tokens/C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796719118,
+        "path": "/onchain/networks/solana/tokens/C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump/ohlcv/minute?aggregate=1&before_timestamp=1796718798&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796719118,
+        "path": "/onchain/networks/solana/tokens/C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump/ohlcv/hour?aggregate=1&before_timestamp=1796718798&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796719118,
+        "path": "/onchain/search/pools?query=ALM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "64d9a698e945e230b83fe726311d4a21fc8667c18e577bbc35738c042fa3cf2a",
+    "token": {
+      "mint": "C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump",
+      "name": "Asian Lives Matter",
+      "supply": 968435437.373952,
+      "symbol": "ALM",
+      "top_pool": "Ca4JmRoDMguT8o69YRbrDP7RLUTUi9NH78ZzXJc3mm9q"
+    },
+    "v": 1
+  }
+}

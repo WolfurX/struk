@@ -1,0 +1,129 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9cf76481a6c5381742084b3b991d67f4dde15986aecc416b29eb7b127b0070da",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ch6YHkkiJAhvqY453E44hyc765d1HGbhVPFHzJW2G5FTJze1TiJw63B9poiBNdZ7SThjZyWiktkqhfTYi5pcFwh",
+    "slot": 479473830
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.6,
+      "checked_ts": 1796839555,
+      "fdv_usd": 1264.0,
+      "last_trade_ts": 1796837580
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.6,
+      "checked_ts": 1796922500,
+      "fdv_usd": 2188.0,
+      "last_trade_ts": 1796914620
+    }
+  ],
+  "hash": "9cf76481a6c5381742084b3b991d67f4dde15986aecc416b29eb7b127b0070da",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 89533.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1796835834,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 87700.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 96507.47446257938,
+          "low": 41045.145954165855
+        },
+        "quote": "MC: $87.7k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 5.6,
+        "kind": "top10_pct",
+        "lag_s": 35,
+        "observed": null,
+        "quote": "Top 10: 5.6%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 35,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796835799,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89574"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1752.0,
+          "first_pool_at": "2026-12-09T15:55:16Z",
+          "mint": "U16FiS8h3whV8mzcWjuvndWCKudXfgFSMKKHGSgpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796835834,
+      "slot": 479473822,
+      "supply": 990288286.192314
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796835834,
+        "path": "/onchain/networks/solana/tokens/96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796835834,
+        "path": "/onchain/networks/solana/tokens/96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump/info"
+      },
+      {
+        "fetched_ts": 1796835834,
+        "path": "/onchain/networks/solana/tokens/96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796835834,
+        "path": "/onchain/networks/solana/tokens/96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump/ohlcv/minute?aggregate=1&before_timestamp=1796835799&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796835834,
+        "path": "/onchain/networks/solana/tokens/96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump/ohlcv/hour?aggregate=1&before_timestamp=1796835799&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796835835,
+        "path": "/onchain/search/pools?query=PETERLITE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "30bc8b67d2e36e028c233456692ab4d18e99717f39a8e510d79e84d01cb196a8",
+    "token": {
+      "mint": "96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump",
+      "name": "Peter Lite",
+      "supply": 993396769.889067,
+      "symbol": "PETERLITE",
+      "top_pool": "ALHXQjiyv3PD62iBQssTDQPZhkBo1Eoopv8z7pAVRVZB"
+    },
+    "v": 1
+  }
+}

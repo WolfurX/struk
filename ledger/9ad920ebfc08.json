@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9ad920ebfc0812f5ddb19d9af3674d820a503418caccc6889a96ed4c11bfe932",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2WjaxMPVB8NAzYEx2TU5Nqays3k3T3vQMZJ4g5KEmwjnfuRp6hy13Tyr8mMAb95S7TGVmzK5T4bjyMS6hc23UiRR",
+    "slot": 480919368
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -91.9,
+      "checked_ts": 1797149297,
+      "fdv_usd": 16780.0,
+      "last_trade_ts": 1797149160
+    }
+  ],
+  "hash": "9ad920ebfc0812f5ddb19d9af3674d820a503418caccc6889a96ed4c11bfe932",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 208081.0,
+      "last_trade_age_s": 11
+    },
+    "checked_ts": 1797145906,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 227478.49,
+        "kind": "market_cap",
+        "lag_s": 11,
+        "observed": {
+          "high": 238760.1268707924,
+          "low": 121236.19431738395
+        },
+        "quote": "Now Marketcap: $57,831.77 To $227,478.49",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797145571,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116468"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 152510.0,
+          "first_pool_at": "2026-12-13T07:06:06Z",
+          "mint": "21Qd2jpriXGDJvrHv6xrZutrxJ9HTUv1Fv5ocJHD8Yys"
+        },
+        {
+          "fdv_usd": 54817.0,
+          "first_pool_at": "2026-12-13T07:04:46Z",
+          "mint": "D1iSq7wjHzasUcUyXZ7qVejkCYrBZzrjCY5WesBAtF6g"
+        },
+        {
+          "fdv_usd": 35785.0,
+          "first_pool_at": "2026-12-13T07:06:02Z",
+          "mint": "3TKHiC6NUyRDhp7CQTDeFC9CAxBve3yrUjMGZpJLU6RQ"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797145906,
+      "slot": 480919359,
+      "supply": 967804952.841084
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797145906,
+        "path": "/onchain/networks/solana/tokens/6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797145906,
+        "path": "/onchain/networks/solana/tokens/6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump/info"
+      },
+      {
+        "fetched_ts": 1797145906,
+        "path": "/onchain/networks/solana/tokens/6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797145906,
+        "path": "/onchain/networks/solana/tokens/6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump/ohlcv/minute?aggregate=1&before_timestamp=1797145571&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797145906,
+        "path": "/onchain/networks/solana/tokens/6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump/ohlcv/hour?aggregate=1&before_timestamp=1797145571&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797145906,
+        "path": "/onchain/search/pools?query=ZKOIN&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "58841b4b620fdad7b6be8f34a1dfe2e163532d4fb00110e2335c3dc33f6babdc",
+    "token": {
+      "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
+      "name": "ZKOIN",
+      "supply": 1000000000.0,
+      "symbol": "ZKOIN",
+      "top_pool": "4hNdsFj2jFWSynMQDck2LgXsidsFgkDBCYJtuaDwoEiW"
+    },
+    "v": 1
+  }
+}

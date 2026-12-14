@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:bc4df5933def8ef169f6a9318c2bb2d8734be5d25973d9f8ae693833d86f00a6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5RxQ9iKYyMVCncCPeaFzLMjG3qNxHHquypHi3W5fTZQmaScSyDo5w4s5HewyfpXw5RbcXG4vVe88G3a5r8B7XAUF",
+    "slot": 478912805
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.0,
+      "checked_ts": 1796719427,
+      "fdv_usd": 2283.0,
+      "last_trade_ts": 1796718480
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -98.0,
+      "checked_ts": 1796802509,
+      "fdv_usd": 1154.0,
+      "last_trade_ts": 1796753760
+    }
+  ],
+  "hash": "bc4df5933def8ef169f6a9318c2bb2d8734be5d25973d9f8ae693833d86f00a6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 57493.0,
+      "last_trade_age_s": 24
+    },
+    "checked_ts": 1796716046,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 95070.94,
+        "kind": "market_cap",
+        "lag_s": 24,
+        "observed": {
+          "high": 107857.67653151421,
+          "low": 42935.25831237134
+        },
+        "quote": "Now Marketcap: $45,904.71 To $95,070.94",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796715804,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116048"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1722.0,
+          "first_pool_at": "2025-07-18T21:38:50Z",
+          "mint": "523ymMVck99mPZGTx2UeyFREKtLBrwzd31ry4UdLpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796716046,
+      "slot": 478912801,
+      "supply": 966735239.27074
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796716046,
+        "path": "/onchain/networks/solana/tokens/CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796716046,
+        "path": "/onchain/networks/solana/tokens/CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL/info"
+      },
+      {
+        "fetched_ts": 1796716046,
+        "path": "/onchain/networks/solana/tokens/CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796716046,
+        "path": "/onchain/networks/solana/tokens/CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL/ohlcv/minute?aggregate=1&before_timestamp=1796715804&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796716046,
+        "path": "/onchain/networks/solana/tokens/CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL/ohlcv/hour?aggregate=1&before_timestamp=1796715804&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796716046,
+        "path": "/onchain/search/pools?query=Turdstock&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d3cf6696d25ddc7a326d4044e539ea1a17372dad62b8424ea86a39594a4d6d72",
+    "token": {
+      "mint": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+      "name": "Turdstock",
+      "supply": 1000000000.0,
+      "symbol": "Turdstock",
+      "top_pool": "8NDdTnqFcaEXPoSnMrteq7V5kzD7JXEgmr1J2mHCBcge"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:29efbd0acbb43c0acffacd91a32a4483b632c34e15dba8d9acbcf11c716d1abb",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2ahTsuXwz6kcmvNgeCFDcWzNUCJFkLwNmVvH68aAPAfR8JvZHALwofKSXPvWvHM8abyGz5gqWUDZoTSDxVCsSN46",
+    "slot": 481102472
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.4,
+      "checked_ts": 1797188963,
+      "fdv_usd": 1168.0,
+      "last_trade_ts": 1797188400
+    }
+  ],
+  "hash": "29efbd0acbb43c0acffacd91a32a4483b632c34e15dba8d9acbcf11c716d1abb",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 70984.0,
+      "last_trade_age_s": 46
+    },
+    "checked_ts": 1797185234,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 66100.0,
+        "kind": "market_cap",
+        "lag_s": 46,
+        "observed": {
+          "high": 73022.91696707837,
+          "low": 31647.508603006238
+        },
+        "quote": "MC: 32.6k to 66.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797185206,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194571"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 24920.0,
+          "first_pool_at": "2026-12-13T18:05:01Z",
+          "mint": "8v4sBrB4gigGAhUTSus765yszWwZbTG9ZXcrostFA555"
+        },
+        {
+          "fdv_usd": 7036.0,
+          "first_pool_at": "2026-12-13T18:00:27Z",
+          "mint": "3QYYhdJbeSpdULkfZx8Uccf5XVpEMBqvyoYmsjP8pump"
+        },
+        {
+          "fdv_usd": 3098.0,
+          "first_pool_at": "2026-12-13T17:55:01Z",
+          "mint": "6mUUCpNg4dPSC9e6uii5REZQPn4VJeqMBv7BrEU1H9Bz"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797185234,
+      "slot": 481102465,
+      "supply": 971244306.208274
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797185234,
+        "path": "/onchain/networks/solana/tokens/Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797185234,
+        "path": "/onchain/networks/solana/tokens/Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump/info"
+      },
+      {
+        "fetched_ts": 1797185234,
+        "path": "/onchain/networks/solana/tokens/Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797185234,
+        "path": "/onchain/networks/solana/tokens/Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump/ohlcv/minute?aggregate=1&before_timestamp=1797185206&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797185234,
+        "path": "/onchain/networks/solana/tokens/Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump/ohlcv/hour?aggregate=1&before_timestamp=1797185206&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797185234,
+        "path": "/onchain/search/pools?query=WANGCAI&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2203108a364ed0c7c7292f847fb414a29e9d522d1745befe316534fdf9fe4698",
+    "token": {
+      "mint": "Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump",
+      "name": "Wangcaicoin",
+      "supply": 982793911.319441,
+      "symbol": "WANGCAI",
+      "top_pool": "J3UpLLxx2JFiUC27QSoESVeR2hS259xAh4gPUncFbGKP"
+    },
+    "v": 1
+  }
+}

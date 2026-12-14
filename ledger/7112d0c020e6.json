@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7112d0c020e652e7c4ea73c42d08ab017b63f502d76fc053f25e7de012921331",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3TwmMytT2ZFuDqUYgyWaNgkFhc1gUhAPtxhtBLo3RAWvigHbNq6BicKoUBiu4DqQQc1exWpBYxNeJ87jFNXWEydg",
+    "slot": 479880865
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -21.7,
+      "checked_ts": 1796926822,
+      "fdv_usd": 113979.0,
+      "last_trade_ts": 1796926500
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.1,
+      "checked_ts": 1797009573,
+      "fdv_usd": 1281.0,
+      "last_trade_ts": 1797007260
+    }
+  ],
+  "hash": "7112d0c020e652e7c4ea73c42d08ab017b63f502d76fc053f25e7de012921331",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 145507.0,
+      "last_trade_age_s": 29
+    },
+    "checked_ts": 1796923119,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 147828.16,
+        "kind": "market_cap",
+        "lag_s": 29,
+        "observed": {
+          "high": 157926.74405430292,
+          "low": 70381.67067612297
+        },
+        "quote": "Now Marketcap: $40,141.67 To $147,828.16",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796922929,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116238"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 1722.0,
+          "first_pool_at": "2026-12-09T03:12:03Z",
+          "mint": "12HbSN7xvHcr8wtWkaJVrpKAk2cAshLdA4ffgGnUpump"
+        },
+        {
+          "fdv_usd": 1713.0,
+          "first_pool_at": "2026-12-09T03:25:54Z",
+          "mint": "bRmiuBiC8J2DMSrKFaH2eWrcibaqpF9NeuP6Yctpump"
+        },
+        {
+          "fdv_usd": 1703.0,
+          "first_pool_at": "2026-12-10T13:18:12Z",
+          "mint": "Xz87KDRMbdapP8ftm4uYrUkbbqeTLy8Lh3DgSswpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796923119,
+      "slot": 479880859,
+      "supply": 950054704.668008
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796923118,
+        "path": "/onchain/networks/solana/tokens/xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796923119,
+        "path": "/onchain/networks/solana/tokens/xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump/info"
+      },
+      {
+        "fetched_ts": 1796923119,
+        "path": "/onchain/networks/solana/tokens/xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796923119,
+        "path": "/onchain/networks/solana/tokens/xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump/ohlcv/minute?aggregate=1&before_timestamp=1796922929&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796923119,
+        "path": "/onchain/networks/solana/tokens/xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump/ohlcv/hour?aggregate=1&before_timestamp=1796922929&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796923119,
+        "path": "/onchain/search/pools?query=STILLLEGAL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b0573f735de78cc5ab005c6ff2e10bf1961ffb2c8ea7c109a7366165c2ae9e11",
+    "token": {
+      "mint": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+      "name": "Still Legal",
+      "supply": 1000000000.0,
+      "symbol": "STILLLEGAL",
+      "top_pool": "68UdZvybFWAZMkK3gza2K6n54jpRT1eSvoaagt8HGWQo"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:af49df44b12839311e94feccaa8514b2f40964d4c8b09baec1037cdf00a63085",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5LgoHsvh58kqvQchcdsp1yL86rY6pAc5n7mWqv7Gmv9JnCHY6DUagAi8Vjg3CBoLphHMAr62wqAHLwmcrbuSkBkQ",
+    "slot": 479511368
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -84.8,
+      "checked_ts": 1796847704,
+      "fdv_usd": 2027.0,
+      "last_trade_ts": 1796845740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -87.3,
+      "checked_ts": 1796930230,
+      "fdv_usd": 1702.0,
+      "last_trade_ts": 1796914620
+    }
+  ],
+  "hash": "af49df44b12839311e94feccaa8514b2f40964d4c8b09baec1037cdf00a63085",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 13353.0,
+      "last_trade_age_s": 52
+    },
+    "checked_ts": 1796843879,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13700.0,
+        "kind": "market_cap",
+        "lag_s": 52,
+        "observed": {
+          "high": 16241.459129550201,
+          "low": 1886.3738643640982
+        },
+        "quote": "MC: $13.7k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 26.5,
+        "kind": "top10_pct",
+        "lag_s": 67,
+        "observed": null,
+        "quote": "Top 10: 26.5%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 67,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796843812,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89585"
+    },
+    "same_symbol": {
+      "count": 12,
+      "largest": [
+        {
+          "fdv_usd": 58537.0,
+          "first_pool_at": "2026-12-07T11:00:15Z",
+          "mint": "CyjYJT2qP2DehSZGRVq3a2TRYTwjqkJCwQVeZFSe3XEr"
+        },
+        {
+          "fdv_usd": 23044.0,
+          "first_pool_at": "2026-12-07T11:03:08Z",
+          "mint": "2Jc4cVgsMfD1q6ebXQWsBRgbyaSPoTCYVEebEyrXj666"
+        },
+        {
+          "fdv_usd": 10292.0,
+          "first_pool_at": "2026-12-09T19:16:06Z",
+          "mint": "5DEFv5XUwBM1kiQX5sKSKxxwRAn1rfjsbcDHT2VQjCnX"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796843879,
+      "slot": 479511361,
+      "supply": 999960549.329446
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796843879,
+        "path": "/onchain/networks/solana/tokens/29V4batrhb2dqeBFLie8xVsGjST8jrjxZsjjqzKuvY6D?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796843879,
+        "path": "/onchain/networks/solana/tokens/29V4batrhb2dqeBFLie8xVsGjST8jrjxZsjjqzKuvY6D/info"
+      },
+      {
+        "fetched_ts": 1796843879,
+        "path": "/onchain/networks/solana/tokens/29V4batrhb2dqeBFLie8xVsGjST8jrjxZsjjqzKuvY6D/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796843879,
+        "path": "/onchain/networks/solana/tokens/29V4batrhb2dqeBFLie8xVsGjST8jrjxZsjjqzKuvY6D/ohlcv/minute?aggregate=1&before_timestamp=1796843812&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796843879,
+        "path": "/onchain/networks/solana/tokens/29V4batrhb2dqeBFLie8xVsGjST8jrjxZsjjqzKuvY6D/ohlcv/hour?aggregate=1&before_timestamp=1796843812&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796843879,
+        "path": "/onchain/search/pools?query=Wikipedia&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ba24db4784f37e410e4616cab39c5f91d9153faac098649eb54cc33a20e37324",
+    "token": {
+      "mint": "29V4batrhb2dqeBFLie8xVsGjST8jrjxZsjjqzKuvY6D",
+      "name": "Wikipedia coin",
+      "supply": 1000000000.0,
+      "symbol": "Wikipedia",
+      "top_pool": "5NLMWpr84RDYBAo8k2NFyfcwnSvtCd7bh3Zbsx4ohtM1"
+    },
+    "v": 1
+  }
+}

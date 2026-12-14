@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0dda512b5543d5bc2822cefca093e3a454a0d2322bfdc4d1847599488cdb2c63",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2dUeQdaDTrqfS9vq14qmMLfnhraXjum35Ww8h7rvELafj7gVRAgTSgRcPRr9JduDpFVbATC18mAQgqNESMwKEBdP",
+    "slot": 479713727
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -13.3,
+      "checked_ts": 1796890694,
+      "fdv_usd": 10999.0,
+      "last_trade_ts": 1796890560
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 365.3,
+      "checked_ts": 1796973798,
+      "fdv_usd": 58994.0,
+      "last_trade_ts": 1796973480
+    }
+  ],
+  "hash": "0dda512b5543d5bc2822cefca093e3a454a0d2322bfdc4d1847599488cdb2c63",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 12679.0,
+      "last_trade_age_s": 6
+    },
+    "checked_ts": 1796887309,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14000.0,
+        "kind": "market_cap",
+        "lag_s": 6,
+        "observed": {
+          "high": 14969.576416726233,
+          "low": 7737.27949732239
+        },
+        "quote": "MC: $14.0k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 22.9,
+        "kind": "top10_pct",
+        "lag_s": 223,
+        "observed": null,
+        "quote": "Top 10: 22.9%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 223,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796887086,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89631"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 24337400.0,
+          "first_pool_at": "2024-01-02T05:42:11Z",
+          "mint": "7SL742PE4VhT3DJx6gSWj1BKYGuAF9iK5UVQj5RzZuMW"
+        },
+        {
+          "fdv_usd": 132818.0,
+          "first_pool_at": "2024-02-02T19:40:05Z",
+          "mint": "8jMpn8htoQE6TGLm9WHgKkcCaXbs2XfDty7gCsyXFsh7"
+        },
+        {
+          "fdv_usd": 34110.0,
+          "first_pool_at": "2025-02-26T10:21:35Z",
+          "mint": "9TbKSCn1tF68CE61qu6aaCgvsP7f4oRrtYw7nRomizGM"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796887309,
+      "slot": 479713721,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796887308,
+        "path": "/onchain/networks/solana/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796887308,
+        "path": "/onchain/networks/solana/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH/info"
+      },
+      {
+        "fetched_ts": 1796887308,
+        "path": "/onchain/networks/solana/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796887308,
+        "path": "/onchain/networks/solana/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH/ohlcv/minute?aggregate=1&before_timestamp=1796887086&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796887309,
+        "path": "/onchain/networks/solana/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH/ohlcv/hour?aggregate=1&before_timestamp=1796887086&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796887309,
+        "path": "/onchain/search/pools?query=SB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "25a38ad476a374eb7098d27e0773273bd4bd3cf636fc4e17a844295bb2be345c",
+    "token": {
+      "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH",
+      "name": "Shrincs Book",
+      "supply": 1000000000.0,
+      "symbol": "SB",
+      "top_pool": "DbJSjQtyTgeWdGTTGbdSEBK1M2eZbEa2BWVwMjVe5PyG"
+    },
+    "v": 1
+  }
+}

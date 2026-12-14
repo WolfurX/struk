@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b9e619867ce8fca1d91c22e9a3b20c1982d196f663dc40f58be690589830b589",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2H2cFn6buB3JB1cNu1CfMTZ2nKPJ2XSA3C9aDLkDW31fYVZTv6dDuXDPN3c1smrSFdkWaqBq4Di7EuFdgYzQZ1pG",
+    "slot": 480033583
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -2.0,
+      "checked_ts": 1796959292,
+      "fdv_usd": 365607.0,
+      "last_trade_ts": 1796959260
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -50.9,
+      "checked_ts": 1797042205,
+      "fdv_usd": 183143.0,
+      "last_trade_ts": 1797042060
+    }
+  ],
+  "hash": "b9e619867ce8fca1d91c22e9a3b20c1982d196f663dc40f58be690589830b589",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 372922.0,
+      "last_trade_age_s": 31
+    },
+    "checked_ts": 1796955905,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 394000.0,
+        "kind": "market_cap",
+        "lag_s": 31,
+        "observed": {
+          "high": 432069.69919925474,
+          "low": 345301.6894016443
+        },
+        "quote": "MC: $394k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 16.5,
+        "kind": "top10_pct",
+        "lag_s": 214,
+        "observed": null,
+        "quote": "Top 10: 16.5%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 214,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796955691,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89692"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 628883.0,
+          "first_pool_at": "2026-12-11T01:17:51Z",
+          "mint": "9Eg9g5URAB1EUkWWQ7KbxEUEhGbHd5kmxkYYCyVSoRxt"
+        },
+        {
+          "fdv_usd": 280777.0,
+          "first_pool_at": "2026-12-11T01:50:20Z",
+          "mint": "7ZzjuwguoaGboQMwupUiNb6hMWyVm1G7mDPqMzcq9YxS"
+        },
+        {
+          "fdv_usd": 142494.0,
+          "first_pool_at": "2026-12-11T02:18:06Z",
+          "mint": "D7Enc5zNSYsLXhjQ3rF4qgnc7VqWphUyssfTh72Q8Nr4"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796955905,
+      "slot": 480033575,
+      "supply": 982795774.995569
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796955905,
+        "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796955905,
+        "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/info"
+      },
+      {
+        "fetched_ts": 1796955905,
+        "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796955905,
+        "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/ohlcv/minute?aggregate=1&before_timestamp=1796955691&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796955905,
+        "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/ohlcv/hour?aggregate=1&before_timestamp=1796955691&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796955906,
+        "path": "/onchain/search/pools?query=MOONCAT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "876dc12168df7cc925c2447bab803dc911b3ea4151bcfc68bd7b652eefa6e8e3",
+    "token": {
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "name": "MOONCAT",
+      "supply": 984665461.606973,
+      "symbol": "MOONCAT",
+      "top_pool": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:032195faec625d83a4802f36adc8d1af0117bd64d35a562f96b1ffaa15ce9f83",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "ATxoBke5s4KBySDy8zxMaPYvzn6NpkMXotmokaChG7GiDQ8ESBQw8nZPftvwwgRtNoiwyhjyNDSwPjFi9XPT1LG",
+    "slot": 480553880
+  },
+  "followups": [],
+  "hash": "032195faec625d83a4802f36adc8d1af0117bd64d35a562f96b1ffaa15ce9f83",
+  "receipt": {
+    "at_post": null,
+    "checked_ts": 1797067470,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 20000.0,
+        "kind": "market_cap",
+        "lag_s": null,
+        "observed": null,
+        "quote": "MC: $20k",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797066782,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126125"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 160522.0,
+          "first_pool_at": "2026-12-12T09:12:19Z",
+          "mint": "7GmqhQvPmCCvV8AtqUd9N2EmLxeVyEWfDebRpzFUGoXz"
+        },
+        {
+          "fdv_usd": 83974.0,
+          "first_pool_at": "2026-12-12T09:10:21Z",
+          "mint": "F4AgMkoCuAjmnrju6zgBJEBshp5WLuttNeKkKgKReqaF"
+        },
+        {
+          "fdv_usd": 62752.0,
+          "first_pool_at": "2026-12-12T09:23:51Z",
+          "mint": "Cn4z35fJhsjctBckVTk8LHN5R6S5fwDKTAcFnFTCZsJt"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797067470,
+      "slot": 480553870,
+      "supply": 947336793.601799
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797067470,
+        "path": "/onchain/networks/solana/tokens/E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797067470,
+        "path": "/onchain/networks/solana/tokens/E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH/info"
+      },
+      {
+        "fetched_ts": 1797067470,
+        "path": "/onchain/networks/solana/tokens/E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797067470,
+        "path": "/onchain/networks/solana/tokens/E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH/ohlcv/minute?aggregate=1&before_timestamp=1797066782&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797067470,
+        "path": "/onchain/networks/solana/tokens/E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH/ohlcv/hour?aggregate=1&before_timestamp=1797066782&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797067471,
+        "path": "/onchain/search/pools?query=BTK&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d880504f1bc60d12d1966447881f609f35663880386c845613dccde972b88446",
+    "token": {
+      "mint": "E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH",
+      "name": "BitcoinTalk",
+      "supply": 1000000000.0,
+      "symbol": "BTK",
+      "top_pool": "G9ET29gUfT6xadZC5pQiPusnP3rHqwzxYuXBFLszxPX7"
+    },
+    "v": 1
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e21402f81269607d2a4270fd6fd1ce4de02ed9ed0d3e3d1351a8206d77c179c8",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3okfkUg2SnX9o4YnHae36zS3U3JRTo1puiaDDh3Xof3wJtW2dVSTXYkZ7dZQ5rqJt51V1mQPioG5yHDKR6xjEZhs",
+    "slot": 480207652
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -94.0,
+      "checked_ts": 1796996929,
+      "fdv_usd": 1384.0,
+      "last_trade_ts": 1796996640
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -93.9,
+      "checked_ts": 1797079775,
+      "fdv_usd": 1387.0,
+      "last_trade_ts": 1797063240
+    }
+  ],
+  "hash": "e21402f81269607d2a4270fd6fd1ce4de02ed9ed0d3e3d1351a8206d77c179c8",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 22885.0,
+      "last_trade_age_s": 46
+    },
+    "checked_ts": 1796993234,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14700.0,
+        "kind": "market_cap",
+        "lag_s": 46,
+        "observed": {
+          "high": 34784.0365863762,
+          "low": 18399.873924335992
+        },
+        "quote": "MC: $14.7k",
+        "verdict": "off"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796993086,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125670"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 3141.0,
+          "first_pool_at": "2026-12-11T12:42:26Z",
+          "mint": "25Fvq4kU9mgkC9QjnFgsLQCNgb7wGGmvNeti4Y4epump"
+        },
+        {
+          "fdv_usd": 3078.0,
+          "first_pool_at": "2026-12-11T12:42:29Z",
+          "mint": "DdViMDBEe5bRPLWtaoPrYMPV8kRbrx6wHEmyjpTR6UKV"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796993234,
+      "slot": 480207647,
+      "supply": 964096596.743945
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796993233,
+        "path": "/onchain/networks/solana/tokens/A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796993233,
+        "path": "/onchain/networks/solana/tokens/A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump/info"
+      },
+      {
+        "fetched_ts": 1796993233,
+        "path": "/onchain/networks/solana/tokens/A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796993234,
+        "path": "/onchain/networks/solana/tokens/A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump/ohlcv/minute?aggregate=1&before_timestamp=1796993086&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796993234,
+        "path": "/onchain/networks/solana/tokens/A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump/ohlcv/hour?aggregate=1&before_timestamp=1796993086&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796993234,
+        "path": "/onchain/search/pools?query=FLEDGLING&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "187920edc932b309a89b21ea204e9d742809460d0cb18a121b4be0961d9fb4eb",
+    "token": {
+      "mint": "A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump",
+      "name": "The Fledgling",
+      "supply": 998896447.677964,
+      "symbol": "FLEDGLING",
+      "top_pool": "EJwrgDPha7AexGHPuQYn18RN7PZgq1J7WfFwebaizRpH"
+    },
+    "v": 1
+  }
+}

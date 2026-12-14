@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e3a73ad2a7c948d47d3cae2524d250ff33fec19b54fc81200eab789d1d4f348d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2aKG7KxPDRNXHhJeV2Z8EnRu7CyxrfXw2eYGft4gAsrZnQzLk2tyHrbhMSXirjL1UnQaZ63qGCerkh1Wc6MpQD3a",
+    "slot": 481109761
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.0,
+      "checked_ts": 1797190512,
+      "fdv_usd": 44911.0,
+      "last_trade_ts": 1797186480
+    }
+  ],
+  "hash": "e3a73ad2a7c948d47d3cae2524d250ff33fec19b54fc81200eab789d1d4f348d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44911.0,
+      "last_trade_age_s": 188
+    },
+    "checked_ts": 1797186799,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37500.0,
+        "kind": "market_cap",
+        "lag_s": 188,
+        "observed": {
+          "high": 44911.43967219122,
+          "low": 35723.20735435513
+        },
+        "quote": "MC: $37.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797186668,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126761"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 7655.0,
+          "first_pool_at": "2026-12-13T18:25:24Z",
+          "mint": "DF8MuvCqPeSyVvh8mrthy9JNR4HiNyUnBfQvgvYCpump"
+        },
+        {
+          "fdv_usd": 3229.0,
+          "first_pool_at": "2026-12-13T17:52:01Z",
+          "mint": "Hhun57hVKtb1TdonFdsmFBJRRsUaWrX69bC7YuNdpump"
+        },
+        {
+          "fdv_usd": 3215.0,
+          "first_pool_at": "2026-12-13T18:13:17Z",
+          "mint": "9tCXRiFdM6SsDZHRv7TPG3gqudy1sAWqrJBsS6ugpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797186799,
+      "slot": 481109750,
+      "supply": 954153406.793213
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797186798,
+        "path": "/onchain/networks/solana/tokens/GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797186799,
+        "path": "/onchain/networks/solana/tokens/GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump/info"
+      },
+      {
+        "fetched_ts": 1797186799,
+        "path": "/onchain/networks/solana/tokens/GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797186799,
+        "path": "/onchain/networks/solana/tokens/GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump/ohlcv/minute?aggregate=1&before_timestamp=1797186668&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797186799,
+        "path": "/onchain/networks/solana/tokens/GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump/ohlcv/hour?aggregate=1&before_timestamp=1797186668&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797186799,
+        "path": "/onchain/search/pools?query=MARO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "e03fcadd68ff2187e18cdaae447bda32d810cbf592864275ccf750037d3107a6",
+    "token": {
+      "mint": "GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump",
+      "name": "Marocoin",
+      "supply": 999999999.999998,
+      "symbol": "MARO",
+      "top_pool": "Heak4Zpe15GNWvy3DM5rX6nHz2Tejkwbp6VRsvPTVKbY"
+    },
+    "v": 1
+  }
+}

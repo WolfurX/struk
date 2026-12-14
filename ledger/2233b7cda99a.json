@@ -1,0 +1,108 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:2233b7cda99a52c362ce0e492aeaaf6deff7a706384f505d0b6326912a0acbf6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4B998WsRvsFbiGPQHMP8BMByvjHBAFGKkGpYc7kHAgT3af4Z9TjFJSGq8u469UzCMNUhqBGiStSB2L7oRTKLAK1k",
+    "slot": 478970537
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 17.3,
+      "checked_ts": 1796732056,
+      "fdv_usd": 59950.0,
+      "last_trade_ts": 1796728500
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 1.0,
+      "checked_ts": 1796814822,
+      "fdv_usd": 51608.0,
+      "last_trade_ts": 1796749800
+    }
+  ],
+  "hash": "2233b7cda99a52c362ce0e492aeaaf6deff7a706384f505d0b6326912a0acbf6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 51122.0,
+      "last_trade_age_s": 45
+    },
+    "checked_ts": 1796728363,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 48600.0,
+        "kind": "market_cap",
+        "lag_s": 45,
+        "observed": {
+          "high": 51633.589663776795,
+          "low": 36950.33821727043
+        },
+        "quote": "MC: $48.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796728305,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124100"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 29653.0,
+          "first_pool_at": "2026-12-01T21:44:36Z",
+          "mint": "5msh3sgDMKhG2oVPwb4efqADZFiJb6mwBF7KYQTepump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 9,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796728363,
+      "slot": 478970533,
+      "supply": 3000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796728361,
+        "path": "/onchain/networks/solana/tokens/64LtdLjhEse7tnEi3BRjEdmi7ybxQpkCVt8g9onwmoon?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796728361,
+        "path": "/onchain/networks/solana/tokens/64LtdLjhEse7tnEi3BRjEdmi7ybxQpkCVt8g9onwmoon/info"
+      },
+      {
+        "fetched_ts": 1796728361,
+        "path": "/onchain/networks/solana/tokens/64LtdLjhEse7tnEi3BRjEdmi7ybxQpkCVt8g9onwmoon/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796728363,
+        "path": "/onchain/networks/solana/tokens/64LtdLjhEse7tnEi3BRjEdmi7ybxQpkCVt8g9onwmoon/ohlcv/minute?aggregate=1&before_timestamp=1796728305&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796728363,
+        "path": "/onchain/networks/solana/tokens/64LtdLjhEse7tnEi3BRjEdmi7ybxQpkCVt8g9onwmoon/ohlcv/hour?aggregate=1&before_timestamp=1796728305&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796728363,
+        "path": "/onchain/search/pools?query=GTARADIO&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "006866f6d4323712bb2bbe9c12ab69c3ec280dbc4b3771c21e67a0db5df9571b",
+    "token": {
+      "mint": "64LtdLjhEse7tnEi3BRjEdmi7ybxQpkCVt8g9onwmoon",
+      "name": "Gta King",
+      "supply": 3000000.0,
+      "symbol": "GTARADIO",
+      "top_pool": "EM1QTv5pwu63q7q7s72vm6GWx5rJcp5U9ZJiboVwx91z"
+    },
+    "v": 1
+  }
+}

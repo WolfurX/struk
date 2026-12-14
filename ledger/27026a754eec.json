@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:27026a754eeca1fdfdb7a3f038892eead132e9431e39bbcf0f26c4e0711d2f6c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3DFr3KTQAQ79BHnaJ1Cbs2RGXBA2uJJvTW4yEZs4CryVQNJATQUvhqq3NwqToqtWpEMnzYiFRuvgxgpU613VXVbt",
+    "slot": 481205189
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.9,
+      "checked_ts": 1797211004,
+      "fdv_usd": 1158.0,
+      "last_trade_ts": 1797210780
+    }
+  ],
+  "hash": "27026a754eeca1fdfdb7a3f038892eead132e9431e39bbcf0f26c4e0711d2f6c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 107253.0,
+      "last_trade_age_s": 33
+    },
+    "checked_ts": 1797207294,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 103800.0,
+        "kind": "market_cap",
+        "lag_s": 33,
+        "observed": {
+          "high": 107483.36518327492,
+          "low": 62010.77587574726
+        },
+        "quote": "MC: 42.5k to 103.8k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797207213,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194598"
+    },
+    "same_symbol": {
+      "count": 19,
+      "largest": [
+        {
+          "fdv_usd": 4301.0,
+          "first_pool_at": "2026-12-10T19:38:51Z",
+          "mint": "CvWu3djEpKjc17XNJozL5wjMPtSvZgwMx2363tcTpump"
+        },
+        {
+          "fdv_usd": 4075.0,
+          "first_pool_at": "2026-12-13T23:49:28Z",
+          "mint": "B2FadwQQQedMqFcVA85anRracT1EV2A3x5abJsWK2YcK"
+        },
+        {
+          "fdv_usd": 3765.0,
+          "first_pool_at": "2026-11-21T02:31:49Z",
+          "mint": "6aiYfPeM69MXtk5oQ1TsBgHRgnCioA1p5gYqaKi7pump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797207294,
+      "slot": 481205181,
+      "supply": 975363737.390277
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797207293,
+        "path": "/onchain/networks/solana/tokens/4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797207293,
+        "path": "/onchain/networks/solana/tokens/4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump/info"
+      },
+      {
+        "fetched_ts": 1797207294,
+        "path": "/onchain/networks/solana/tokens/4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797207294,
+        "path": "/onchain/networks/solana/tokens/4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump/ohlcv/minute?aggregate=1&before_timestamp=1797207213&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797207294,
+        "path": "/onchain/networks/solana/tokens/4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump/ohlcv/hour?aggregate=1&before_timestamp=1797207213&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797207294,
+        "path": "/onchain/search/pools?query=softbank&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d22eeaa2999d2f215bc4f54f877496e6e25ba0368672b963d6df76cc9082e2df",
+    "token": {
+      "mint": "4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump",
+      "name": "softbank",
+      "supply": 1000000000.0,
+      "symbol": "softbank",
+      "top_pool": "9NsVE5xoAqWX8N3zj39p5Rvbm5MhGX4Vwfe2BpSBs7Mc"
+    },
+    "v": 1
+  }
+}

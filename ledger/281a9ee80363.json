@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:281a9ee80363eda8c130395e930e515a2bcd2a32222078efe631563964e82f7d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2bN9qFCHwkT8pettmS2gbXERHPtTuKqjnbNVqK2cdXK7J5WAKSswCNeoN821eBEa4W49mux9iDmVYPZ4K6Damd6k",
+    "slot": 479047100
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 30.0,
+      "checked_ts": 1796748113,
+      "fdv_usd": 19904.0,
+      "last_trade_ts": 1796747820
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 88.3,
+      "checked_ts": 1796830869,
+      "fdv_usd": 28831.0,
+      "last_trade_ts": 1796830680
+    }
+  ],
+  "hash": "281a9ee80363eda8c130395e930e515a2bcd2a32222078efe631563964e82f7d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 15312.0,
+      "last_trade_age_s": 5
+    },
+    "checked_ts": 1796744710,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13500.0,
+        "kind": "market_cap",
+        "lag_s": 5,
+        "observed": {
+          "high": 15312.438824821716,
+          "low": 13164.79518355195
+        },
+        "quote": "MC: $13.5k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 27.9,
+        "kind": "top10_pct",
+        "lag_s": 425,
+        "observed": {
+          "high": 27.8792,
+          "low": 27.8792
+        },
+        "quote": "Top 10: 27.9%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 425,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796744285,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89479"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 22757.0,
+          "first_pool_at": "2026-12-07T16:01:14Z",
+          "mint": "DzvpHo2CWMDCHCDPnM8cv5mvuGnThYJhMzZCajS8A7jk"
+        },
+        {
+          "fdv_usd": 1797.0,
+          "first_pool_at": "2026-12-07T20:17:16Z",
+          "mint": "4Uq7hAF6KCd2yZSHa3ivokUpZLfbqPencTziVYaepump"
+        },
+        {
+          "fdv_usd": 1724.0,
+          "first_pool_at": "2026-12-07T17:31:39Z",
+          "mint": "HGYSVS67m2XFMyZqnzGxJkML352apmHQawuVZcUeoo3P"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796744710,
+      "slot": 479047095,
+      "supply": 955769072.928237
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796744709,
+        "path": "/onchain/networks/solana/tokens/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796744709,
+        "path": "/onchain/networks/solana/tokens/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump/info"
+      },
+      {
+        "fetched_ts": 1796744709,
+        "path": "/onchain/networks/solana/tokens/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796744710,
+        "path": "/onchain/networks/solana/tokens/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump/ohlcv/minute?aggregate=1&before_timestamp=1796744285&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796744710,
+        "path": "/onchain/networks/solana/tokens/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump/ohlcv/hour?aggregate=1&before_timestamp=1796744285&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796744710,
+        "path": "/onchain/search/pools?query=SOLTUM&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "71f8eca0d2512a8fbdf4ec11a75123a7c8e4ec8dd8fd09218a0b71eed29cc7d8",
+    "token": {
+      "mint": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+      "name": "Soltum",
+      "supply": 955769220.272775,
+      "symbol": "SOLTUM",
+      "top_pool": "NVsquG6Bvo5FEhLEtXB7YmdQEZaMCzXynoCtgqNnZg4"
+    },
+    "v": 1
+  }
+}

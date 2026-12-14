@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:5ecf8eb3bb10e71ad1a53409b5bf5328bc4195fb1e65a65e3c52500e8833b207",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5vDHz7gAZ9aw2fVYeYpRhspt1ZJdLfd6gpSLCaHcQPaoTm5y3zyZ7LKXV9ut5LzxenPuhq2vURY2H7tSTc18dZ8W",
+    "slot": 479499891
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -86.2,
+      "checked_ts": 1796845115,
+      "fdv_usd": 1955.0,
+      "last_trade_ts": 1796844900
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -87.3,
+      "checked_ts": 1796928065,
+      "fdv_usd": 1793.0,
+      "last_trade_ts": 1796910360
+    }
+  ],
+  "hash": "5ecf8eb3bb10e71ad1a53409b5bf5328bc4195fb1e65a65e3c52500e8833b207",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14133.0,
+      "last_trade_age_s": 16
+    },
+    "checked_ts": 1796841415,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 26845.35,
+        "kind": "market_cap",
+        "lag_s": 16,
+        "observed": {
+          "high": 72652.78807375161,
+          "low": 11999.216887576615
+        },
+        "quote": "Market Cap: $26,845.35",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1796841376,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/115615"
+    },
+    "same_symbol": {
+      "count": 3,
+      "largest": [
+        {
+          "fdv_usd": 45381.0,
+          "first_pool_at": "2026-12-09T18:33:56Z",
+          "mint": "7xiCULEZXaoUA2Z3JVstDqkUHbbKhF185B57WVzzqb9N"
+        },
+        {
+          "fdv_usd": 40821.0,
+          "first_pool_at": "2026-12-09T18:35:32Z",
+          "mint": "7PJVhyqVyWPdcLwop8Nr4ogLFuFb6XrxVPp2Sccusmqz"
+        },
+        {
+          "fdv_usd": 8621.0,
+          "first_pool_at": "2026-12-09T18:35:59Z",
+          "mint": "2Vm4PWu4UfM3n8kCdZK98t8nxuYvXeiBAE43hmwJ6Uvw"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796841415,
+      "slot": 479499885,
+      "supply": 46142.578432
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796841415,
+        "path": "/onchain/networks/solana/tokens/2qmBABEJWPDNUwQvfNwHEJGegxSgrNUE2ixAQvEWLGhL?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796841415,
+        "path": "/onchain/networks/solana/tokens/2qmBABEJWPDNUwQvfNwHEJGegxSgrNUE2ixAQvEWLGhL/info"
+      },
+      {
+        "fetched_ts": 1796841415,
+        "path": "/onchain/networks/solana/tokens/2qmBABEJWPDNUwQvfNwHEJGegxSgrNUE2ixAQvEWLGhL/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796841415,
+        "path": "/onchain/networks/solana/tokens/2qmBABEJWPDNUwQvfNwHEJGegxSgrNUE2ixAQvEWLGhL/ohlcv/minute?aggregate=1&before_timestamp=1796841376&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796841415,
+        "path": "/onchain/networks/solana/tokens/2qmBABEJWPDNUwQvfNwHEJGegxSgrNUE2ixAQvEWLGhL/ohlcv/hour?aggregate=1&before_timestamp=1796841376&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796841415,
+        "path": "/onchain/search/pools?query=LGHL&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a004dc2f67aee3a2a3e43e631ad01104fcfbe7defc079c490e6846dd698c710c",
+    "token": {
+      "mint": "2qmBABEJWPDNUwQvfNwHEJGegxSgrNUE2ixAQvEWLGhL",
+      "name": "Lion Group Holdings",
+      "supply": 46143.0,
+      "symbol": "LGHL",
+      "top_pool": "F828XAAReEKBKGAV5wuDA6YCTtgDiRBKiNmaPim7aKmQ"
+    },
+    "v": 1
+  }
+}

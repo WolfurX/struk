@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:07f32a8ac95ba8192a7360576c738d072b981496d4f9568c3118eeea51994aa0",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "bMiQizBTh8DDZU3a64mHSZ3QxZVtmVT46zcdxSNDhWGcpSz86gDTYkGELtEfvdHY31mGozEJqgcjfuqJWsjRndm",
+    "slot": 481277121
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -74.4,
+      "checked_ts": 1797226432,
+      "fdv_usd": 1642.0,
+      "last_trade_ts": 1797226140
+    }
+  ],
+  "hash": "07f32a8ac95ba8192a7360576c738d072b981496d4f9568c3118eeea51994aa0",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 6420.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1797222732,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 13500.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 18945.739250093113,
+          "low": 1662.9082907356267
+        },
+        "quote": "MC: $13.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797222574,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126980"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 53046.0,
+          "first_pool_at": "2026-12-14T04:18:38Z",
+          "mint": "GdJS4kYgu9SeFwYN167vJAscoCcX2dqp6HwAkSeD7Thh"
+        },
+        {
+          "fdv_usd": 23167.0,
+          "first_pool_at": "2026-12-14T04:26:25Z",
+          "mint": "FbNvGQBZXxYRtFKosN22QnYQwvFCAsSYJqxBnpnL6ovj"
+        },
+        {
+          "fdv_usd": 21698.0,
+          "first_pool_at": "2026-12-14T04:24:13Z",
+          "mint": "AfyV8HiuncrasymMQ5hfrgBQCwYUfNZdN8btKX7VafHk"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797222732,
+      "slot": 481277112,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797222731,
+        "path": "/onchain/networks/solana/tokens/9D7fQ6yj14E6EyR2FcMUEf1N7BLMPpXR5Z4cvvqapump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797222731,
+        "path": "/onchain/networks/solana/tokens/9D7fQ6yj14E6EyR2FcMUEf1N7BLMPpXR5Z4cvvqapump/info"
+      },
+      {
+        "fetched_ts": 1797222732,
+        "path": "/onchain/networks/solana/tokens/9D7fQ6yj14E6EyR2FcMUEf1N7BLMPpXR5Z4cvvqapump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797222732,
+        "path": "/onchain/networks/solana/tokens/9D7fQ6yj14E6EyR2FcMUEf1N7BLMPpXR5Z4cvvqapump/ohlcv/minute?aggregate=1&before_timestamp=1797222574&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797222732,
+        "path": "/onchain/networks/solana/tokens/9D7fQ6yj14E6EyR2FcMUEf1N7BLMPpXR5Z4cvvqapump/ohlcv/hour?aggregate=1&before_timestamp=1797222574&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797222732,
+        "path": "/onchain/search/pools?query=glacier&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "c685b7c22877ecfecfe192345f9e6d5aac467ea0e273ff57bc9b59e510c0cb39",
+    "token": {
+      "mint": "9D7fQ6yj14E6EyR2FcMUEf1N7BLMPpXR5Z4cvvqapump",
+      "name": "glacier",
+      "supply": 1000000000.0,
+      "symbol": "glacier",
+      "top_pool": "Hi6Q16TKd8Ug6N2Ho9RZsrR649shPkTcBVECZNMWfZNY"
+    },
+    "v": 1
+  }
+}

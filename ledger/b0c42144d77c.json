@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b0c42144d77cfa8bd84e304f26f3b1c4d83f37b4f056015e9e7dbe05ff30d649",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3SMPqJVc8WkcpoPmuU1VC5XcB21dfwNYqgD3FmUi2ywCe7vVYXp32D13LD7Nv3fhE4GLaNx9BATCRnsKwFUyFCQp",
+    "slot": 479745380
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 47.7,
+      "checked_ts": 1796897216,
+      "fdv_usd": 192870.0,
+      "last_trade_ts": 1796897100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.0,
+      "checked_ts": 1796979962,
+      "fdv_usd": 1245.0,
+      "last_trade_ts": 1796943120
+    }
+  ],
+  "hash": "b0c42144d77cfa8bd84e304f26f3b1c4d83f37b4f056015e9e7dbe05ff30d649",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 130542.0,
+      "last_trade_age_s": 16
+    },
+    "checked_ts": 1796894083,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 154586.86,
+        "kind": "market_cap",
+        "lag_s": 16,
+        "observed": {
+          "high": 172030.96326966153,
+          "low": 35752.96115946272
+        },
+        "quote": "Now Marketcap: $45,256.30 To $154,586.86",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796893516,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116202"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 23407.0,
+          "first_pool_at": "2026-12-10T05:51:23Z",
+          "mint": "CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump"
+        },
+        {
+          "fdv_usd": 16340.0,
+          "first_pool_at": "2026-12-10T05:52:06Z",
+          "mint": "CNk7L6iGmhqVsTwxYFixkcBRoBCNRKZG7TGDmUsJtbHU"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796894083,
+      "slot": 479745374,
+      "supply": 973616701.246246
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796894082,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796894082,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/info"
+      },
+      {
+        "fetched_ts": 1796894083,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796894083,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/ohlcv/minute?aggregate=1&before_timestamp=1796893516&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796894083,
+        "path": "/onchain/networks/solana/tokens/Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump/ohlcv/hour?aggregate=1&before_timestamp=1796893516&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796894083,
+        "path": "/onchain/search/pools?query=%D7%9E%D7%9C%D7%97%D7%9E%D7%94&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "8f9f48415448c920403cd46a4f119e86abab79db2da76daf59e7ca329aa8bc30",
+    "token": {
+      "mint": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump",
+      "name": "Israeli Civil War",
+      "supply": 973616701.246246,
+      "symbol": "מלחמה",
+      "top_pool": "CHwimt2gjT3Dt3tcb7AHuDxdEBUuVyfvTrnZC3dhcdt6"
+    },
+    "v": 1
+  }
+}

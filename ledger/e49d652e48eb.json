@@ -1,0 +1,130 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e49d652e48ebe291c3b507d8992318c737cb128746b99d75f8a23e7283c24004",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3xcuxLFutzqweDH9J33EMchED1mWjRjCgCgLfCPnANcJ3CV8cin8kWtkvvYqC3rVRyaTWjXuRcohHbsFEE9gRgML",
+    "slot": 480615558
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -41.0,
+      "checked_ts": 1797083794,
+      "fdv_usd": 26274.0,
+      "last_trade_ts": 1797083700
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -69.1,
+      "checked_ts": 1797166597,
+      "fdv_usd": 13789.0,
+      "last_trade_ts": 1797166500
+    }
+  ],
+  "hash": "e49d652e48ebe291c3b507d8992318c737cb128746b99d75f8a23e7283c24004",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44560.0,
+      "last_trade_age_s": 28
+    },
+    "checked_ts": 1797080704,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 50926.0,
+        "kind": "market_cap",
+        "lag_s": 28,
+        "observed": {
+          "high": 56940.56891048296,
+          "low": 14606.062202796053
+        },
+        "quote": "MC $50,926",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1185.0,
+        "kind": "holders",
+        "lag_s": 576,
+        "observed": {
+          "high": 534.0,
+          "low": 534.0
+        },
+        "quote": "Holders: 1,185",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797080128,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108187"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 69937.0,
+          "first_pool_at": "2026-12-12T12:50:32Z",
+          "mint": "GZGDUrS5YZd98bk92TKYdb4L3D8p44SnMfiy8TvvmxS"
+        },
+        {
+          "fdv_usd": 6925.0,
+          "first_pool_at": "2026-12-12T13:00:42Z",
+          "mint": "Hc2ZZh28G5i5yFdGoBLfeRgWzrwihtwMNnikUTWzjCuD"
+        },
+        {
+          "fdv_usd": 5421.0,
+          "first_pool_at": "2026-12-12T12:21:30Z",
+          "mint": "AY1pZLpXTqo4KpE5pu2bVGKvFcKGDuLgtR2anBc9PLco"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797080704,
+      "slot": 480615553,
+      "supply": 964433967.157559
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797080704,
+        "path": "/onchain/networks/solana/tokens/DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797080704,
+        "path": "/onchain/networks/solana/tokens/DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump/info"
+      },
+      {
+        "fetched_ts": 1797080704,
+        "path": "/onchain/networks/solana/tokens/DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797080704,
+        "path": "/onchain/networks/solana/tokens/DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump/ohlcv/minute?aggregate=1&before_timestamp=1797080128&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797080704,
+        "path": "/onchain/networks/solana/tokens/DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump/ohlcv/hour?aggregate=1&before_timestamp=1797080128&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797080705,
+        "path": "/onchain/search/pools?query=BSP&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "34ddfd58b04d81e4da50684bc6c759f9838813cd2ef239269f97eecbc4c53942",
+    "token": {
+      "mint": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump",
+      "name": "Bart Simpson Pattern",
+      "supply": 1000000000.0,
+      "symbol": "BSP",
+      "top_pool": "8xBws1CFW1VqK5sUxncLKpxotCA2cB2AxSKo4i1g8yRA"
+    },
+    "v": 1
+  }
+}

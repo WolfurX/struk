@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:c6e1a93ac33f815255654a0dc0344bfac73854eba7fdc62ae7a176c43890010a",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "bo3ihKPFSA89MjeVFKiPGgaZ4b9QHuDPcS6GTjxTDrRKYcB3ojuNDuWuk5Aso4Ph3gboJwxCfmqoUvjqsq6heDB",
+    "slot": 481236835
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -78.9,
+      "checked_ts": 1797217790,
+      "fdv_usd": 1806.0,
+      "last_trade_ts": 1797217320
+    }
+  ],
+  "hash": "c6e1a93ac33f815255654a0dc0344bfac73854eba7fdc62ae7a176c43890010a",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 8576.0,
+      "last_trade_age_s": 5
+    },
+    "checked_ts": 1797214086,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14200.0,
+        "kind": "market_cap",
+        "lag_s": 5,
+        "observed": {
+          "high": 16896.198142389487,
+          "low": 2544.5772542761956
+        },
+        "quote": "MC: $14.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797213905,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126929"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 1741.0,
+          "first_pool_at": "2026-12-08T22:30:21Z",
+          "mint": "3hkbDBahAfTCY57YJ1B8SR8DTmRTRyxJP6gbV7Uzpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797214086,
+      "slot": 481236823,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797214085,
+        "path": "/onchain/networks/solana/tokens/3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797214085,
+        "path": "/onchain/networks/solana/tokens/3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump/info"
+      },
+      {
+        "fetched_ts": 1797214085,
+        "path": "/onchain/networks/solana/tokens/3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797214086,
+        "path": "/onchain/networks/solana/tokens/3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump/ohlcv/minute?aggregate=1&before_timestamp=1797213905&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797214086,
+        "path": "/onchain/networks/solana/tokens/3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump/ohlcv/hour?aggregate=1&before_timestamp=1797213905&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797214086,
+        "path": "/onchain/search/pools?query=Marshmallow&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "213948b683a57e7fd6101e0ee28c007836cb48aa6cbd1e57b04af2023fc26bec",
+    "token": {
+      "mint": "3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump",
+      "name": "The Albino Raccoon",
+      "supply": 1000000000.0,
+      "symbol": "Marshmallow",
+      "top_pool": "9dEH3m5Wn5ygChaLQXCxa7xBkh4XeK9pWpkyaeuPRTU7"
+    },
+    "v": 1
+  }
+}

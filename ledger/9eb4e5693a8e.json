@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9eb4e5693a8ec3a9dbae92b90eb93289b970c7147c10f6a5e764c977a4d9dc29",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5umMPeh8qmDfR3vi3JxN2MwjYHCsENpQRnyzyMrU1zrib9v6bgdzZuBpV4urLsMYQcscqZFPaJpiSeq2ReVrXAFU",
+    "slot": 481134234
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -64.4,
+      "checked_ts": 1797195129,
+      "fdv_usd": 2137.0,
+      "last_trade_ts": 1797194760
+    }
+  ],
+  "hash": "9eb4e5693a8ec3a9dbae92b90eb93289b970c7147c10f6a5e764c977a4d9dc29",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 5997.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1797192061,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 24100.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 40207.219471637654,
+          "low": 5801.158218992351
+        },
+        "quote": "MC: $24.1k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797191528,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126780"
+    },
+    "same_symbol": {
+      "count": 7,
+      "largest": [
+        {
+          "fdv_usd": 64107032.0,
+          "first_pool_at": "2026-12-02T15:38:01Z",
+          "mint": "FeAQaPgYiaAHnHbuSfGqVFF8eao5hTgwjXdzmSfbMTw3"
+        },
+        {
+          "fdv_usd": 194198.0,
+          "first_pool_at": "2026-11-08T03:47:55Z",
+          "mint": "FT6bnAW3LrEeDVAJtvWJSPK6XNJ4M4RRiApV4fbar6ea"
+        },
+        {
+          "fdv_usd": 76413.0,
+          "first_pool_at": "2026-12-13T19:50:37Z",
+          "mint": "9rqbsrjg9MEa45gCYQKgTK9RmAEubf2wi35N6tforAv2"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797192061,
+      "slot": 481134222,
+      "supply": 896173644.856501
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797192060,
+        "path": "/onchain/networks/solana/tokens/JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797192060,
+        "path": "/onchain/networks/solana/tokens/JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c/info"
+      },
+      {
+        "fetched_ts": 1797192061,
+        "path": "/onchain/networks/solana/tokens/JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797192061,
+        "path": "/onchain/networks/solana/tokens/JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c/ohlcv/minute?aggregate=1&before_timestamp=1797191528&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797192061,
+        "path": "/onchain/networks/solana/tokens/JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c/ohlcv/hour?aggregate=1&before_timestamp=1797191528&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797192062,
+        "path": "/onchain/search/pools?query=Meme&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "13e52b7cdcb31a6f323b33cacfd2b9a24b4474b597a4c1b224005bd34f86b217",
+    "token": {
+      "mint": "JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c",
+      "name": "Memecoin",
+      "supply": 942853128.371314,
+      "symbol": "Meme",
+      "top_pool": "8CpzwbcrFuzZGgTE9JUAdRGwk9eiHfHF24ahayG8MvvR"
+    },
+    "v": 1
+  }
+}

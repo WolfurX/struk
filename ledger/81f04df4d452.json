@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:81f04df4d452a0387b4d780f4efb162c67d9d875bed7d9fb69d8843256f8b6c1",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5bSncoisyZxvkqLtVHDqcTqDBzo19LvdwSoeiAUX1WXbWHLEUed7BEH5ZPqAiMr5AuKCwhdSZXYUzwbZRdRP8v1M",
+    "slot": 478523675
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 12.2,
+      "checked_ts": 1796636473,
+      "fdv_usd": 49526.0,
+      "last_trade_ts": 1796636160
+    },
+    {
+      "after_s": 86400,
+      "change_pct": 1006.0,
+      "checked_ts": 1796719119,
+      "fdv_usd": 488042.0,
+      "last_trade_ts": 1796718900
+    }
+  ],
+  "hash": "81f04df4d452a0387b4d780f4efb162c67d9d875bed7d9fb69d8843256f8b6c1",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 44126.0,
+      "last_trade_age_s": 48
+    },
+    "checked_ts": 1796633071,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 40900.0,
+        "kind": "market_cap",
+        "lag_s": 48,
+        "observed": {
+          "high": 44675.938487811334,
+          "low": 36585.87456424297
+        },
+        "quote": "MC: $40.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796632608,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/123705"
+    },
+    "same_symbol": {
+      "count": 15,
+      "largest": [
+        {
+          "fdv_usd": 3341.0,
+          "first_pool_at": "2026-10-28T07:17:35Z",
+          "mint": "31zg5XbpiWtTeyG9PKTaZ3gr9TKc9CjLuUX9Hjk9pump"
+        },
+        {
+          "fdv_usd": 3338.0,
+          "first_pool_at": "2026-10-28T14:07:55Z",
+          "mint": "BfmqsbahsqYju8eTtCFVsLiwSdHqQsuMcTRsZhsspump"
+        },
+        {
+          "fdv_usd": 1732.0,
+          "first_pool_at": "2026-12-07T04:59:04Z",
+          "mint": "R83boFV2jMyWwkm3wjxfvNSvYUVBJqQY2jKY7ufpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796633071,
+      "slot": 478523667,
+      "supply": 964087909.793667
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796633070,
+        "path": "/onchain/networks/solana/tokens/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796633070,
+        "path": "/onchain/networks/solana/tokens/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump/info"
+      },
+      {
+        "fetched_ts": 1796633070,
+        "path": "/onchain/networks/solana/tokens/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796633071,
+        "path": "/onchain/networks/solana/tokens/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump/ohlcv/minute?aggregate=1&before_timestamp=1796632608&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796633071,
+        "path": "/onchain/networks/solana/tokens/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump/ohlcv/hour?aggregate=1&before_timestamp=1796632608&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796633071,
+        "path": "/onchain/search/pools?query=WADDLE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d4caf4be96e0b3f592f014b2000ded60ccd952999a70eb36f1a87b5a8940cbe1",
+    "token": {
+      "mint": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
+      "name": "SANTA WADDLE",
+      "supply": 1000000000.0,
+      "symbol": "WADDLE",
+      "top_pool": "3kB5VYUQDjrCh3B1bFs4xTonWAfifWygPuHEswpM74jz"
+    },
+    "v": 1
+  }
+}

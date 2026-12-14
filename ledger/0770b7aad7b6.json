@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:0770b7aad7b69708cd64c7f66bfc2684757398e24122770640f6660b74226c30",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3jqq5GepoiWqELuaMJgq3S3eoVH2L4qCCh66sGMnk4TFQpmfoFQ8nrDSRJ1tQEBXbqmg4BESrCPvMR3iLNW2izta",
+    "slot": 480401213
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 163.9,
+      "checked_ts": 1797038504,
+      "fdv_usd": 79541.0,
+      "last_trade_ts": 1797038340
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -54.2,
+      "checked_ts": 1797121258,
+      "fdv_usd": 13801.0,
+      "last_trade_ts": 1797121140
+    }
+  ],
+  "hash": "0770b7aad7b69708cd64c7f66bfc2684757398e24122770640f6660b74226c30",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 30135.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1797034802,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 24700.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 30134.659757326026,
+          "low": 18873.82066159287
+        },
+        "quote": "MC: $24.7k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 26.4,
+        "kind": "top10_pct",
+        "lag_s": 44,
+        "observed": null,
+        "quote": "Top 10: 26.4%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 44,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797034758,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89764"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 180408203701.0,
+          "first_pool_at": "2026-06-16T20:06:39Z",
+          "mint": "2eZ4DQyJQjp8r5nBaEchhynvY4dNboF7WeHZjxYmsj2o"
+        },
+        {
+          "fdv_usd": 14514794.0,
+          "first_pool_at": "2025-05-25T18:50:08Z",
+          "mint": "3BYGuegKNZghuNbkAPB82wP2QSvjYoiDymgxEYi8HVGB"
+        },
+        {
+          "fdv_usd": 471556.0,
+          "first_pool_at": "2026-12-11T22:44:42Z",
+          "mint": "F3DJ3SvDGMZUHXqc3WfVwVW3YL5f3sbAoBzYiARLfNSP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797034802,
+      "slot": 480401206,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797034802,
+        "path": "/onchain/networks/solana/tokens/3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797034802,
+        "path": "/onchain/networks/solana/tokens/3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD/info"
+      },
+      {
+        "fetched_ts": 1797034802,
+        "path": "/onchain/networks/solana/tokens/3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797034802,
+        "path": "/onchain/networks/solana/tokens/3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD/ohlcv/minute?aggregate=1&before_timestamp=1797034758&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797034802,
+        "path": "/onchain/networks/solana/tokens/3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD/ohlcv/hour?aggregate=1&before_timestamp=1797034758&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797034803,
+        "path": "/onchain/search/pools?query=Glyph&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a44f738a026f1a2dc873d582eb9e2b84a561d05997c0fdca9a894f14d34cabc1",
+    "token": {
+      "mint": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD",
+      "name": "Glyph",
+      "supply": 1000000000.0,
+      "symbol": "Glyph",
+      "top_pool": "6HsuYzDeBSTLGTe1sSXcp7D7ti96f9X8f6JfuezfQwdg"
+    },
+    "v": 1
+  }
+}

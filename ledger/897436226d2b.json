@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:897436226d2ba2e105eae77fa021694180f3514e98ade483ab9d3d9c69046578",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3E1MqAEne3sXB2MikBQoySfRKBqpPKiBnsMhY9ZmYBDhYXmuNxhLrEFxyabK5AS98Vfv6PZdvesW1ABuPseMbvnu",
+    "slot": 479653384
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -35.2,
+      "checked_ts": 1796877761,
+      "fdv_usd": 786699.0,
+      "last_trade_ts": 1796877660
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -85.3,
+      "checked_ts": 1796960834,
+      "fdv_usd": 178628.0,
+      "last_trade_ts": 1796960520
+    }
+  ],
+  "hash": "897436226d2ba2e105eae77fa021694180f3514e98ade483ab9d3d9c69046578",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 1213150.0,
+      "last_trade_age_s": 12
+    },
+    "checked_ts": 1796874384,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 1130000.0,
+        "kind": "market_cap",
+        "lag_s": 12,
+        "observed": {
+          "high": 1369770.2581814954,
+          "low": 913749.8967651365
+        },
+        "quote": "MC: $1.13M",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 19.0,
+        "kind": "top10_pct",
+        "lag_s": 252,
+        "observed": null,
+        "quote": "Top 10: 19.0%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 252,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796874132,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89618"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 852194.0,
+          "first_pool_at": "2026-12-10T03:23:29Z",
+          "mint": "13ds6gMkH6zMrmvokhZ4CzuxseqqPgcP6c2VVRL9qx8e"
+        },
+        {
+          "fdv_usd": 306033.0,
+          "first_pool_at": "2026-12-10T03:17:04Z",
+          "mint": "HYzULuknPkEwnCNTdCYsS42VbkAwn3ABVz7xHMbaJtxW"
+        },
+        {
+          "fdv_usd": 298291.0,
+          "first_pool_at": "2026-12-10T01:30:52Z",
+          "mint": "2MHcCDkUgYbAMKn92WgToHUCSTMoum9QdQQmK7NgaUWV"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796874384,
+      "slot": 479653378,
+      "supply": 966066196.483043
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796874383,
+        "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796874384,
+        "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/info"
+      },
+      {
+        "fetched_ts": 1796874384,
+        "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796874384,
+        "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/ohlcv/minute?aggregate=1&before_timestamp=1796874132&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796874384,
+        "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/ohlcv/hour?aggregate=1&before_timestamp=1796874132&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796874384,
+        "path": "/onchain/search/pools?query=QEPE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "fdaa8d255265fbd76df340d5ed320ae3a66494ac04597fb64fa0b8bccd7b4d0a",
+    "token": {
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "name": "Quantum Pepe",
+      "supply": 994489639.836267,
+      "symbol": "QEPE",
+      "top_pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+    },
+    "v": 1
+  }
+}

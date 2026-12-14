@@ -1,0 +1,102 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f49108328d9a0f2c2c4d12c9ba00dc24f2771d59d89727bda92ba79abe7bbbaa",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5gExTKymMbFwUuAeWhW2THxjMq179hZD8cbgpC5HxNve2GKrqEMEG1gLi4cSW3Fw3tRPVXk6zobvacModbSJPNLj",
+    "slot": 479820353
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 0.2,
+      "checked_ts": 1796913850,
+      "fdv_usd": 29331.0,
+      "last_trade_ts": 1796913420
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.3,
+      "checked_ts": 1796996623,
+      "fdv_usd": 1078.0,
+      "last_trade_ts": 1796956080
+    }
+  ],
+  "hash": "f49108328d9a0f2c2c4d12c9ba00dc24f2771d59d89727bda92ba79abe7bbbaa",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 29281.0,
+      "last_trade_age_s": 41
+    },
+    "checked_ts": 1796910159,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 29600.0,
+        "kind": "market_cap",
+        "lag_s": 41,
+        "observed": {
+          "high": 29479.404199179367,
+          "low": 26512.218278286335
+        },
+        "quote": "MC: $29.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796910101,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/125099"
+    },
+    "same_symbol": {
+      "count": 0,
+      "largest": []
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796910159,
+      "slot": 479820348,
+      "supply": 963394649.905159
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796910158,
+        "path": "/onchain/networks/solana/tokens/Ct8HpCwY7QUnEJnccPUvpE1GY7299x36T76qJDpApump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796910158,
+        "path": "/onchain/networks/solana/tokens/Ct8HpCwY7QUnEJnccPUvpE1GY7299x36T76qJDpApump/info"
+      },
+      {
+        "fetched_ts": 1796910158,
+        "path": "/onchain/networks/solana/tokens/Ct8HpCwY7QUnEJnccPUvpE1GY7299x36T76qJDpApump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796910159,
+        "path": "/onchain/networks/solana/tokens/Ct8HpCwY7QUnEJnccPUvpE1GY7299x36T76qJDpApump/ohlcv/minute?aggregate=1&before_timestamp=1796910101&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796910159,
+        "path": "/onchain/networks/solana/tokens/Ct8HpCwY7QUnEJnccPUvpE1GY7299x36T76qJDpApump/ohlcv/hour?aggregate=1&before_timestamp=1796910101&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796910159,
+        "path": "/onchain/search/pools?query=FOLDSALUTE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3dc19a948c9a9a8243b7d1d60c9abe666d5be840ffa7f45ef3387d0fd69fb6fd",
+    "token": {
+      "mint": "Ct8HpCwY7QUnEJnccPUvpE1GY7299x36T76qJDpApump",
+      "name": "Folder Salute",
+      "supply": 963394649.905159,
+      "symbol": "FOLDSALUTE",
+      "top_pool": "8vVCsCnWDQcSoXwYpTkJp4t7DrdNqzfG8CToEYV3uLhD"
+    },
+    "v": 1
+  }
+}

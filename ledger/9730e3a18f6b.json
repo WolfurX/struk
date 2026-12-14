@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9730e3a18f6bac5346f9ed5b57aac5ca6a675a70944aafc92953ef699fcb4476",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "65phNweWZvpewaxD4UD6qAooRQXUdCfaDaHSNcssrqpTwoVeNY3UK26mr1RHNWEfBDvJHNuw1JxU17mM4X8LcvM6",
+    "slot": 481106868
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -79.1,
+      "checked_ts": 1797189896,
+      "fdv_usd": 3092.0,
+      "last_trade_ts": 1797187260
+    }
+  ],
+  "hash": "9730e3a18f6bac5346f9ed5b57aac5ca6a675a70944aafc92953ef699fcb4476",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14793.0,
+      "last_trade_age_s": 59
+    },
+    "checked_ts": 1797186177,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14500.0,
+        "kind": "market_cap",
+        "lag_s": 59,
+        "observed": {
+          "high": 18006.942847839666,
+          "low": 3318.0375027427576
+        },
+        "quote": "MC: $14.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797186119,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126755"
+    },
+    "same_symbol": {
+      "count": 14,
+      "largest": [
+        {
+          "fdv_usd": 164463.0,
+          "first_pool_at": "2026-07-22T21:14:35Z",
+          "mint": "4WtWLfKMMexVN5RkDAh88bs5rUx89GXuoDGnb7QVStar"
+        },
+        {
+          "fdv_usd": 60163.0,
+          "first_pool_at": "2026-12-13T18:19:31Z",
+          "mint": "7iuELAaV5UFW44vwYJXr2sFstv2n9E8yCjMMxjmPpS4x"
+        },
+        {
+          "fdv_usd": 46961.0,
+          "first_pool_at": "2026-12-13T18:21:56Z",
+          "mint": "6o2mgBx8xohFTmSHY5da2WPLnERE3K4hVdc4Z53Mpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797186177,
+      "slot": 481106859,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797186177,
+        "path": "/onchain/networks/solana/tokens/5FLECGeVZhejVrmJUUAB1uuT1G78gsLbntM6NdDEpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797186177,
+        "path": "/onchain/networks/solana/tokens/5FLECGeVZhejVrmJUUAB1uuT1G78gsLbntM6NdDEpump/info"
+      },
+      {
+        "fetched_ts": 1797186177,
+        "path": "/onchain/networks/solana/tokens/5FLECGeVZhejVrmJUUAB1uuT1G78gsLbntM6NdDEpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797186177,
+        "path": "/onchain/networks/solana/tokens/5FLECGeVZhejVrmJUUAB1uuT1G78gsLbntM6NdDEpump/ohlcv/minute?aggregate=1&before_timestamp=1797186119&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797186177,
+        "path": "/onchain/networks/solana/tokens/5FLECGeVZhejVrmJUUAB1uuT1G78gsLbntM6NdDEpump/ohlcv/hour?aggregate=1&before_timestamp=1797186119&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797186178,
+        "path": "/onchain/search/pools?query=COMPUTE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "860e961bf06c49c57aef7aac0e17f7da0a6f5dc3300324864ed9bb940605c838",
+    "token": {
+      "mint": "5FLECGeVZhejVrmJUUAB1uuT1G78gsLbntM6NdDEpump",
+      "name": "Compute Coin",
+      "supply": 1000000000.0,
+      "symbol": "COMPUTE",
+      "top_pool": "5e28wWhVFoD2Lv3MyStYVb5qwKZwZnbYg1BNnTpqP8iX"
+    },
+    "v": 1
+  }
+}

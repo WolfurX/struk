@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:b553356900c05306324a64c8415c7c1c4757bb426c5aa7ab02589a3070d1fb36",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "1nvLNvKbX46pRt18vZiVd6EdYY67kWW67cV274JvVcgDzc8dAYDQ5jeo5ybCVw9MNnZqhDAkjYHecM23gX4eM4C",
+    "slot": 480975398
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 676.3,
+      "checked_ts": 1797161642,
+      "fdv_usd": 129563.0,
+      "last_trade_ts": 1797161340
+    }
+  ],
+  "hash": "b553356900c05306324a64c8415c7c1c4757bb426c5aa7ab02589a3070d1fb36",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 16689.0,
+      "last_trade_age_s": 169
+    },
+    "checked_ts": 1797157929,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 43579.37,
+        "kind": "market_cap",
+        "lag_s": 169,
+        "observed": {
+          "high": 20547.87503231317,
+          "low": 7083.051595755429
+        },
+        "quote": "Market Cap: $43,579.37",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/SeekrTrending",
+      "posted_ts": 1797157789,
+      "source": "telegram",
+      "url": "https://t.me/SeekrTrending/116040"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 83048.0,
+          "first_pool_at": "2026-12-13T02:18:00Z",
+          "mint": "2LqfPWsdozwS4BasvKDt3LDRLSqQNyymXRVeeZZLmoum"
+        },
+        {
+          "fdv_usd": 16599.0,
+          "first_pool_at": "2026-12-13T10:29:07Z",
+          "mint": "AucPKkQrFEzWQ9dFehpNVXYgs51ZyN1dEniwvi9C9VUv"
+        },
+        {
+          "fdv_usd": 10676.0,
+          "first_pool_at": "2026-09-21T04:27:10Z",
+          "mint": "3e6to4qrHByU19Sij9DVKPB4AQD5RuyhH2Sj2ESLpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797157929,
+      "slot": 480975389,
+      "supply": 976868857.531422
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797157928,
+        "path": "/onchain/networks/solana/tokens/5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797157928,
+        "path": "/onchain/networks/solana/tokens/5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump/info"
+      },
+      {
+        "fetched_ts": 1797157928,
+        "path": "/onchain/networks/solana/tokens/5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797157929,
+        "path": "/onchain/networks/solana/tokens/5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump/ohlcv/minute?aggregate=1&before_timestamp=1797157789&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797157929,
+        "path": "/onchain/networks/solana/tokens/5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump/ohlcv/hour?aggregate=1&before_timestamp=1797157789&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797157929,
+        "path": "/onchain/search/pools?query=PRINTER&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d231405ae98c1b44d842d218fa11deec2484a7f02b9019c1f0885a9d3a0d15e9",
+    "token": {
+      "mint": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
+      "name": "Stranger Printer",
+      "supply": 1000000000.0,
+      "symbol": "PRINTER",
+      "top_pool": "3N8WQEu9BESmmgef6bFBK31s4NbCM6jWFqZ15e6rFYQC"
+    },
+    "v": 1
+  }
+}

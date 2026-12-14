@@ -1,0 +1,101 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7be62bfbb4832a006ecdb893b4b386b74411baf12f46b7e3eae854631ef2f88c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "9MNC3aV74Cz3MK5E49WdK5HFAFiTNSdwhyxKf7f2objNd8vX1WHs4jyBC4JSuVz7bDS3sgCy1bEk1mDvBNsveQJ",
+    "slot": 481294351
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 2.6,
+      "checked_ts": 1797230134,
+      "fdv_usd": 268342.0,
+      "last_trade_ts": 1797229920
+    }
+  ],
+  "hash": "7be62bfbb4832a006ecdb893b4b386b74411baf12f46b7e3eae854631ef2f88c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 261609.0,
+      "last_trade_age_s": 30
+    },
+    "checked_ts": 1797226431,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 269940.9,
+        "kind": "market_cap",
+        "lag_s": 30,
+        "observed": {
+          "high": 277914.77270058246,
+          "low": 170494.99750024613
+        },
+        "quote": "Now Marketcap: $85,938.13 To $269,940.90",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797226350,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116529"
+    },
+    "same_symbol": {
+      "count": 1,
+      "largest": [
+        {
+          "fdv_usd": 3139.0,
+          "first_pool_at": "2026-12-14T04:27:18Z",
+          "mint": "ED5Xd8EPj1iGLN27nUiTQP6Sxghm2etj8vos5Pj3mGYd"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797226431,
+      "slot": 481294340,
+      "supply": 957183427.101354
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797226430,
+        "path": "/onchain/networks/solana/tokens/4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797226431,
+        "path": "/onchain/networks/solana/tokens/4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump/info"
+      },
+      {
+        "fetched_ts": 1797226431,
+        "path": "/onchain/networks/solana/tokens/4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797226431,
+        "path": "/onchain/networks/solana/tokens/4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump/ohlcv/minute?aggregate=1&before_timestamp=1797226350&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797226431,
+        "path": "/onchain/networks/solana/tokens/4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump/ohlcv/hour?aggregate=1&before_timestamp=1797226350&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797226432,
+        "path": "/onchain/search/pools?query=GLOOSH&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "a753cfe75ecd2103500ba77505f7180dc6d696eb385a9fb52726aa6e23ba3f57",
+    "token": {
+      "mint": "4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump",
+      "name": "GLOOSH",
+      "supply": 975664471.129897,
+      "symbol": "GLOOSH",
+      "top_pool": "J8vs3pjU2GaZyXJJcEcL2rLJAR4vcjeAoht3t1ASwJUp"
+    },
+    "v": 1
+  }
+}

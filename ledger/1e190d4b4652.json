@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:1e190d4b46523b765a7070b891477e71d0ae2bd2cc53e981262efb32dec8df7c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "2hiBGGLFKJ9NgE2KZVLTrLe2H8772jnjRTeqegQM6j7TPHQqj1WVBh3Kk3pZpK1maVFtYkKBnnXUNSzTDvRdq4f5",
+    "slot": 479847696
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.6,
+      "checked_ts": 1796919417,
+      "fdv_usd": 1207.0,
+      "last_trade_ts": 1796919120
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.8,
+      "checked_ts": 1797002172,
+      "fdv_usd": 1129.0,
+      "last_trade_ts": 1796988060
+    }
+  ],
+  "hash": "1e190d4b46523b765a7070b891477e71d0ae2bd2cc53e981262efb32dec8df7c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 50897.0,
+      "last_trade_age_s": 19
+    },
+    "checked_ts": 1796916017,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 70200.0,
+        "kind": "market_cap",
+        "lag_s": 19,
+        "observed": {
+          "high": 81938.30657481728,
+          "low": 8716.845133101207
+        },
+        "quote": "MC: 31.5k to 70.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1796915719,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194088"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 80859.0,
+          "first_pool_at": "2026-12-10T15:03:12Z",
+          "mint": "EwNF34wqFK5sFXworJFWuUKZuiF7DAp31ijozRWCGdy2"
+        },
+        {
+          "fdv_usd": 50757.0,
+          "first_pool_at": "2026-12-10T15:02:37Z",
+          "mint": "DDeNAZxtRHRNiTFzWPqBEFWPHwanbF3hhStaJuxKzt1a"
+        },
+        {
+          "fdv_usd": 18893.0,
+          "first_pool_at": "2026-12-10T15:16:02Z",
+          "mint": "EEDEaEFVtpbDeLkXeF7DeLeLiAf3ERfCZaNunw89UxLS"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796916017,
+      "slot": 479847690,
+      "supply": 948320545.598725
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796916011,
+        "path": "/onchain/networks/solana/tokens/DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796916016,
+        "path": "/onchain/networks/solana/tokens/DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump/info"
+      },
+      {
+        "fetched_ts": 1796916016,
+        "path": "/onchain/networks/solana/tokens/DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796916017,
+        "path": "/onchain/networks/solana/tokens/DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump/ohlcv/minute?aggregate=1&before_timestamp=1796915719&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796916017,
+        "path": "/onchain/networks/solana/tokens/DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump/ohlcv/hour?aggregate=1&before_timestamp=1796915719&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796916017,
+        "path": "/onchain/search/pools?query=ZDC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "15a7eb3dfd079e04caab31ace47823a41d9cc8d4a828c84f1956a7aa31b6d8d6",
+    "token": {
+      "mint": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+      "name": "Zero DeFi Coin",
+      "supply": 957434440.393278,
+      "symbol": "ZDC",
+      "top_pool": "2q2q2qCC8nF93Vc5pHLQgwbS4u4gN6rMunkrWz5GzFuN"
+    },
+    "v": 1
+  }
+}

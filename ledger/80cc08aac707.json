@@ -1,0 +1,135 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:80cc08aac70710e2c1378452bc2623bbd87ddad602927b02facbceebc3570bbd",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5mv3HbiNCEcDYJA1rExJaYjTHAm88XA6QoKFHvZKgCGTVMw1ER4gXfeZ3qeY9YxfvB7EFWr6c25bGazeAWyHArJi",
+    "slot": 480910692
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -4.4,
+      "checked_ts": 1797147762,
+      "fdv_usd": 122043.0,
+      "last_trade_ts": 1797147600
+    }
+  ],
+  "hash": "80cc08aac70710e2c1378452bc2623bbd87ddad602927b02facbceebc3570bbd",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 127619.0,
+      "last_trade_age_s": 4
+    },
+    "checked_ts": 1797144052,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 138000.0,
+        "kind": "market_cap",
+        "lag_s": 4,
+        "observed": {
+          "high": 141631.39209480348,
+          "low": 94826.71907026769
+        },
+        "quote": "MC: $138k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 26.7,
+        "kind": "top10_pct",
+        "lag_s": 48,
+        "observed": {
+          "high": 26.673000000000002,
+          "low": 26.673000000000002
+        },
+        "quote": "Top 10: 26.7%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 48,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797144004,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89867"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 3636.0,
+          "first_pool_at": "2026-12-13T02:33:22Z",
+          "mint": "9bQgHh9BPi823oUDDjVv5LA4sRjirmkPkumbHh5Upump"
+        },
+        {
+          "fdv_usd": 2406.0,
+          "first_pool_at": "2026-12-12T23:21:01Z",
+          "mint": "Aj8M2XGo5SF4BHweQKJK9JqTaYQmuoLx79vWX2CVpump"
+        },
+        {
+          "fdv_usd": 1749.0,
+          "first_pool_at": "2026-12-12T22:57:55Z",
+          "mint": "Cmc8CzhrpDimPmKe6DyHPqdDEUgW8AfTfqVuK1BPJTD1"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797144052,
+      "slot": 480910685,
+      "supply": 968765961.205285
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797144052,
+        "path": "/onchain/networks/solana/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797144052,
+        "path": "/onchain/networks/solana/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump/info"
+      },
+      {
+        "fetched_ts": 1797144052,
+        "path": "/onchain/networks/solana/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797144052,
+        "path": "/onchain/networks/solana/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump/ohlcv/minute?aggregate=1&before_timestamp=1797144004&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797144052,
+        "path": "/onchain/networks/solana/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump/ohlcv/hour?aggregate=1&before_timestamp=1797144004&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797144053,
+        "path": "/onchain/search/pools?query=NWB&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "b435095ed9d8065539e45bbee637a8fb2cfc02a5d0d9618e581a13a380adeb21",
+    "token": {
+      "mint": "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump",
+      "name": "Nigga Were Back",
+      "supply": 968765961.205286,
+      "symbol": "NWB",
+      "top_pool": "AJnFzEw6vtnEo7ejHU982oDyNfPTEaPKxkyferAaKkaQ"
+    },
+    "v": 1
+  }
+}

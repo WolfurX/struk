@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:f31c83c01294467bb4cf2d5e8f71c3b8a20cc9b85c312ae88acd5a0ed6e2803c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "VQuZKYmE16UFGVzRyy2vLzf1S1z9s5XXvq5jT7SSgeWFBEWqWmbJ7yLeGBQG2ksCJ8UoxEyF3xbFDBNN8nz8iUX",
+    "slot": 481215292
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -98.2,
+      "checked_ts": 1797213167,
+      "fdv_usd": 1152.0,
+      "last_trade_ts": 1797212760
+    }
+  ],
+  "hash": "f31c83c01294467bb4cf2d5e8f71c3b8a20cc9b85c312ae88acd5a0ed6e2803c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 63819.0,
+      "last_trade_age_s": 30
+    },
+    "checked_ts": 1797209462,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 70200.0,
+        "kind": "market_cap",
+        "lag_s": 30,
+        "observed": {
+          "high": 76285.3917888674,
+          "low": 27080.755764541114
+        },
+        "quote": "MC: 30.7k to 70.2k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797209370,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194601"
+    },
+    "same_symbol": {
+      "count": 18,
+      "largest": [
+        {
+          "fdv_usd": 127434.0,
+          "first_pool_at": "2026-12-14T00:39:51Z",
+          "mint": "CvXpXEe1FcKxGWaiXGSz1LavpS6JJeuAB1T95tvaebDo"
+        },
+        {
+          "fdv_usd": 106153.0,
+          "first_pool_at": "2026-12-14T00:47:44Z",
+          "mint": "CoNwu5X9DwYKHdnQFqGMKAfDoGn4TQMdKvHs8Ath4sHH"
+        },
+        {
+          "fdv_usd": 86306.0,
+          "first_pool_at": "2026-12-14T00:42:27Z",
+          "mint": "HUxv4TdG1k9qgccRGhFZQug6nB3HmFwdeSGCN61Ldx3B"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797209462,
+      "slot": 481215283,
+      "supply": 966303971.4038
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797209461,
+        "path": "/onchain/networks/solana/tokens/Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797209462,
+        "path": "/onchain/networks/solana/tokens/Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump/info"
+      },
+      {
+        "fetched_ts": 1797209462,
+        "path": "/onchain/networks/solana/tokens/Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797209462,
+        "path": "/onchain/networks/solana/tokens/Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump/ohlcv/minute?aggregate=1&before_timestamp=1797209370&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797209462,
+        "path": "/onchain/networks/solana/tokens/Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump/ohlcv/hour?aggregate=1&before_timestamp=1797209370&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797209462,
+        "path": "/onchain/search/pools?query=FORTHNITE&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "4bc2a21016946e742310b03f89fad19aa381144f0e164a5276b0c7f0a7a5cb76",
+    "token": {
+      "mint": "Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump",
+      "name": "Forthnite",
+      "supply": 979184246.28692,
+      "symbol": "FORTHNITE",
+      "top_pool": "GjZz22k5LMAFwpPpZPG9PZe7pj6XHht4ZiVNc8GUinkK"
+    },
+    "v": 1
+  }
+}

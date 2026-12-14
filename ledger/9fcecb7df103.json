@@ -1,0 +1,118 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:9fcecb7df103301ed240e73033cb1dad72cb7bd875a4e5c0672c34e330512d5c",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5FWPEsoYchzD23QXYwwYqKVMkEkF4e5mwSkCpPsFJj3DNHRz8vEmBfLbPePN6GjhHK6CZhZ9T28CEVXXvGYGSUyR",
+    "slot": 479070201
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 31.4,
+      "checked_ts": 1796753350,
+      "fdv_usd": 19664.0,
+      "last_trade_ts": 1796753100
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -67.5,
+      "checked_ts": 1796836146,
+      "fdv_usd": 4868.0,
+      "last_trade_ts": 1796835060
+    }
+  ],
+  "hash": "9fcecb7df103301ed240e73033cb1dad72cb7bd875a4e5c0672c34e330512d5c",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 14968.0,
+      "last_trade_age_s": 56
+    },
+    "checked_ts": 1796749647,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 14900.0,
+        "kind": "market_cap",
+        "lag_s": 56,
+        "observed": {
+          "high": 15087.28353394308,
+          "low": 9769.335317631208
+        },
+        "quote": "MC: $14.9k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1796749556,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/124207"
+    },
+    "same_symbol": {
+      "count": 11,
+      "largest": [
+        {
+          "fdv_usd": 8225.0,
+          "first_pool_at": "2026-12-07T02:54:49Z",
+          "mint": "DRp9vM1RBw2nwYfxEeLq9XbQifUqhJVcigzFstGtETCH"
+        },
+        {
+          "fdv_usd": 3587.0,
+          "first_pool_at": "2026-12-07T02:33:12Z",
+          "mint": "HQxsNzxryyZTCGXeVRqc1udXXYgDRHssk19VZWQBS5pS"
+        },
+        {
+          "fdv_usd": 3571.0,
+          "first_pool_at": "2026-06-19T22:58:48Z",
+          "mint": "AE7gr74vQqdYhMEGQCdZRZjHn5TovkCJbWwirgDkpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796749647,
+      "slot": 479070193,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796749646,
+        "path": "/onchain/networks/solana/tokens/C51owZMVKapQH2FsPtbJMQF3QC7Jw4EnGhBqJjr3Mbfh?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796749647,
+        "path": "/onchain/networks/solana/tokens/C51owZMVKapQH2FsPtbJMQF3QC7Jw4EnGhBqJjr3Mbfh/info"
+      },
+      {
+        "fetched_ts": 1796749647,
+        "path": "/onchain/networks/solana/tokens/C51owZMVKapQH2FsPtbJMQF3QC7Jw4EnGhBqJjr3Mbfh/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796749647,
+        "path": "/onchain/networks/solana/tokens/C51owZMVKapQH2FsPtbJMQF3QC7Jw4EnGhBqJjr3Mbfh/ohlcv/minute?aggregate=1&before_timestamp=1796749556&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796749647,
+        "path": "/onchain/networks/solana/tokens/C51owZMVKapQH2FsPtbJMQF3QC7Jw4EnGhBqJjr3Mbfh/ohlcv/hour?aggregate=1&before_timestamp=1796749556&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796749648,
+        "path": "/onchain/search/pools?query=ALPACAS&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "49a540a9c34ff2d5ad4960a12a17670e6463db2feb371fe6d66dabbda39eda87",
+    "token": {
+      "mint": "C51owZMVKapQH2FsPtbJMQF3QC7Jw4EnGhBqJjr3Mbfh",
+      "name": "Do Alpacas Really Wear Socks?",
+      "supply": 1000000000.0,
+      "symbol": "ALPACAS",
+      "top_pool": "2MkMwfWP2bLnhv2C9jaVXCPxrEgi8zq1rKgYoMUZPPZJ"
+    },
+    "v": 1
+  }
+}

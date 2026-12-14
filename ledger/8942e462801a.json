@@ -1,0 +1,113 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:8942e462801a872f2a717296e6bf4d2c43208cd61dc6aceb4e41c7dd540dedd9",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4j4UP6TwKK7GfhVchN3GTq2kiGdt6vWvdRrYgPjdVRsaYYrerPvGp9dRvEQ68JBhexTJTpzfWJzCK3PjRWVcyXEi",
+    "slot": 478613444
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -30.6,
+      "checked_ts": 1796655879,
+      "fdv_usd": 135808.0,
+      "last_trade_ts": 1796655660
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -99.4,
+      "checked_ts": 1796738532,
+      "fdv_usd": 1161.0,
+      "last_trade_ts": 1796735520
+    }
+  ],
+  "hash": "8942e462801a872f2a717296e6bf4d2c43208cd61dc6aceb4e41c7dd540dedd9",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 195739.0,
+      "last_trade_age_s": 0
+    },
+    "checked_ts": 1796652172,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 189586.88,
+        "kind": "market_cap",
+        "lag_s": 0,
+        "observed": {
+          "high": 202832.30398182158,
+          "low": 78240.51520964618
+        },
+        "quote": "Now Marketcap: $92,597.79 To $189,586.88",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1796652060,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/115964"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 28580.0,
+          "first_pool_at": "2024-12-21T21:25:50Z",
+          "mint": "5DQSDg6SGkbsbykq4mQstpcL4d5raEHc6rY7LgBwpump"
+        },
+        {
+          "fdv_usd": 1740.0,
+          "first_pool_at": "2026-12-07T07:24:30Z",
+          "mint": "8gK3EVrTgRJnih9hWkopANEP8Dye1xJLsUgFb7Htpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796652172,
+      "slot": 478613438,
+      "supply": 985550216.705779
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796652171,
+        "path": "/onchain/networks/solana/tokens/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796652171,
+        "path": "/onchain/networks/solana/tokens/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump/info"
+      },
+      {
+        "fetched_ts": 1796652171,
+        "path": "/onchain/networks/solana/tokens/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796652171,
+        "path": "/onchain/networks/solana/tokens/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump/ohlcv/minute?aggregate=1&before_timestamp=1796652060&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796652172,
+        "path": "/onchain/networks/solana/tokens/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump/ohlcv/hour?aggregate=1&before_timestamp=1796652060&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796652172,
+        "path": "/onchain/search/pools?query=LOU&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "58d39bc6247f828d9690cc5830e1630f2e07124ab779ae0a33249407709b0e60",
+    "token": {
+      "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+      "name": "Baby Lou",
+      "supply": 986761452.886236,
+      "symbol": "LOU",
+      "top_pool": "GMbZn88Vc4XjVgEmtp65sqXknUDp8n9amyNVmQCtNkNX"
+    },
+    "v": 1
+  }
+}

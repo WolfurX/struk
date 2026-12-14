@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7126d31635334abfba71f89aa46a46cc03b41b377c760786c3cd08b472da84c4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "1TwVjHJBjzg57GApPqX1er7XPYJ625hEzyxKAmjqK6aUQ8XBqfqtCmaEXvQ7pF9Dtuxr1drzcCiTHDgvDwm4o1T",
+    "slot": 481137126
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -29.2,
+      "checked_ts": 1797196348,
+      "fdv_usd": 45043.0,
+      "last_trade_ts": 1797196200
+    }
+  ],
+  "hash": "7126d31635334abfba71f89aa46a46cc03b41b377c760786c3cd08b472da84c4",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 63629.0,
+      "last_trade_age_s": 878
+    },
+    "checked_ts": 1797192683,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 137378.28,
+        "kind": "market_cap",
+        "lag_s": 878,
+        "observed": {
+          "high": 63628.99858541472,
+          "low": 38542.28806506525
+        },
+        "quote": "Now Marketcap: $66,304.87 To $137,378.28",
+        "verdict": "far_off"
+      }
+    ],
+    "post": {
+      "author": "t.me/Pumpfunpremium",
+      "posted_ts": 1797192638,
+      "source": "telegram",
+      "url": "https://t.me/Pumpfunpremium/116506"
+    },
+    "same_symbol": {
+      "count": 9,
+      "largest": [
+        {
+          "fdv_usd": 167511.0,
+          "first_pool_at": "2026-12-13T20:02:12Z",
+          "mint": "AG2HDXv8Gu73kfYZdb7Qke12Drp1kV3wCkUBdN1Cg6JW"
+        },
+        {
+          "fdv_usd": 125714.0,
+          "first_pool_at": "2026-12-13T20:04:18Z",
+          "mint": "8ES5gGhXLhrBMZq1Cy836rAPrL7z5CmEKcS2ZhFkQYhY"
+        },
+        {
+          "fdv_usd": 32197.0,
+          "first_pool_at": "2026-12-13T18:52:05Z",
+          "mint": "HP4WhMXRB7PgVZx17omxzcry8hgBbsib3FFxpDQ7po33"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797192683,
+      "slot": 481137117,
+      "supply": 955094665.757282
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797192682,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797192683,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/info"
+      },
+      {
+        "fetched_ts": 1797192683,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797192683,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/ohlcv/minute?aggregate=1&before_timestamp=1797192638&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797192683,
+        "path": "/onchain/networks/solana/tokens/7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump/ohlcv/hour?aggregate=1&before_timestamp=1797192638&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797192684,
+        "path": "/onchain/search/pools?query=ROBLOXPAD&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "227198156f4c8642994d11b2dee63d72b916d56dc36515548db59f27cd843374",
+    "token": {
+      "mint": "7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump",
+      "name": "Roblox Pad",
+      "supply": 1000000000.0,
+      "symbol": "ROBLOXPAD",
+      "top_pool": "HwzGr7q1VcrmPwwEpPGUFFJms7XyJHCSrabfM8tVfn4e"
+    },
+    "v": 1
+  }
+}

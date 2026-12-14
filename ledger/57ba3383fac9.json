@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:57ba3383fac904a14e77aadbb172c10843006ef78fee3b25828554c14559dea6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "63ynkbpnBERXUsJwUWVc59hivJWQfWYvdRV612cPX8XenEps2B5QQx5qx4KuYTeZpPxdcEgmKso6YQQrh87AHUjo",
+    "slot": 478859673
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -96.5,
+      "checked_ts": 1796708368,
+      "fdv_usd": 1347.0,
+      "last_trade_ts": 1796708040
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -96.7,
+      "checked_ts": 1796791115,
+      "fdv_usd": 1266.0,
+      "last_trade_ts": 1796780280
+    }
+  ],
+  "hash": "57ba3383fac904a14e77aadbb172c10843006ef78fee3b25828554c14559dea6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 38556.0,
+      "last_trade_age_s": 4
+    },
+    "checked_ts": 1796704695,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 37500.0,
+        "kind": "market_cap",
+        "lag_s": 4,
+        "observed": {
+          "high": 84177.60313892685,
+          "low": 37204.974631466066
+        },
+        "quote": "MC: $37.5k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 5.2,
+        "kind": "top10_pct",
+        "lag_s": 11,
+        "observed": {
+          "high": 4.9728,
+          "low": 4.9728
+        },
+        "quote": "Top 10: 5.2%",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 11,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796704684,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89459"
+    },
+    "same_symbol": {
+      "count": 6,
+      "largest": [
+        {
+          "fdv_usd": 3319.0,
+          "first_pool_at": "2026-08-27T01:14:23Z",
+          "mint": "7Gv9ZVoFT8GoJkBnscbokc8iK7B8REzykphcS6u3pump"
+        },
+        {
+          "fdv_usd": 2941.0,
+          "first_pool_at": "2026-12-06T13:45:19Z",
+          "mint": "FbNT6dYSZs32YKGAtEcozujxknzdnNGQCHf3Lz1Zpump"
+        },
+        {
+          "fdv_usd": 2911.0,
+          "first_pool_at": "2026-11-28T14:11:57Z",
+          "mint": "25AjGcSqMxJ9EFN3NN2P7j4rv7odDdnhjSHzaemgpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796704695,
+      "slot": 478859667,
+      "supply": 974999968.071316
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796704694,
+        "path": "/onchain/networks/solana/tokens/5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796704695,
+        "path": "/onchain/networks/solana/tokens/5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump/info"
+      },
+      {
+        "fetched_ts": 1796704695,
+        "path": "/onchain/networks/solana/tokens/5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796704695,
+        "path": "/onchain/networks/solana/tokens/5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump/ohlcv/minute?aggregate=1&before_timestamp=1796704684&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796704695,
+        "path": "/onchain/networks/solana/tokens/5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump/ohlcv/hour?aggregate=1&before_timestamp=1796704684&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796704695,
+        "path": "/onchain/search/pools?query=Squirrel&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "87ed3ea295bde00e0da727eb91cfde70c6261959cb4642da07b1776e7beaf70c",
+    "token": {
+      "mint": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+      "name": "SpaceX Squirrel",
+      "supply": 977687966.700819,
+      "symbol": "Squirrel",
+      "top_pool": "5tSTeHpMyz9fH4wttZ74YvNggwicVCBrgC5WdfGFUzAV"
+    },
+    "v": 1
+  }
+}

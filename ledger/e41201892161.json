@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:e412018921619f8198b8af1e953a5858770c36b70ea74a8b6f925ce84209291d",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5YSVcCrw42WWzze1bM7iwov2CWsenhwRBRvs1inVdpvde5ceXQwKcpZZDhErXyHwYkfoA9vc4AbELLeJ8kmne2xP",
+    "slot": 481228238
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -68.3,
+      "checked_ts": 1797215946,
+      "fdv_usd": 3114.0,
+      "last_trade_ts": 1797214200
+    }
+  ],
+  "hash": "e412018921619f8198b8af1e953a5858770c36b70ea74a8b6f925ce84209291d",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 9836.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1797212240,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 12500.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 12750.951442812786,
+          "low": 3189.6447596159105
+        },
+        "quote": "MC: $12.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797212134,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126916"
+    },
+    "same_symbol": {
+      "count": 10,
+      "largest": [
+        {
+          "fdv_usd": 15808.0,
+          "first_pool_at": "2026-12-14T01:28:56Z",
+          "mint": "5EKdUZBrsVfCpRjNaNfpFqJ5m9x5wimaGX9SGRKuKffq"
+        },
+        {
+          "fdv_usd": 5423.0,
+          "first_pool_at": "2026-09-20T04:53:38Z",
+          "mint": "4UHmZGe6X4DZ5dxYGiGXMhi3Sp34uPWtHB7qDMyvRbYB"
+        },
+        {
+          "fdv_usd": 3906.0,
+          "first_pool_at": "2026-12-13T20:49:41Z",
+          "mint": "E16qiH1yksyCfUkhqgfGceyZScNUUDmmFR3tW66nETCH"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797212240,
+      "slot": 481228229,
+      "supply": 1000000000.0
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797212240,
+        "path": "/onchain/networks/solana/tokens/EYcmFc9UDuyTpwxWryo66LmKaEZ1NCGLDuKZHuq5ETCH?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797212240,
+        "path": "/onchain/networks/solana/tokens/EYcmFc9UDuyTpwxWryo66LmKaEZ1NCGLDuKZHuq5ETCH/info"
+      },
+      {
+        "fetched_ts": 1797212240,
+        "path": "/onchain/networks/solana/tokens/EYcmFc9UDuyTpwxWryo66LmKaEZ1NCGLDuKZHuq5ETCH/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797212240,
+        "path": "/onchain/networks/solana/tokens/EYcmFc9UDuyTpwxWryo66LmKaEZ1NCGLDuKZHuq5ETCH/ohlcv/minute?aggregate=1&before_timestamp=1797212134&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797212240,
+        "path": "/onchain/networks/solana/tokens/EYcmFc9UDuyTpwxWryo66LmKaEZ1NCGLDuKZHuq5ETCH/ohlcv/hour?aggregate=1&before_timestamp=1797212134&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797212241,
+        "path": "/onchain/search/pools?query=QUEEF&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "ae018f75cd9bf86cf356e380f405c243cd11e9879a4cc1cb70c2b473c25f1492",
+    "token": {
+      "mint": "EYcmFc9UDuyTpwxWryo66LmKaEZ1NCGLDuKZHuq5ETCH",
+      "name": "Queefcoin",
+      "supply": 1000000000.0,
+      "symbol": "QUEEF",
+      "top_pool": "HbCkVqHAKsjCPCVaCvMmU8ueLdDWsD4mLHSHeK8PGpXN"
+    },
+    "v": 1
+  }
+}

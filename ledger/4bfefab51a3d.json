@@ -1,0 +1,127 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4bfefab51a3df4de18e06498232919dd2a81e1c378be5de66fa542616884369b",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "391dBqdppYyKkDrxcLz5PKtMan95BvGsF2gWzKvt2CSnEcSmGRrcwbQSvyikqD5G8XG4ixmxpBbHu9qtcrMvLo9v",
+    "slot": 479617490
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -97.6,
+      "checked_ts": 1796870064,
+      "fdv_usd": 1242.0,
+      "last_trade_ts": 1796869740
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.8,
+      "checked_ts": 1796952832,
+      "fdv_usd": 1144.0,
+      "last_trade_ts": 1796941560
+    }
+  ],
+  "hash": "4bfefab51a3df4de18e06498232919dd2a81e1c378be5de66fa542616884369b",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 51182.0,
+      "last_trade_age_s": 34
+    },
+    "checked_ts": 1796866679,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 48923.0,
+        "kind": "market_cap",
+        "lag_s": 34,
+        "observed": {
+          "high": 51182.17315712367,
+          "low": 47970.779257466085
+        },
+        "quote": "MC $48,923",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 621.0,
+        "kind": "holders",
+        "lag_s": 265,
+        "observed": null,
+        "quote": "Holders: 621",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1796866414,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/107713"
+    },
+    "same_symbol": {
+      "count": 8,
+      "largest": [
+        {
+          "fdv_usd": 1732.0,
+          "first_pool_at": "2026-12-09T23:21:31Z",
+          "mint": "E7ocuaifVdS5tDvU5zCAvMW4uVnMz5Zdqx67Modepump"
+        },
+        {
+          "fdv_usd": 1731.0,
+          "first_pool_at": "2026-12-09T23:23:06Z",
+          "mint": "4jSckVGZzX1qey18qYABzmKMLNC6Thyd51yCBpDxpump"
+        },
+        {
+          "fdv_usd": 1729.0,
+          "first_pool_at": "2026-12-09T23:24:07Z",
+          "mint": "66h5DmAHzGPSvcARXJsJ1Xv5atyrEZk2SzYAw1Nzpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796866679,
+      "slot": 479617484,
+      "supply": 963775049.550272
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796866679,
+        "path": "/onchain/networks/solana/tokens/HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796866679,
+        "path": "/onchain/networks/solana/tokens/HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump/info"
+      },
+      {
+        "fetched_ts": 1796866679,
+        "path": "/onchain/networks/solana/tokens/HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796866679,
+        "path": "/onchain/networks/solana/tokens/HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump/ohlcv/minute?aggregate=1&before_timestamp=1796866414&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796866679,
+        "path": "/onchain/networks/solana/tokens/HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump/ohlcv/hour?aggregate=1&before_timestamp=1796866414&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796866680,
+        "path": "/onchain/search/pools?query=FOMCWAR&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "96902980bac5f7c8fdd4d5784332626a7ea016922e9d0791fef345f484abcefe",
+    "token": {
+      "mint": "HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump",
+      "name": "FOMC Rate War Symbol: FOMCWAR",
+      "supply": 1000000000.0,
+      "symbol": "FOMCWAR",
+      "top_pool": "3zapo2h5Fm3iTscjGxxLZPr4HUsTRtuDactVUBrggjQm"
+    },
+    "v": 1
+  }
+}

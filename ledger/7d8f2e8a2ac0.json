@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:7d8f2e8a2ac0415751426784eb143add98915b1b7fbead8f991dda3d98d0e3ad",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "39tsuYYMgSjnZ1hhP787iShFDk7ggixtKqADCUSTZp2wPJfBXatR9MZFqGN5ECEFKVsKK6n2Tn9Af1pahZBYc82f",
+    "slot": 480726441
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -44.4,
+      "checked_ts": 1797107882,
+      "fdv_usd": 23436.0,
+      "last_trade_ts": 1797103980
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -97.0,
+      "checked_ts": 1797190821,
+      "fdv_usd": 1274.0,
+      "last_trade_ts": 1797190020
+    }
+  ],
+  "hash": "7d8f2e8a2ac0415751426784eb143add98915b1b7fbead8f991dda3d98d0e3ad",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 42126.0,
+      "last_trade_age_s": 18
+    },
+    "checked_ts": 1797104499,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 44600.0,
+        "kind": "market_cap",
+        "lag_s": 18,
+        "observed": {
+          "high": 54518.54640398523,
+          "low": 22959.662129099303
+        },
+        "quote": "MC: $44.6k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 24.3,
+        "kind": "top10_pct",
+        "lag_s": 321,
+        "observed": null,
+        "quote": "Top 10: 24.3%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 321,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1797104178,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89828"
+    },
+    "same_symbol": {
+      "count": 5,
+      "largest": [
+        {
+          "fdv_usd": 35941.0,
+          "first_pool_at": "2026-12-12T19:21:56Z",
+          "mint": "Cye7vGNLyxKiTATNpPjnNxc3PcuwnqwQG8Mi22x3Xa8p"
+        },
+        {
+          "fdv_usd": 4839.0,
+          "first_pool_at": "2026-12-12T19:21:39Z",
+          "mint": "5yNo8niSm2GofrFduU9T7USEmZCd78rUBkwjP5ZNoo6Z"
+        },
+        {
+          "fdv_usd": 3068.0,
+          "first_pool_at": "2026-12-12T19:37:11Z",
+          "mint": "n7VubmCv65gdTgpJNNDBtf6axVvaAGxUxodFP9qEP3r"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797104499,
+      "slot": 480726435,
+      "supply": 968935336.122249
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797104498,
+        "path": "/onchain/networks/solana/tokens/HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797104498,
+        "path": "/onchain/networks/solana/tokens/HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump/info"
+      },
+      {
+        "fetched_ts": 1797104499,
+        "path": "/onchain/networks/solana/tokens/HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797104499,
+        "path": "/onchain/networks/solana/tokens/HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump/ohlcv/minute?aggregate=1&before_timestamp=1797104178&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797104499,
+        "path": "/onchain/networks/solana/tokens/HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump/ohlcv/hour?aggregate=1&before_timestamp=1797104178&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797104499,
+        "path": "/onchain/search/pools?query=Reservoir&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "3fda586ab7649b71a0b2bfc1521475ac5051b500d175e168e33d84ffdbe5b8d8",
+    "token": {
+      "mint": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+      "name": "Reservoir",
+      "supply": 999998315.496883,
+      "symbol": "Reservoir",
+      "top_pool": "xt732y7sPV4o3hJtdf7qZmh2gZGngDvXsKoJUkmtLhh"
+    },
+    "v": 1
+  }
+}

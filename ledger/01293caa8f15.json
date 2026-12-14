@@ -1,0 +1,124 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:01293caa8f15e1d982086b73ae78b5e233f0ad76893b544f598c870166b4d726",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4F57sQJo3EMtWeDS6uEBqTqxpHhCxHi8fmd5vTTBkMfZe69JCXSccbNLREpMVT37JdUMofQKoj6kpsVgVi2PGCbu",
+    "slot": 480257815
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": null,
+      "checked_ts": 1797007729,
+      "fdv_usd": 0.0,
+      "last_trade_ts": 1797007140
+    },
+    {
+      "after_s": 86400,
+      "change_pct": null,
+      "checked_ts": 1797090588,
+      "fdv_usd": 0.0,
+      "last_trade_ts": 1797084000
+    }
+  ],
+  "hash": "01293caa8f15e1d982086b73ae78b5e233f0ad76893b544f598c870166b4d726",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 0.0,
+      "last_trade_age_s": 57
+    },
+    "checked_ts": 1797004026,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 76430.0,
+        "kind": "market_cap",
+        "lag_s": null,
+        "observed": null,
+        "quote": "MC $76,430",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 141.0,
+        "kind": "holders",
+        "lag_s": 129,
+        "observed": null,
+        "quote": "Holders: 141",
+        "verdict": "unverifiable"
+      }
+    ],
+    "post": {
+      "author": "t.me/pumpfunearlytrending",
+      "posted_ts": 1797003897,
+      "source": "telegram",
+      "url": "https://t.me/pumpfunearlytrending/108034"
+    },
+    "same_symbol": {
+      "count": 16,
+      "largest": [
+        {
+          "fdv_usd": 216602040400.0,
+          "first_pool_at": "2026-06-03T02:22:54Z",
+          "mint": "FghkzTYAfS4XGrdwpdfUcJbUinJiqWtTT6dDaaYYtBYE"
+        },
+        {
+          "fdv_usd": 13645894800.0,
+          "first_pool_at": "2026-06-03T02:21:21Z",
+          "mint": "DkvMtX3x5KbF8Pn65K2P1AhK13AXqpnStjQPDsxNGSnG"
+        },
+        {
+          "fdv_usd": 4916422840.0,
+          "first_pool_at": "2026-06-24T08:56:52Z",
+          "mint": "3eA3Jfsp3nuxGnQR1jwEUX4dUtVjtZ4M86dTuCSezq2P"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797004026,
+      "slot": 480257807,
+      "supply": 991529395.274015
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797004025,
+        "path": "/onchain/networks/solana/tokens/9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797004025,
+        "path": "/onchain/networks/solana/tokens/9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump/info"
+      },
+      {
+        "fetched_ts": 1797004025,
+        "path": "/onchain/networks/solana/tokens/9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797004025,
+        "path": "/onchain/networks/solana/tokens/9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump/ohlcv/minute?aggregate=1&before_timestamp=1797003897&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797004026,
+        "path": "/onchain/networks/solana/tokens/9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump/ohlcv/hour?aggregate=1&before_timestamp=1797003897&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797004026,
+        "path": "/onchain/search/pools?query=LACY&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "29c1abd7c0a252e496272b199f2a5195b2c8446f03e9b08558d1d32458d8df3d",
+    "token": {
+      "mint": "9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump",
+      "name": "Lacy Coin",
+      "supply": 0.0,
+      "symbol": "LACY",
+      "top_pool": "3XWJQV9khbcxggPwnoYXgsWM2ZY9HRQFFtWpELKKRYxN"
+    },
+    "v": 1
+  }
+}

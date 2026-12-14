@@ -1,0 +1,111 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:214769a5cda5295d50575efbec189120338c4ffabd2c3a3f9799d654c9feb32e",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "4N1TEPfW7HTijEJ7fp6BisVjkCWW8pxTTmVJ4oyVdNaLncP7noZppMr3AYasC1ufj5JmNMjDWN5zYvnFYq2RRZct",
+    "slot": 481252635
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -47.9,
+      "checked_ts": 1797221186,
+      "fdv_usd": 52786.0,
+      "last_trade_ts": 1797220860
+    }
+  ],
+  "hash": "214769a5cda5295d50575efbec189120338c4ffabd2c3a3f9799d654c9feb32e",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 101279.0,
+      "last_trade_age_s": 23
+    },
+    "checked_ts": 1797217479,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 103600.0,
+        "kind": "market_cap",
+        "lag_s": 23,
+        "observed": {
+          "high": 104307.2159984178,
+          "low": 76088.28685364862
+        },
+        "quote": "MC: 31k to 103.6k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/shitcoingemsalert",
+      "posted_ts": 1797217283,
+      "source": "telegram",
+      "url": "https://t.me/shitcoingemsalert/194627"
+    },
+    "same_symbol": {
+      "count": 17,
+      "largest": [
+        {
+          "fdv_usd": 8538999.0,
+          "first_pool_at": "2026-12-13T12:24:38Z",
+          "mint": "APWHtfkCKKxEtMdVygty9EhFeKcyoGX7a6m6xeGzYGp3"
+        },
+        {
+          "fdv_usd": 57738.0,
+          "first_pool_at": "2026-12-12T21:43:37Z",
+          "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump"
+        },
+        {
+          "fdv_usd": 1807.0,
+          "first_pool_at": "2026-12-12T21:44:24Z",
+          "mint": "8EaUnKsNZE7mKzHR5yryjfUFkaN1gmheLmNKaCw6ZYX1"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797217479,
+      "slot": 481252626,
+      "supply": 965439766.346791
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797217479,
+        "path": "/onchain/networks/solana/tokens/BCyB32Dt7LN16LD3FEXKLGdxWj2QdmPmwzunPMXZpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797217479,
+        "path": "/onchain/networks/solana/tokens/BCyB32Dt7LN16LD3FEXKLGdxWj2QdmPmwzunPMXZpump/info"
+      },
+      {
+        "fetched_ts": 1797217479,
+        "path": "/onchain/networks/solana/tokens/BCyB32Dt7LN16LD3FEXKLGdxWj2QdmPmwzunPMXZpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797217479,
+        "path": "/onchain/networks/solana/tokens/BCyB32Dt7LN16LD3FEXKLGdxWj2QdmPmwzunPMXZpump/ohlcv/minute?aggregate=1&before_timestamp=1797217283&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797217479,
+        "path": "/onchain/networks/solana/tokens/BCyB32Dt7LN16LD3FEXKLGdxWj2QdmPmwzunPMXZpump/ohlcv/hour?aggregate=1&before_timestamp=1797217283&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797217480,
+        "path": "/onchain/search/pools?query=CONCENTRIC&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2ae940704fee919ff082652e06a1d5c4ffae9c2add7e725c94209978d1329f3c",
+    "token": {
+      "mint": "BCyB32Dt7LN16LD3FEXKLGdxWj2QdmPmwzunPMXZpump",
+      "name": "Concentric",
+      "supply": 985623094.93167,
+      "symbol": "CONCENTRIC",
+      "top_pool": "HC7RDWo5yen7TngQChXwZjkZhYcQpD1VobtfPEnvxFLv"
+    },
+    "v": 1
+  }
+}

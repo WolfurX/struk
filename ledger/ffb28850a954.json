@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:ffb28850a954d906302146d59499917d7e4f84538635ec81197e562e655f3ab4",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "53NinZrzuYiJpAXqd1d8bkbXCw5JKQzwPkiboer9PFANzCxoCwtCasvPXXoHnDeRXzrFtkgxSj8f6HuECoBgC4F5",
+    "slot": 481025854
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": 5.4,
+      "checked_ts": 1797172469,
+      "fdv_usd": 141966.0,
+      "last_trade_ts": 1797172080
+    }
+  ],
+  "hash": "ffb28850a954d906302146d59499917d7e4f84538635ec81197e562e655f3ab4",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 134722.0,
+      "last_trade_age_s": 8
+    },
+    "checked_ts": 1797168764,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 135500.0,
+        "kind": "market_cap",
+        "lag_s": 8,
+        "observed": {
+          "high": 148937.97751941593,
+          "low": 107058.93733011204
+        },
+        "quote": "MC: $135.5k",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/kolsignal",
+      "posted_ts": 1797168668,
+      "source": "telegram",
+      "url": "https://t.me/kolsignal/126673"
+    },
+    "same_symbol": {
+      "count": 2,
+      "largest": [
+        {
+          "fdv_usd": 118077.0,
+          "first_pool_at": "2023-11-30T00:50:06Z",
+          "mint": "FrDefWQAiS7zo8g4bEmj5XDrd5iTU7JgWHP8d3kmsidz"
+        },
+        {
+          "fdv_usd": 1527.0,
+          "first_pool_at": "2026-01-27T18:52:36Z",
+          "mint": "zapzy5CRnuo8tVP7p4E1Ec6mc7XS43JHiiqv7FLniXa"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1797168764,
+      "slot": 481025843,
+      "supply": 958055860.352991
+    },
+    "sources": [
+      {
+        "fetched_ts": 1797168763,
+        "path": "/onchain/networks/solana/tokens/DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1797168763,
+        "path": "/onchain/networks/solana/tokens/DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump/info"
+      },
+      {
+        "fetched_ts": 1797168764,
+        "path": "/onchain/networks/solana/tokens/DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1797168764,
+        "path": "/onchain/networks/solana/tokens/DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump/ohlcv/minute?aggregate=1&before_timestamp=1797168668&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1797168764,
+        "path": "/onchain/networks/solana/tokens/DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump/ohlcv/hour?aggregate=1&before_timestamp=1797168668&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1797168764,
+        "path": "/onchain/search/pools?query=ZAP&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "2770ecede4f7de175db37e1810f68a4280b1ac2b3ac3b4336bc8b617e1c50312",
+    "token": {
+      "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
+      "name": "Zap Labs",
+      "supply": 958055860.352992,
+      "symbol": "ZAP",
+      "top_pool": "4MDTqV6NgYFtsudiq6uR3d3anmQQzGscU3u82wTuh4D4"
+    },
+    "v": 1
+  }
+}

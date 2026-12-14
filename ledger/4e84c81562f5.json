@@ -1,0 +1,142 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:4e84c81562f505458584373d6f26ef5e329c8ef826148b8b3b4f9b057107f4e6",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "5UPqNjq85p4FiYQUD6E4A2S53V5Fd8F4jDJKEz5Jwa2GGD9hM8sR4VygmRhp7kjVTaCVaMXcrK63So9Vic7JHDSd",
+    "slot": 478561395
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -12.8,
+      "checked_ts": 1796644159,
+      "fdv_usd": 151188.0,
+      "last_trade_ts": 1796644020
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -68.5,
+      "checked_ts": 1796727136,
+      "fdv_usd": 54616.0,
+      "last_trade_ts": 1796726760
+    }
+  ],
+  "hash": "4e84c81562f505458584373d6f26ef5e329c8ef826148b8b3b4f9b057107f4e6",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 173365.0,
+      "last_trade_age_s": 4
+    },
+    "checked_ts": 1796641087,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 177000.0,
+        "kind": "market_cap",
+        "lag_s": 4,
+        "observed": {
+          "high": 181356.6436696606,
+          "low": 167531.33830004878
+        },
+        "quote": "MC: $177k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 26.1,
+        "kind": "top10_pct",
+        "lag_s": 603,
+        "observed": {
+          "high": 32.4406,
+          "low": 32.4406
+        },
+        "quote": "Top 10: 26.1%",
+        "verdict": "off"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 603,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796640484,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89405"
+    },
+    "same_symbol": {
+      "count": 13,
+      "largest": [
+        {
+          "fdv_usd": 6516410.0,
+          "first_pool_at": "2026-11-24T13:52:21Z",
+          "mint": "1PPQkxYy2wUvKkUXMnDkiDrqx5Hfp2nbDju11cvHeFW"
+        },
+        {
+          "fdv_usd": 2258627.0,
+          "first_pool_at": "2026-12-06T14:08:55Z",
+          "mint": "BY3Z3tzFBJvSd4vA5bBagabFN7j3R47i5uy65jPp3hga"
+        },
+        {
+          "fdv_usd": 1906415.0,
+          "first_pool_at": "2026-12-06T19:21:37Z",
+          "mint": "4PNjskDbx95ZFzM1JULFE3JKsY53gguBe8ULhnmSmceP"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token",
+      "read_ts": 1796641087,
+      "slot": 478561391,
+      "supply": 960965239.06556
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796641087,
+        "path": "/onchain/networks/solana/tokens/DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796641087,
+        "path": "/onchain/networks/solana/tokens/DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy/info"
+      },
+      {
+        "fetched_ts": 1796641087,
+        "path": "/onchain/networks/solana/tokens/DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796641087,
+        "path": "/onchain/networks/solana/tokens/DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy/ohlcv/minute?aggregate=1&before_timestamp=1796640484&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796641087,
+        "path": "/onchain/networks/solana/tokens/DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy/ohlcv/hour?aggregate=1&before_timestamp=1796640484&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796641088,
+        "path": "/onchain/search/pools?query=MINT&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "44f6a1b1dee11e3200f61c73b03acbb5e69e87f1e88b7ffa3726c063978f8228",
+    "token": {
+      "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+      "name": "Mint Desk",
+      "supply": 961066150.997964,
+      "symbol": "MINT",
+      "top_pool": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f"
+    },
+    "v": 1
+  }
+}

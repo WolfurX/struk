@@ -1,0 +1,139 @@
+{
+  "anchor": {
+    "cluster": "mainnet-beta",
+    "memo": "struk:v1:439d61b73799a657a146f782a73a2d750f61a579660f0c41a7286c5cae103caa",
+    "payer": "6iEXfUYoumim6yKHZpuDMvyeZWbsH6gWTaEjonDwQwpe",
+    "signature": "3nPiiX7jX62XG55MusNNRDJpDNCZfc766L8QWGfZSMgkf5U6jMFsP4PChFs267euNaYh6e6jKFSfTYtFNpNHQTo3",
+    "slot": 479304761
+  },
+  "followups": [
+    {
+      "after_s": 3600,
+      "change_pct": -95.5,
+      "checked_ts": 1796803423,
+      "fdv_usd": 1140.0,
+      "last_trade_ts": 1796802300
+    },
+    {
+      "after_s": 86400,
+      "change_pct": -95.3,
+      "checked_ts": 1796886381,
+      "fdv_usd": 1179.0,
+      "last_trade_ts": 1796830860
+    }
+  ],
+  "hash": "439d61b73799a657a146f782a73a2d750f61a579660f0c41a7286c5cae103caa",
+  "receipt": {
+    "at_post": {
+      "fdv_usd": 25091.0,
+      "last_trade_age_s": 31
+    },
+    "checked_ts": 1796799734,
+    "claims_dropped": 0,
+    "findings": [
+      {
+        "basis": "at_post",
+        "claimed": 24300.0,
+        "kind": "market_cap",
+        "lag_s": 31,
+        "observed": {
+          "high": 33219.70241288135,
+          "low": 21865.92705422779
+        },
+        "quote": "MC: $24.3k",
+        "verdict": "matches"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 8.6,
+        "kind": "top10_pct",
+        "lag_s": 43,
+        "observed": null,
+        "quote": "Top 10: 8.6%",
+        "verdict": "unverifiable"
+      },
+      {
+        "basis": "at_check",
+        "claimed": 1.0,
+        "kind": "mint_revoked",
+        "lag_s": 43,
+        "observed": {
+          "high": 1.0,
+          "low": 1.0
+        },
+        "quote": "Mint: ✅",
+        "verdict": "matches"
+      }
+    ],
+    "post": {
+      "author": "t.me/SolanaPumpAlerts",
+      "posted_ts": 1796799691,
+      "source": "telegram",
+      "url": "https://t.me/SolanaPumpAlerts/89540"
+    },
+    "same_symbol": {
+      "count": 4,
+      "largest": [
+        {
+          "fdv_usd": 2072.0,
+          "first_pool_at": "2026-07-07T15:08:36Z",
+          "mint": "BCS1XA4W3NeEQNGvFABuM3PMeV23iMmmUmHZ3V3hYBq"
+        },
+        {
+          "fdv_usd": 1676.0,
+          "first_pool_at": "2026-12-09T06:37:33Z",
+          "mint": "rfNqh5DoF9NkHqFD9b31UqVnbC5e4sGeMiYVXEHpump"
+        },
+        {
+          "fdv_usd": 3.0,
+          "first_pool_at": "2026-12-02T06:08:35Z",
+          "mint": "3gqDexZH9nsPKENSy8KBV4Vx34HiLJaFhcMUwepmpump"
+        }
+      ]
+    },
+    "solana": {
+      "decimals": 6,
+      "freeze_authority": null,
+      "mint_authority": null,
+      "program": "token-2022",
+      "read_ts": 1796799734,
+      "slot": 479304755,
+      "supply": 968786818.132971
+    },
+    "sources": [
+      {
+        "fetched_ts": 1796799733,
+        "path": "/onchain/networks/solana/tokens/ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump?include=top_pools"
+      },
+      {
+        "fetched_ts": 1796799734,
+        "path": "/onchain/networks/solana/tokens/ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump/info"
+      },
+      {
+        "fetched_ts": 1796799734,
+        "path": "/onchain/networks/solana/tokens/ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump/top_holders?holders=20"
+      },
+      {
+        "fetched_ts": 1796799734,
+        "path": "/onchain/networks/solana/tokens/ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump/ohlcv/minute?aggregate=1&before_timestamp=1796799691&limit=10&currency=usd"
+      },
+      {
+        "fetched_ts": 1796799734,
+        "path": "/onchain/networks/solana/tokens/ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump/ohlcv/hour?aggregate=1&before_timestamp=1796799691&limit=24&currency=usd"
+      },
+      {
+        "fetched_ts": 1796799734,
+        "path": "/onchain/search/pools?query=MelonCat&network=solana&include=base_token"
+      }
+    ],
+    "text_sha256": "d87f897f6f232db2018238b67cbf0713f3eeb35f595f9db78c01a0d871b6baea",
+    "token": {
+      "mint": "ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump",
+      "name": "Melon Cat",
+      "supply": 981984882.820717,
+      "symbol": "MelonCat",
+      "top_pool": "3jRWbZDcz7HZopJzoERHnDNs4rz788GbEfd7ais57yHJ"
+    },
+    "v": 1
+  }
+}
